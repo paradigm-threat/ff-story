@@ -6,15 +6,15 @@ Single entry point for assistants working on **Forgotten Future** manuscript and
 
 ## Git and go-live
 
-Catalog repo **`ff-story`** · branch **`main`** · publish origin **`iad1`**.
+Catalog repo **`ff-story`** · branch **`main`** · publish origin **`pub1`**.
 
 | Step | Action |
 |------|--------|
 | 1 | Checkout **`main`**. |
-| 2 | **`git push iad1 HEAD:main`** first — server waits for mesh; **push failure = publish failed**. |
-| 3 | **`git push gitlab HEAD:main`** after iad1 succeeds. |
+| 2 | **`git push pub1 HEAD:main`** first — server waits for mesh; **push failure = publish failed**. |
+| 3 | **`git push gitlab HEAD:main`** after pub1 succeeds. |
 
-**`atlanta3` is legacy** — use **`iad1`** / **`gitlab`** only unless ops restores atlanta3.
+**`atlanta3` is legacy** — use **`pub1`** / **`gitlab`** only.
 
 ---
 

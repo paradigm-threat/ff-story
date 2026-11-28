@@ -7,6 +7,6 @@ alwaysApply: true
 
 **Read [`AGENTS.md`](../../AGENTS.md) first.**
 
-- **Go-live:** `git push iad1 HEAD:main` → gitlab → poll **`/api/sync/mesh/ff-story`**
+- **Go-live:** `git push pub1 HEAD:main` → gitlab → poll **`/api/sync/mesh/ff-story`**
 - **Consistency:** [`docs/AGENT_CONSISTENCY_CHECKLIST.md`](../../docs/AGENT_CONSISTENCY_CHECKLIST.md)
 - **Beats:** no arbitrary rewrites — user must specify changes
