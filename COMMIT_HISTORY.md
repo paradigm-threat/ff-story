@@ -1,3 +1,5 @@
+142856b Add locket retcon: relic phase, disappointing Elowen handoff, false death, Lem's realization
+6ffcb0c docs: correct the final-mission roster against Chapter 61
 9abee74 Add FINAL_MISSION_ROSTER.md and lunar-mission-debate TODO to Ch 57
 df1149b docs: align continuity with the Chapter 61 beat correction
 5bf498d Revise Ch 61 beats: Elowen as blind archivist, Anton's false narrative as the stun unlock, two kinds of memory distinction

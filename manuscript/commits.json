@@ -1,5 +1,15 @@
 [
     {
+        "hash": "142856b",
+        "date": "2026-12-08",
+        "message": "Add locket retcon: relic phase, disappointing Elowen handoff, false death, Lem's realization"
+    },
+    {
+        "hash": "6ffcb0c",
+        "date": "2026-12-08",
+        "message": "docs: correct the final-mission roster against Chapter 61"
+    },
+    {
         "hash": "9abee74",
         "date": "2026-12-08",
         "message": "Add FINAL_MISSION_ROSTER.md and lunar-mission-debate TODO to Ch 57"
@@ -88,15 +98,5 @@
         "hash": "7619e7c",
         "date": "2026-02-07",
         "message": "docs: expand chapter 8 synopsis and sync manuscript"
-    },
-    {
-        "hash": "b0ac2e7",
-        "date": "2026-02-07",
-        "message": "docs: expand chaper 5 synopsis with more detail"
-    },
-    {
-        "hash": "a51749f",
-        "date": "2026-02-07",
-        "message": "chore: rewrite ch 5 synopsis and drafts"
     }
 ]
