@@ -1,5 +1,15 @@
 [
     {
+        "hash": "5bf498d",
+        "date": "2026-12-08",
+        "message": "Revise Ch 61 beats: Elowen as blind archivist, Anton's false narrative as the stun unlock, two kinds of memory distinction"
+    },
+    {
+        "hash": "132c780",
+        "date": "2026-12-08",
+        "message": "chore: sync commit history and manuscript version after the Chapter 61 revision"
+    },
+    {
         "hash": "d6c9acb",
         "date": "2026-12-08",
         "message": "narrative: revise Chapter 61 ending around Elowen's sacrifice"
@@ -88,15 +98,5 @@
         "hash": "4b1def6",
         "date": "2026-02-07",
         "message": "narrative: rewrite ch7 synopsis and drafts"
-    },
-    {
-        "hash": "1ab98bd",
-        "date": "2026-02-07",
-        "message": "narrative: rewrite ch6 synopsis and drafts"
-    },
-    {
-        "hash": "d109af4",
-        "date": "2026-02-07",
-        "message": "consolidate false flag revelations to chapter 12 and scrub spoilers from early chapters"
     }
 ]

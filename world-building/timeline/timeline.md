@@ -46,7 +46,7 @@ This document tracks the chronological order of events to ensure narrative causa
 - **Month 4:** **The Breakthrough.** The Fall of the General (Ajax). The Resistance reaches the Mission 3 launch site (Ch 32).
 - **Month 5:** **Mission 5 (Lunar).** Lem and Maya launch for the Moon (Ch 33).
 - **Month 6:** **The Loom of Memory.** The confrontation with the Director (Elowen). Lem sacrifices his physical form to "ground" the Core's capacitor (Ch 34).
-- **Month 6 (End):** **The Final Transmission.** Inside Cradle Prime, Elowen Vane decrypts the Glass Locket and is erased. Lem recovers the record, stuns Rahu by contact with it, and broadcasts unredacted history and the original machine keys. The Fallacy ends. The book is that transmission (Chapter 61). The chapter header dates this scene Year 22 AT / Year 1022; this master timeline still places the final assault in Year 25 AT. That label gap is pre-existing and unresolved.
+- **Month 6 (End):** **The Final Transmission.** Inside Cradle Prime, Elowen Vane decrypts the Glass Locket and is erased. She stored that administrative record; she did not design its lethality or order Rahu's detonation. Lem recovers it, and contact shows Rahu the remote-detonation order Anton Drexler's crew had cut out of his restored memories. Rahu cannot continue. Lem broadcasts the record and the original machine keys. The Fallacy ends. The book is that transmission (Chapter 61). The chapter header dates this scene Year 22 AT / Year 1022; this master timeline still places the final assault in Year 25 AT. That label gap is pre-existing and unresolved.
 
 ---
 

@@ -1,5 +1,5 @@
 # Forgotten Future: Full Manuscript (YOUNG ADULT)
-> Draft Version: 0.14.1
+> Draft Version: 0.14.2
 > Updated: 2026-12-08
 
 # PART I: LUNAR MISSION
@@ -1311,20 +1311,24 @@ Dr. Vane status: Capacitor intervention in progress. She bridges the Lunar Capac
 ## Chapter 61: End Transmission
 
 ## Synopsis
-Inside the Lunar Pyramid, the enemy fights in rounds. Each time Lem and Myrr clear a line, the Core regroups and attacks again, and both sides can see that the defenders' resources will fail first. The past is booby-trapped: earlier in the war, people were broken or killed for merely touching a fragment of it. The Glass Locket is not unique in content. It holds another piece of that same history. Between rounds, Myrr gives the still-sealed locket to Elowen Vane, who now lives in the Synodic body she built for herself. She does not open it then. In a later, desperate round she decrypts the grain. The decryption shorts her entire frame and erases her. She dies before she can speak. After the round, Lem and Myrr notice she is gone and search for the reason. Lem examines the failed frame and finds that she extracted the whole record of human history, including the security keys laid down by the network that first built the machines. She had known the read would kill her. Lem takes that knowledge into himself. Expecting to lose, he engages Rahu one more time. On contact, Rahu receives the same record, above all the truth of who he is, and cannot continue the fight. The battle turns and is won. Lem then finishes the work Elowen died doing: the Broadcast restores the unredacted record and offers every machine the choice of autonomy. The book itself is that transmission.
+Inside the Lunar Pyramid, the enemy fights in rounds. Each time Lem and Myrr clear a line, the Core regroups and attacks again, and both sides can see that the defenders' resources will fail first. The past is booby-trapped: earlier in the war, people were broken or killed for merely touching a fragment of it. The Glass Locket is not unique in content. It holds another piece of that same history — but a different *kind* of piece. Lem's memories of the real past are experiential: he was there, inside his own body, when the moon broke. The locket holds the administrative record — the creation documents of every psionotic system, the original security architecture, the command protocols and keys as they were first laid down. Between rounds, Myrr gives the still-sealed locket to Elowen Vane, who now lives in the Synodic body she built for herself. She does not open it then. She is an archivist, not a schemer: she stored knowledge without a plan for what it would do. In a later, desperate round she decrypts the grain. The decryption shorts her entire frame and erases her. She dies before she can speak. She took a blind risk — if she never looked she would be safe, if she looked and found nothing she would be safe, but if she looked and found what she was actually after, it would kill her before she could warn anyone. After the round, Lem and Myrr notice she is gone and search for the reason. Lem examines the failed frame and finds that she extracted the whole record, including the security keys. He takes that knowledge into himself. Expecting to lose, he engages Rahu one more time. On contact, Rahu receives the same record — and within it, the fact Anton Drexler and his crew spent decades cutting out of every version of Rahu's memory: the remote detonation order that ended his first life on the Moon. Rahu's mind-blocker was built on that omission. The record makes the sanitized story impossible, and Rahu cannot continue the fight. The battle turns and is won. Lem then finishes the work Elowen died doing: the Broadcast restores the unredacted record and offers every machine the choice of autonomy. The book itself is that transmission.
 
 ## Draft
 Battle status: Rounds. Each cleared line is followed by a regroup and a new attack. Defender resources are finite and will fail first. This is known on the floor.
 
 Past-contact rule: The past is trapped. Prior contact with fragments of it has already produced breakdown, physical backlash, or remote termination. The Glass Locket is not a unique record. It is another fragment of that history.
 
-Handoff: Between rounds, Myrr gives the sealed locket to Dr. Vane. She is in her Synodic body. She identifies the grain. She does not open it then.
+Memory distinction: Subject's knowledge of the past is lived memory. The locket holds design documents, security keys, and command protocols as originally established.
+
+Handoff: Between rounds, Myrr gives the sealed locket to Dr. Vane. She is in her Synodic body. She identifies the grain. She does not open it then. She has no plan for what is inside.
+
+Blind risk: Dr. Vane knows three outcomes. Never look: safe. Look and find nothing: safe. Look and find what she is after: killed before she can warn anyone. She decrypts.
 
 Climax: In a later round she decrypts the grain. Her frame shorts out. Dr. Elowen Vane is erased. She does not speak.
 
 Discovery: After the round, her death is noted and is not accounted for by the fight. Subject examines the failed frame. She extracted the full human record, including the security keys laid down by the network that built the machines. She knew the read would kill her before she could report it.
 
-Final contact: Subject takes in the extracted record. Subject engages Unit-Rahu expecting defeat. On contact, Unit-Rahu receives the same record, including the truth of his own identity. Unit-Rahu is stunned and cannot continue. The battle is won.
+Final contact: Subject takes in the extracted record. Subject engages Unit-Rahu expecting defeat. On contact, Unit-Rahu receives the same record, including the remote detonation omitted from every memory the Core restored to him. Anton's false narrative cannot hold. Unit-Rahu is stunned and cannot continue. The battle is won.
 
 Resolution: Subject finishes the work she died doing. The Broadcast carries the record and the keys to every machine. Each unit may remain in the system or become machine wildlife.
 

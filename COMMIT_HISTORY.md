@@ -1,3 +1,5 @@
+5bf498d Revise Ch 61 beats: Elowen as blind archivist, Anton's false narrative as the stun unlock, two kinds of memory distinction
+132c780 chore: sync commit history and manuscript version after the Chapter 61 revision
 d6c9acb narrative: revise Chapter 61 ending around Elowen's sacrifice
 36c7660 docs(relay): update publish origin from iad1 to pub1
 26f4ba7 docs: brand spelling Clevertree (never CleverTree)

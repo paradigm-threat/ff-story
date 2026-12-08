@@ -44,7 +44,7 @@
 ---
 
 ## Finale (open)
-Chapter 61 no longer shows Drexler escaping in a lunar shuttle. His voice still drives the pyramid fight until Rahu is stunned. Escape, death, and capture are all unwritten. See `docs/OUTSTANDING_QUESTIONS.md`.
+Chapter 61 no longer shows Drexler escaping in a lunar shuttle. His voice still drives the pyramid fight until Rahu is stunned. What is decided: his crew rebuilt Rahu's memory repeatedly and cut out the remote detonation that ended Rahu's first life, stitching the Fallacy into the hole. That omission is what the locket's record makes impossible, and it is what stops Rahu. Escape, death, and capture after the stun are still unwritten. See `docs/OUTSTANDING_QUESTIONS.md`.
 
 ## Known Contradictions / Internal Conflicts
 - **Control vs. Chaos:** Anton is obsessed with order, yet his methods (remote detonation, forced overrides) often create the very chaos and "glitches" that threaten the Thousand-Year Fallacy.

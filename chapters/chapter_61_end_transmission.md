@@ -25,8 +25,8 @@ Inside the Lunar Pyramid, the enemy fights in rounds. Each time Lem and Myrr cle
 
 **YA note / TODO:** The Young Adult section below is a beat-faithful status log only, in the same stub form as the previous ~10% draft. It matches this ending. A full Young Adult prose chapter is not written yet. Write that draft in Lem's clinical first person (specific sensory detail, no aphorisms, no lyrical metaphor) when the prose pass is scheduled. Do not expand it back into the retired ending: a last-moment handoff, Elowen surviving to narrate the decryption, Rahu erased by a Spirit-Matter discharge, or Anton Drexler fleeing in a shuttle. Do not frame Elowen as having planned the booby trap or the stun — she stored, she risked, she died.
 
-**YA Progress:** 24% (244/1000 words)
-**13+ Progress:** 100% (1032/1000 words)
+**YA Progress:** 32% (316/1000 words)
+**13+ Progress:** 100% (1269/1000 words)
 **POV:** Lem
 
 ***

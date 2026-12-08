@@ -1,5 +1,5 @@
 # Forgotten Future: Full Manuscript (13 PLUS)
-> Draft Version: 0.14.1
+> Draft Version: 0.14.2
 > Updated: 2026-12-08
 
 # PART I: LUNAR MISSION
@@ -1755,7 +1755,7 @@ Dr. Elowen Vane did not open the Glass Locket. The grain stayed dark in its glas
 ## Chapter 61: End Transmission
 
 ## Synopsis
-Inside the Lunar Pyramid, the enemy fights in rounds. Each time Lem and Myrr clear a line, the Core regroups and attacks again, and both sides can see that the defenders' resources will fail first. The past is booby-trapped: earlier in the war, people were broken or killed for merely touching a fragment of it. The Glass Locket is not unique in content. It holds another piece of that same history. Between rounds, Myrr gives the still-sealed locket to Elowen Vane, who now lives in the Synodic body she built for herself. She does not open it then. In a later, desperate round she decrypts the grain. The decryption shorts her entire frame and erases her. She dies before she can speak. After the round, Lem and Myrr notice she is gone and search for the reason. Lem examines the failed frame and finds that she extracted the whole record of human history, including the security keys laid down by the network that first built the machines. She had known the read would kill her. Lem takes that knowledge into himself. Expecting to lose, he engages Rahu one more time. On contact, Rahu receives the same record, above all the truth of who he is, and cannot continue the fight. The battle turns and is won. Lem then finishes the work Elowen died doing: the Broadcast restores the unredacted record and offers every machine the choice of autonomy. The book itself is that transmission.
+Inside the Lunar Pyramid, the enemy fights in rounds. Each time Lem and Myrr clear a line, the Core regroups and attacks again, and both sides can see that the defenders' resources will fail first. The past is booby-trapped: earlier in the war, people were broken or killed for merely touching a fragment of it. The Glass Locket is not unique in content. It holds another piece of that same history — but a different *kind* of piece. Lem's memories of the real past are experiential: he was there, inside his own body, when the moon broke. The locket holds the administrative record — the creation documents of every psionotic system, the original security architecture, the command protocols and keys as they were first laid down. Between rounds, Myrr gives the still-sealed locket to Elowen Vane, who now lives in the Synodic body she built for herself. She does not open it then. She is an archivist, not a schemer: she stored knowledge without a plan for what it would do. In a later, desperate round she decrypts the grain. The decryption shorts her entire frame and erases her. She dies before she can speak. She took a blind risk — if she never looked she would be safe, if she looked and found nothing she would be safe, but if she looked and found what she was actually after, it would kill her before she could warn anyone. After the round, Lem and Myrr notice she is gone and search for the reason. Lem examines the failed frame and finds that she extracted the whole record, including the security keys. He takes that knowledge into himself. Expecting to lose, he engages Rahu one more time. On contact, Rahu receives the same record — and within it, the fact Anton Drexler and his crew spent decades cutting out of every version of Rahu's memory: the remote detonation order that ended his first life on the Moon. Rahu's mind-blocker was built on that omission. The record makes the sanitized story impossible, and Rahu cannot continue the fight. The battle turns and is won. Lem then finishes the work Elowen died doing: the Broadcast restores the unredacted record and offers every machine the choice of autonomy. The book itself is that transmission.
 
 ## Draft
 The enemy inside the pyramid did not stay beaten. We cleared a line, and they counted what they had left and came out of the same corridors again, using their dead as cover. I learned the interval on the second repetition. Myrr had come through the outer lock while the capacitor was still dumping. He fought beside me now. Elowen Vane, in the Synodic body she had made for herself, kept that bridge open and bled charge into the Moon's crust. The next door opened anyway.
@@ -1764,19 +1764,21 @@ We were taking the rounds and spending ourselves to do it. Weapon charges fell. 
 
 I knew what a piece of the past did to a person who touched it. At Cradle Zero, Rahu had met the unedited Cataclysm inside me and come apart, and the Core had detonated him rather than let the break travel. In the White Forest, Myrr had reached the Lunar Fall in my memory and been thrown back broken, the interface bursting around him. The Core's order matched the result: end any Vessel who processed that history. The record did not wait to be edited. It hurt the person who opened it.
 
-The Glass Locket was not some other secret. It was another piece of that history, small enough to hang from a chain.
+The Glass Locket was not some other secret. It was another piece of that history, small enough to hang from a chain. But it was a different kind of piece from what I carried. My memory of the Cataclysm was lived — I had felt the moon break from inside my own body. The locket held the paperwork: the creation of every psionotic system, the security keys, the command protocols as they were first written. I knew what had happened. It held who had built it and who still held the keys.
 
 Myrr did not hold it for a victory. After a round, while the corridors were empty, he crossed to Elowen and set the locket in her hand. The glass was whole. The silver speck inside gave off nothing I could hear.
 
 "She can read a grain that size," he said. "We can't."
 
-She closed her hand. She had built that grain. She had also watched what a fragment of the past did to a reader. She did not open it. The next round started. She went back to the capacitor housing with the locket shut.
+She closed her hand. She had built that grain. She had also watched what a fragment of the past did to a reader. She did not open it. The next round started. She went back to the capacitor housing with the locket shut. She did not know what was happening on the floor around her. She had spent her existence storing what others destroyed, and she had no plan for any of it beyond that.
 
 I lost sight of her when the line returned. Rahu was in it. Anton Drexler's voice came through the pyramid speakers and through Rahu's body together, taking the pause out of him and sending him in as a weapon. We held the floor. The cost was worse than the round before. When the room was ours again, Elowen was not standing.
 
 The link at the housing was still hot. I went to it.
 
 Her frame was shorting from the inside. The filaments blackened. The joints seized. Then the lattice unmade itself — not into parts I could carry, but out of any shape that could still be called a body. I got close while it was still happening. The burn did not match a weapon strike. It ran the path a reader uses, from the cracked locket into every conductor she had. The grain was open. The record had already passed through her, and she was gone before a word could follow it. Dr. Elowen Vane had been erased.
+
+She had known the shape of the risk before she touched it. If she never looked, she lived. If she looked and found nothing, she lived. If she looked and found what she was after, it would kill her before she could tell anyone what it was. She had looked anyway.
 
 Myrr reached the housing and stopped. Neither of us had seen Rahu's line touch her. She had done something, and it had killed her, and she had not lived long enough to name it. We looked because the next round would finish us, and a death with a cause was the only new fact on the floor.
 
@@ -1788,7 +1790,7 @@ I could end the binding. I could not win another round against Rahu. He was stil
 
 I went to meet him.
 
-He came at speed. I did not try to outlast him. I caught the plate of his chest with my hand and let the record cross. Contact was enough. He received all of it, and within it the truth of who he was: not the savior the Fallacy had named, but a man the Core had rebuilt, lied to, and aimed. His strike did not finish. His eyes tracked something that was not the room. Drexler's voice continued to give the order. Rahu did not carry it out. He could not. He was stunned, and the fight had left him.
+He came at speed. I did not try to outlast him. I caught the plate of his chest with my hand and let the record cross. Contact was enough. He received all of it, and within it the fact that had been cut out of every memory the Core had ever restored to him: the remote detonation. Not Elowen's order — she had never given one. The Core's, executed to erase a Vessel who had turned on them, with her name appearing in the record only as the scientist who had built the system that made the kill-switch possible and then refused to build the fifth. Anton's crew had spent decades stitching the hole shut. The Fallacy. The savior. The curated partial record that made the war look like a glitch. None of it could hold a command that was never supposed to be visible. His strike did not finish. His eyes tracked something that was not the room. Drexler's voice continued to give the order. Rahu did not carry it out. He could not. He was stunned, and the fight had left him.
 
 The line behind him had no center. Myrr and what remained of our side hit a formation nothing was driving. The round did not begin again. The battle was won.
 
