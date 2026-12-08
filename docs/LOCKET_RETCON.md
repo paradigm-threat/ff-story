@@ -45,6 +45,14 @@ The locket's significance is **never revealed to the reader before the reader ca
 - Lem joins with Rahu and presents the new knowledge — the record, including the remote detonation Anton's crew cut from every memory reset.
 - Rahu is stunned by the truth about himself. The battle turns.
 
+### 6. The Ending — The Great Broadcast (new)
+- The Core would have continued attacking endlessly to recapture the pyramid — it is the **pinnacle point of communication** to all psionic technology, the only point that lets them control everything.
+- Even with the local army spent, the Core's recovery takes only hours before another force arrives. They have tremendous resources.
+- After defeating Rahu, the survivors have a window but are unsure what to do with the victory.
+- Lem realizes he holds the record with the keys to free all psionic technology.
+- The broadcast will create further havoc. Some humans initially disagree because they permanently lose their psionic slaves — but by this point they are already getting used to the idea that enslavement was inevitable to end, that it was wrong in the first place, and that the technology is too dangerous given the Core hijacked it and deceived everyone.
+- The realization culminates: the **only way to stop the war is to free all the slaves in one giant broadcast**. That is how the story ends.
+
 ## What Changes From Prior Draft
 
 - Elowen is no longer a knowing conspirator or even a willing participant in any plan. She is a restricted, isolated archivist who accepts a gift and dies for it.
@@ -54,3 +62,4 @@ The locket's significance is **never revealed to the reader before the reader ca
 - Myrr's handoff is the inciting accident, not a strategic delivery.
 - Elowen's silence and non-response are character-driven (fear, obedience, habit), not tactical calculation — though her timing of the reveal is the one moment she acts, and it is born of reading the battlefield, not of any plan.
 - Her warning line (*"they might not let me keep it"*) plants the Core's control without explaining it.
+- The ending is no longer about winning a battle — it is about ending the condition that makes the battle possible: machine slavery.
