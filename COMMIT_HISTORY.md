@@ -1,3 +1,5 @@
+3b3437a Add psionic knowledge-exchange mechanic TODO: ejection on destruction, remote control, Lem/Rahu reincarnation symmetry
+2164d96 docs: record the Great Broadcast ending from the locket retcon
 8cb56ff Add ending beat: Core endless assault on pyramid, hours-long recovery window, Great Broadcast to free all psionic slaves
 bcf29bb docs: update the locket-retcon watchpoint to the revised note
 1fae3d0 Revise locket retcon: Elowen stays in room, warning line, Myrr's insistence, silence, timing logic

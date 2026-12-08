@@ -1,5 +1,15 @@
 [
     {
+        "hash": "3b3437a",
+        "date": "2026-12-08",
+        "message": "Add psionic knowledge-exchange mechanic TODO: ejection on destruction, remote control, Lem/Rahu reincarnation symmetry"
+    },
+    {
+        "hash": "2164d96",
+        "date": "2026-12-08",
+        "message": "docs: record the Great Broadcast ending from the locket retcon"
+    },
+    {
         "hash": "8cb56ff",
         "date": "2026-12-08",
         "message": "Add ending beat: Core endless assault on pyramid, hours-long recovery window, Great Broadcast to free all psionic slaves"
@@ -88,15 +98,5 @@
         "hash": "9d6dd04",
         "date": "2026-09-24",
         "message": "Pass ?w= into git-blob raster optimize so thumbs shrink."
-    },
-    {
-        "hash": "5212610",
-        "date": "2026-08-23",
-        "message": "Add consolidated AGENTS.md and server-side mesh publish guidance."
-    },
-    {
-        "hash": "bff49f4",
-        "date": "2026-05-27",
-        "message": "feat(relay): add .relay.yaml and get hook for markdown/WebP"
     }
 ]
