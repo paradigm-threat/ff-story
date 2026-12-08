@@ -13,7 +13,7 @@
 3.  **Rahu (Fire Vessel)**
     *   **1971/202X:** An astronaut with an intense fire-aura, appearing in his physical prime due to frozen growth coding.
     *   **After Time:** Rebuilt by the Core with a clinical, ultra-efficient physical form, his once-wild fire-nature constrained by Archivist hardware.
-    *   **The End:** Overwhelmed by Maya's apparitions at Cradle Zero, he is struck down by his own blade and explodes in a catastrophic thermal burst.
+    *   **The End:** Overwhelmed by Maya's apparitions at Cradle Zero, he is struck down by his own blade and explodes in a catastrophic thermal burst. The Core fields one more iteration for the Lunar Pyramid. That iteration is not destroyed: in Chapter 61, contact with the extracted human record stuns him and ends the fight. Survival after the stun is undecided.
 
 4.  **Ajax (Earth Vessel)**
     *   **202X:** A massive, domineering military commander known as "General Ajax," pushing the limits of human proportions.
@@ -24,7 +24,7 @@
 
 *   **Dr. Elowen Vane:** The lead scientist who applied Wuxing causality to create the Vessels. 
     *   **202X:** Clinical and aging, her appearance reflects the burden of her creation.
-    *   **After Time:** Dies of natural causes in the early AT and enters a specialized **Synodic body** she designed herself. She becomes **The Archivist** (singular), a silent observer residing in the Lunar Pyramid. Trusted as a record-keeper, she spends decades gathering unredacted records of the transition, eventually giving Lem the "Historical Key" to broadcast.
+    *   **After Time:** Dies of natural causes in the early AT and enters a specialized **Synodic body** she designed herself. She becomes **The Archivist** (singular), a silent observer residing in the Lunar Pyramid. Trusted as a record-keeper, she spends decades gathering unredacted records of the transition. In Chapter 61 the decryption of the Glass Locket erases that body. She dies. Lem finishes the Broadcast.
 *   **Commander Iris Novak:** A stern, career military officer and Core operative. Her appearance never fluctuates—always in a pristine, high-collared military uniform, even as the world falls into ruin.
 
 ## The Next Generation (After Time Only)

@@ -194,8 +194,8 @@ When an idea is accepted into canon: update the relevant world-building or chapt
   - **If revised:** reframe as Cassia *observing* or *managing* Wood reincarnation protocols — `characters/cassia_vane.md`, `facts.md` Vessel reincarnation.
 
 - [ ] **#33 — myrr cracks the locket but finds nothing. vane provides clue**
-  - **Conflict:** Current climax — Myrr delivers the Glass Locket; **Elowen Vane unlocks the Invisible Grain** and recovers pre-cataclysm root keys. “Cracks / finds nothing” contradicts the ending.
-  - **If revised:** keep Myrr as courier and Vane as unlocker; any failed crack must be an earlier beat that does not empty the locket.
+  - **Conflict:** Chapter 61 — Myrr is still the courier, but he hands Elowen the sealed locket between rounds. She decrypts it and the decryption erases her. Lem, not a clue from a living Vane, finishes the work. “Cracks / finds nothing” still contradicts the ending: the grain is full, and reading it kills her.
+  - **If revised:** keep Myrr as courier and Vane as the one who opens it. Any failed crack must be an earlier beat that does not empty the locket. Do not have her survive the decryption to explain it.
 
 - [ ] **#38 — moon pyramid floor leads to hollow moon**
   - **Conflict:** Moon is shattered fragments with Cradle Prime intact; no hollow-moon interior model (`settings/after-time/moon.md`).

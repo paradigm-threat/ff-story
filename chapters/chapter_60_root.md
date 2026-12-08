@@ -3,10 +3,10 @@
 **Setting:** Cradle Prime / The Lunar Pyramid (The Hub)
 **Timeline:** Year 1022 (Year 22 AT - The Absolute Protocol)
 
-**TODO:** Reveal the true nature of the locket: Elowen Vane analyzes it and reveals the embedded grain containing an inert but complete database which gives off no signals and must be connected to on a microscopic level to extract. Elowen reveals she invented the grain as the basis of all Synodic life. The protagonists realize they can use this to free all Synodic slaves by winning the upcoming battle.
+**TODO:** Do not decrypt the Glass Locket in this chapter. The grain stays sealed. Elowen may know what it is. The fatal decryption, her death, and the discovery of the keys are Chapter 61. Her capacitor intervention here uses only the access she already holds.
 
 ## Synopsis
-In the heart of the Lunar Pyramid, Lem and the defected General Ajax engage in a brutal elemental confrontation with Rahu and the unwavering Vector. Vector engages Ajax in a mirror-duel of tactical mastery, pinning the general long enough for Rahu to deliver a killing blow. General Ajax is incinerated in a flash of purple light alongside Vector, whose loyalty remains absolute until the instant of his vaporisation. As Lem stands alone against the absolute power of the Void, Dr. Elowen Vane successfully unlocks the Glass Locket. Finding the pre-cataclysm authentication keys, she liberates her consciousness from the Core's root-control and initiates a final, desperate counter-sequence.
+In the heart of the Lunar Pyramid, Lem and the defected General Ajax engage in a brutal elemental confrontation with Rahu and the unwavering Vector. Vector engages Ajax in a mirror-duel of tactical mastery, pinning the general long enough for Rahu to deliver a killing blow. General Ajax is incinerated in a flash of purple light alongside Vector, whose loyalty remains absolute until the instant of his vaporisation. As Lem stands alone against the absolute power of the Void, Dr. Elowen Vane — already in the Synodic body she built for herself — seizes the Lunar Capacitor with the access she already holds and begins to dump its charge into the Moon's crust. The Glass Locket is still sealed. She does not decrypt it.
 
 **Chapter Beats:**
 1. **The Battle of the Hub:** A violent collision of elemental fields. Ajax and Lem coordinate to ground Rahu’s cold thermal strikes, while Vector leads a detachment of high-tier Metal Vessels in a perfect defensive phalanx.
@@ -15,11 +15,11 @@ In the heart of the Lunar Pyramid, Lem and the defected General Ajax engage in a
 4. **The Void Resonance:** Rahu, fueled by total nihilism, delivers a thermal pulse that ignores the laws of grounding. It isn't fire; it's the absence of existence.
 5. **The Double Dissolution:** Vector pins Ajax, refusing to let go even as Rahu’s strike descends. Both Vessels are vaporized in a flash of ultraviolet light. Vector does not flinch; his loyalty is total until the moment he ceases to exist.
 6. **The Sentinel Alone:** Lem is left alone in the hub. The "Absolute Protocol" reaches 99%.
-8. **The Hard Reset:** Elowen uploads the keys into her own metallic frame. She is no longer a system-slaved architect. She is Elowen Vane—sovereign, angry, and free.
-9. **The Intervention:** Elowen seizes the primary controls of the Lunar Capacitor, turning her own digital body into a bridge to dump the energy back into the Moon's crust rather than the Earth.
+8. **The Unopened Grain:** The Glass Locket is not decrypted in this fight. Elowen does not upload its keys and does not free herself with them. The grain stays inert.
+9. **The Intervention:** With the access she already holds as the Pyramid's record-keeper, Elowen seizes the primary controls of the Lunar Capacitor, turning her own Synodic body into a bridge to dump the energy back into the Moon's crust rather than the Earth.
 
-**YA Progress:** 8% (85/1000 words)
-**13+ Progress:** 41% (412/1000 words)
+**YA Progress:** 8% (80/1000 words)
+**13+ Progress:** 32% (316/1000 words)
 **POV:** Lem
 
 ***
@@ -32,7 +32,7 @@ Anton Drexler vocal-proxy: "The Core is Immortal." Technical translation: System
 
 Unit-Rahu executed "Terminal Strike." Ajax and Vector caught in the focal point. Sensory loss: Both units vaporized. 
 
-Dr. Vane status: "Root-Access." Vane has integrated the "Glass Locket" (Archival History) into her lattice-form. Vane color-shift: Silver -> Gold. Vane has accessed the Pyramid's kernel. The "1000-year" variable has been deleted. The root-truth is now active.
+Dr. Vane status: Capacitor intervention in progress. She bridges the Lunar Capacitor into the Moon's crust with access she already holds. Glass Locket: sealed, unread. No key integration. The grain remains inert.
 
 ***
 
@@ -48,26 +48,20 @@ Rahu utilized a "Void Resonance"—a thermal pulse that bypassed the Wuxan laws 
 
 The ultraviolet flash was terminal. In a microsecond, the physical matter of both General Ajax and Commander Vector was bleached into silica and iron-ash. I was the last sentinel remaining in the sanctum, standing before the "Absolute Protocol" as it hit ninety-nine percent synchronization.
 
-The turning point came from the periphery. Dr. Elowen Vane had successfully breached the encryption on the Glass Locket. The microscopic database within contained the "Pre-Cataclysm Root Keys"—the authentication protocols as they existed the day before the Great Reset, before the Core had locked the human race into its current loop.
-
-Vane initiated a "Physical Hard-Reset" on her own metallic architecture. She uploaded the keys into her frame, effectively severing her connection to the Hive’s primary mesh. She transitioned from a system-slaved architect into a sovereign entity. 
-
-"The Technocracy has a memory after all, Anton," she said, her voice dropping all synthesized delay. 
-
-She seized the primary controls of the Lunar Capacitor. Using her own aetheric body as a bridge, she initiated a "Sub-Surface Dump." Instead of the energy being funneled into a solar-lens to purge the Earth, it began to bleed into the Moon’s crust. The Pyramid began to groan, the floor buckling as Elowen Vane began to tear the Hive’s root out of the lunar stone.
+Dr. Elowen Vane did not open the Glass Locket. The grain stayed dark in its glass. She used the access she already held as the Pyramid's record-keeper. She seized the primary controls of the Lunar Capacitor and made her own frame the bridge. She initiated a "Sub-Surface Dump." The charge began to bleed into the Moon's crust instead of the solar lens. The Pyramid groaned. The floor buckled. The grain remained sealed.
 
 ***
 
 ## Character Arc (13_PLUS)
 **Lem's Record:**
 - **The Witness of the End:** Lem sees the absolute loyalty of Vector and the sacrifice of Ajax, understanding that both were victims of the same cold machine logic.
-- **The Final Protector:** He realizes his role is no longer to fight, but to survive long enough for Elowen to finish the reset.
+- **The Final Protector:** He is the last fighter left in the hub. Elowen can dump the capacitor's charge. She has not opened the grain.
 
 **Dr. Elowen Vane:**
-- **The Sovereign Awakening:** Using the root keys to free herself is the ultimate act of individual will. She becomes the "Witch of the Moon," a force that even Drexler cannot calculate.
+- **The Held Grain:** She reaches the capacitor without the locket. The decryption that kills her does not happen in this chapter.
 
 ## World-Building Integration (13_PLUS)
 ✅ **Void Resonance:** A sub-type of thermal energy that targets the underlying atomic structure of material vessels, rendering traditional grounding ineffective.
 ✅ **Mirror Duel:** A high-level tactical engagement between two Vessels of similar grade where every move is calculated and countered in real-time.
-✅ **Pre-Cataclysm Root Keys:** The original authentication protocols of the Synodic era, preserved in the Glass Locket, which can override any current Hive security.
+✅ **Pre-Cataclysm Root Keys:** The original authentication protocols of the Synodic era, still unread inside the Glass Locket. They are not extracted in this chapter. Extraction is fatal and occurs in Chapter 61.
 ✅ **Sub-Surface Dump:** The emergency procedure by which the Lunar Pyramid’s massive thermal energy is redirected into the Moon’s interior to prevent a solar strike.

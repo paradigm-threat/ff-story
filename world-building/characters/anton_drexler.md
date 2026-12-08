@@ -43,6 +43,9 @@
 
 ---
 
+## Finale (open)
+Chapter 61 no longer shows Drexler escaping in a lunar shuttle. His voice still drives the pyramid fight until Rahu is stunned. Escape, death, and capture are all unwritten. See `docs/OUTSTANDING_QUESTIONS.md`.
+
 ## Known Contradictions / Internal Conflicts
 - **Control vs. Chaos:** Anton is obsessed with order, yet his methods (remote detonation, forced overrides) often create the very chaos and "glitches" that threaten the Thousand-Year Fallacy.
 - **Humanity vs. Hardware:** Despite his disdain for "spirits," Anton himself is increasingly dependent on the very technology he uses to control others, becoming more machine than man in his pursuit of total oversight.

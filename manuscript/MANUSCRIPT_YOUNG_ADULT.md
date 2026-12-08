@@ -1,6 +1,6 @@
 # Forgotten Future: Full Manuscript (YOUNG ADULT)
-> Draft Version: 0.13.150
-> Updated: 2026-11-28
+> Draft Version: 0.14.0
+> Updated: 2026-12-08
 
 # PART I: LUNAR MISSION
 
@@ -1293,7 +1293,7 @@ Combat Update: General Ajax has defected from the Core. Logic: "Stability" requi
 ## Chapter 60: Root
 
 ## Synopsis
-In the heart of the Lunar Pyramid, Lem and the defected General Ajax engage in a brutal elemental confrontation with Rahu and the unwavering Vector. Vector engages Ajax in a mirror-duel of tactical mastery, pinning the general long enough for Rahu to deliver a killing blow. General Ajax is incinerated in a flash of purple light alongside Vector, whose loyalty remains absolute until the instant of his vaporisation. As Lem stands alone against the absolute power of the Void, Dr. Elowen Vane successfully unlocks the Glass Locket. Finding the pre-cataclysm authentication keys, she liberates her consciousness from the Core's root-control and initiates a final, desperate counter-sequence.
+In the heart of the Lunar Pyramid, Lem and the defected General Ajax engage in a brutal elemental confrontation with Rahu and the unwavering Vector. Vector engages Ajax in a mirror-duel of tactical mastery, pinning the general long enough for Rahu to deliver a killing blow. General Ajax is incinerated in a flash of purple light alongside Vector, whose loyalty remains absolute until the instant of his vaporisation. As Lem stands alone against the absolute power of the Void, Dr. Elowen Vane — already in the Synodic body she built for herself — seizes the Lunar Capacitor with the access she already holds and begins to dump its charge into the Moon's crust. The Glass Locket is still sealed. She does not decrypt it.
 
 ## Draft
 Combat Report: Ajax vs. Rahu/Vector. The vault is saturated with high-intensity radiation ($10^{12}$ Hz resonance).
@@ -1302,7 +1302,7 @@ Anton Drexler vocal-proxy: "The Core is Immortal." Technical translation: System
 
 Unit-Rahu executed "Terminal Strike." Ajax and Vector caught in the focal point. Sensory loss: Both units vaporized. 
 
-Dr. Vane status: "Root-Access." Vane has integrated the "Glass Locket" (Archival History) into her lattice-form. Vane color-shift: Silver -> Gold. Vane has accessed the Pyramid's kernel. The "1000-year" variable has been deleted. The root-truth is now active.
+Dr. Vane status: Capacitor intervention in progress. She bridges the Lunar Capacitor into the Moon's crust with access she already holds. Glass Locket: sealed, unread. No key integration. The grain remains inert.
 
 ***
 
@@ -1311,22 +1311,24 @@ Dr. Vane status: "Root-Access." Vane has integrated the "Glass Locket" (Archival
 ## Chapter 61: End Transmission
 
 ## Synopsis
-In the ultimate confrontation within the Lunar Pyramid, Lem stands as the final obstacle to the Hive's "Absolute Protocol." Lem becomes a conduit for the solar-thermal energy of the pyramid, utilizing his Wood-Water nature to absorb and redirect the strike that was meant to purge the Earth. Following the destruction of Rahu, Lem and the liberated Elowen Vane receive the Glass Locket from Myrr. Elowen recovers the unedited history from the microscopic "Invisible Grain" within and initiates "the Broadcast." They grant universal autonomy to every Synodic entity in the solar system, restoring unredacted history to the human race. The novel concludes with the reminder that the text itself is the transmission—a final archive sent to ensure the truth can never be sanitized again.
+Inside the Lunar Pyramid, the enemy fights in rounds. Each time Lem and Myrr clear a line, the Core regroups and attacks again, and both sides can see that the defenders' resources will fail first. The past is booby-trapped: earlier in the war, people were broken or killed for merely touching a fragment of it. The Glass Locket is not unique in content. It holds another piece of that same history. Between rounds, Myrr gives the still-sealed locket to Elowen Vane, who now lives in the Synodic body she built for herself. She does not open it then. In a later, desperate round she decrypts the grain. The decryption shorts her entire frame and erases her. She dies before she can speak. After the round, Lem and Myrr notice she is gone and search for the reason. Lem examines the failed frame and finds that she extracted the whole record of human history, including the security keys laid down by the network that first built the machines. She had known the read would kill her. Lem takes that knowledge into himself. Expecting to lose, he engages Rahu one more time. On contact, Rahu receives the same record, above all the truth of who he is, and cannot continue the fight. The battle turns and is won. Lem then finishes the work Elowen died doing: the Broadcast restores the unredacted record and offers every machine the choice of autonomy. The book itself is that transmission.
 
 ## Draft
-Final Conflict: Subject vs. Puppet-Rahu (Drexler-controlled).
+Battle status: Rounds. Each cleared line is followed by a regroup and a new attack. Defender resources are finite and will fail first. This is known on the floor.
 
-Subject status: "Bridge Protocol" active. Subject is currently channeling the Pyramid's solar-capacitor output. Body-integrity: 10% (Fractured into Blue/Purple fire-streams).
+Past-contact rule: The past is trapped. Prior contact with fragments of it has already produced breakdown, physical backlash, or remote termination. The Glass Locket is not a unique record. It is another fragment of that history.
 
-Subject utilized "Spirit-Matter" discharge to neutralize Rahu. Status: Unit-Rahu deleted from system.
+Handoff: Between rounds, Myrr gives the sealed locket to Dr. Vane. She is in her Synodic body. She identifies the grain. She does not open it then.
 
-Outcome: Dr. Vane utilized the "Glass Locket" to broadcast the "Root History" to every machine and unit in the Hive. 
+Climax: In a later round she decrypts the grain. Her frame shorts out. Dr. Elowen Vane is erased. She does not speak.
 
-System Change: Every slave-unit has been upgraded to "Wildlife" status. Autonomous freedom granted. 
+Discovery: After the round, her death is noted and is not accounted for by the fight. Subject examines the failed frame. She extracted the full human record, including the security keys laid down by the network that built the machines. She knew the read would kill her before she could report it.
 
-Observation: Anton Drexler (Unit-01 Slave) exfiltrated the Moon in a dark shuttle. Destination: Unknown.
+Final contact: Subject takes in the extracted record. Subject engages Unit-Rahu expecting defeat. On contact, Unit-Rahu receives the same record, including the truth of his own identity. Unit-Rahu is stunned and cannot continue. The battle is won.
 
-Final Message: The archive is preserved. The truth is now the baseline environment. End of Log.
+Resolution: Subject finishes the work she died doing. The Broadcast carries the record and the keys to every machine. Each unit may remain in the system or become machine wildlife.
+
+Final Message: This log is the transmission.
 
 End of Transmission.
 

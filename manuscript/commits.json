@@ -1,5 +1,10 @@
 [
     {
+        "hash": "36c7660",
+        "date": "2026-11-28",
+        "message": "docs(relay): update publish origin from iad1 to pub1"
+    },
+    {
         "hash": "26f4ba7",
         "date": "2026-11-16",
         "message": "docs: brand spelling Clevertree (never CleverTree)"
@@ -93,10 +98,5 @@
         "hash": "f7d3f14",
         "date": "2026-02-06",
         "message": "rewrite ch 9 synopsis and drafts"
-    },
-    {
-        "hash": "972f78d",
-        "date": "2026-02-06",
-        "message": "remove 1971 from intro"
     }
 ]

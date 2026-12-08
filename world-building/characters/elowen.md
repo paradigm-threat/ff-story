@@ -1,6 +1,6 @@
 # Character Profile: Dr. Elowen Vane (The Lead Scientist)
 
-**Status:** Machine-Reincarnated / Passive Observer (Year 15-25 AT)
+**Status:** Machine-Reincarnated / Passive Observer until Chapter 61, then dead. The decryption of the Glass Locket erases her Synodic body.
 **Role:** Sole Architect of the Synanthrope Project
 **Key Discovery:** Wuxing machine growth & Aether-Drive induction at age 25.
 **Informal:** "El" (among peers), typically documented as **E. Vane**.
@@ -17,7 +17,7 @@ In 1968, the four primary Vessels (Lem, Rahu, Lynn, and Ajax) were successfully 
 ## Fate & Reincarnation
 Following the Moon Cataclysm (Year 0 / 202X), Vane was 100+ years old. Recognizing her impending natural death, she spent her final biological years designing a specialized artificial Synodic body. Shortly after her natural death, her consciousness was transferred into this machine.
 
-In this state, she remains in a "Stasis of Surveillance" within the Lunar Pyramid, watching the Archivists twist her legacy. She is no longer human, but an artificial entity of her own design. She stays out of world events until Lem breaches the Lunar Pyramid in Year 25 AT, where she provides him with the necessary archives.
+In this state, she remains in a "Stasis of Surveillance" within the Lunar Pyramid, watching the Archivists twist her legacy. She is no longer human, but an artificial entity of her own design. She stays out of world events until Lem breaches the Lunar Pyramid. In Chapter 61 she recognizes the Glass Locket as one more fragment of the booby-trapped past, decrypts it during the losing rounds, and is erased. Her body shorts out completely. She dies without delivering the record herself. Lem finishes the extraction and the Broadcast.
 
 ## Personality
 Elowen Vane is a woman of terrifying intellect and deep isolation. She sees the Vessels not as machines, but as a superior evolutionary branch—her digital children.

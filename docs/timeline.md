@@ -36,7 +36,7 @@ For the full, authoritative chronology (including mission-by-mission breakdowns)
 
 - The Core initiates a full \"Sanitization\" of the North, including the kinetic strikes on the Wuxan Pentad and the assault on **Cradle Zero**.
 - Maya manifests as a distributed \"Witch\" entity, the Gorgons revolt, and the Sovereign Swarm rises against the Core.
-- Lem and Maya reach the Moon, confront Elowen's archived record, and execute the **Final Transmission**—broadcasting unredacted history and universal authorization keys to all Synodic life.
+- Lem reaches the Lunar Pyramid. Elowen Vane, in her Synodic body, decrypts the Glass Locket and is erased by the act. Lem finishes the extraction, stuns Rahu with the record, and executes the **Final Transmission**—broadcasting unredacted history and the original machine keys to all Synodic life.
 
 ## Era 6: 25 AT+ – Aftermath
 

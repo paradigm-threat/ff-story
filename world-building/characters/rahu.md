@@ -68,7 +68,7 @@ Following the event, the Technocratic Core reacquired the stasis-bound Rahu. Onc
 - **The Nihilistic Reset (The Final Reincarnation):** Following his neutraliztion at Cradle Zero by Maya, Rahu is reincarnated one final time for the Core's "Absolute Protocol."
     - **Programming of Failure:** To ensure his cooperation in a plan that would destroy the world, the Core programs him with a curated, partial record of all the defeats the Core and the Vessels have suffered. This framing is designed to make him believe that humanity is a lost cause and that the constant cycle of war is a glitch in the planetary system.
     - **Lynn's Legacy Twisted:** He is convinced that by initiating a solar system reset, he is fulfilling Lynn's original vision of a pure start. 
-    - **Final Defeat:** During the battle in the Lunar Pyramid, Rahu hesitates to destroy Lem. Anton Drexler takes direct control of his lattice, but Rahu is ultimately destroyed by a massive discharge of energy from Lem's spirit-matter field.
+    - **Final Defeat:** During the battle in the Lunar Pyramid, Anton Drexler drives Rahu into the fight. Lem, carrying the record Elowen died extracting, engages him expecting to lose. On contact Rahu receives that record, especially the truth of who he is. He is stunned and cannot continue. He is not erased. Whether he survives after the stun is undecided (see `docs/OUTSTANDING_QUESTIONS.md`).
 
 ## Abilities & Elemental Nature (Fire)
 - **High Heat Operation:** Capable of operating and evolving in the most extreme lunar sun conditions.

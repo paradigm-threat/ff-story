@@ -20,7 +20,7 @@ The manuscript is developed through a multi-stage recursive process. Each chapte
 ---
 
 ## ❓ Outstanding Questions
-All major plot and world-building questions have been moved to the Resolved section. Any new contradictions or questions discovered during subsequent QA passes should be added here.
+Older plot questions are in the Resolved section. New open items from the Chapter 61 revision (Drexler's fate, Rahu after the stun) are under Newly Logged Contradictions / Watchpoints. Add further contradictions there.
 
 ---
 
@@ -37,7 +37,10 @@ All major plot and world-building questions have been moved to the Resolved sect
 
 ## Newly Logged Contradictions / Watchpoints
 
-- **Final Assault Year Labeling:** The master timeline treats the desert siege and lunar assault as **Year 25 AT**, while some chapter headers refer to **Year 24 AT** for late-siege events. This is tolerated as a one-year \"fog of history\" discrepancy for now but should be harmonized in a future pass (either by nudging chapter headers to Year 25 AT or explicitly marking in-world calendar drift).
+- **Anton Drexler's finale (open):** The previous Chapter 61 draft sent him off the Moon in a long-range shuttle, and Resolved item 7 recorded that he escapes and survives. The revised chapter does not show an escape, a death, or a capture. His voice still orders the fight until Rahu is stunned. Author decision needed. Item 7 is withdrawn until then.
+- **Rahu after the stun (open):** Chapter 61 ends the battle because Rahu receives the extracted record and cannot keep fighting. It does not say whether he survives, is captured, or is restored later. He is not erased.
+- **Locket uniqueness vs. Chapter 47:** Beat 14 of `chapters/chapter_47_parley.md` still says Myrr does not know the grain is "the only untainted record." That beat was left unchanged. Chapter 61's canon is that the locket is one fragment of the same booby-trapped past, not a unique secret. The Chapter 47 clause is his ignorance at the handoff from Arlo.
+- **Final Assault Year Labeling:** The master timeline treats the desert siege and lunar assault as **Year 25 AT**, while some chapter headers refer to **Year 24 AT** for late-siege events, and Chapters 59–61 headers say **Year 22 AT / Year 1022**. This is tolerated as calendar-label drift for now and was not retimed by the Chapter 61 revision. Harmonize in a future pass.
 - **Off-Screen Logistics (Ajax & Elowen):** The exact mechanics of Ajax's post-Moon wanderer phase and Elowen's machine reincarnation remain intentionally off-screen. They are fully specified in `world-building/facts.md` and `world-building/timeline/timeline.md` but may never be spelled out in prose to preserve mystique.
 
 ---
@@ -71,7 +74,7 @@ These resolutions come from the canonical project notes and are treated as offic
 
 ### 7. Anton Drexler's Fate
 - **Question:** What becomes of Anton Drexler after the final confrontation?
-- **Resolution:** Anton escapes to a safe location and survives the story's events.
+- **Resolution (withdrawn):** Anton escapes to a safe location and survives the story's events. This matched the retired Chapter 61 shuttle beat. The revised finale does not confirm it. Treat the question as open until the author decides. See Newly Logged.
 
 ### 8. Rahu's Loop & Lunar Rebirth
 - **Question:** How does Rahu become the lunar presence?

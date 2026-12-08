@@ -53,7 +53,7 @@ While her physical form dissolved into the Capacitor and her original "spirit" w
 
 ### The Strategic Legacy (The Locket Deception)
 Lynn was the architect of a long-term information resistance. Knowing the Core would scan her memories upon her return from the High Enclave, she created the **Glass Locket** to contain all the data she stole from the Core. 
-- **The Stolen Archive:** While the Core focused on the "empty" locket, she hid hacked and stolen Core databases inside its microscopic grain and in other secret locations across the planet. 
+- **The Stolen Archive:** While the Core focused on the "empty" locket, she hid hacked and stolen Core databases inside its microscopic grain and in other secret locations across the planet. The grain is not a unique secret. It is one fragment of the same forbidden history, and opening that history is lethal. In Chapter 61, Elowen Vane decrypts this fragment and is erased. 
 - **Protecting the Witness:** By framing the locket as a vessel for "spiritual memories," she ensured the villagers would be safe from the Core's automated Sanitization protocols, as the Core viewed the relic as technologically worthless.
 
 ### 5. The Witch Manifestation (Cradle Zero Climax)

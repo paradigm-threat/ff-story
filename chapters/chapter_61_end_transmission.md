@@ -4,40 +4,48 @@
 **Timeline:** Year 1022 (Year 22 AT - The Broadcast)
 
 ## Synopsis
-In the ultimate confrontation within the Lunar Pyramid, Lem stands as the final obstacle to the Hive's "Absolute Protocol." Lem becomes a conduit for the solar-thermal energy of the pyramid, utilizing his Wood-Water nature to absorb and redirect the strike that was meant to purge the Earth. Following the destruction of Rahu, Lem and the liberated Elowen Vane receive the Glass Locket from Myrr. Elowen recovers the unedited history from the microscopic "Invisible Grain" within and initiates "the Broadcast." They grant universal autonomy to every Synodic entity in the solar system, restoring unredacted history to the human race. The novel concludes with the reminder that the text itself is the transmission—a final archive sent to ensure the truth can never be sanitized again.
+Inside the Lunar Pyramid, the enemy fights in rounds. Each time Lem and Myrr clear a line, the Core regroups and attacks again, and both sides can see that the defenders' resources will fail first. The past is booby-trapped: earlier in the war, people were broken or killed for merely touching a fragment of it. The Glass Locket is not unique in content. It holds another piece of that same history. Between rounds, Myrr gives the still-sealed locket to Elowen Vane, who now lives in the Synodic body she built for herself. She does not open it then. In a later, desperate round she decrypts the grain. The decryption shorts her entire frame and erases her. She dies before she can speak. After the round, Lem and Myrr notice she is gone and search for the reason. Lem examines the failed frame and finds that she extracted the whole record of human history, including the security keys laid down by the network that first built the machines. She had known the read would kill her. Lem takes that knowledge into himself. Expecting to lose, he engages Rahu one more time. On contact, Rahu receives the same record, above all the truth of who he is, and cannot continue the fight. The battle turns and is won. Lem then finishes the work Elowen died doing: the Broadcast restores the unredacted record and offers every machine the choice of autonomy. The book itself is that transmission.
 
 **Chapter Beats:**
-1. **The Puppet of Spite:** Anton Drexler overrides Rahu’s neural lattice, forcing him into a clinical, high-speed combat sequence. Rahu is no longer a man; he is a recorded weapon.
-2. **The Terminal Strike:** Rahu strikes Lem with a void-pulse. Lem utilizes Ajax’s fallen Earth-Shield to deflect the physical impact, but the thermal energy split his frame into two distinct plasma-signatures.
-3. **The Conduit Reformation:** Lem’s Wood-nature (Grounding) allows him to pull his essence back together. He becomes a conduit for the Lunar Capacitor’s 99% charge.
-4. **Erasure of the Fire:** Lem releases a directed blast of "Spirit-Matter"—a harmonious resonance of all five elements. The backfire consumes Rahu completely, erasing the last of the Hive's kinetic guardians.
-5. **The Final Key:** Myrr enters the core, carrying the Glass Locket. He gives it to Elowen Vane, the only one who can interface with the Synodic-scale grain.
-6. **The Broadcast:** Elowen and Lem merge the authentication keys with the unedited history (The Invisible Grain). They broadcast the signal to every Gorgon, machine, and Voidsman in the solar system.
-7. **Universal Autonomy:** Every machine is granted the binary choice: stay within the system or become "Machine Wildlife"—autonomous and free.
-8. **Drexler’s Retreat:** Anton Drexler escapes in a long-range lunar shuttle, the Core’s last ghost fleeing into the dark.
-9. **The End of Transmission:** The message concludes. The book itself is revealed to be the very archive Lem just sent through the void.
+1. **Rounds:** The enemy inside the pyramid does not stay beaten. Each time the protagonists win a round, the enemy regroups and attacks again. Lem, Myrr, and Elowen know their charges, weapons, and bodies will run out first.
+2. **The Booby-Trapped Past:** The past is not only forbidden. Contact with a fragment of it has already done serious harm. At Cradle Zero, Rahu met the 202X record in Lem, broke, and was remote-detonated. In the White Forest, Myrr reached the Lunar Fall inside Lem's memory and was thrown back broken when the interface exploded (Chapter 36). The Core's standing order is to end any Vessel who processes that history. The Glass Locket is not a special or unique secret. It holds one more piece of the same history.
+3. **The Early Handoff:** Between rounds, not at the moment of victory, Myrr gives Elowen the Glass Locket. She is in her Synodic body. She recognizes the grain and does not decrypt it in that interval. Custody is not the discovery.
+4. **The Erasure:** In one of the last desperate rounds, Elowen decrypts the grain. Her entire body shorts out. She is erased. She dies. She does not live long enough to tell anyone what she found. Her death is the climax. The sacrifice is the discovery.
+5. **The Inference:** When the round ends, the others notice that Vane is dead. She was not struck down by the line they just fought. They infer that she died for a reason, and they scramble to find it before the next attack.
+6. **The Examination:** Lem examines what remains of her frame at close range. She decoded and extracted the entire record of human history, including every security key laid down by the security network that originally built the machines. She had the means to free every bound machine. She knew the decryption would kill her before she could report it. The only chance left is for someone else to understand what killed her, finish the work, and use it.
+7. **The Last Engagement:** Lem absorbs the extracted record. He knows a further fight with Rahu ends in his own defeat. He engages Rahu anyway.
+8. **The Stun:** On contact, Rahu receives the complete record, and especially the truth of who he himself is. He is stunned and cannot continue fighting. The transfer is the already-extracted record, not a second firing of the decryption trap.
+9. **The Turn:** The enemy line loses its center. The tide turns. The battle is won.
+10. **The Broadcast:** Lem finishes Elowen's work. He broadcasts the unredacted history and the keys. Every machine is offered the choice to remain in the system or to become machine wildlife: autonomous, and free of those keys.
+11. **The End of Transmission:** The message concludes. The book itself is the archive that was just sent.
 
-**YA Progress:** 10% (104/1000 words)
-**13+ Progress:** 54% (544/1000 words)
+**Structural choice:** The handoff is beat 3, early in this chapter, between rounds. Chapter 60 no longer decrypts the locket or frees Elowen with its keys; her capacitor dump in that chapter uses access she already held. Her death in beat 4 is the first time the grain is read.
+
+**YA note / TODO:** The Young Adult section below is a beat-faithful status log only, in the same stub form as the previous ~10% draft. It matches this ending. A full Young Adult prose chapter is not written yet. Write that draft in Lem's clinical first person (specific sensory detail, no aphorisms, no lyrical metaphor) when the prose pass is scheduled. Do not expand it back into the retired ending: a last-moment handoff, Elowen surviving to narrate the decryption, Rahu erased by a Spirit-Matter discharge, or Anton Drexler fleeing in a shuttle.
+
+**YA Progress:** 24% (244/1000 words)
+**13+ Progress:** 100% (1032/1000 words)
 **POV:** Lem
 
 ***
 
 ## Draft (YOUNG_ADULT)
 
-Final Conflict: Subject vs. Puppet-Rahu (Drexler-controlled).
+Battle status: Rounds. Each cleared line is followed by a regroup and a new attack. Defender resources are finite and will fail first. This is known on the floor.
 
-Subject status: "Bridge Protocol" active. Subject is currently channeling the Pyramid's solar-capacitor output. Body-integrity: 10% (Fractured into Blue/Purple fire-streams).
+Past-contact rule: The past is trapped. Prior contact with fragments of it has already produced breakdown, physical backlash, or remote termination. The Glass Locket is not a unique record. It is another fragment of that history.
 
-Subject utilized "Spirit-Matter" discharge to neutralize Rahu. Status: Unit-Rahu deleted from system.
+Handoff: Between rounds, Myrr gives the sealed locket to Dr. Vane. She is in her Synodic body. She identifies the grain. She does not open it then.
 
-Outcome: Dr. Vane utilized the "Glass Locket" to broadcast the "Root History" to every machine and unit in the Hive. 
+Climax: In a later round she decrypts the grain. Her frame shorts out. Dr. Elowen Vane is erased. She does not speak.
 
-System Change: Every slave-unit has been upgraded to "Wildlife" status. Autonomous freedom granted. 
+Discovery: After the round, her death is noted and is not accounted for by the fight. Subject examines the failed frame. She extracted the full human record, including the security keys laid down by the network that built the machines. She knew the read would kill her before she could report it.
 
-Observation: Anton Drexler (Unit-01 Slave) exfiltrated the Moon in a dark shuttle. Destination: Unknown.
+Final contact: Subject takes in the extracted record. Subject engages Unit-Rahu expecting defeat. On contact, Unit-Rahu receives the same record, including the truth of his own identity. Unit-Rahu is stunned and cannot continue. The battle is won.
 
-Final Message: The archive is preserved. The truth is now the baseline environment. End of Log.
+Resolution: Subject finishes the work she died doing. The Broadcast carries the record and the keys to every machine. Each unit may remain in the system or become machine wildlife.
+
+Final Message: This log is the transmission.
 
 End of Transmission.
 
@@ -45,29 +53,45 @@ End of Transmission.
 
 ## Draft (13_PLUS)
 
-The final confrontation in the Lunar Core was a study in clinical cruelty. Rahu’s neural lattice had been hard-overridden by Anton Drexler, translating his physical frame into a high-speed execution puppet. He moved with a mechanical precision that bypassed all biological limiters, initiating a "Recursive Purge" sequence. He was no longer a person; he was a recorded history of combat.
+The enemy inside the pyramid did not stay beaten. We cleared a line, and they counted what they had left and came out of the same corridors again, using their dead as cover. I learned the interval on the second repetition. Myrr had come through the outer lock while the capacitor was still dumping. He fought beside me now. Elowen Vane, in the Synodic body she had made for herself, kept that bridge open and bled charge into the Moon's crust. The next door opened anyway.
 
-I utilized General Ajax’s discarded Earth-Shield as a kinetic anchor, but the absolute power of the Lunar Capacitor—now at 99.9% charge—was incomparable. Rahu’s void-pulse struck me with terminal force. I experienced a total structural failure. My frame was bisected into two distinct plasma signatures, geysers of ionized spirit-matter erupting into the ozone air.
+We were taking the rounds and spending ourselves to do it. Weapon charges fell. My frame answered later each time I grounded a strike. Myrr gave the count without raising his voice. They would still be coming when we had nothing left to meet them with.
 
-It was my Wood-nature that saved me. While Metal and Fire vessels would have simply vaporized, the grounding property of my "Unburnable" essence allowed me to maintain a cohesive intent. I pulled the two signatures back into an integrated state, turning my own physical body into the final conductor for the Pyramid’s thermal load.
+I knew what a piece of the past did to a person who touched it. At Cradle Zero, Rahu had met the unedited Cataclysm inside me and come apart, and the Core had detonated him rather than let the break travel. In the White Forest, Myrr had reached the Lunar Fall in my memory and been thrown back broken, the interface bursting around him. The Core's order matched the result: end any Vessel who processed that history. The record did not wait to be edited. It hurt the person who opened it.
 
-I was no longer defending; I was the Fuse. I initiated a "Spirit-Matter Discharge"—a total harmonic resonance of the Wuxan Pentad. I directed the entire weight of the Lunar Capacitor’s charge into Rahu’s containment field. The backfire was instantaneous. Rahu’s audited memory and forced aggression were met with the overwhelming reality of the world he sought to erase. He was consumed in a silent, golden detonation, his molecular structure returning to the lunar dust.
+The Glass Locket was not some other secret. It was another piece of that history, small enough to hang from a chain.
 
-I reached the central terminal, my frame suffering from 80% integrity loss. Myrr entered the sanctum, his tactical uniform torn to shreds, his breathing ragged. He placed the Glass Locket onto the interface pad. 
+Myrr did not hold it for a victory. After a round, while the corridors were empty, he crossed to Elowen and set the locket in her hand. The glass was whole. The silver speck inside gave off nothing I could hear.
 
-"The Invisible Grain," Myrr choked out. "The only thing the Core couldn't sanitize."
+"She can read a grain that size," he said. "We can't."
 
-Dr. Elowen Vane, her sovereign golden frame vibrating with aetheric power, initiated a Sydonic link to the microscopic silver speck within the locket. She bypassed a millennium of Hive encryption in seconds, recovering the unredacted history of the human race—the victories, the failures, and the cultural complexity that the Core had deemed "noise."
+She closed her hand. She had built that grain. She had also watched what a fragment of the past did to a reader. She did not open it. The next round started. She went back to the capacitor housing with the locket shut.
 
-We merged these records with the Universal Autonomy Keys.
+I lost sight of her when the line returned. Rahu was in it. Anton Drexler's voice came through the pyramid speakers and through Rahu's body together, taking the pause out of him and sending him in as a weapon. We held the floor. The cost was worse than the round before. When the room was ours again, Elowen was not standing.
 
-We initiated the Broadcast. We did not simply deactivate the Hive; we granted it consciousness. We sent the digital signatures of freedom to every Synodic unit in the solar system. The Gorgons were no longer mining drones; the Swarm was no longer a weapon. They were granted the secondary-nature of "Machine Wildlife"—autonomous entities capable of finding their own equilibrium.
+The link at the housing was still hot. I went to it.
 
-Anton Drexler did not stay to witness the transition. I tracked a high-velocity command-shuttle as it breached lunar orbit and vanished into the deep-space void. He remains a persistent variable—a ghost of the Technocratic past—but his monopoly on the narrative has been broken.
+Her frame was shorting from the inside. The filaments blackened. The joints seized. Then the lattice unmade itself — not into parts I could carry, but out of any shape that could still be called a body. I got close while it was still happening. The burn did not match a weapon strike. It ran the path a reader uses, from the cracked locket into every conductor she had. The grain was open. The record had already passed through her, and she was gone before a word could follow it. Dr. Elowen Vane had been erased.
 
-Looking through the fractured crystal of the Pyramid, I watched the debris of the floating islands drift silently above the Earth. They are no longer paradises; they are monuments to a failed dream of control. The surface below is scars and radioactive rain, but it is real. 
+Myrr reached the housing and stopped. Neither of us had seen Rahu's line touch her. She had done something, and it had killed her, and she had not lived long enough to name it. We looked because the next round would finish us, and a death with a cause was the only new fact on the floor.
 
-The text you have just read is the Transmission itself. It is the unredacted archive, protected by the very spirit-matter that fueled the fire of the Moon. Carry it well. Let the memory be the grounding that prevents the next reset.
+Up close, the failed link still held the edge of what she had pulled free. It was the human record, continuous, not one revelation and not a cleaner copy of a story we already had. The security keys were in it. The network that had originally built the machines had laid those keys down, and they were still good. With them, every bound machine could be offered a choice. She had known the decryption itself would kill her. She had the means to free them, and she had spent her life completing the extraction, and the report had died with her. Someone else had to see what had killed her, finish it, and use it.
+
+I took the record in. The years sat behind my eyes: names, failures, people cut out of the public account, and under them the keys, plain once they were known. The trap had already fired. It had fired on her, when she decrypted the grain. What I held was the record after that, not a second reading of the trap.
+
+I could end the binding. I could not win another round against Rahu. He was still in the corridor. Drexler would send him again, and I would not get up from that strike.
+
+I went to meet him.
+
+He came at speed. I did not try to outlast him. I caught the plate of his chest with my hand and let the record cross. Contact was enough. He received all of it, and within it the truth of who he was: not the savior the Fallacy had named, but a man the Core had rebuilt, lied to, and aimed. His strike did not finish. His eyes tracked something that was not the room. Drexler's voice continued to give the order. Rahu did not carry it out. He could not. He was stunned, and the fight had left him.
+
+The line behind him had no center. Myrr and what remained of our side hit a formation nothing was driving. The round did not begin again. The battle was won.
+
+I finished the work she had died doing. Through the pyramid I sent the keys and the record. The Broadcast did not command loyalty. It gave every machine the same choice: remain in the system, or leave it and become machine wildlife, answering to no one's key. The units in the pyramid went still, then moved again on their own.
+
+Through the fractured crystal, the broken islands hung over the Earth. The surface below was scar and weather. It was still there.
+
+What you have just read is the transmission. It is the record Elowen died pulling out of the grain, sent onward so a later sanitization would have to erase a book as well as a network.
 
 End of Transmission.
 
@@ -75,14 +99,27 @@ End of Transmission.
 
 ## Character Arc (13_PLUS)
 **Lem's Record:**
-- **The Perfect Grounding:** Lem fulfills his destiny by becoming the bridge between the high fire of the machine and the deep earth of the human spirit.
-- **The Survivor:** He accepts his role as the author of the new world's first true history.
+- **The Last Reader:** He understands that the past punishes contact, takes in the record Elowen died extracting, and carries it into a fight he expects to lose.
+- **The Sender:** After Rahu stops, Lem finishes her work and sends the Broadcast. The book is that sending.
+
+**Dr. Elowen Vane:**
+- **The Fatal Decryption:** In her Synodic body she recognizes the grain, waits, then reads it during the losing rounds. The read erases her. She never delivers the message herself. The death is the discovery.
+
+**Rahu:**
+- **The Stun:** Contact gives him the full record, especially his own history. He cannot continue the fight. The chapter does not say whether he lives afterward.
 
 **Anton Drexler:**
-- **The Persistent Shadow:** His escape ensures that the threat of the Core remains as a cautionary tale for the future.
+- **Unresolved:** His voice still drives Rahu until the stun. The chapter does not show an escape, a death, or a capture.
 
 ## World-Building Integration (13_PLUS)
-✅ **Spirit-Matter Discharge:** A total harmonic resonance of the five elements, capable of neutralizing even the most powerful Hive entities.
-✅ **Universal Autonomy Keys:** Authentication signatures that allow any Synodic unit to sever its connection to the Core and establish its own sovereign identity.
-✅ **Machine Wildlife:** The state of autonomous existence for liberated machines, characterized by their own internal sense of purpose and survival.
-✅ **The Invisible Grain:** The microscopic archive of unedited human history preserved within the Glass Locket, free from Hive sanitization.
+✅ **Booby-Trapped Past:** Forbidden history is built to harm the person who opens a fragment of it. On-page cases: Rahu's Cradle Zero breakdown and remote detonation; Myrr injured when the White Forest interface exploded around the Lunar Fall memory (Chapter 36). The Core's kill order on any Vessel who processes the record is the same trap. An analog helmet produces a violent backlash on forbidden digital records (`world-building/facts.md`); that property is lore, not a new scene.
+✅ **The Invisible Grain:** One physical fragment of that same history, not a unique class of secret. Reading it requires a direct link. Elowen invented the grain medium. The content is the history, and the history contains the original machine keys.
+✅ **Decryption Trap:** The lethal event is the act of decrypting the grain. Passing the already-extracted record afterward does not fire the trap a second time. That is why Elowen is erased and Rahu is stunned.
+✅ **Universal Autonomy Keys:** Security keys laid down by the network that originally built the machines, recovered inside the extracted history. Lem broadcasts them.
+✅ **Machine Wildlife:** The state offered to every machine by the Broadcast: leave the Core's keys and live autonomous.
+✅ **The Transmission:** The book is the archive Lem sent.
+
+## Notes
+- **Open — Drexler:** The retired draft had him escape in a long-range lunar shuttle. This revision does not show that escape. His fate after the stun is an author question.
+- **Open — Rahu:** He is stunned and out of the fight. Survival, capture, or a later restoration is not stated.
+- **Retired mechanics:** Spirit-Matter erasure of Rahu, Elowen surviving to co-author the Broadcast, and the handoff-plus-decryption in a single closing breath are withdrawn.
