@@ -16,11 +16,18 @@ The locket's significance is **never revealed to the reader before the reader ca
 ### 2. The Moon Handoff (Ch 58-era, Lunar Pyramid)
 - Myrr joins the moon mission and gives the locket to **Dr. Elowen Vane**.
 - Elowen's role is drastically reduced: she is isolated, denied outside information, has no control over the base or facility, and is subject to booby traps and restrictions even on discussing the past.
+- **Elowen does not leave the room** — she stays present for the entire encounter, which removes any need for a return appearance later.
 - The meeting is deliberately disappointing. Elowen is unwilling to reminisce, provides no helpful information. Myrr senses only that she was indirectly connected to someone he once heard about.
-- He gives her the locket. She accepts it in spirit, says thank you, takes no further action, and leaves. Reader and characters alike expect her out of the picture.
+- She receives the locket and shows at least some appreciation — for a moment she seems like a real person who genuinely wants to say thanks. Internally, she is **not** revealing that she understands the significance yet. She wants to see where things go with the battle.
+- She knew, more than anyone else in the world, that Lynn was capable of that kind of hidden secrecy. She was surprised such a thing would have survived, given how everything related to Lynn was hunted for so long.
+- Her response: she was really grateful, but she also had to make a warning — *"I might not be able to accept this because they might not let me keep it."*
+- **Myrr insists** that she is the closest relative and should keep it either way.
+- Elowen gives **no response** — she is trying to give nothing away, is afraid somebody will be punished for further talking about something forbidden, and does not want to tell anyone else what she is up to. Her nature, after so long cautious and obedient, is to do nothing when she realizes something. It is not strategy; it is habit.
 
 ### 3. The False Death (mid-battle, Ch 61)
-- Elowen reappears unexpectedly during the battle. Protagonists hope she can turn the tide.
+- Elowen waits until the battle reaches a point where **both sides are largely depleted** and the Core is relying on Rahu to win by **endless reincarnation** — they will keep sending him out until everyone is slaughtered.
+- She realizes this is the moment when revealing the truth would be **most effective**. Any moment earlier would be too soon and might actually ruin everything — the enemy could realize the trap and switch to keeping them out of the pyramid entirely instead.
+- She reappears during the battle. Protagonists hope she can turn the tide.
 - Instead she holds up the locket, appears to analyze it, and breaks down in front of everyone. She has no visible effect on the battle.
 - Protagonists take it hard — they considered her an ally, and she seems destroyed by the act of Myrr giving her the locket. Even that was forbidden.
 - They read it as the Core's punishing mindset: making an example of Elowen to test loyalty, and she failed. The cynical nature of the Core is reinforced.
@@ -35,7 +42,7 @@ The locket's significance is **never revealed to the reader before the reader ca
 
 ### 5. The Turn (Ch 61 climax)
 - The battle prepares around him. Rahu has reincarnated and is ready to fight again.
-- Lem joins with Rahu and presents the new knowledge — the record, including the remote detonation Anton’s crew cut from every memory reset.
+- Lem joins with Rahu and presents the new knowledge — the record, including the remote detonation Anton's crew cut from every memory reset.
 - Rahu is stunned by the truth about himself. The battle turns.
 
 ## What Changes From Prior Draft
@@ -45,3 +52,5 @@ The locket's significance is **never revealed to the reader before the reader ca
 - Lem's immunity is established through his arc (detaching threats), not granted.
 - Anton's crew remain the liars; Elowen remains blameless.
 - Myrr's handoff is the inciting accident, not a strategic delivery.
+- Elowen's silence and non-response are character-driven (fear, obedience, habit), not tactical calculation — though her timing of the reveal is the one moment she acts, and it is born of reading the battlefield, not of any plan.
+- Her warning line (*"they might not let me keep it"*) plants the Core's control without explaining it.
