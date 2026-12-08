@@ -1,5 +1,5 @@
 # Forgotten Future: Full Manuscript (13 PLUS)
-> Draft Version: 0.14.2
+> Draft Version: 0.14.3
 > Updated: 2026-12-08
 
 # PART I: LUNAR MISSION
@@ -1666,7 +1666,7 @@ The most common request among the refugees was a return to the Archipelago. They
 
 "If your people can synthesize metal from the sand, surely you can repair the lifts," he argued, his eyes fixed on the darkening sky. "The Archipelago is our legacy. We don't belong in the dust."
 
-I had to explain the atmospheric data I’d seen from the White Forest’s monitors. The anti-gravity resonance of the islands was tethered to the Core’s central mesh. When the blackout occurred, the stabilization pulse was lost. The Archipelago wasn't a sanctuary anymore; it was a cluster of slowly drifting, failing platforms. To return would be to enter a high-altitude tomb.
+I had to explain the atmospheric data I'd seen from the White Forest's monitors. The anti-gravity resonance of the islands was tethered to the Core's central mesh. When the blackout occurred, the stabilization pulse was lost. The Archipelago wasn't a sanctuary anymore; it was a cluster of slowly drifting, failing platforms. To return would be to enter a high-altitude tomb.
 
 "The legacy of the Hive was a dream," I said, watching the first rain of the new era begin to fall. "The reality is down here. It's radioactive, it's difficult, but it's where the fires are burning. We have to learn to live with the earth again."
 

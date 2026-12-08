@@ -1,5 +1,15 @@
 [
     {
+        "hash": "9abee74",
+        "date": "2026-12-08",
+        "message": "Add FINAL_MISSION_ROSTER.md and lunar-mission-debate TODO to Ch 57"
+    },
+    {
+        "hash": "df1149b",
+        "date": "2026-12-08",
+        "message": "docs: align continuity with the Chapter 61 beat correction"
+    },
+    {
         "hash": "5bf498d",
         "date": "2026-12-08",
         "message": "Revise Ch 61 beats: Elowen as blind archivist, Anton's false narrative as the stun unlock, two kinds of memory distinction"
@@ -88,15 +98,5 @@
         "hash": "a51749f",
         "date": "2026-02-07",
         "message": "chore: rewrite ch 5 synopsis and drafts"
-    },
-    {
-        "hash": "59961c9",
-        "date": "2026-02-07",
-        "message": "docs: prohibit using drafts for research in copilot notes"
-    },
-    {
-        "hash": "4b1def6",
-        "date": "2026-02-07",
-        "message": "narrative: rewrite ch7 synopsis and drafts"
     }
 ]

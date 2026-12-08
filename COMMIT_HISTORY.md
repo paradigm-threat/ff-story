@@ -1,3 +1,5 @@
+9abee74 Add FINAL_MISSION_ROSTER.md and lunar-mission-debate TODO to Ch 57
+df1149b docs: align continuity with the Chapter 61 beat correction
 5bf498d Revise Ch 61 beats: Elowen as blind archivist, Anton's false narrative as the stun unlock, two kinds of memory distinction
 132c780 chore: sync commit history and manuscript version after the Chapter 61 revision
 d6c9acb narrative: revise Chapter 61 ending around Elowen's sacrifice

@@ -21,16 +21,18 @@ A raid on Cradle Prime — the lunar base — with **no exit strategy**. Even in
 
 ### Confirmed Dead by This Point
 - **Arlo** — burned with Ait-Aman (Ch 50), Stoic Trinity.
-- **Cassia / Lynn (as physical body)** — dissolved into the Lunar Capacitor at Year 0; AI Lynn persists inside Lem's Aether-drive as a fail-safe, not a combatant.
+- **Lynn (physical body)** — gone. Her original body does not survive into the After Time. AI Lynn persists inside Lem's Aether-drive as a fail-safe, not a combatant. Cassia Vane is not Lynn and was not dissolved into the capacitor. Her fate after the Iron Pillar is separate from this line.
 - **General Ajax** — vaporized by Rahu in Ch 60 alongside Vector.
 - **Vector** — vaporized holding Ajax.
-- **Rahu** — fighting capacity ended (stunned by the record in the revised Ch 61).
-- **Maya (Witch Maya)** — multiplicity returned, shattered Ajax, then the Core cut the feed; she exits the story as a physical/distributed presence.
+- **Maya (Witch Maya)** — exits the story as a physical presence after Cradle Zero. Ajax's death is the Ch 60 vaporization above, not this exit.
+
+### Out of the fight — survival not stated
+- **Rahu** — stunned by the administrative record in Ch 61 and cannot continue. The chapter does not say he dies.
 
 ### Location Unknown / Unaccounted
-- **Myrr's exact position between Ch 58 (Pyramid assault) and the post-Maya desert base sequence** — TODO: determine whether he survived the Pyramid fight or was separated. Chapter 58 has him alive at the shipyard, but his status after the lunar return is unconfirmed.
-- **Anton Drexler** — fled to the Moon in a shuttle (Ch 61). Alive, on Cradle Prime.
-- **Dr. Elowen Vane** — hard-coded into the Core (Ch 58), unreachable. Dies decrypting the locket in Ch 61.
+- **Myrr's exact position between Ch 58 (Pyramid assault) and the post-Maya desert base sequence** — TODO: determine whether he survived the Pyramid fight or was separated. Chapter 58 has him alive at the shipyard, and the revised Ch 61 has him in the pyramid. Chapter 57 is before that launch.
+- **Anton Drexler** — alive on Cradle Prime during the assault; his voice still drives the fight until Rahu stops. The revised Ch 61 does not show him leaving in a shuttle. That exit was in the retired draft. Whether he escapes, dies, or is captured after the stun is still open.
+- **Dr. Elowen Vane** — hard-coded into the Core (Ch 58), unreachable. Dies decrypting the locket in Ch 61. She did not plan that death.
 
 ## Who's For the Mission
 
@@ -48,11 +50,11 @@ A raid on Cradle Prime — the lunar base — with **no exit strategy**. Even in
 
 1. **Total refusal.** Maya is gone — the woman who anchored his identity dissolved into the mesh. He has no stake in humanity's survival and is ready to walk away from everyone.
 2. **The undecided middle.** Allies split around him. He doesn't argue; he just doesn't show up.
-3. **The flip.** TBD — the strongest candidate from canon: Lem absorbed Elowen's extracted record in the final battle (Ch 61). If Cradle Prime holds the master copies of the security keys or the Broadcast relay that can free the remaining enslaved systems, walking away means letting Elowen's death mean nothing. The mission stops being about humanity and becomes about finishing what she started. Not altruism — debt.
+3. **The flip.** TBD. Debt to Elowen is the lead, but her death and the absorption of the record happen in Ch 61, during the assault. They cannot be the reason he agrees to launch in Ch 57. The in-story trigger has to be something he can know before he goes: that she, or the keys, or the Broadcast relay, is on the Moon, and that refusing the launch leaves that work undone.
 
 ## Open Questions
 
-- [ ] What specifically changes Lem's mind? Debt-to-Elowen is the lead, but needs a concrete in-story trigger (a line of the record, a Gorgon transmission, Myrr's argument).
+- [ ] What specifically changes Lem's mind before the launch? Debt-to-Elowen is the lead, but Ch 61 is too late to be the cause. Needs a concrete earlier trigger (a Gorgon transmission, Myrr's argument, evidence the keys are on the Moon).
 - [ ] Where is Myrr between the Pyramid assault and the desert-base sequence?
 - [ ] Does the mission succeed in taking Cradle Prime, or does it fail into the Ch 61 ending?
 - [ ] How do the refugee volunteers factor into the final battle roster?
