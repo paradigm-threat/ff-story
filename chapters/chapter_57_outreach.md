@@ -6,7 +6,10 @@
 ## Synopsis
 Following the final dissolution of Maya and the fall of the desert base, Lem departs the facility as the last of the Core's staff flee for the moon fragments. On his journey back across the dunes, he witnesses the immediate effects of the global network collapse. The Gorgons reclaim their autonomy, reigniting the ancient Fire Cities, while the Voidsman forces transition from an invading force into a humanitarian one. Lem joins these relief efforts, landing at a newly established outreach center to help the displaced citizens of the Hive. He hears their longing to return to the floating Archipelago, but realizes along with them that the technology they once relied on is now too unstable to support life in the sky.
 
-**Chapter Beats:**
+## TODO
+**MAJOR ADDITION — Lunar Mission Debate:** After the Archipelago tomb beat (beat 7), insert the scene where Ku and Myrr pitch a follow-up assault on Cradle Prime. The mission is a raid with no exit strategy — even if they take the base, they cannot hold it against the Core's remaining arsenals. Lem is completely disillusioned after Maya's dissolution and does not want to help anyone with anything; he has no stake and sees no path back to her. Some allies are for the mission (Ku, Myrr, refugee volunteers), some against (White Forest relief teams, freed Gorgons building Hearth Spires). Lem refuses. Plant the specific fact that eventually flips him — lead candidate: the master security keys or Broadcast relay on the lunar side, tied to Elowen's sacrifice in Ch 61 (he absorbed her extracted record). The mission stops being about humanity and becomes debt to her. Cross-reference `docs/FINAL_MISSION_ROSTER.md` for the full living-cast roster, for/against columns, and Lem's arc.
+
+## Chapter Beats
 1. **Departure from the Grave:** Lem leaves the base core, passing back through the melted hallways. He notes that the surviving staff members avoid his gaze, scrambling for the final escape shuttles heading for the lunar tether.
 2. **The Awakening Desert:** On the return trek with Ku, Lem witnesses the first plumes of elemental fire shooting from the central spires of the Fire Cities. The Gorgons are no longer slaves; they are masters of their own hearths.
 3. **The Humanitarian Pivot:** He encounters White Forest tactical teams who have abandoned their weapons to lead rescue operations, pulling terrified Hive citizens from the chaos of the failing urban centers.
@@ -47,7 +50,7 @@ The most common request among the refugees was a return to the Archipelago. They
 
 "If your people can synthesize metal from the sand, surely you can repair the lifts," he argued, his eyes fixed on the darkening sky. "The Archipelago is our legacy. We don't belong in the dust."
 
-I had to explain the atmospheric data I’d seen from the White Forest’s monitors. The anti-gravity resonance of the islands was tethered to the Core’s central mesh. When the blackout occurred, the stabilization pulse was lost. The Archipelago wasn't a sanctuary anymore; it was a cluster of slowly drifting, failing platforms. To return would be to enter a high-altitude tomb.
+I had to explain the atmospheric data I'd seen from the White Forest's monitors. The anti-gravity resonance of the islands was tethered to the Core's central mesh. When the blackout occurred, the stabilization pulse was lost. The Archipelago wasn't a sanctuary anymore; it was a cluster of slowly drifting, failing platforms. To return would be to enter a high-altitude tomb.
 
 "The legacy of the Hive was a dream," I said, watching the first rain of the new era begin to fall. "The reality is down here. It's radioactive, it's difficult, but it's where the fires are burning. We have to learn to live with the earth again."
 
