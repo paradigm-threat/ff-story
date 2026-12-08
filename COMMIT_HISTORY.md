@@ -1,3 +1,5 @@
+1fae3d0 Revise locket retcon: Elowen stays in room, warning line, Myrr's insistence, silence, timing logic
+d740445 docs: note that the locket retcon is not yet in the Chapter 61 draft
 142856b Add locket retcon: relic phase, disappointing Elowen handoff, false death, Lem's realization
 6ffcb0c docs: correct the final-mission roster against Chapter 61
 9abee74 Add FINAL_MISSION_ROSTER.md and lunar-mission-debate TODO to Ch 57

@@ -1,5 +1,15 @@
 [
     {
+        "hash": "1fae3d0",
+        "date": "2026-12-08",
+        "message": "Revise locket retcon: Elowen stays in room, warning line, Myrr's insistence, silence, timing logic"
+    },
+    {
+        "hash": "d740445",
+        "date": "2026-12-08",
+        "message": "docs: note that the locket retcon is not yet in the Chapter 61 draft"
+    },
+    {
         "hash": "142856b",
         "date": "2026-12-08",
         "message": "Add locket retcon: relic phase, disappointing Elowen handoff, false death, Lem's realization"
@@ -88,15 +98,5 @@
         "hash": "831b838",
         "date": "2026-02-07",
         "message": "narrative: refine ch11 synopsis with core beats and fulfill titles"
-    },
-    {
-        "hash": "709c089",
-        "date": "2026-02-07",
-        "message": "narrative: expand ch11 synopsis and finalize beat titles"
-    },
-    {
-        "hash": "7619e7c",
-        "date": "2026-02-07",
-        "message": "docs: expand chapter 8 synopsis and sync manuscript"
     }
 ]
