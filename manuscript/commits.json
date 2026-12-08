@@ -1,5 +1,15 @@
 [
     {
+        "hash": "8cb56ff",
+        "date": "2026-12-08",
+        "message": "Add ending beat: Core endless assault on pyramid, hours-long recovery window, Great Broadcast to free all psionic slaves"
+    },
+    {
+        "hash": "bcf29bb",
+        "date": "2026-12-08",
+        "message": "docs: update the locket-retcon watchpoint to the revised note"
+    },
+    {
         "hash": "1fae3d0",
         "date": "2026-12-08",
         "message": "Revise locket retcon: Elowen stays in room, warning line, Myrr's insistence, silence, timing logic"
@@ -88,15 +98,5 @@
         "hash": "bff49f4",
         "date": "2026-05-27",
         "message": "feat(relay): add .relay.yaml and get hook for markdown/WebP"
-    },
-    {
-        "hash": "664448a",
-        "date": "2026-02-19",
-        "message": "Update character profiles for Arlo, Kiran, and Azar with Black representation and Great Fry history"
-    },
-    {
-        "hash": "831b838",
-        "date": "2026-02-07",
-        "message": "narrative: refine ch11 synopsis with core beats and fulfill titles"
     }
 ]

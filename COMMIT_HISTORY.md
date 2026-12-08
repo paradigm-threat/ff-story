@@ -1,3 +1,5 @@
+8cb56ff Add ending beat: Core endless assault on pyramid, hours-long recovery window, Great Broadcast to free all psionic slaves
+bcf29bb docs: update the locket-retcon watchpoint to the revised note
 1fae3d0 Revise locket retcon: Elowen stays in room, warning line, Myrr's insistence, silence, timing logic
 d740445 docs: note that the locket retcon is not yet in the Chapter 61 draft
 142856b Add locket retcon: relic phase, disappointing Elowen handoff, false death, Lem's realization
