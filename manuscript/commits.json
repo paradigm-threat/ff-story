@@ -1,5 +1,10 @@
 [
     {
+        "hash": "56ee41a",
+        "date": "2026-12-09",
+        "message": "docs: freeze the 13+ draft as an archive"
+    },
+    {
         "hash": "25e84c1",
         "date": "2026-12-09",
         "message": "docs: replace the old Young Adult ending log"
@@ -93,10 +98,5 @@
         "hash": "5bf498d",
         "date": "2026-12-08",
         "message": "Revise Ch 61 beats: Elowen as blind archivist, Anton's false narrative as the stun unlock, two kinds of memory distinction"
-    },
-    {
-        "hash": "132c780",
-        "date": "2026-12-08",
-        "message": "chore: sync commit history and manuscript version after the Chapter 61 revision"
     }
 ]
