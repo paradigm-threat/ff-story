@@ -14,7 +14,7 @@
 5. **The Sermon of the Soul:** Arlo warns that physical victory is secondary to preserving the inner truth.
 6. **The Shadow's Ambush:** Rahu bypasses the perimeter using active camouflage and turns the tide against the Voidsmen.
 7. **The Combat Anomaly:** Lem steps forward to fight, shocking his allies who knew him only as a map-maker and strategist.
-8. **The Trap:** Lem uses his unedited memory of the moon to exploit Rahu's manufactured "victory" memories.
+8. **The Trap:** Lem uses his unedited memory of the moon to exploit Rahu's manufactured "victory" memories. TODO: Rahu answers defensively with the Core's twisted logic. Someone on Lem's side tries to argue him out of it and loses. The exact sentences are TBD. The brainwashing session stays off screen.
 9. **The Shattering:** Rahu "kills" Lem, but Lem's fragments swarm and initiate Material Synthesis with a downed transport.
 10. **The Triple Synthesis:** Three massive, featureless giants reform from the wreckage, overwhelming Rahu with the "Water-Counter" pattern.
 11. **The Stasis Cannon:** Lem reforms and uses a manifested cannon to paralyze Rahu, securing the valley.

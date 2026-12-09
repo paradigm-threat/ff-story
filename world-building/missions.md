@@ -22,7 +22,7 @@ This document tracks the "Missions"—coordinated operations conducted by the Te
 - **The Remote Operation:** During this period, the Core is operating from the Lunar Pyramid with limited visibility on Earth. They rely on erratic Aetheric telemetry and the remote link established by Rahu.
 - **Result:** The Extinguish Phase was already well underway when Lem finally awakens from his 15-year stasis. Rahu discovered the Wood Vessel (Lem) and identified him as in league with **Maya**. 
 - **The Discovery & Panic:** When Rahu discovered a raw version of the Moon Cataclysm event stored in Lem's spirit, he experienced an immediate and violent panic—a logical failure triggered by the collision of the reincarnation-based "Thousand-Year Fallacy" with raw, unedited history.
-- **The Redaction (Remote Detonation):** Fearing a massive data leak that could jeopardize their control, a "remote detonation" was triggered. The Core knows exactly why Rahu exploded: it was an automated failsafe subroutine they embedded in his body to prevent the retrieval of unencrypted Cataclysm data. The Core manages to "capture" Lem's disembodied digital presence following the blast.
+- **The Redaction:** On the Fire City floor Rahu comes apart and burns while reading Lem. The chapter does not name the blast. Vector and the other Synodic soldiers put the reformed Wood Vessel in a container on a transport. They do not capture a disembodied presence.
 
 ## Project Counter Fire (Year 15 AT)
 - **Location:** The Desert Base (Cradle Zero) and surrounding Equatorial Dead Zone.

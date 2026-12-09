@@ -27,8 +27,8 @@ The locket's significance is **never revealed to the reader before the reader ca
 ### 3. The False Death (mid-battle, Ch 61)
 - Elowen waits until the battle reaches a point where **both sides are largely depleted** and the Core is relying on Rahu to win by **endless reincarnation** — they will keep sending him out until everyone is slaughtered.
 - She realizes this is the moment when revealing the truth would be **most effective**. Any moment earlier would be too soon and might actually ruin everything — the enemy could realize the trap and switch to keeping them out of the pyramid entirely instead.
-- She reappears during the battle. Protagonists hope she can turn the tide.
-- Instead she holds up the locket, appears to analyze it, and breaks down in front of everyone. She has no visible effect on the battle.
+- She never leaves the room, so she does not reappear. She is already there.
+- She holds up the locket, appears to analyze it, and breaks down in front of everyone. She has no visible effect on the battle.
 - Protagonists take it hard — they considered her an ally, and she seems destroyed by the act of Myrr giving her the locket. Even that was forbidden.
 - They read it as the Core's punishing mindset: making an example of Elowen to test loyalty, and she failed. The cynical nature of the Core is reinforced.
 - **Nobody realizes the significance yet.**

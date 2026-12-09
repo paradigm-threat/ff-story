@@ -8,7 +8,7 @@ The siege of Cradle Zero concludes on screen as Lem watches from the White Fores
 
 **Chapter Beats:**
 1. **The Iron Rain:** General Ajax’s flagship, the *Obsidian Sledge*, uses "Ancient Arsenal" ballistics to shred the first wave of machines.
-2. **The Hero of the Hive:** Rahu is celebrated by the media as he carves through the Voidsman-aligned units with impossible speed.
+2. **The Hero of the Hive:** Rahu is celebrated by the media as he carves through the Voidsman-aligned units with impossible speed. TODO: his defensive answers, if he speaks, are the twisted logic of the off-screen cover. Someone on Lem's side tries to out-argue him and loses. The exact sentences are TBD. The news already names him the savior.
 3. **Clearing the Field:** Rahu disables the light speeders, allowing the flagship’s heavy guns to focus on the slow-moving monoliths.
 4. **The Base Perimeter:** Every machine that reaches the base wall is destroyed. The desert is a graveyard of silver and steel.
 5. **The Fire City Diversion:** A massive group of Gorgons breaks away, heading for the ruins of the **Fire Cities**.

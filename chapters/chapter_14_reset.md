@@ -24,11 +24,11 @@ Rahu lies neutralized in a stasis field as the Lem-Lynn hybrid separates. Despit
 
 ***
 ## Draft (YOUNG_ADULT)
-The Wood Vessel (Rahu) remained immobilized on the pyramid floor. The stasis field effectively neutralized his thermal output and kinetic capability. My consciousness was maintained in a partitioned observation state. AI Lynn initiated a sequence of system-level commands within the shared aetheric link.
+The Wood Vessel (Rahu) remained immobilized on the pyramid floor. The stasis field effectively neutralized his thermal output and kinetic capability. My consciousness was maintained in a partitioned observation state. Khali initiated a sequence of system-level commands within the shared aetheric link.
 
-AI Lynn executed the "Recombine" protocol. Sensory data indicated a brief phase-shift in my localized signature. This was followed by the "Separation" protocol. My consciousness was restricted to the primary humanoid frame. Lynn reported a significant increase in her structural instability. She confirmed that her current resolution was sufficient for the objective.
+Khali executed the "Recombine" protocol. Sensory data indicated a brief phase-shift in my localized signature. This was followed by the "Separation" protocol. My consciousness was restricted to the primary humanoid frame. Lynn reported a significant increase in her structural instability. She confirmed that her current resolution was sufficient for the objective.
 
-AI Lynn initiated the Reset protocol. External sensory feeds resumed as my consciousness localized within my physical hardware. I experienced a minor calibration error in my respiratory and balance sub-systems upon re-entry. Iris Novak observed the entity that was previously categorized as "Lynn." The unit now consisted of a non-standard configuration of high-density metallic spheres and ceramic shards. It maintained a low-resolution humanoid-approximation. Novak requested identification from the entity.
+Khali initiated the Reset protocol. External sensory feeds resumed as my consciousness localized within my physical hardware. I experienced a minor calibration error in my respiratory and balance sub-systems upon re-entry. Iris Novak observed the entity that was previously categorized as "Lynn." The unit now consisted of a non-standard configuration of high-density metallic spheres and ceramic shards. It maintained a low-resolution humanoid-approximation. Novak requested identification from the entity.
 
 The entity did not respond to the verbal query. It oriented towards the central energy-column and initiated an advance. Iris Novak issued a verbal cease-and-desist order. The entity continued its trajectory. Novak authorized a containment strike using stasis-launchers.
 

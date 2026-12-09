@@ -20,7 +20,7 @@ Confronted by suspicious **Voidsmen** soldiers at the edge of the burning White 
 11. **Urgency:** He's afraid the Core may have already initiated a Sanitization protocol in **Ait-Aman** and that Lem must act urgently if he is to intervene to prevent Arlo's capture. A fellow **Voidsman** reminds Myrr that the Core probably acted on that village already, long before Lem arrived at White Forest, and there probably isn't anything to be done about it now.
 12. **The Molecular Dissolve:** As they speak, Myrr’s team activates a recovery protocol on the crashed transport. The vehicle doesn't blow up; it dissolves into a stream of silver fragments that flow into the root systems of the nearby trees, physically merging with the forest's bulk.
 13. **The Departure:** Lem refuses to promise anything. He remains silent as Myrr’s team informs Myrr that their window for evacuation is closing. They board a silent vehicle and vanish into the northern shadows, leaving Lem alone.
-14. **The Great Refusal:** Despite the urgency of the revelation and the stirrings of the AI Lynn in his mind, Lem is consumed by a cold exhaustion. He decides he is done being a pawn for both the Core and the resistance. He ignores the clue about Arlo and wanders deeper into the untouched forest, seeking isolation from humanity.
+14. **The Great Refusal:** Despite the urgency of the revelation and the stirrings of the Khali in his mind, Lem is consumed by a cold exhaustion. He decides he is done being a pawn for both the Core and the resistance. He ignores the clue about Arlo and wanders deeper into the untouched forest, seeking isolation from humanity.
 
 **YA Progress:** 21% (214/1000 words)
 **13+ Progress:** 55% (547/1000 words)

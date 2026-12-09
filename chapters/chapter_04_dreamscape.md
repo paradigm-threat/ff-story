@@ -4,7 +4,7 @@
 **Timeline:** Day of Cataclysm (Day 0)
 
 ## Synopsis
-In the darkness following the destruction of his street, Lem enters a dream-like state where he is met by Lynn. She reveals that he has been in "deep cover" for his own protection and that she has extracted him amidst the chaos to hide his recruitment from the enemy. Lem, in a state of high suggestibility, agrees to help her. Unknown to Lem, a presence—AI Lynn—begins to stir in the back of his mind. He wakes to find himself on a hovering military transport, heading toward a military base while the ruins of his life recede below.
+In the darkness following the destruction of his street, Lem enters a dream-like state where he is met by Lynn. She reveals that he has been in "deep cover" for his own protection and that she has extracted him amidst the chaos to hide his recruitment from the enemy. Lem, in a state of high suggestibility, agrees to help her. Unknown to Lem, a presence—Khali—begins to stir in the back of his mind. He wakes to find himself on a hovering military transport, heading toward a military base while the ruins of his life recede below.
 
 **Chapter Beats:**
 1. **The Dreamscape:** Lem drifts in a dark void. He imagines he is watching the Monoliths attack the city from high above, a detached and peaceful vision.
@@ -28,7 +28,7 @@ My consciousness was prioritized for data-collection within a secondary aetheric
 
 A humanoid entity, designated as "Lynn," initiated a connection within the dreamscape. She provided an apology for the abruptness of the "drafting" protocol. Lynn stated that I had been maintained in a "deep cover" status to provide security against enemy detection. She identified the current invasion as the optimal contingency for extraction.
 
-I received a query regarding mission participation. Given the high-suggestibility state of the aetheric environment, I confirmed my intent to provide assistance. A secondary data-processing layer, identified as "AI Lynn," initialized within my neural framework. Lynn designated this layer as a "focus" to guide mission objectives.
+I received a query regarding mission participation. Given the high-suggestibility state of the aetheric environment, I confirmed my intent to provide assistance. A secondary data-processing layer, identified as "Khali," initialized within my neural framework. Lynn designated this layer as a "focus" to guide mission objectives.
 
 The aetheric transition was terminated. I achieved consciousness within a military hover-transport. The vessel utilized high-frequency anti-gravity propulsion, resulting in a low-vibration, smooth ascent. 
 

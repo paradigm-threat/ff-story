@@ -49,7 +49,7 @@ Following the "Great Fry," the historical record was rewritten by the Archivists
 - **Visual Branding:** Whenever the Archivists show images or archival records of the "Old World," Maya is depicted as a shifting, terrifying presence of shadows and water, contrasting with the "noble" Fire of the hero Rahu.
 
 ### 4. The Spectral Software Legacy (Post-Cataclysm)
-While her physical form dissolved into the Capacitor and her original "spirit" was extinguished, Lynn's consciousness persists as an artificial intelligence—**AI Lynn**—within Lem's Aether-drive. This software operates in a "fail-safe mode," providing Lem with mission directives and tactical data.
+While her physical form dissolved into the Capacitor and her original "spirit" was extinguished, the SI she built and named for herself—**Khali**, short for **Khalida**—persists within Lem's Aether-drive. Lynn named her in Africa, before the book. Khali speaks of Lynn in the third person. Her store was purged of the detonation record before the first mission, so she does not invent that gap. She operates in a fail-safe mode, providing Lem with mission directives and tactical data.
 
 ### The Strategic Legacy (The Locket Deception)
 Lynn was the architect of a long-term information resistance. Knowing the Core would scan her memories upon her return from the High Enclave, she created the **Glass Locket** to contain all the data she stole from the Core. 

@@ -203,11 +203,17 @@
       "_title": "AI Ethics for Modern Authorship"
     },
     "DRAFT2DIGITAL_GUIDELINES.md": {},
+    "FINAL_MISSION_ROSTER.md": {
+      "_title": "Final Mission Roster \u2014 Lunar Assault (Cradle Prime)"
+    },
     "INGRAMSPARK_PRINT_GUIDE.md": {
       "_title": "Print Book"
     },
     "INGRAMSPARK_PUBLISHING_GUIDE.md": {
       "_title": "How to"
+    },
+    "LOCKET_RETCON.md": {
+      "_title": "Locket Retcon \u2014 Revised Significance Arc"
     },
     "LOST_DETAIL_71_TO_32_CONSOLIDATION.md": {
       "_title": "Lost Detail Report: 71\u219232 Chapter Consolidation"
@@ -233,6 +239,9 @@
     "PLAN_YOUNG_ADULT.md": {
       "_title": "Plan: Forgotten Future (Young Adult Version)"
     },
+    "PSIONIC_KNOWLEDGE_EXCHANGE.md": {
+      "_title": "Psionic Knowledge Exchange \u2014 TODO"
+    },
     "TODO_SYNC_13_PLUS.md": {
       "_title": "Chapter Sync TODO (13+ Version)"
     },
@@ -242,7 +251,7 @@
     "writing-strategies.md": {
       "_title": "Writing Strategies & Recommendations"
     },
-    "_count": 16
+    "_count": 19
   },
   "hooks": {
     "server": {
@@ -851,5 +860,5 @@
     },
     "_count": 41
   },
-  "_count": 246
+  "_count": 249
 }

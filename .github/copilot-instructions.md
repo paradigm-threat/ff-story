@@ -90,7 +90,7 @@ Track the location, physical state, and alignment of major characters across tim
 See [OUTSTANDING_QUESTIONS.md](../OUTSTANDING_QUESTIONS.md) for the active list of narrative contradictions and open design questions.
 
 ### Resolved Plot Threads (Recent Updates)
-- [x] **Lynn's Capacitor Role & Agency:** She intended a total solar system reset/mercy kill; Rahu sabotaged it into the Great Fry. Her spirit is gone, but her software legay (**AI Lynn**) remains in Lem's Aether-Drive.
+- [x] **Lynn's Capacitor Role & Agency:** She intended a total solar system reset. The Great Fry is the first hot strike, begun when she enters the column. Rahu's entry aborts the rest. Her spirit is gone, but the SI she named (**Khali**, short for Khalida) remains in Lem's Aether-Drive. In story docs, say SI, not AI.
 - [x] **Ajax's Consciousness Model:** He was shaken at the Moon but later recaptured and reset by the Core. He remains a loyal commander in Year 15 AT.
 - [x] **Rahu's Physical Form:** Rebuilt and reset by the Core after several years in stasis. He now leads missions to reclaim the "Fire Cities."
 - [x] **Dr. Vane's Status:** Surviving with the Core (Archivists). She was coerced into creating the Metal Vessels for "peaceful" reconstruction.

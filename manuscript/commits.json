@@ -1,5 +1,10 @@
 [
     {
+        "hash": "8dea6f4",
+        "date": "2026-12-08",
+        "message": "docs: record the psionic knowledge-exchange plan"
+    },
+    {
         "hash": "3b3437a",
         "date": "2026-12-08",
         "message": "Add psionic knowledge-exchange mechanic TODO: ejection on destruction, remote control, Lem/Rahu reincarnation symmetry"
@@ -93,10 +98,5 @@
         "hash": "8cde155",
         "date": "2026-11-01",
         "message": "docs: add PENDING_IDEAS backlog for undeveloped story ideas"
-    },
-    {
-        "hash": "9d6dd04",
-        "date": "2026-09-24",
-        "message": "Pass ?w= into git-blob raster optimize so thumbs shrink."
     }
 ]

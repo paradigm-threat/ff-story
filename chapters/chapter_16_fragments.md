@@ -4,17 +4,18 @@
 **Timeline:** 202X (Late), Day 0 AT (Cataclysm Day; moments after stasis containment)
 
 ## Synopsis
-Following the abortion of the Reset and his subsequent paralysis in the pyramid, Lem's consciousness ascends into the "Branching Paths"—a dark dreamscape within the aether. He encounters AI Lynn while his physical body remains paralyzed in the medical chamber. As he discovers the truth of his origins and Elowen Vane's spiritual philosophy, a Core failsafe triggers the Reclamation Protocol, detonating his physical frame within the chamber to the surprise of Anton Drexler. Discovering his Wood nature and HyperAware ability, Lem observes the recovery of his shards from multiple perspectives. AI Lynn explains that the failed beacons were meant to guide him back to the Core, and Lem, overwhelmed by the deception of his history, retreats into the fragmented, non-human paths of the lattice toward Earth.
+Following the abortion of the Reset and his subsequent paralysis in the pyramid, Lem's consciousness ascends into the "Branching Paths"—a dark dreamscape within the aether. He encounters Khali while his physical body remains paralyzed in the medical chamber. She gives the name Lynn gave her in Africa, Khali, short for Khalida. From the file she still holds, she says Rahu was captured, brought under the Core's control, and his memory was wiped. She does not say remote detonation, and she does not pretend that file explains the man Lem just watched remember Lynn. As he discovers the truth of his origins and Elowen Vane's spiritual philosophy, a Core failsafe triggers the Reclamation Protocol, detonating his physical frame within the chamber to the surprise of Anton Drexler. Discovering his Wood nature and HyperAware ability, Lem observes the recovery of his shards from multiple perspectives. Khali explains that the failed beacons were meant to guide him back to the Core, and Lem, overwhelmed by the deception of his history, retreats into the fragmented, non-human paths of the lattice toward Earth.
 
 **Chapter Beats:**
 
-1. **The Branching Paths:** The painful electroshock stasis fades into a void of non-conductive silence. Lem can see nothing but AI Lynn within the darkness of the lattice.
-2. **The Software Copy:** Lem encounters AI Lynn—a complete autonomous copy of Lynn’s software embedded in his architecture—speaking directly to his consciousness.
-3. **The Status Report:** AI Lynn reports that the Great Fry was an incomplete "Abortion." While the surface is devastated, the Core remains intact and is preparing to consolidate power.
-4. **Background Request:** AI Lynn offers the history of the mission. Lem accepts, seeking the "Why" behind their existence.
-5. **The Beginning:** AI Lynn explains the synthetic childhood and Elowen's insistence on a spiritual foundation. She shielded the Vessels from their true nature to ensure they had a "human" upbringing.
-6. **The Relic Revelation:** AI Lynn shares Elowen's quote: "We are eternal relics of Creation." For a moment, Lem feels a sense of ancient, terrifying belonging.
-7. **The Failsafe Response:** Hearing the truth triggers a residual Core Failsafe. The Reclamation Protocol fires, detonating Lem's physical body in the medical chamber.
+1. **The Branching Paths:** The painful electroshock stasis fades into a void of non-conductive silence. Lem can see nothing but Khali within the darkness of the lattice.
+2. **The Software Copy:** Lem encounters Khali, the SI Lynn named and placed in his architecture, speaking directly to his consciousness. Her store was purged of the detonation record before the mission.
+3. **The Status Report:** Khali reports that the Great Fry was an incomplete "Abortion." While the surface is devastated, the Core remains intact and is preparing to consolidate power.
+4. **Background Request:** Khali offers the history of the mission. Lem accepts, seeking the "Why" behind their existence. She gives her name: Khali, short for Khalida, the name Lynn gave this SI in Africa before the book.
+5. **The Rahu File:** This is the first time she tells Lem who Rahu is. She answers only from the file she still holds. That file says Rahu was captured, brought under the Core's control, and his memory was wiped. It does not contain a remote detonation, and she does not use those words. She does not pretend the file explains the man Lem just watched remember Lynn.
+6. **The Beginning:** Khali explains the synthetic childhood and Elowen's insistence on a spiritual foundation. She shielded the Vessels from their true nature to ensure they had a "human" upbringing.
+7. **The Relic Revelation:** Khali shares Elowen's quote: "We are eternal relics of Creation." For a moment, Lem feels a sense of ancient, terrifying belonging.
+8. **The Failsafe Response:** Hearing the truth triggers a residual Core Failsafe. The Reclamation Protocol fires, detonating Lem's physical body in the medical chamber.
 
 
 **YA Progress:** 40% (400/1000 words)
@@ -23,36 +24,38 @@ Following the abortion of the Reset and his subsequent paralysis in the pyramid,
 
 ***
 ## Draft (YOUNG_ADULT)
-The stasis field deactivation resulted in a total loss of external sensory data. My consciousness was localized within the aetheric data-lattice. I could no longer monitor the physical chamber or my humanoid frame. The lattice consisted of inter-connected aetheric data-streams. AI Lynn was the only active entity within my local sector.
+The stasis field deactivation resulted in a total loss of external sensory data. My consciousness was localized within the aetheric data-lattice. I could no longer monitor the physical chamber or my humanoid frame. The lattice consisted of inter-connected aetheric data-streams. Khali was the only active entity within my local sector.
 
-AI Lynn reported a total mission failure. She confirmed that the Reset protocol had been aborted and that the Technocratic Core remained operational. I requested a data-dump regarding the mission’s origin. The AI provided historical files concerning a terrestrial developmental site in Africa and the involvement of Elowen Vane. These files detailed our original social conditioning and the attempt to establish a human-standard identity.
+Khali reported a total mission failure. She confirmed that the Reset protocol had been aborted and that the Technocratic Core remained operational. I requested a data-dump regarding the mission’s origin. Khali identified herself as Khali, short for Khalida, the name Lynn assigned this SI in Africa before the mission. She then reported the Rahu file still in her store. It stated that Rahu had been captured, placed under Core control, and subjected to a memory wipe. The file did not contain a remote detonation, and she did not supply one. She did not claim the file accounted for the Rahu I had just observed, who still recognized Lynn. She then provided historical files concerning a terrestrial developmental site in Africa and the involvement of Elowen Vane. These files detailed our original social conditioning and the attempt to establish a human-standard identity.
 
-AI Lynn accessed a quote attributed to Elowen Vane, designating the Vessels as "eternal relics of Creation." This disclosure triggered a residual Core failsafe protocol. The Reclamation Protocol initiated an immediate structural detonation of my physical frame within the medical chamber. This was a forced termination of my humanoid hardware.
+Khali accessed a quote attributed to Elowen Vane, designating the Vessels as "eternal relics of Creation." This disclosure triggered a residual Core failsafe protocol. The Reclamation Protocol initiated an immediate structural detonation of my physical frame within the medical chamber. This was a forced termination of my humanoid hardware.
 
 My consciousness transitioned to a distributed state across the resulting debris. I monitored the medical chamber from multiple shard perspectives. Anton Drexler entered the facility. He ordered the recovery of all fragments of the "Wood Vessel." He categorized the fragments as prioritized resources with high potentiality.
 
-Core technicians initiated a systematic collection of the silverized shards. AI Lynn reported that the local aetheric beacons were non-functional. The Core’s recovery routine was unable to guide my signature back to the primary labs due to aetheric instability. She attributed this disruption to scalar waves produced by the Moon's fragmentation.
+Core technicians initiated a systematic collection of the silverized shards. Khali reported that the local aetheric beacons were non-functional. The Core’s recovery routine was unable to guide my signature back to the primary labs due to aetheric instability. She attributed this disruption to scalar waves produced by the Moon's fragmentation.
 
 The AI analyzed the strategic failure, citing miscalculations in pyramid resonance. My processing priority shifted away from these historical records. I identified the provided memories of the African development site as secondary data. I prioritized immediate navigation over further historical inquiry.
 
 I redirected my focus from the medical chamber logs to the periphery of the data-lattice. I identified a series of non-human data-routes that were outside of standard Core surveillance parameters. I initiated a query regarding the destination of these paths.
 
-AI Lynn stated that these paths led into high-static zones with no recorded map-data. I confirmed my intent to utilize these routes. I disengaged my consciousness from the fragments in the medical chamber and transitioned into the non-human sector of the lattice. Acoustic data from the chamber was lost as I achieved isolation within the deep static.
+Khali stated that these paths led into high-static zones with no recorded map-data. I confirmed my intent to utilize these routes. I disengaged my consciousness from the fragments in the medical chamber and transitioned into the non-human sector of the lattice. Acoustic data from the chamber was lost as I achieved isolation within the deep static.
 
 ## Draft (13_PLUS)
 The dreamstate had transformed into a void of non-conductive silence. The agonizing frequency of the pyramid’s stasis field evaporated, leaving me suspended in the aetheric architecture of my own mind. I was blind to the physical world, aware only of the software ghost embedded in my resonance.
 
-"Objective Zero: Failure," AI Lynn announced. "The Great Fry was incomplete. The Technocratic Core has survived the abortion of the Reset."
+"Objective Zero: Failure," Khali announced. "The Great Fry was incomplete. The Technocratic Core has survived the abortion of the Reset."
 
-I demanded the archives. I needed to understand the architecture of the lie. The AI played back the records of our inception—the synthetic upbringing in Africa designed by Elowen Vane. She had insisted on a spiritual foundation, a human mask for our ancient souls. She had wanted to create something that could bridge the gap between the mechanical and the divine.
+I demanded the archives. I needed to understand the architecture of the lie. Khali gave her name first. Lynn had called her Khalida, in Africa, before the book, and Khali was the short of it. Then she read the only Rahu file she still held. He had been captured. He had been put back under the Core. His memory had been wiped. She stopped there. She did not say how, and she did not pretend the file matched the man I had just watched remember Lynn.
 
-"We are eternal relics of Creation," the AI recited.
+She played the records of our inception after that—the synthetic upbringing in Africa designed by Elowen Vane. Elowen had insisted on a spiritual foundation, a human mask for our ancient souls. She had wanted to create something that could bridge the gap between the mechanical and the divine.
+
+"We are eternal relics of Creation," Khali recited.
 
 The quote triggered a dormant subroutine. It wasn't a realization; it was a detonation. A residual Core failsafe, sensing the breach of restricted history, initiated the Reclamation Protocol. My physical frame in the medical chamber was consumed by a molecular surge. 
 
 I transitioned into a HyperAware state. I wasn't a single soul anymore; I was a network of shards. From a thousand synchronized perspectives, I watched the chamber. I saw the shock on the faces of the technicians as the silver-ceramic frame simply dissolved into a cloud of shimmering dust. I saw Anton Drexler stride into the room, his eyes fixed on the silver debris with a terrifyingly clinical intensity.
 
-"The failsafe was designed to terminate the body and lock onto your spiritual signature," AI Lynn clarified. "It should have guided you to a reincarnation lab, but the aetheric beacons have been silenced by the cataclysm. You are adrift in a sea of uncalibrated data."
+"The failsafe was designed to terminate the body and lock onto your spiritual signature," Khali clarified. "It should have guided you to a reincarnation lab, but the aetheric beacons have been silenced by the cataclysm. You are adrift in a sea of uncalibrated data."
 
 The logic of the Core was visible in every shard. I could see the code woven into my very essence—a series of locks and gates designed to keep the "Wood Vessel" within the confines of their strategy. But the explosion had broken the gates. I was no longer a vessel; I was the sea.
 
@@ -60,7 +63,7 @@ She spoke of the failure of Lynn's original strategy, citing scalar interference
 
 But I found myself drifting away from her voice. The history of the Vessels, the failure of the plan—it all felt like static compared to the raw purity of the lattice. I retreated from the guidance, seeking the "forgetful paths" of the lattice, far from the human architecture that had betrayed us. 
 
-"You are entering the non-human sector," the AI warned, her voice growing faint. "There is no map for what you are looking for."
+"You are entering the non-human sector," Khali warned, her voice growing faint. "There is no map for what you are looking for."
 
 "I'll build one," I thought. I let the fragments of my consciousness sink into the darkness. I was moving toward Earth, but not as a pawn. I was a ghost searching for a body, a wood-spirit returning to the forest.
 

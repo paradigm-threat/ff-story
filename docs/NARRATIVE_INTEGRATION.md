@@ -61,7 +61,7 @@ These items have since been addressed in the hardened lore docs, but are kept he
 
 4. **Rahu's Transformation** — Addressed under Fire Vessel notes in `world-building/facts.md` and `world-building/characters/rahu.md` (lunar exile and Fire persistence).
 5. **Humanity's "Wipe"** — Canonized in `docs/OUTSTANDING_QUESTIONS.md` and `world-building/facts.md` as 25–35% survivorship with most loss in the early After Time.
-6. **Lynn's Status** — Resolved as \"spirit extinguished, software legacy persists\" (AI Lynn and the Maya phenomena).
+6. **Lynn's Status** — Resolved as \"spirit extinguished, software legacy persists\" (Khali and the Maya phenomena).
 
 ---
 

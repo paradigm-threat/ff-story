@@ -50,7 +50,7 @@ The Wood Vessel (Rahu) remained immobilized in the primary hall. The soldiers' c
 
 <!-- TODO: Detail what background characters are doing or saying during this moment. -->
 
-The stasis field collapsed following total power loss. The Wood Vessel resumed motor functions. He initiated an uncoordinated movement towards the central aetheric vortex. His thermal signature increased rapidly as he approached the energy-column. Upon contact with the vortex, his molecular structure destabilized. He suffered a total physical disintegration, mimicking the transition of AI Lynn.
+The stasis field collapsed following total power loss. The Wood Vessel resumed motor functions. He initiated an uncoordinated movement towards the central aetheric vortex. His thermal signature increased rapidly as he approached the energy-column. Upon contact with the vortex, his molecular structure destabilized. He suffered a total physical disintegration, mimicking the transition of Khali.
 
 <!-- TODO: Add a technical sidebar or explanation of how the equipment/nature here functions. -->
 

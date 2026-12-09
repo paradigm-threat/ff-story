@@ -4,11 +4,11 @@
 **Timeline:** Year 1022 (Year 22 AT - The Absolute Protocol)
 
 ## Synopsis
-Lem breaches the inner sanctum of the Lunar Pyramid, reaching Cradle Prime. There, he encounters Dr. Elowen Vane—the original Synodic architect—who has uploaded her consciousness into a shimmering metallic frame. Elowen reveals that she was the one who lured Lem to the Moon by funneling visions of the Hive's evacuation into his Mind-Grid. She admits that binding his signature to their sensors was her first act of defiance. Elowen explains the "Absolute Protocol": a plan to purge the solar system and hide digital consciousness within the solar corona. To protect this reset, the Hive has resurrected Rahu as a nihilist weapon, convinced that biological life is a terminal error. In a final act of redemption, the Earth Vessel, General Ajax, defects and joins Lem, choosing the stability of the Earth over the void.
+Lem breaches the inner sanctum of the Lunar Pyramid, reaching Cradle Prime. There, he encounters Dr. Elowen Vane—the original Synodic architect—who has uploaded her consciousness into a shimmering metallic frame. She did not lure him with visions. He came because a broadcast in her voice said she was still alive and that the rebuilt Lunar Capacitor was about to fire and destroy everything. Anton sent that warning through her. It said nothing about the snare. She is hard-coded and could not have chosen the warning as a betrayal. Elowen explains the "Absolute Protocol": a plan to purge the solar system and hide digital consciousness within the solar corona. To protect this reset, the Hive has resurrected Rahu as a nihilist weapon, convinced that biological life is a terminal error. In a final act of redemption, the Earth Vessel, General Ajax, defects and joins Lem, choosing the stability of the Earth over the void.
 
 **Chapter Beats:**
 1. **The Ozone Vault:** Lem enters the pressurized core of the Lunar Pyramid. The air is stagnant and smells of high-voltage ozone. He finds Dr. Elowen Vane, now a lattice of iridescent filaments.
-2. **The Architect’s Admission:** Elowen confirms she sent the visions. She jokes that "at her age," one starts thinking about the legacy of their mistakes. She is the first high-ranking Core member to openly defy the Archive.
+2. **The Broadcast, Not a Lure:** Elowen does not claim she sent visions, and she does not call a sensor-binding her first defiance. The warning that brought Lem was Anton's, sent through her: she is alive, and the rebuilt Lunar Capacitor is about to be started, which will destroy everything. Until that broadcast, nobody was supposed to know she survived. The message sounded like her warning. It did not describe the snare. She is hard-coded and could not betray the Core by choosing to send it.
 3. **The Absolute Protocol:** Elowen shows the holographic projection of the Hive's gambit. They intend to ignite the inner solar system using the Pyramid as a thermal lens, while hiding their "Essence" in the magnetic filaments of the Sun.
 4. **The Sun-Stash:** A technical breakdown of how digital consciousness can enter the solar corona.
 5. **The Nihilist Fire:** Rahu emerges, his purple flame flickering with a cold, blue-ish tint. He has been audited; his memory only contains a thousand years of human atrocity—wars, famines, and greed. He believes he is "cleaning" the universe.
@@ -26,7 +26,7 @@ Lem breaches the inner sanctum of the Lunar Pyramid, reaching Cradle Prime. Ther
 
 Subject entered the Lunar Pyramid. Interior environment: 100% data-immersion. 
 
-Unit-Meeting: Dr. Elowen Vane detected as a high-fidelity light-lattice. Vane admits to using Subject's signature (Lemon) to leak visions—intentional security-error.
+Unit-Meeting: Dr. Elowen Vane detected as a high-fidelity light-lattice. Subject arrival cause: a broadcast in Vane's voice, sent by Anton Drexler. Content limited to two facts: Vane alive; rebuilt Lunar Capacitor imminent and destructive. No snare disclosed. Vane is hard-coded and did not select the transmission as a defiance. No vision-leak admitted.
 
 Protocol Update: "Absolute Protocol." Core intention: Burn the planetary surface to "Cinder" using the Pyramid's solar-magnification, then restart humanity from "Pure" genetic samples stored in the Sun's magnetic-field.
 
@@ -42,7 +42,7 @@ The interior of the Lunar Pyramid, designated Cradle Prime, was a sensory dead-z
 
 Dr. Elowen Vane was waiting at the terminal. Her physical presence had been translated into a Synodic lattice—a shimmering metallic frame that retained the geometry of a human form but lacked its fragility. 
 
-"I assumed you'd make it eventually, Lem," she said, her voice a synthesized resonance. She admitted to the systematic link she had established between my Mind-Grid and the lunar surveillance network. It was her first act of true dissent. "At my age, one grows tired of the 'Safe Mode.' Logic is a comfort until you realize it’s actually a tomb."
+"I assumed you'd make it eventually, Lem," she said, her voice a synthesized resonance. She did not claim the visions, and she did not claim a first defiance. I had come because a broadcast in that same voice had said she was still alive, and that the rebuilt Lunar Capacitor was about to fire and destroy everything. Anton had sent it through her. It had said nothing about a snare. She was hard-coded. She could not have chosen the warning as a betrayal. "At my age, one grows tired of the 'Safe Mode.' Logic is a comfort until you realize it’s actually a tomb."
 
 She initiated a holographic display of the "Absolute Protocol." The scale of the Hive's nihilism was staggering. They intended to utilize the Pyramid as a gravitational lens to initiate a thermal surge across the inner planets. The resulting planetary incineration would be followed by a "Sun-Stash"—the encoding of the Hive's digital consciousness into the magnetic filaments of the solar corona. They would hibernate within the Sun's radiation while the "biological noise" of Earth was silenced forever.
 
@@ -63,7 +63,7 @@ The Lunar Pyramid hit 90% charge. In the external viewports, the Sun had begun t
 ## Character Arc (13_PLUS)
 **Dr. Elowen Vane:**
 - **The Architect's Mourning:** Her sarcasm hides a deep sense of guilt. She views Lem as her final "witness"—the one who must carry the memory of the error.
-- **The Defector:** Her act of linking the sensors is the first crack in the Core's absolute control over the high-level elite.
+- **The Used Voice:** She did not lure Lem. Anton spoke through her. The warning carried two facts and not the snare.
 
 **General Ajax:**
 - **The Choice of Earth:** His defection is based on cold logic—stability requires matter. He rejects the "digital ghost" future of the Sun-Stash.

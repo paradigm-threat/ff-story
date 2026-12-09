@@ -46,7 +46,7 @@ When an idea is accepted into canon: update the relevant world-building or chapt
   - **Suggested home:** Archipelago chapter beats; `world-building/settings/after-time/archipelago.md`.
 
 - [ ] **#27 — lem visits his old home town in the BT. also Africa?**
-  - **Validation:** BT suburbs + Africa developmental site appear in AI Lynn archives; a visit-home beat is not written.
+  - **Validation:** BT suburbs + Africa developmental site appear in Khali archives; a visit-home beat is not written.
   - **Suggested home:** BT chapter beats; `world-building/characters/lem.md`, `world-building/settings/before-time/suburbs.md`.
 
 - [ ] **#36 — Mike stayed on the Archie palago**
@@ -147,7 +147,7 @@ When an idea is accepted into canon: update the relevant world-building or chapt
 ### Character / dialogue
 
 - [ ] **#43 — ai lynn not available in low energy**
-  - **Validation:** AI Lynn persists in Lem’s Aether-drive; energy-availability limits not specified.
+  - **Validation:** Khali persists in Lem’s Aether-drive; energy-availability limits not specified.
   - **Suggested home:** `world-building/characters/lynn.md`.
 
 - [ ] **#44 — ai lynn listens to music**

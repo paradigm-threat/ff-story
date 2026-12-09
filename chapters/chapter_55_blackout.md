@@ -9,7 +9,7 @@ The false victory of the Core is short-lived as the desert wreckage liquefies an
 **Chapter Beats:**
 1. **The Liquefying Graveyard:** The apparent victory broadcast is interrupted as the wreckage field ripples and liquefies into unified silver masses.
 2. **The Sovereign Ascension:** The silver masses form into high-speed hover bikes that speed toward the desert base.
-3. **Rahu Falls:** Rahu attempts to intercept the bikes. A direct collision causes him to lose his flaming sword and flee back toward the base.
+3. **Rahu Falls:** Rahu attempts to intercept the bikes. A direct collision causes him to lose his flaming sword and flee back toward the base. TODO: if he speaks in this fight, the line is the same twisted defense, and an attempt to argue him down fails. The exact sentences are TBD. The Core news already calls him the savior. The brainwashing stays off screen.
 4. **The Fall of the Sledge:** The swarm dismantles the *Obsidian Sledge*'s engines, causing the flagship to crash directly into the primary gates.
 5. **Maya:** The news cameras zoom in to reveal hundreds of Maya apparitions riding the bikes. One Maya retrieves Rahu's sword.
 6. **The Breach of the Threshold:** The silver swarm surges through the crashed flagship into the secondary fortifications.
