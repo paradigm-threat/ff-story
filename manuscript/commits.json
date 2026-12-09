@@ -1,5 +1,10 @@
 [
     {
+        "hash": "719a63a",
+        "date": "2026-12-08",
+        "message": "feat: restore the Fire City interrogation and name Khali"
+    },
+    {
         "hash": "8dea6f4",
         "date": "2026-12-08",
         "message": "docs: record the psionic knowledge-exchange plan"
@@ -93,10 +98,5 @@
         "hash": "ea87e2f",
         "date": "2026-11-10",
         "message": "narrative: add Signal cadence to Ch.50 Pillar vaporization"
-    },
-    {
-        "hash": "8cde155",
-        "date": "2026-11-01",
-        "message": "docs: add PENDING_IDEAS backlog for undeveloped story ideas"
     }
 ]

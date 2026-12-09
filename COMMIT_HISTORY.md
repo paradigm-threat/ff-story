@@ -1,3 +1,4 @@
+719a63a feat: restore the Fire City interrogation and name Khali
 8dea6f4 docs: record the psionic knowledge-exchange plan
 3b3437a Add psionic knowledge-exchange mechanic TODO: ejection on destruction, remote control, Lem/Rahu reincarnation symmetry
 2164d96 docs: record the Great Broadcast ending from the locket retcon
