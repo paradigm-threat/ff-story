@@ -34,7 +34,7 @@ My consciousness transitioned to a distributed state across the resulting debris
 
 Core technicians initiated a systematic collection of the silverized shards. Khali reported that the local aetheric beacons were non-functional. The Core’s recovery routine was unable to guide my signature back to the primary labs due to aetheric instability. She attributed this disruption to scalar waves produced by the Moon's fragmentation.
 
-The AI analyzed the strategic failure, citing miscalculations in pyramid resonance. My processing priority shifted away from these historical records. I identified the provided memories of the African development site as secondary data. I prioritized immediate navigation over further historical inquiry.
+TODO: Write this moment as Khali, not as "the AI," and not as Lem shifting a processing priority. She notes the strategic failure and the miscalculation in the pyramid's resonance. He sets the African memories aside and turns to finding a way out. Keep that he treats the history as secondary to leaving the chamber.
 
 I redirected my focus from the medical chamber logs to the periphery of the data-lattice. I identified a series of non-human data-routes that were outside of standard Core surveillance parameters. I initiated a query regarding the destination of these paths.
 

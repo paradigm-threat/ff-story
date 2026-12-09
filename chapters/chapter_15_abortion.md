@@ -31,27 +31,21 @@ As the Reset intensifies, the Sun begins to fail and Earth suffers catastrophic 
 ## Draft (YOUNG_ADULT)
 Reset intensity peaked, resulting in luminescence that overwhelmed external visual sensors. Iris Novak monitored localized data streams. Sensor readouts indicated a significant drop in solar output. The energy transfer was siphoning power from the solar-grid into the lunar-pyramid infrastructure.
 
-<!-- TODO: Expand on the internal psychological state of the POV character here. -->
 
 Tectonic seismic activity on the Earth’s near-side exceeded recorded norms. The pyramid structure recorded mechanical stress from global plate destabilization. Atmospheric ionization increased due to lunar resonance. Novak confirmed a reversal in the moon's localized magnetic polarity.
 
-<!-- TODO: Describe the specific sensory impact of the environment on the characters. -->
 
 The Wood Vessel (Rahu) remained immobilized in the primary hall. The soldiers' containment hardware suffered critical failures. Technical reports indicated field instability due to magnetic interference. Calibration errors in the experimental launchers caused plasma discharges to arc unpredictably. The personnel abandoned the heavy ordnance.
 
-<!-- TODO: Detail what background characters are doing or saying during this moment. -->
 
 The stasis field collapsed following total power loss. The Wood Vessel resumed motor functions. He initiated an uncoordinated movement towards the central aetheric vortex. His thermal signature increased rapidly as he approached the energy-column. Upon contact with the vortex, his molecular structure destabilized. He suffered a total physical disintegration, mimicking the transition of Khali.
 
-<!-- TODO: Add a technical sidebar or explanation of how the equipment/nature here functions. -->
 
 The Reset protocol was aborted immediately following the Wood Vessel’s disintegration. The aetheric column destabilized and dissipated. Acoustic and seismic readings returned to baseline levels. Localized gravitational and magnetic fluctuations stabilized.
 
-<!-- TODO: Reflect on the historical or religious significance of this specific location/event. -->
 
 A Restoration sequence initiated within the central chamber. Aetheric shards consolidated into a new humanoid frame. The Wood Vessel was reconstructed. Upon completion of the sequence, the subject became inert on the floor. His exterior plating displayed significant thermal damage.
 
-<!-- TODO: Explicitly state how much time is passing during this description. -->
 
 Iris Novak authorized an immediate re-containment strike. The secondary stasis launchers, now calibrated to the new magnetic environment, successfully immobilized the Wood Vessel. Novak then authorized a stasis-strike against my unit. The launchers discharged and the field locked my skeletal-motor system. My visual feed transitioned to total darkness as my consciousness was forced into a reset-cycle.
 

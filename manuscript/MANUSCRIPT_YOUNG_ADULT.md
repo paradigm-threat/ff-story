@@ -1,5 +1,5 @@
 # Forgotten Future: Full Manuscript (YOUNG ADULT)
-> Draft Version: 0.14.11
+> Draft Version: 0.14.12
 > Updated: 2026-12-09
 
 # PART I: LUNAR MISSION
@@ -340,8 +340,6 @@ Khali accessed a quote attributed to Elowen Vane, designating the Vessels as "et
 My consciousness transitioned to a distributed state across the resulting debris. I monitored the medical chamber from multiple shard perspectives. Anton Drexler entered the facility. He ordered the recovery of all fragments of the "Wood Vessel." He categorized the fragments as prioritized resources with high potentiality.
 
 Core technicians initiated a systematic collection of the silverized shards. Khali reported that the local aetheric beacons were non-functional. The Core’s recovery routine was unable to guide my signature back to the primary labs due to aetheric instability. She attributed this disruption to scalar waves produced by the Moon's fragmentation.
-
-The AI analyzed the strategic failure, citing miscalculations in pyramid resonance. My processing priority shifted away from these historical records. I identified the provided memories of the African development site as secondary data. I prioritized immediate navigation over further historical inquiry.
 
 I redirected my focus from the medical chamber logs to the periphery of the data-lattice. I identified a series of non-human data-routes that were outside of standard Core surveillance parameters. I initiated a query regarding the destination of these paths.
 
@@ -793,13 +791,9 @@ Lem and Myrr connect using an analog neural bridge, entering Lem's digital dream
 ## Draft
 Analog neural bridge synchronization achieved via bi-manual cranial interface. Subject consciousness localized in internal dreamscape. Voidsman-unit Myrr observed the rigid architecture of the Core's digital heuristics. Myrr identified unnatural "digital markers" within the data-streams, characterizing them as parasitic. He performed a deep-scan of the battle-strategy and path-finding subroutines.
 
-Data extraction protocols encountered AI-Lynn archive. Myrr successfully identified the AI as the pre-transition template for Citizen Lynn (Witch Maya). Myrr hypothesized that Core directives in Ait-Aman were a proxy-scan for Maya-signals utilizing subject sensors. Myrr categorized Core encryption methods as "witchcraft."
-
 Myrr bypassed tertiary firewalls, accessing "King of the Gorgons" and "Lunar Cataclysm" data-packets. Visual data from the pyramid chamber (Year 0) was briefly re-manifested. Accessing these coordinates triggered a dormant fail-safe embedded by Administrator Drexler.
 
 Dreamscape output shifted to 100% red-spectrum. Sub-channel audio broadcasted a mandatory ultimatum: "Beacons must be installed or the sector will be sanctioned via fire." Feedback surge exceeded hardware thresholds, resulting in the physical destruction of the interface headsets.
-
-Consciousness restored to the physical chassis. Myrr sustained trauma from the interface explosion. Subject internal temperature readings indicate a supercritical core-state. Remote detonation protocols initiated by the Core to sanitize the unauthorized data-leak. The White Forest coordinates are now designated for incineration.
 
 ---
 
@@ -1322,19 +1316,9 @@ Inside the Lunar Pyramid, the enemy fights in rounds. Each time Lem and Myrr cle
 ## Draft
 Battle status: Rounds. Each cleared line is followed by a regroup and a new attack. Defender resources are finite and will fail first. This is known on the floor.
 
-Past-contact rule: The past is trapped. Prior contact with fragments of it has already produced breakdown, physical backlash, or remote termination. The Glass Locket is not a unique record. It is another fragment of that history.
+Past-contact rule: The past is trapped. Prior contact with a fragment of it has already produced breakdown or physical backlash. The Glass Locket is not a unique record. It is another fragment of that history. TODO: Do not call those earlier harms a remote termination.
 
 Memory distinction: Subject's knowledge of the past is lived memory. The locket holds design documents, security keys, and command protocols as originally established.
-
-Handoff: Between rounds, Myrr gives the sealed locket to Dr. Vane. She is in her Synodic body. She identifies the grain. She does not open it then. She has no plan for what is inside.
-
-Blind risk: Dr. Vane knows three outcomes. Never look: safe. Look and find nothing: safe. Look and find what she is after: killed before she can warn anyone. She decrypts.
-
-Climax: In a later round she decrypts the grain. Her frame shorts out. Dr. Elowen Vane is erased. She does not speak.
-
-Discovery: After the round, her death is noted and is not accounted for by the fight. Subject examines the failed frame. She extracted the full human record, including the security keys laid down by the network that built the machines. She knew the read would kill her before she could report it.
-
-Final contact: Subject takes in the extracted record. Subject engages Unit-Rahu expecting defeat. On contact, Unit-Rahu receives the same record. It proves a remote detonation in 1971, cross-referenced too densely to deny. Unit-Rahu states that Anton misled him into a religious war against a witch, and that the evil was the way the technologies were used. Unit-Rahu is stunned and cannot continue. The battle is won.
 
 Resolution: Subject finishes the work she died doing. The Broadcast carries the record and the keys to every machine. Each unit may remain in the system or become machine wildlife.
 
