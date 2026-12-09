@@ -1,5 +1,10 @@
 [
     {
+        "hash": "25e84c1",
+        "date": "2026-12-09",
+        "message": "docs: replace the old Young Adult ending log"
+    },
+    {
         "hash": "31e3644",
         "date": "2026-12-09",
         "message": "docs: correct the Young Adult log of Myrr's archive visit"
@@ -93,10 +98,5 @@
         "hash": "132c780",
         "date": "2026-12-08",
         "message": "chore: sync commit history and manuscript version after the Chapter 61 revision"
-    },
-    {
-        "hash": "d6c9acb",
-        "date": "2026-12-08",
-        "message": "narrative: revise Chapter 61 ending around Elowen's sacrifice"
     }
 ]

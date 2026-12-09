@@ -1,5 +1,6 @@
 # Plan: Forgotten Future (13+ Track)
 
+**Status:** Frozen. The 13+ prose stays in the chapter files as an archive. It will be reviewed after the Young Adult draft. See `manuscript/STYLE_GUIDE.md`.
 **Audience:** Teen / Mature (13+)
 **Tone:** Technical / Intense / Philosophical
 **Constraint:** Follow "Technical & Intense Style" from `writing-strategies.md`.

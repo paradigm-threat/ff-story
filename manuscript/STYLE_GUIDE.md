@@ -2,6 +2,10 @@
 
 This guide defines the specific narrative voice for the finalized prose of **Forgotten Future**, located in this directory.
 
+## Draft status
+
+The Young Adult draft is the edition being brought current. The 13+ draft is frozen in the chapter files as of this note. It is an archive of the flourished version and of what that pass learned. It is not being matched to the locket note, the shard pickup, or the clinical voice. It will be reviewed after the Young Adult draft is finished. It may be retired. Do not treat a 13+ passage as the current story.
+
 ## 1. The Perspective: Total Recall (Lem's Exclusive POV)
 The entire book/manuscript is to be written in **Lem's POV at all times**. There are no exceptions. 
 - **Singular Focus:** No other perspectives are shared throughout the story. If Lem is not physically present for an event, he must find out about it later via second or third-hand sources (reports, logs, testimony, or aetheric resonance).

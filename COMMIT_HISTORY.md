@@ -1,3 +1,4 @@
+25e84c1 docs: replace the old Young Adult ending log
 31e3644 docs: correct the Young Adult log of Myrr's archive visit
 ba5c2f3 docs: clear the Young Adult draft in the moon chapters
 52fb12c docs: flag settled contradictions in the chapter plans
