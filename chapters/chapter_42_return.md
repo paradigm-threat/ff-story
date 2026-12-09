@@ -9,10 +9,7 @@ Following their physical reunion at the mission site, Myrr explains the dire sit
 From a high ridge, Lem observes the five villages of the **Wuxan Pentad** currently encircled by Core monitoring pillars. Myrr catches Lem up on the fate of the North, revealing that all other villages have been converted into Core megacities through a propaganda strategy of "voluntary" conversion (Strategy A) or "Gorgon-prompted" rescue (Strategy B). Myrr further explains the ideological deadlock: Arlo has become a Prophet, uniting the villages under a strict rejection of all technology. This conflict is exemplified by the Voidsmen's use of the **Analog Mind Link**—a process of total neural synchronization that villagers fear as a manipulative "industrial witchcraft." Myrr also details their insistence on **Tribal Currency** as a defense against the Core's centralized **Allocation** system, which he warns can be revoked at the "flip of a switch." Lem, being minimalist and unarmed, resolves to enter the valley alone to investigate the connection between Arlo and the spirit of Maya.
 
 **Chapter Beats:**
-1. TODO: Integrate a snippet of found media or Core propaganda playing nearby.
 2. **The Reunion:** Myrr reveals that his team have been exiled from their own people—the **Voidsmen**—in order to engage in a mission of revenge to take down the Core while the rest of the **Voidsmen** have fled to a secret sanctuary.
-3. TODO: Incorporate a religious or philosophical reflection from a local perspective.
-4. TODO: Detail the internal logistics (supply lines, power sources, communication nets).
 5. The reason for the exile is that they can never know where the secret sanctuary is located, in case they ever get captured.
 6. **The Northern Capitulation:** Myrr catches Lem up on the fate of the surrounding region. He reveals that all other northern villages have been converted into Core megacities, leaving only the five villages of the **Wuxan Pentad** as holdouts. He explains the Core's dual propaganda strategy: either villages "embrace" the Core's vision after being protected by buoys (Strategy A), or they resist, are devastated by Gorgon incursions, and are "rescued" by the Core to be rebuilt as megacities anyway (Strategy B). Myrr notes that while Gorgon Striders are seen on footage, the actual moment of destruction is always hidden, and the **Voidsmen** detected unreported **Archipelago** floating islands during the attacks.
 7. **The Truth of the Link:** Myrr explains the **Analog Mind Link**, the Voidsmen's method of absolute truth verification. He warns Lem of its addictive nature and its tendency to cause "Reality Drift." He laments that the non-forest villagers reject the link as a device of mistruth, deepening the schism.
@@ -20,13 +17,9 @@ From a high ridge, Lem observes the five villages of the **Wuxan Pentad** curren
 9. **The Wuxan Schism:** Myrr explains the ideological deadlock between the **Voidsmen** and the villagers of the **Wuxan Pentad** regarding the total rejection of external technology.
 10. **The Shadow of the Buoys:** From a scouting ridge, Lem observes the monitoring pillars trapping the villages in a deceptive cage of protection.
 11. **The Voice of the Prophet:** Lem and Myrr listen to Arlo's sermons, discovering he has united the villages through the **Wuxan** oral traditions and ancestral protocols.
-12. TODO: Reflect on the political landscape and world power reactions.
 13. **The Spiritual Deadlock:** Myrr laments that the villagers view the **Voidsmen**'s analog tools as a spiritual corruption, preventing any form of cooperation.
-14. TODO: Describe the presence or actions of a specific background character.
 15. **The Tactical Stymie:** Myrr's warriors cannot approach the village perimeter without triggering a violent response from the villagers who now reject outside interference.
 16. **The Wuxan Investigation:** Lem, possessing no visible weapons or technology, resolves to enter the valley alone to investigate the suspected link between Arlo and the spirit of Maya.
-17. TODO: Add technical exposition explaining the functional mechanics of the technology or structures involved.
-18. TODO: Describe the adaptive behaviors of local flora and fauna.
 
 **YA Progress:** 24% (239/1000 words)
 **13+ Progress:** 97% (970/1000 words)

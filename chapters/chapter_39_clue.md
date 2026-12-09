@@ -7,16 +7,9 @@
 Confronted by suspicious **Voidsmen** soldiers at the edge of the burning White Forest, Lem is saved by a wounded Myrr. Myrr provides a critical revelation: the Core is hunting Arlo as the catalyst of the "Maya Effect." Myrr identifies Lem as an unwitting tool used by the Core to locate and sanitize the "Maya Cult"—the Wuxan-based resistance—believing Arlo to be the new Prophet whose influence could destabilize the entire Hive network. He urges Lem to reach Arlo first to prevent his capture. Despite the urgency, a fellow soldier points out that the Core likely struck **Ait-Aman** long ago. Disillusioned and refusing to be a pawn any longer, Lem ignores the warning and vanishes into the wilderness alone.
 
 **Chapter Beats:**
-1. TODO: Expand on the sensory impact of the environment (weather, ambient noise, lighting).
 2. **The Armed Watch:** As Lem stands by the crashed transport at the forest's edge, a squad of **Voidsmen** soldiers emerges from the shimmering foliage. They are armed with pulse-rifles and look at Lem's new analog frame with deep suspicion. They debate whether to eliminate him, as he has witnessed their secret evacuation route.
-3. TODO: Reflect on the political landscape and world power reactions.
-4. TODO: Integrate a snippet of found media or Core propaganda playing nearby.
 5. **Myrr’s Advocacy:** Myrr appears, his face bandaged and his steps heavy from the previous mission's injuries. He orders the soldiers to stand down. He then explains that they are moving to a new sanctuary. While the others blame Lem for the sanitization strike and the ultimatum he delivered, Myrr defends him, identifying Lem as an unwitting tool of the Core.
-6. TODO: Detail the internal logistics (supply lines, power sources, communication nets).
-7. TODO: Describe the presence or actions of a specific background character.
 8. **The Clue:** Myrr tells Lem he must continue the investigation into the Maya signal in **Ait-Aman**, both physically and in his dreamscape. Myrr is convinced the Core sent Lem to that village specifically for some purpose. He deduced that the Core identified Arlo as the strategic key to the Maya Cult and is waiting for him to become a martyr.
-9. TODO: Clarify the passage of time and situational shifts in the setting.
-10. TODO: Describe the adaptive behaviors of local flora and fauna.
 11. **Urgency:** He's afraid the Core may have already initiated a Sanitization protocol in **Ait-Aman** and that Lem must act urgently if he is to intervene to prevent Arlo's capture. A fellow **Voidsman** reminds Myrr that the Core probably acted on that village already, long before Lem arrived at White Forest, and there probably isn't anything to be done about it now.
 12. **The Molecular Dissolve:** As they speak, Myrr’s team activates a recovery protocol on the crashed transport. The vehicle doesn't blow up; it dissolves into a stream of silver fragments that flow into the root systems of the nearby trees, physically merging with the forest's bulk.
 13. **The Departure:** Lem refuses to promise anything. He remains silent as Myrr’s team informs Myrr that their window for evacuation is closing. They board a silent vehicle and vanish into the northern shadows, leaving Lem alone.

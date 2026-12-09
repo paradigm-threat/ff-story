@@ -7,15 +7,9 @@
 After years of exile, a persistent vision of a golden flame in Lem's dreamscape eventually compels him to travel physically to its source. He refuses to use the painful process of reincarnation or remote-viewing, choosing instead a long pilgrimage on foot. He arrives back at the location of Project Ground Wire outside **Ait-Aman**, finding a landscape of charred ruins and blackened trees—a graveyard of giants left behind by the Core's "Sanitization" strike. There, amidst the ash and skeletal remains, he is intercepted by Myrr and a band of **Voidsmen**, who are stunned to find their old friend has returned.
 
 **Chapter Beats:**
-1. TODO: Clarify the passage of time and situational shifts in the setting.
-2. TODO: Add technical exposition explaining the functional mechanics of the technology or structures involved.
 3. **The Dreamscape Signal:** One night, deep in his internal archives, Lem spots a familiar golden flame at the end of a long, winding tunnel. It is a persistent resonance that refuses to be ignored.
 4. **The Physical Pilgrimage:** Refusing to endure the agony of a remote-jump or reincarnation, Lem decides to find the source of the flame on foot. He spends days walking towards the destination following markers in his vision.
-5. TODO: Incorporate a religious or philosophical reflection from a local perspective.
-6. TODO: Describe the adaptive behaviors of local flora and fauna.
 7. **The Return to the North:** The journey leads him back to the site of his Project Ground Wire detonation. The area is a graveyard; the lush trees he once tried to protect have been transformed into blackened, skeletal husks against a grey sky. The metal frames of the destroyed striders still lay on the ground.
-8. TODO: Expand on the sensory impact of the environment (weather, ambient noise, lighting).
-9. TODO: Detail the internal logistics (supply lines, power sources, communication nets).
 10. **The Voidsmen Reunion:** Myrr and his team of **Voidsmen** emerge from the forest having detected his signal in the area. They are very happy to see Lem.
 
 **YA Progress:** 14% (139/1000 words)

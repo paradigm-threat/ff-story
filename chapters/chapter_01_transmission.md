@@ -15,14 +15,9 @@ Lem begins his record by detailing the nature of his memories—an analog stream
 5. **TODO: finalize Lem timeline**
 6. TODO: Describe the emerging 'Core Technocracy' bubbling to the surface just in time to meet the alien threat. 
 7. **The Discovery / Amateur Signal Leaks:** Amateur signal trackers break news of an "Alien Moon Base." This news paralyzes existing governments and makes the Core's rise seem like an global necessity.
-8. TODO: Describe the presence or actions of a specific background character.
 9. **Culture of the Base / The Phenomenon:** Over several years, the news becomes a cultural divide. Neighborhood children begin playing "Tripod," mimicking the loping gait of the entities described in the leaks.
-10. TODO: Detail the background activities of civilians or minor personnel during this transition.
-11. TODO: Integrate a snippet of found media or Core propaganda playing nearby.
 12. **The Transition of Normalcy / Neighborhood's Slow Breath:** Life remains superficially ordinary, but the tenor changes—curtains drawn, neighbors vanishing, and a constant hum of news bulletins in empty houses. Lem feels oddly detached from the growing panic.
 13. **The Dissociative Generation:** Youth adoption of "tripods want to be left alone" stance and "deep-state whistleblower" conspiracy theories (Rahu) to cope with fear.
-14. TODO: Expand on the sensory impact of the environment (weather, ambient noise, lighting).
-15. TODO: Describe the adaptive behaviors of local flora and fauna.
 
 **YA Progress:** 38% (378/1000 words)
 **13+ Progress:** 22% (217/1000 words)

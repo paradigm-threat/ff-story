@@ -10,27 +10,18 @@ As the Reset intensifies, the Sun begins to fail and Earth suffers catastrophic 
 1. **The reset intensifies.** Novak notes the Sun appears to be going out. It's losing strength rapidly.
 2. **The Earth experiences major cataclysm** on the side nearest the moon.
 3. As the pyramid's vibration intensifies, the remaining soldiers panic and attempt to dismantel the sealed door to the chamber but Iris orders them to halt. She looks at her display and states that the pyramid is currently the safest location on the Moon or the Earth.
-4. TODO: Expand on the sensory impact of the environment (weather, ambient noise, lighting).
 5. **Weapon Failure:** Soldiers suddenly report the status field on Rahu is going out. Novak looks at her sensors and reports that the charge of the moon's surface has changed, and the guns must be recalibrated. They ignore her and fire on the stasis field but their guns are no longer firing plasma straight. The beams arcs towards the ground and back at them, and they abandon their weapons.
-6. TODO: Describe the presence or actions of a specific background character.
 7. **Rahu's stasis field evaporates and he wakes up.**
-9. TODO: Add technical exposition explaining the functional mechanics of the technology or structures involved.
 10. **Disintegration:** Everyone watches as he lurches towards the vortex with great trouble, eventually catching on fire and disintegrating just like Lynn did.
 11. **Abortion:** Shortly after Rahu disintegrates, the reset is aborted and rapidly shuts down.
 12. **The moon and earth calm**, and Rahu is seen restoring in the center of the pyramid.
-13. TODO: Detail the background activities of civilians or minor personnel during this transition.
-14. TODO: Detail the internal logistics (supply lines, power sources, communication nets).
 15. **As he falls to the floor in a weakened state**, Iris once again orders the soldiers to fire and they paralyze him in a stasis field.
-16. TODO: Reflect on the political landscape and world power reactions.
 17. **Iris then orders the soldiers to paralyze Lem**, and he is struck by the same weapons.
 18. **Darkness:** Lem's vision goes dark.
-19. TODO: Describe the adaptive behaviors of local flora and fauna.
-20. TODO: Clarify the passage of time and situational shifts in the setting.
-21. TODO: Incorporate a religious or philosophical reflection from a local perspective.
 22. **The Dark Return:** Lem awakens in the dreamstate following his paralysis, but the environment is pitch black. He hears Lynn’s voice announcing mission failure.
 23. **The Whiteout:** In the darkness of his mind, Lem hears Lynn's voice one last time—an apology whispered before a blinding flare of white light consumes his awareness.
 24. **The Shattering:** Lem’s vision whiteouts as an internal failure triggers. His perception shatters alongside his senses. He finds himself viewing the pyramid chamber through thousands of glass-like fragments simultaneously, as if his very eyes have been splintered.
-25. **Global Perspective:** (TODO: Reflect on the political landscape and world power reactions as the "Great Fry" is reported across the remains of the grid).
+25. **Global Perspective:** TODO: The template asked for a world-power reaction as the Great Fry is reported across what remains of the grid. Is that a scene in this chapter, or only the prompt? Do not write it until that is decided.
 
 **YA Progress:** 30% (302/1000 words)
 **13+ Progress:** 36% (357/1000 words)

@@ -1,3 +1,4 @@
+0450703 docs: record the manual shard transfer and the Core-citizen dependence
 9845305 docs: name Lynn's SI Khali in the story instructions
 719a63a feat: restore the Fire City interrogation and name Khali
 8dea6f4 docs: record the psionic knowledge-exchange plan

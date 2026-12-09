@@ -10,16 +10,9 @@ Following his flawless performance in the desert, Lem is personally cleared by A
 1. **Promotion and Clearance:** Due to his "perfect" performance in Project Counter Fire, Anton Drexler personally clears Lem to lead the upcoming Operation Ground Wire.
 2. **Personal Deployment:** Cassia Vane informs Lem that she will be departing for the North immediately to join him on the ground. She explains that her role as a "Harmonizer" is critical for managing the delicate political state of the High Enclave villages.
 3. **The Handler's Confession:** During the briefing, Cassia reveals to Lem that Anton Drexler has been monitoring his rapid reincarnation cycles. She admits Anton wanted him in stasis indefinitely due to his memory persistence, but with Rahu out of commission, the Core needed Lem's unique leadership capacity.
-4. TODO: Detail the internal logistics (supply lines, power sources, communication nets).
-5. TODO: Incorporate a religious or philosophical reflection from a local perspective.
 6. **The Protector's Gambit:** Lem realizes that Cassia was the one who advocated for him, convincing Anton to let him lead missions instead of being locked in permanent stasis. For the first time, he feels a genuine sense of gratitude, knowing she is physically coming to support him.
-7. TODO: Reflect on the political landscape and world power reactions.
 8. **The Priority of the Ghost:** Cassia briefs Lem that while their primary mission is "Ground Wire"—defending the village from wildlife attacks—searching for signs of a "Maya Cult" is a high priority for the Core. She specifies rumors of a "Glass Locket" held by a leader named Azar in Ait-Aman, allegedly a gift from Maya whom the villagers call Selene.
-9. TODO: Describe the presence or actions of a specific background character.
-10. TODO: Expand on the sensory impact of the environment (weather, ambient noise, lighting).
 11. **The Fear of Influence:** Lem asks what else he should look for, and Cassia shares rumors of northern leaders possessing incredible influence. She mentions the "Glass Locket" specifically, which the cult believes contains the memories of their goddess. Cassia insists it’s impossible, as the Core has no record of Selene/Maya ever visiting the Black Tundra, and she views the relic as a fabrication meant to bolster the cult's influence.
-12. TODO: Integrate a snippet of found media or Core propaganda playing nearby.
-13. TODO: Clarify the passage of time and situational shifts in the setting.
 14. BIG TODO: Explain Rahu's absense.
 
 **YA Progress:** 47% (466/1000 words)

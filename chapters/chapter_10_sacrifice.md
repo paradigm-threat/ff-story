@@ -8,14 +8,10 @@ The assault on the lunar base reaches a desperate bottleneck as Rahu, entrenched
 
 **Chapter Beats:**
 1. **The Bottleneck:** The human fleet is pinned behind a ridge. The comms are filled with overlapping reports of increased plasma fire. The Hermes and other ships attempt to fire on Rahu's position but the debris field prevents clear shots with plasma weapons or projectiles.
-2. TODO: Incorporate a religious or philosophical reflection from a local perspective.
 3. **The Tactical Zone:** The plain leading to the lunar base is an open surface with no geometric cover. From the mountain peak, Rahu launches a continuous stream of blue plasma spheres. The spheres arc down and strike any vehicle that moves onto the plain.
 4. **CheckMate:** Suddenly a bright bloom of plasma shoots out from Rahu's position as he executes a massive strike against the ground forces. Exposed in their positions they know they cannot run away in time to avoid the plasma as the steep canyons offer no protection from above.
 5. **The Transit of *Hermes*:** The flagship *Hermes* moves from its orbital position and enters the lower atmosphere crashing through the debris field and taking a lot of damage. It descends directly into the path of the plasma spheres which are magnetically attracted to the ship's hull.
-6. TODO: Add technical exposition explaining the functional mechanics of the technology or structures involved.
-7. TODO: Describe the adaptive behaviors of local flora and fauna.
 8. **Rahu Destroyed:** Hermes has decended low enough that it can now fire on Rahu and all cannons fire in unison. Lem com shows a networked shot of Rahu close up being engulfed in light as he disintegrates along with the nearby weapon station he was using.
-9. TODO: Integrate a snippet of found media or Core propaganda playing nearby.
 10. **The Collision:** Thousands of plasma spheres divert from the plain and converge on the *Hermes*. The ship’s hull glows blue before a large thermal discharge occurs. The peak of the mountain and the ship are obscured by light. When the smoke clears, neither Rahu nor the *Hermes* are visible.
 
 **YA Progress:** 37% (371/1000 words)

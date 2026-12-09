@@ -8,20 +8,14 @@ As the mission reaches its peak alignment at Zenith, the true nature of the Moon
 
 **Chapter Beats:**
 1. TODO: Define the deck everyone is standing on.
-2. TODO: Expand on the sensory impact of the environment (weather, ambient noise, lighting).
 3. **The Proximity Shock:** The Moon swells in the viewports with impossible speed; revealing its true proximity. It does not appear to move or change position, but simply grows larger and larger until it dominates the entire sky.
 4. **Atmospheric Revelation:** Visual confirmation of an atmospheric rim—an atmospheric shimmer indicating the Moon has an oxygenated, breathable environment.
-5. TODO: Incorporate a religious or philosophical reflection from a local perspective.
-6. TODO: Clarify the passage of time and situational shifts in the setting.
 7. **The Occupied Moon:** Artificial structures and signs of life become visible on the far side's surface. (TODO: Add detail beats describing the specific geometry/architecture of the Ancient structures—geometric, organic, or monolithic—to ground the Revelation).
 8. **Lem's reaction:** Having missed the briefing, Lem wasn't aware of what exactly the enemy demoralizing revelation psyop would be, but now he understood - The Moon was much smaller and much closer than modern society was led to believe. In fact, it had oxygen and apparently some kind of life.
 9. **The Revelation:** The soldiers around Lem are visibly challenged seeing the Moon's true nature with their own eyes, but they maintain discipline with one exception. 
 10. **A Veteran's Breakdown:** A veteran crewman appears to lose his nerve; he begins to audiably complain about the mission interpreting this level of secrecy maintained by world leaders as a betrayal. He says they should have told the world the truth as soon as the Aliens showed up and not "allow the population to think they were safely some 2 hundred and thirty something thousand miles away". 
 11. **Reaching Zenith:** The ship reaches its peak alignment altitude, shifting the atmosphere from awe to a heavy, suffocating dread.
-12. TODO: Reflect on the political landscape and world power reactions.
-13. TODO: Describe the presence or actions of a specific background character.
 14. **Iris's Plea:** Iris breaks protocol to plead with the panicking soldier, claiming the Moon's true data was a centuries old military secret that was used to maintain world order and was only recently declassified as a necessity to unify the human resistance to the invasion. 
-15. TODO: Add technical exposition explaining the functional mechanics of the technology or structures involved.
 16. **The Rebuttal:** The soldier retorts that such classification is why they were blind to the invasion; Iris realizes she made a mistake. In her hesitation, Lynn appears who overheard from another section of the deck.  
 17. **Lynn's Intervention:** Lynn acts without hesitation. She issues 
 18. **The Diagnosis:** Lynn states that the crewman's focus has failed and identifies his presence as a risk to the mission and issues Dereliction of Duty (Article 92) and orders his ejection.

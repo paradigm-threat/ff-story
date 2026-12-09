@@ -9,20 +9,11 @@ Following the unprovoked attack on the wild machines, Lem and Arlo track the "ro
 **Chapter Beats:**
 1. **The Threshold:** On the outskirts of **Ait-Aman**, Arlo pauses to look back at the lights, marking the furthest he has ever ventured from home.
 2. **The Blind Hunt:** The Core's inability to hunt the Gorgons is revealed; they produce no signal and cover their tracks effectively. Arlo's local intuition is the only reason the team hasn't lost the trail.
-3. TODO: Integrate a snippet of found media or Core propaganda playing nearby.
 3. **The Abandoned Mine:** They find the tripod Gorgons who have reached their destination—an old mine in the side of a tall mountain. They were digging for and processing resources. As the team approaches, the machines defend themselves but are destroyed easily by the Core soldiers.
-4. TODO: Detail the background activities of civilians or minor personnel during this transition.
-5. TODO: Clarify the passage of time and situational shifts in the setting.
 6. **The Pilot:** The final Tripod is toppled. Anton orders Lem to destroy it, testing his loyalty. Drexler’s voice on the comms: "Eliminate the witness. Complete the mission."
-7. TODO: Incorporate a religious or philosophical reflection from a local perspective.
 8. **The Inaction:** Lem looks at the pilot and then at Arlo, who is watching from the ridge. Lem does not respond to the command.
 9. **The Override:** A high-authority signal from the Core's network paralyzes Lem's body.
-10. **Orders:** before he is remote detonated, he can see the other soldiers firing upon the remaining injured Gorgons.
-11. TODO: Add technical exposition explaining the functional mechanics of the technology or structures involved.
-12. TODO: Reflect on the political landscape and world power reactions.
-13. TODO: Describe the adaptive behaviors of local flora and fauna.
-14. TODO: Describe the presence or actions of a specific background character.
-15. TODO: Detail the internal logistics (supply lines, power sources, communication nets).
+10. **Orders:** before he is remote detonated, he can see the other soldiers firing upon the remaining injured Gorgons. TODO: The "he" is unspecified. Confirm whether this is Lem, a Gorgon, or someone else, and that it is not Rahu's 1971 order or the unnamed Fire City collapse. Do not rename it in this pass.
 
 **YA Progress:** 35% (353/1000 words)
 **13+ Progress:** 58% (582/1000 words)

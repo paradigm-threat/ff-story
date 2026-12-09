@@ -3,7 +3,7 @@
 **Setting:** Cradle Prime / The Lunar Pyramid (The Hub)
 **Timeline:** Year 1022 (Year 22 AT - The Absolute Protocol)
 
-**TODO:** Do not decrypt the Glass Locket in this chapter. The grain stays sealed. Elowen may know what it is. The fatal decryption, her death, and the discovery of the keys are Chapter 61. Her capacitor intervention here uses only the access she already holds.
+**TODO:** Do not open the Glass Locket in this chapter. The grain stays sealed. Elowen may know what it is. She does not pull the signal here. Her death and the record are Chapter 61, and that chapter follows `docs/LOCKET_RETCON.md`: she pulls the raw signal during a break and does not decode it first. Her capacitor intervention here uses only the access she already holds.
 
 ## Synopsis
 In the heart of the Lunar Pyramid, Lem and the defected General Ajax engage in a brutal elemental confrontation with Rahu and the unwavering Vector. Vector engages Ajax in a mirror-duel of tactical mastery, pinning the general long enough for Rahu to deliver a killing blow. General Ajax is incinerated in a flash of purple light alongside Vector, whose loyalty remains absolute until the instant of his vaporisation. As Lem stands alone against the absolute power of the Void, Dr. Elowen Vane — already in the Synodic body she built for herself — seizes the Lunar Capacitor with the access she already holds and begins to dump its charge into the Moon's crust. The Glass Locket is still sealed. She does not decrypt it.

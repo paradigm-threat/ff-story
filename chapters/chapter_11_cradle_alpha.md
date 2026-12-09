@@ -8,12 +8,9 @@ Following the destruction of the flagship *Hermes*, Iris Novak takes command and
 
 **Chapter Beats:**
 1. **Command Shift:** Iris Novak’s voice comes over the general channel. She suggests Ajax's sacrifice was necessary to defend the mission and the Earth. She states that the corridor is clear and orders all units to advance toward the central pyramid.
-2. **Strategic Reflection:** TODO: Reflect on the political landscape and world power reactions.
 3. **The Advance:** Lem drives his hovercraft across the plain. He passes the wreckage of the bikes and the remains of several Striders. The ground vibrates as if the rock itself is fracturing.
 4. **Entry:** The strike force reaches the pyramid. The massive doors are open. The entire structure is humming with a faint fluorescence.
-5. **Internal Logistics:** TODO: Detail the internal logistics (supply lines, power sources, communication nets).
 6. **Securing the Perimeter:** Ground teams deploy heavy metal seals across the entry jambs. They lock the plates into position. The sound of the moon's destructive chaos outside is muffled by the seal. They couldn't leave part of the crew outside the seal because the environment outside the pyramid was too unstable.
-7. **Character Observation:** TODO: Describe the presence or actions of a specific background character.
 8. **The Hall of the Nexus:** Inside the pyramid, Iris Novak stands in the center of the hall. She does not give the order to advance. She repeatedly checks a sequence of statistics on her tablet trying to decide what to do next.
 9. **The Breach:** Suddenly there is a rhythmic pounding on the sealed outer door. The metal jambs buckle.
 10. **Ajax's Entry:** General Ajax walks through the remains of the door. His suit is scorched and several metal plates had fused together. 

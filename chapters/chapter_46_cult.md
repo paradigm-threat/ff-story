@@ -8,16 +8,11 @@ Sheltered within the deep wilderness, the survivors of the **Voidsmen** resistan
 
 **Chapter Beats:**
 1. **The Aetheric Radio:** Using analog receivers, the team monitors the Hive’s public broadcasts. They discover that they are no longer just "terrorists"; they have been designated as the "**Wuxan Cult**"—a group of digital extremists supposedly worshiping an ancient, destructive AI.
-2. TODO: Reflect on the political landscape and world power reactions.
 3. **Real-Time Revisionism:** Lem observes the Core rewriting history in real-time: **Ait-Aman** is now described as a historical site of "Gorgon-handler" aggression, making it a legitimate target for the upcoming northern sanitization.
-4. TODO: Describe the presence or actions of a specific background character.
 5. **The Collective Burden:** The **Voidsmen** crew is devastated. They realize that their tactical defeat has been converted into a narrative weapon that will be used to incinerate the very people they tried to liberate.
 6. **The New Mission:** Myrr realizes the Core is setting the stage for a false-flag operation—an intentional "terrorist" strike against a Hive city that will "justify" the total destruction of Arlo's valley.
 7. **The Wooden Shield:** Despite the risks, the team decides to move all remaining Tree Army assets to the periphery of the **Wuxan Pentad**. They will build a "living shield"—a physical and aetheric barrier to protect the villages from the coming fire.
-8. TODO: Detail the internal logistics (supply lines, power sources, communication nets).
 9. TODO: Integrate a snippet of found media or Core propaganda playing nearby. TBD: the snippet hints that the witch edited Rahu's memory and cast herself as the hero against an evil cabal, and a defensive line from Rahu uses that cover. The exact sentences are not yet written. The brainwashing itself stays off screen.
-10. TODO: Expand on the sensory impact of the environment (weather, ambient noise, lighting).
-11. TODO: Describe the adaptive behaviors of local flora and fauna.
 12. TODO: Arlo gives Myrr the glass locket (Invisible Grain) as a direct gift of thanks for the defensive effort.
 
 **YA Progress:** 12% (123/1000 words)

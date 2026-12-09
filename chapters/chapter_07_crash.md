@@ -10,14 +10,9 @@ General Ajax broadcasts a mission address to the fleet, framing the assault as a
 1. **Ajax's Broadcast:** General Ajax's voice fills the bridge of *The Caucasian Eagle*. He speaks from the flagship *Hermes*.
 2. **The Speech:** Ajax uses the "Prometheus" narrative, repeating phrases from public news bulletins. He describes the mission as a defensive action against a human traitor and terrorist who sold Earth out to the invaders. He frames Rahu as a man rewarded with immortality for his betrayal. "But we're not going to let him keep that gift"
 3. **Polar Activity:** Large spirals of blue plasma appear at the poles of the Moon. The ship's sensors record an increase in surface temperature.
-4. TODO: Incorporate a religious or philosophical reflection from a local perspective.
-5. TODO: Clarify the passage of time and situational shifts in the setting.
 6. **The Pressure:** The spirals of blue plasma intensify and branch out reaching towards the fleet. 
-7. TODO: Expand on the sensory impact of the environment (weather, ambient noise, lighting).
-8. TODO: Add technical exposition explaining the functional mechanics of the technology or structures involved.
 9. **The Impact:** *The Caucasian Eagle* is struck by a high-density plasma discharge. The hull emits a high-frequency scream of tearing metal. Red status lights activate across every console.
 10. **Loss of Control:** The internal ship gravity fluctuates. Loose equipment and personnel are thrown against the bulkheads. The ship enters a spin.
-11. TODO: Reflect on the political landscape and world power reactions.
 12. **The Descent:** The bridge viewport fills with the grey surface of the Moon. The engines produce a rhythmic revving as it tries to restart but gives out and shuts down. The chapter ends as the ship crashes onto the lunar surface.
 
 **YA Progress:** 17% (168/1000 words)

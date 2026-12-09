@@ -12,13 +12,8 @@ Following the global network collapse that has severed all digital records, Lem 
 3. **The Interior Ruin:** Lem enters the base. Much of the high-security interior has been destroyed—melted corridors, shattered labs, and the "Witch Maya" residues from a battle he did not see.
 4. **The Descent to the Core:** Following the sounds of echoing thunder, Lem descends into the base’s radioactive primary core.
 5. **The Duel in the Deep:** Lem finds Maya and Rahu in the center of the core. Maya is a shaggy, flickering manifestation of silver daggers. Rahu fights to protect the remaining base staff who are trapped behind sealed doors and to prevent Maya from reaching the Lunar Shuttle controls.
-6. TODO: Detail the background activities of civilians or minor personnel during this transition.
-7. TODO: Clarify the passage of time and situational shifts in the setting.
 8. **Overwhelming the Mirror:** Rahu is overwhelmed by the multiplicity of Mayas. He vanishes in a final, thermal shockwave as his core integrity is breached by the sync-metal swarm.
 9. **The Final Dissolution:** Maya stares at the remaining base staff hiding behind a sealed observation room. Her eyes flare with revenge, but she takes no further action; her form crystallizes into brittle shards and shatters and she is never seen again.
-10. TODO: Reflect on the political landscape and world power reactions.
-11. TODO: Expand on the sensory impact of the environment (weather, ambient noise, lighting).
-12. TODO: Add technical exposition explaining the functional mechanics of the technology or structures involved.
 
 **YA Progress:** 7% (66/1000 words)
 **13+ Progress:** 15% (153/1000 words)

@@ -15,7 +15,7 @@ Lem lives within the Fire City in the body of a Gorgon, his memories hazy and ro
 6. **The Staring Gorgon:** As the city's fire dies down, Rahu notices Lem—the only Gorgon who hasn't fled—staring directly at him.
 7. **The Termination Order:** Metal Vessel reinforcements enter the city. Vector identifies Lem as a Gorgon immune to the Core and, prioritizing the mission, orders his immediate termination.
 8. **The Dynamite Strike:** Rahu slashes Lem with a flaming sword; the Gorgon body explodes with the force of dynamite, knocking Rahu back and causing significant damage to the interior and the other Metal Vessels.
-9. **The Reincarnation:** In the aftermath of the explosion, a glob of material remains where the Gorgon was; to the shock of the Vessels, Lem's body slowly reforms into its humanoid Wood Vessel state.
+9. **The Reincarnation:** In the aftermath of the explosion, a glob of material remains where the Gorgon was; to the shock of the Vessels, Lem's body slowly reforms into its humanoid Wood Vessel state. TODO: After the strike, Rahu picks up a piece of the defeated Gorgon body. Nobody expected a touch to pass knowledge, so this is his own choice and not yet a refusal of an order to stay away. What crosses is unexpected knowledge, not the betrayal at the end, and the contents are still unset. See `docs/PSIONIC_KNOWLEDGE_EXCHANGE.md`. This is not the opening on the Moon.
 
 **YA Progress:** 42% (425/1000 words)
 **13+ Progress:** 62% (622/1000 words)

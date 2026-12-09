@@ -7,15 +7,9 @@
 The tides of the assault on the desert base turn instantly as General Ajax’s massive flagship, the *Obsidian Sledge*, drops out of the thermal haze like an iron mountain. However, the true threat is revealed to be Rahu, who enters the battle camouflaged in desert colors. The inexperienced **Voidsmen**, led by Myrr, are unable to track the veteran combatant in the rising dust. As their flagships are systematically destroyed and their comrades die in fireballs, the resistance panics. They order a full retreat, abandoning their bio-mechanical Tree Army to be incinerated by the Core's forces as they flee toward the northern mountains.
 
 **Chapter Beats:**
-1. TODO: Expand on the sensory impact of the environment (weather, ambient noise, lighting).
 2. **Rahu's Ambush:** However, the flagship of the Tree Army crewed by a **Voidsman** crashes to the ground unexpectedly. Its engines explode leaving the hull of the ship stranded. Other ships suddenly explode as well. The crew identifies Rahu who has deceptively entered the battle camouflaged with desert colors.
-3. TODO: Add technical exposition explaining the functional mechanics of the technology or structures involved.
-4. TODO: Incorporate a religious or philosophical reflection from a local perspective.
 5. **Rahu:** The Tree Army focuses on Rahu but to no avail. He is hard to see in the rising dust and his entire vehicle is camouflaged. He is too battle hardened for the **Voidsmen** who themselves have never experienced a battle.
-6. TODO: Describe the presence or actions of a specific background character.
 7. **Retreat:** Rahu destroys another flagship with a human **Voidsman** in the cockpit and the ship crashes, except this time it explodes completely in a bright fireball. This is too much for the **Voidsmen** and they evacuate the remaining personnel from the battle while leaving their tree army behind to continue fighting.
-8. TODO: Reflect on the political landscape and world power reactions.
-9. TODO: Clarify the passage of time and situational shifts in the setting.
 10. **Defeat:** The battle turns in the Core's favor as the **Voidsmen** are no longer in the battle to direct it. Rahu and Vector waste no time, coordinating a pincer movement that burns the remaining tree army to ashes. Vector's detachment provides the tactical precision to identify and target the primary mind-link hubs, ensuring the bio-mechanical giants cannot regenerate.
 11. **The Long Retreat:** Following the slaughter at Cradle Zero, Lem and the surviving **Voidsmen** retreat into the "Deep Wilderness"—a region of unmapped gray-growth where the Core’s sensors are thin.
 12. **The Final Realization:** Myrr notes that the **Iron Pillar** hung back in view during the entire battle but never engaged. He realizes with finality that the enemy has vastly outmatched them in war tactic and experience; the Core knew its ground forces were enough and kept the massive weapon as a psychological anchor.

@@ -8,17 +8,12 @@ While the **Voidsmen** rapidly construct a massive ground and air defense system
 
 **Chapter Beats:**
 1. **The Tactical Relocation:** Following their conviction to protect the North, the **Voidsmen** relocate specialized modular mechanical trees from the White Forest to the outskirts of the **Wuxan Pentad**. These trees are moved and replanted to form a massive defensive perimeter around the valley.
-2. TODO: Detail the background activities of civilians or minor personnel during this transition.
-3. TODO: Expand on the sensory impact of the environment (weather, ambient noise, lighting).
 4. **Defensive Germination:** Under the northern sun and supplemented by analog energy pulses from the **Voidsmen**, the mechanical flora undergoes rapid growth, creating a dense "Wooden Shield" of bio-mechanical structures.
 5. **The Ground and Air Phalanx:** Within days, the **Voidsmen** use their mind-link technology to refashion the groves into ground-based defensive walkers and anti-air bio-mechanical turrets, preparing for a full ground and air defense of the villages.
-6. TODO: Describe the adaptive behaviors of local flora and fauna.
 7. **The Sighting:** After the second day of setting up the defenses, the **Voidsmen** notice a massive floating island—**Ark Prime**—silhouetted in the distant haze. The **Iron Pillar** has arrived and remains stationary on the horizon.
 8. **The Delegation Launch:** Arlo is delivering a sermon on the village platform in **Ait-Aman** in front of a great smoldering pyre when a sleek, white Core diplomatic craft is seen launching from the floating island. It descends and lands near the village entrance.
 9. TODO: Describe the ship/delegation.
 10. **The Diplomatic Break:** Arlo pauses his speech. He descends from the platform and walks toward the landing zone as Cassia Vane and a group of "First Citizens" emerge from the ship.
-11. TODO: Reflect on the political landscape and world power reactions.
-12. TODO: Detail the internal logistics (supply lines, power sources, communication nets).
 13. **Reunion of the Outcasts:** Kiran is with Cassia on the diplomatic craft, standing behind her - someone Arlo has not seen in years since his departure from **Ait-Aman** for the Core internship.
 14. **The Cargo of Memory:** Before meeting the delegation, Arlo pulls Myrr aside. He hands him the Glass Locket containing the **Invisible Grain**. He explains that while he will not look at the data himself, he recognizes that Myrr’s Voidsmen are the true guardians of history now. He asks Myrr to keep it safe, not as a weapon, but as a gift of gratitude for the "Wooden Shield" protecting his people. Myrr accepts it, unaware that this microscopic grain is the only untainted record of the Before Time.
 

@@ -1,5 +1,10 @@
 [
     {
+        "hash": "0450703",
+        "date": "2026-12-09",
+        "message": "docs: record the manual shard transfer and the Core-citizen dependence"
+    },
+    {
         "hash": "9845305",
         "date": "2026-12-08",
         "message": "docs: name Lynn's SI Khali in the story instructions"
@@ -93,10 +98,5 @@
         "hash": "83b3565",
         "date": "2026-11-10",
         "message": "narrative: Signal precedes ground setbacks before first village strike"
-    },
-    {
-        "hash": "c794f79",
-        "date": "2026-11-10",
-        "message": "narrative: use Signal only before first Pillar strike"
     }
 ]

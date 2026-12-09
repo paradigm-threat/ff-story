@@ -7,22 +7,13 @@
 A moment of potential peace is shattered when wild Synodics—Gorgons and Tripods—attempt to pass peacefully near **Ait-Aman**. Despite their non-aggressive posture, a trigger-happy Metal Vessel soldier opens fire, wounding one of the machines. The resulting rescue by the other wild machines and their withdrawal into the forest. When the villagers demand answers, the Core soldiers mock their concerns, acting as if the villagers are ungrateful for their intervention. Realizing the danger a lingering conflict poses to his home, Arlo takes responsibility and agrees to lead Lem into the woods to track the "rogues" on Drexler’s direct orders. As the team prepares to move out, Anton and Vector argue about whether this pursuit was part of the original briefing or represents mission creep. Lem observes that while they are technically loyal to the Core, they lack true discipline and military focus compared to the precision of the Hive.
 
 **Chapter Beats:**
-1. TODO: Expand on the sensory impact of the environment (weather, ambient noise, lighting).
 2. **The Distant Fire:** Detection of wild Synodics approaching. The Core beacon sensors go to high alert.
-3. TODO: Clarify the passage of time and situational shifts in the setting.
 4. **The Anomaly:** After a long wait, a group of Tripods finally approach **Ait-Aman**. They try a non-aggressive path around the village, appearing to want to avoid conflict with the humans.
 5. **The Strike:** A metal Vessel soldier from the Core's team fires a weapon at the passing machine, injuring it. Other striders attempt to pick up the injured Gorgon from its damaged cockpit and carry it away. They pass the village and head down towards a different destination.
 6. **The Confrontation:** In the ringing silence after the shots, the villagers surge forward. The elders of **Ait-Aman** demand to know why an unprovoked attack was launched on machines that were clearly bypassing the settlement.
 7. **The Gaslighting:** The Core soldiers respond with cold indifference, acting as if the villagers are hysterical and ungrateful for the "protection" of the Hive. They treat the elders like children who don't understand the "alien threat," further widening the cultural divide.
-8. TODO: Reflect on the political landscape and world power reactions.
 9. **The Hunt:** Drexler’s voice rasps over the comms, ordering the total destruction of the "rogue" Tripods to prevent any further signatures from escaping. Lem's team is tasked with tracking them into the deep forest. Vector and Anton argue about whether this hunt was covered in briefing or represents mission creep. Lem notes that although the Metal Vessels are loyal, they seem to be rather undisciplined.
 10. **The Guide:** Arlo, seeing this argument, volunteers to lead the team through the woods. Despite what he saw, he is still very attracted to the Core's technology and wants to be involved in all their affairs in the village. This act of responsibility marks his transition into a leader among his peers.
-11. TODO: Integrate a snippet of found media or Core propaganda playing nearby.
-12. TODO: Detail the internal logistics (supply lines, power sources, communication nets).
-13. TODO: Add technical exposition explaining the functional mechanics of the technology or structures involved.
-14. TODO: Describe the presence or actions of a specific background character.
-15. TODO: Detail the background activities of civilians or minor personnel during this transition.
-16. TODO: Incorporate a religious or philosophical reflection from a local perspective.
 
 **YA Progress:** 42% (420/1000 words)
 **13+ Progress:** 67% (668/1000 words)
