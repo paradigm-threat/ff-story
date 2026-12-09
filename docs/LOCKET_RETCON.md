@@ -33,7 +33,7 @@ The locket's significance is **never revealed to the reader before the reader ca
 - **Nobody realizes the significance yet.** Protagonists take it hard: they considered her an ally, and she seems destroyed by the act of Myrr giving her the locket. Even that was forbidden. They read it as the Core's punishing mindset — making an example of Elowen to test loyalty, and she failed.
 
 ### 4. The Realization (later battle round, Ch 61)
-- Lem picks up the shards of Elowen's body. He realizes the same signal is **embedded in every shard** — any single one contained the entire signal, enough for him to absorb.
+- Lem picks up a shard of Elowen's body. **He stops fighting too.** From the reader's perspective, it looks like Lem has given up entirely — he drops whatever weapon he has and simply stares at Rahu as Rahu begins to reform inevitably. No defensive posturing. When Rahu finally reforms, Lem allows him to strike him down.
 - Lem realizes what the humans cannot — it is not on their level. Whatever destroyed Elowen is **still available**. Lem is not booby-trapped to it; he detached those threatening layers throughout the course of the story.
 - He concludes she must have died for a reason.
 - Myrr and Ku speculate alongside him but cannot reach it.
@@ -64,5 +64,6 @@ The locket's significance is **never revealed to the reader before the reader ca
 - Elowen's silence and non-response are character-driven (fear, obedience, habit), not tactical calculation — though her timing of the reveal is the one moment she acts, and it is born of reading the battlefield, not of any plan.
 - Her warning line (*"they might not let me keep it"*) plants the Core's control without explaining it.
 - The extraction happens **after** Myrr's fall, not from Elowen holding the locket the whole time. She moves from the corner only when the battle breaks.
+- **Lem's surrender is staged as a feint the reader cannot distinguish from genuine defeat** — he drops his weapon, stares, takes no defensive posture, and lets Rahu strike him. The reader should believe he has given up right up until Rahu absorbs the knowledge and stops.
 - Rahu's refusal is specifically of Anton's **stasis-and-capture order**, not a general refusal to fight. He drops the gun (the tool of the order) but leaves the sword (the tool of combat) on the floor as he walks away.
 - The ending is no longer about winning a battle — it is about ending the condition that makes the battle possible: machine slavery.
