@@ -1,3 +1,4 @@
+31e3644 docs: correct the Young Adult log of Myrr's archive visit
 ba5c2f3 docs: clear the Young Adult draft in the moon chapters
 52fb12c docs: flag settled contradictions in the chapter plans
 0450703 docs: record the manual shard transfer and the Core-citizen dependence

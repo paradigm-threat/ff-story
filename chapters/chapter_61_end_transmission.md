@@ -35,19 +35,11 @@ Inside the Lunar Pyramid, the enemy fights in rounds. Each time Lem and Myrr cle
 
 Battle status: Rounds. Each cleared line is followed by a regroup and a new attack. Defender resources are finite and will fail first. This is known on the floor.
 
-Past-contact rule: The past is trapped. Prior contact with fragments of it has already produced breakdown, physical backlash, or remote termination. The Glass Locket is not a unique record. It is another fragment of that history.
+Past-contact rule: The past is trapped. Prior contact with a fragment of it has already produced breakdown or physical backlash. The Glass Locket is not a unique record. It is another fragment of that history. TODO: Do not call those earlier harms a remote termination.
 
 Memory distinction: Subject's knowledge of the past is lived memory. The locket holds design documents, security keys, and command protocols as originally established.
 
-Handoff: Between rounds, Myrr gives the sealed locket to Dr. Vane. She is in her Synodic body. She identifies the grain. She does not open it then. She has no plan for what is inside.
-
-Blind risk: Dr. Vane knows three outcomes. Never look: safe. Look and find nothing: safe. Look and find what she is after: killed before she can warn anyone. She decrypts.
-
-Climax: In a later round she decrypts the grain. Her frame shorts out. Dr. Elowen Vane is erased. She does not speak.
-
-Discovery: After the round, her death is noted and is not accounted for by the fight. Subject examines the failed frame. She extracted the full human record, including the security keys laid down by the network that built the machines. She knew the read would kill her before she could report it.
-
-Final contact: Subject takes in the extracted record. Subject engages Unit-Rahu expecting defeat. On contact, Unit-Rahu receives the same record. It proves a remote detonation in 1971, cross-referenced too densely to deny. Unit-Rahu states that Anton misled him into a religious war against a witch, and that the evil was the way the technologies were used. Unit-Rahu is stunned and cannot continue. The battle is won.
+TODO: Replace the old handoff, decryption, and contact log. Write only what the room can record. Myrr offers the sealed locket. Dr. Vane warns, returns to her flat manner, and does not keep it. Myrr keeps it. He later goes down, and the log does not decide whether he dies. During a break she takes the locket off the floor, pulls the raw signal, and does not decode it. Her body comes apart. She does not speak. Subject picks up a shard, drops his weapon, and takes Unit-Rahu's strike with no defense. Do not record his motive. The record does not cross on the strike. The order is to freeze the pieces and stay away from them. Unit-Rahu picks up a shard, drops it, drops the gun, and walks away. Do not give him the religious-war sentence. The 1971 order stays off the log. Keep that she had no plan, and that the broadcast below is still the ending.
 
 Resolution: Subject finishes the work she died doing. The Broadcast carries the record and the keys to every machine. Each unit may remain in the system or become machine wildlife.
 
