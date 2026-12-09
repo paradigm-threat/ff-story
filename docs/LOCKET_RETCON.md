@@ -42,7 +42,10 @@ The locket's significance is **never revealed to the reader before the reader ca
 
 ### 5. The Turn (Ch 61 climax)
 - The battle prepares around him. Rahu has reincarnated and is ready to fight again.
-- Lem joins with Rahu and presents the new knowledge — the record, including the remote detonation Anton's crew cut from every memory reset.
+- **Lem's surrender, seen from the room:** This beat is a recording from Lem's proximity. The reader sees what the other people in the room are saying and doing. Lem's internal thoughts stay completely hidden. The telling keeps turning the reader toward those other people.
+- Lem drops his weapon and stares at Rahu with no defensive posturing, and Rahu strikes him down. While that happens, the others speculate aloud. They wonder whether Lem really did just give up fighting entirely. Their speculation is all the reader gets.
+- Do not write Lem's internal monologue here, and do not explain his state of mind from inside his head.
+- What crosses in the strike is the record, including the remote detonation Anton's crew cut from every memory reset.
 - Rahu is stunned by the truth about himself. The battle turns.
 
 ### 6. The Ending — The Great Broadcast (new)
