@@ -1,5 +1,10 @@
 [
     {
+        "hash": "9845305",
+        "date": "2026-12-08",
+        "message": "docs: name Lynn's SI Khali in the story instructions"
+    },
+    {
         "hash": "719a63a",
         "date": "2026-12-08",
         "message": "feat: restore the Fire City interrogation and name Khali"
@@ -93,10 +98,5 @@
         "hash": "c794f79",
         "date": "2026-11-10",
         "message": "narrative: use Signal only before first Pillar strike"
-    },
-    {
-        "hash": "ea87e2f",
-        "date": "2026-11-10",
-        "message": "narrative: add Signal cadence to Ch.50 Pillar vaporization"
     }
 ]

@@ -12,7 +12,7 @@ A small, reinforced glass pendant containing a microscopic silver speck. It is t
     *   Passed from Old Man Azar to **Arlo** in **Ait-Aman**. 
     *   Given to **Myrr** by Arlo as a gift of gratitude for the northern defenses ([Chapter 47](../chapters/chapter_47_parley.md)).
     *   **Chapter 60:** The locket stays sealed. Elowen does not decrypt it. Her capacitor dump uses access she already holds.
-    *   **Chapter 61:** Between battle rounds, Myrr gives her the locket. She does not understand the fight. She decrypts the grain knowing the successful read will kill her before she can warn anyone. The act shorts her Synodic body and erases her. Lem carries the extracted record into contact with Rahu. The record includes the remote detonation Drexler's crew omitted from Rahu's restored memories. Rahu is stunned. Lem then broadcasts.
+    *   **Chapter 61:** Between battle rounds, Myrr gives her the locket. She does not understand the fight. She decrypts the grain knowing the successful read will kill her before she can warn anyone. The act shorts her Synodic body and erases her. Rahu picks up a shard of the defeated Lem and receives the extracted record. The strike itself does not transfer it. The record includes the remote detonation Drexler's crew omitted from Rahu's restored memories. Rahu is stunned. Lem then broadcasts.
 
 ## Rahu's Thermal Blade
 A specialized Synodic weapon designed for high-frequency thermal cutting, wielded by the Fire Vessel, **Rahu**.
