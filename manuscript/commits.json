@@ -1,5 +1,10 @@
 [
     {
+        "hash": "ba5c2f3",
+        "date": "2026-12-09",
+        "message": "docs: clear the Young Adult draft in the moon chapters"
+    },
+    {
         "hash": "52fb12c",
         "date": "2026-12-09",
         "message": "docs: flag settled contradictions in the chapter plans"
@@ -93,10 +98,5 @@
         "hash": "36c7660",
         "date": "2026-11-28",
         "message": "docs(relay): update publish origin from iad1 to pub1"
-    },
-    {
-        "hash": "26f4ba7",
-        "date": "2026-11-16",
-        "message": "docs: brand spelling Clevertree (never CleverTree)"
     }
 ]

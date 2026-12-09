@@ -1,3 +1,4 @@
+ba5c2f3 docs: clear the Young Adult draft in the moon chapters
 52fb12c docs: flag settled contradictions in the chapter plans
 0450703 docs: record the manual shard transfer and the Core-citizen dependence
 9845305 docs: name Lynn's SI Khali in the story instructions

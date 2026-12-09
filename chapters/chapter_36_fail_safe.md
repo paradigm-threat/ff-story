@@ -25,13 +25,13 @@ Lem and Myrr connect using an analog neural bridge, entering Lem's digital dream
 
 Analog neural bridge synchronization achieved via bi-manual cranial interface. Subject consciousness localized in internal dreamscape. Voidsman-unit Myrr observed the rigid architecture of the Core's digital heuristics. Myrr identified unnatural "digital markers" within the data-streams, characterizing them as parasitic. He performed a deep-scan of the battle-strategy and path-finding subroutines.
 
-Data extraction protocols encountered AI-Lynn archive. Myrr successfully identified the AI as the pre-transition template for Citizen Lynn (Witch Maya). Myrr hypothesized that Core directives in Ait-Aman were a proxy-scan for Maya-signals utilizing subject sensors. Myrr categorized Core encryption methods as "witchcraft."
+TODO: Write Myrr's find in the clinical log without calling her AI-Lynn or a template of Lynn. He reaches Khali. She is the SI Lynn named, and she is not Lynn. He connects the Ait-Aman orders to a search for Lynn's data, and he calls the Core's methods witchcraft. That last word is his.
 
 Myrr bypassed tertiary firewalls, accessing "King of the Gorgons" and "Lunar Cataclysm" data-packets. Visual data from the pyramid chamber (Year 0) was briefly re-manifested. Accessing these coordinates triggered a dormant fail-safe embedded by Administrator Drexler.
 
 Dreamscape output shifted to 100% red-spectrum. Sub-channel audio broadcasted a mandatory ultimatum: "Beacons must be installed or the sector will be sanctioned via fire." Feedback surge exceeded hardware thresholds, resulting in the physical destruction of the interface headsets.
 
-Consciousness restored to the physical chassis. Myrr sustained trauma from the interface explosion. Subject internal temperature readings indicate a supercritical core-state. Remote detonation protocols initiated by the Core to sanitize the unauthorized data-leak. The White Forest coordinates are now designated for incineration.
+TODO: Keep the return to the body, Myrr injured by the burst interface, the heat climbing in Lem, and the forest marked for burning. Do not name the failsafe a remote detonation. That name belongs to the 1971 order in the locket, and Chapter 21 does not use it for the Fire City collapse. Say what the failsafe does to the body only after that is confirmed.
 
 ## Draft (13_PLUS)
 
