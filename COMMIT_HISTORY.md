@@ -1,3 +1,4 @@
+55f9270 ci: publish the story tree to GitLab Pages
 56ee41a docs: freeze the 13+ draft as an archive
 25e84c1 docs: replace the old Young Adult ending log
 31e3644 docs: correct the Young Adult log of Myrr's archive visit
