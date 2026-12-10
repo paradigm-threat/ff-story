@@ -1,3 +1,4 @@
+c501e01 docs: use SI for in-story built minds
 55f9270 ci: publish the story tree to GitLab Pages
 56ee41a docs: freeze the 13+ draft as an archive
 25e84c1 docs: replace the old Young Adult ending log
