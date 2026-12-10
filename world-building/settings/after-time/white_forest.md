@@ -22,3 +22,14 @@ The forest's primary towers are the **Cloud-Piercers**, massive trees that reach
 
 ## Characteristics
 The forest serves as a safe haven for those who wish to avoid Core surveillance, as its internal composition naturally blocks electronic signals. Unlike the "Wood" technology of the Synodics, which grows like fungi and never corrodes, the **Analog Wood** and recycled metal within the forest are susceptible to oxidation. **Null-Walkers**—specialized Voidsmen scouts—navigate the perimeter of the forest, monitoring the "Signal-Shore" where the Core's reach ends.
+
+## Planning note (SI_PLOT_FACTORS)
+
+Author planning. Not a rewrite of the setting above. The "woods people" in the note are the Voidsmen of this forest. Full note: [`docs/SI_PLOT_FACTORS.md`](../../../docs/SI_PLOT_FACTORS.md), section 2. These points supersede conflicting framing where they differ.
+
+- The woods people embrace technology. They built their own analog SI.
+- That SI is a giant crystal. It stores infinite indexed paths and frequencies. A device routes it by interpreting questions. The comparison the author used is a search engine, built analog.
+- It is local-only. It has no wireless. A person must be physically present with it. The limits are deliberate, to protect the people and the technology.
+- That system, and the northern villagers' refusal of every SI, is the author's account of the complete isolation between the groups. Each side may see the other's technology as the same kind of threat.
+
+**Conflicts with current files.** The Analog Code on this page, and the Wood-Water section of [`world-building/technology.md`](../../technology.md), define their signals as energy rather than data, and forbid long-range communication. The Analog Mind Link is a person-to-person honesty device, not this crystal. [`world-building/characters/ku.md`](../../characters/ku.md) gives Ku a long-range headset. [`world-building/society.md`](../../society.md) has them trading with independent villages, and Chapters 35–48 stage contact with the High Enclave.

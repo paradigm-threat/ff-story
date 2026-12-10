@@ -23,3 +23,13 @@ The High Enclave is governed by five primary settlements, each anchored to one o
 - **The Well of Ait-Aman:** A central deep-water well that is the spiritual heart of Arlo's community.
 - **The Ridge of Echoes:** A jagged overlook where the villagers watch for the Core's surveillance drones and the distant glow of the Dust Sea.
 - **The Cable Trail Pass:** A dangerous crossing where the villagers must pass beneath the massive energy pylons of the Core to reach the lower valleys.
+
+## Planning note (SI_PLOT_FACTORS)
+
+Author planning. Not a rewrite of the setting above. Full note: [`docs/SI_PLOT_FACTORS.md`](../../../docs/SI_PLOT_FACTORS.md), section 2. These points supersede conflicting framing where they differ.
+
+- The northern villagers deny all technology. They are completely afraid of any SI and unwilling to talk to one. They hold it to be devious, duplicitous, and a spying influence that cannot be trusted.
+- They refuse television. They do not know Cassia. She prefers their missions for that anonymity (section 1 of the same note).
+- Their rejection, set against the woods people's analog SI, is the author's account of the complete isolation between the two groups. Each side may see the other's technology as the same kind of threat.
+
+**Conflicts with current files.** This page already has Technical Absolutism and "Industrial Witchcraft," and it does not mention an SI, television, or Cassia. [`world-building/society.md`](../../society.md) has the Voidsmen trading with independent villages. Chapters 35–48 stage contact between the forest and these villages. The isolation in this note is the author's later decision.
