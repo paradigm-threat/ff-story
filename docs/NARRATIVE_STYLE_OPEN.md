@@ -27,6 +27,8 @@ At the end of the story, all of those people (and their perspectives) are reveal
 
 The planned game will absolutely have this feature: the protagonist changes during parts. Each major section of the game can be played from a different character’s perspective, mirroring the Official track’s part-based POV structure.
 
+In the game, **Lem is remote-controlled by other characters**. That is the core interaction model: when the player is in another character’s perspective, they are directing or operating Lem remotely. The part-based switches are not just camera changes; they are changes in who is controlling him.
+
 This choice applies especially to the two walk-away sequences (Chapters 39–40 and the lunar-raid debate) but is not limited to them. The final narrative style for each track is still to be decided; both directions remain available.
 
 Cross-reference: `docs/SUPERINTELLIGENCE_PLOT_FACTORS.md`, `docs/FINAL_MISSION_ROSTER.md`, `docs/PLAN_13_PLUS.md`, `docs/PLAN_YOUNG_ADULT.md`.
