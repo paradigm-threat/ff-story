@@ -62,6 +62,8 @@ Use it as a **playbook** whenever you modify chapters, lore, or structure.
 
 ## 3. Lore Source of Truth
 
+- **Built minds:** In the story, the word is **SI** (super intelligence). "Artificial intelligence" and "AI" are archaic, pre-Cataclysm language. See [`TERMINOLOGY_SI.md`](TERMINOLOGY_SI.md).
+
 - **Primary lore files**
   - `world-building/facts.md` – physical rules, entities, tech, cosmology.
   - `world-building/timeline/timeline.md` – chronological causal order.

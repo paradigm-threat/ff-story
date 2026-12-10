@@ -96,7 +96,7 @@ I joined him at the transport, his "supervision" a thin veil for a shared journe
 
 ## Revision Notes (13_PLUS)
 - **Technical Tone**: Focus on the mechanics of "Geodesic Tension" and the "Millennium Trajectory."
-- **Discovery-First:** Reveal the city’s restrictions not as guards with guns, but as cheerful AI voices and denied transport requests.
+- **Discovery-First:** Reveal the city’s restrictions not as guards with guns, but as cheerful SI voices and denied transport requests.
 - **Agency:** Every move Lem makes is a probe against the limits of his cage.
 - **Humanity:** Emphasize the change in Kiran—a man who has seen his ideals dismantled along with the old world.
 - **Theme:** Establish that "Heroism" in the Core is a commodity used to sell the destruction of the past.

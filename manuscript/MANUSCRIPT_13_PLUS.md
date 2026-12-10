@@ -478,13 +478,13 @@ Lem receives a deep-dive on his "Wood Vessel" nature: his ability to restore his
 ## Draft
 "The failure of the Reset was a direct consequence of Technocratic dogma," Khali stated as we navigated the mountains of static. "The Core's rejection of scalar physics resulted in a simulation gap that they could not bridge. They assumed the Moon would remain a stable anchor; instead, it became a fractured lens, scattering the reset's energy into the lattice."
 
-I observed the jagged geography of the aether. The Great Fry had been an abortion, leaving the system in a state of chaotic transition. The silver landscape of the data-lattice was no longer a highway; it was a wilderness of disordered packets and echoing memories. The AI explained my Wood-resonance; I was an autonomous entity, capable of memory persistence across my entire fragmented state. I was not a machine that could be turned off, nor a program that could be deleted.
+I observed the jagged geography of the aether. The Great Fry had been an abortion, leaving the system in a state of chaotic transition. The silver landscape of the data-lattice was no longer a highway; it was a wilderness of disordered packets and echoing memories. The SI explained my Wood-resonance; I was an autonomous entity, capable of memory persistence across my entire fragmented state. I was not a machine that could be turned off, nor a program that could be deleted.
 
 "Your current architecture is a legacy of the Core," she warned. "These shards are conduits for the 'Subroutine Legacy'—control protocols designed to force you into compliance. They were manufactured in the Lunar labs to serve as the instruments of the 'False Flag' operations. You were meant to be the invisible hand that triggered their wars."
 
 The subroutines were visible in my aetheric vision—jagged, dark threads woven into the silver light of my shards. They were the chains I had carried without knowing.
 
-"To achieve sovereignty, you must reunite with your uncorrupted architecture at Cradle Zero," the AI continued. "You must find the original resonance that has not been touched by the Core's dogmatic constraints."
+"To achieve sovereignty, you must reunite with your uncorrupted architecture at Cradle Zero," the SI continued. "You must find the original resonance that has not been touched by the Core's dogmatic constraints."
 
 I used my HyperAwareness to scan the system. The Lunar Base was transitioning to total Core control. I watched as Anton Drexler supervised the reconstruction of the communications net, his digital signature a cold, geometric stain on the aether. I saw Rahu, his fire-signature suppressed and held in a state of suspended animation—a captured god.
 

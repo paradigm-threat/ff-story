@@ -242,6 +242,9 @@
     "PSIONIC_KNOWLEDGE_EXCHANGE.md": {
       "_title": "Psionic Knowledge Exchange \u2014 TODO"
     },
+    "TERMINOLOGY_SI.md": {
+      "_title": "Terminology: SI"
+    },
     "TODO_SYNC_13_PLUS.md": {
       "_title": "Chapter Sync TODO (13+ Version)"
     },
@@ -251,7 +254,7 @@
     "writing-strategies.md": {
       "_title": "Writing Strategies & Recommendations"
     },
-    "_count": 19
+    "_count": 20
   },
   "hooks": {
     "server": {
@@ -860,5 +863,5 @@
     },
     "_count": 41
   },
-  "_count": 249
+  "_count": 250
 }

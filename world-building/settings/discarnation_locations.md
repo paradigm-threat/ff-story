@@ -20,7 +20,7 @@ During the discarnation/dream state, several "lights" or paths manifest to guide
 1.  **The Brightest Light (Natural Reincarnation):**
     *   **Description:** An intense, overwhelming radiance.
     *   **Destination:** Uncontrolled natural reincarnation.
-    *   **Guidance:** All Vessels and AI instructions warn to avoid this light, as it leads to a loss of architectural/Core continuity.
+    *   **Guidance:** All Vessels and SI instructions warn to avoid this light, as it leads to a loss of architectural/Core continuity.
 2.  **The Most Welcoming Light (Artificial Reincarnation):**
     *   **Description:** A warm, inviting, and familiar resonance.
     *   **Destination:** **The Cradle** (Core artificial reincarnation chambers).
