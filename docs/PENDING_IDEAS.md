@@ -22,7 +22,7 @@ When an idea is accepted into canon: update the relevant world-building or chapt
 ### Story beats / plot
 
 - [ ] **#4 — ff village raiders**
-  - **Validation:** Ground Wire false-flags and Synodic “attacks” exist; no distinct “raiders” faction.
+  - **Validation:** Ground Wire false-flags and Synodic "attacks" exist; no distinct "raiders" faction.
   - **Suggested home:** `world-building/missions.md` (Ground Wire) and/or northern village chapter beats.
 
 - [ ] **#8 — lem Autointerrogation**
@@ -30,11 +30,11 @@ When an idea is accepted into canon: update the relevant world-building or chapt
   - **Suggested home:** `world-building/characters/lem.md` or a BT/AT interrogation chapter beat.
 
 - [ ] **#10 — war of the worlds radio broadcast style media blackout in forgotten Future story**
-  - **Validation:** Wellsian Striders and Voidsmen-noted media blackouts during “rescues” exist; no Wells-style broadcast episode.
+  - **Validation:** Wellsian Striders and Voidsmen-noted media blackouts during "rescues" exist; no Wells-style broadcast episode.
   - **Suggested home:** chapter beats (BT First Wave or AT propaganda arc); cross-check `world-building/facts.md` Media Flood.
 
 - [ ] **#11 — ff Lem learns too quickly in battle**
-  - **Validation:** HyperAware Profile and fast reincarnation exist; “learns too quickly” as a problem beat is not framed.
+  - **Validation:** HyperAware Profile and fast reincarnation exist; "learns too quickly" as a problem beat is not framed.
   - **Suggested home:** `world-building/characters/lem.md`, `world-building/facts.md` (HyperAware / Reincarnation Efficiency).
 
 - [ ] **#14 — ff reset like an atom splitting**
@@ -50,15 +50,15 @@ When an idea is accepted into canon: update the relevant world-building or chapt
   - **Suggested home:** BT chapter beats; `world-building/characters/lem.md`, `world-building/settings/before-time/suburbs.md`.
 
 - [ ] **#36 — Mike stayed on the Archie palago**
-  - **Validation:** No character “Mike” found in world-building; identity unclear.
+  - **Validation:** No character "Mike" found in world-building; identity unclear.
   - **Suggested home:** clarify identity first, then `world-building/settings/after-time/archipelago.md` or a character file.
 
 - [ ] **#37 — myrr decides to go to the moon**
-  - **Validation:** Myrr reaches the lunar climax with the crew; an early “decides” motivation beat may still be needed.
+  - **Validation:** Myrr reaches the lunar climax with the crew; an early "decides" motivation beat may still be needed.
   - **Suggested home:** `world-building/characters/myrr.md`; late-arc chapter beats before Mission Sideflash lunar phase.
 
 - [ ] **#39 — rahu and Anton foiled by redacted memory**
-  - **Validation:** Memory Clash, remote detonation, and Archive Reset exist; a sharpened “foiled by redacted memory” beat is missing.
+  - **Validation:** Memory Clash, remote detonation, and Archive Reset exist; a sharpened "foiled by redacted memory" beat is missing.
   - **Suggested home:** `world-building/characters/rahu.md`, `world-building/characters/anton_drexler.md`, Extinguish / final-arc beats.
 
 - [ ] **#41 — arguing over the past**
@@ -70,14 +70,14 @@ When an idea is accepted into canon: update the relevant world-building or chapt
   - **Suggested home:** Hive City chapter beats; `world-building/society.md` / Thousand-Year Fallacy notes.
 
 - [ ] **#49 — ground surprises after early "Signal." calls (Ch.50)**
-  - **Idea:** Invent specific on-the-ground surprises that briefly tip the northern battle toward the Core after Ku’s first couple of **"Signal."** announcements (before any village vaporization). Purpose: teach reader/viewer that "Signal" means something bad follows. Surprises should spend the enemy’s ground tricks so that Ku’s **last** "Signal." can precede the first island strike (**Ait-Idar**).
+  - **Idea:** Invent specific on-the-ground surprises that briefly tip the northern battle toward the Core after Ku's first couple of **"Signal."** announcements (before any village vaporization). Purpose: teach reader/viewer that "Signal" means something bad follows. Surprises should spend the enemy's ground tricks so that Ku's **last** "Signal." can precede the first island strike (**Ait-Idar**).
   - **Validation:** Cadence scaffolded in `chapters/chapter_50_pillar.md` (beats 4–5 + draft placeholders); concrete surprises not chosen yet.
   - **Suggested home:** `chapters/chapter_50_pillar.md` Chapter Beats 4–5 and both drafts.
 
 ### World-building / lore
 
 - [ ] **#1 — true history was known before reset**
-  - **Validation:** Indigenous/Wuxan oral continuity and Resolved #11 (“always knew what year”) cover post-Fry continuity; unclear whether BT elites/public knew pre-reset.
+  - **Validation:** Indigenous/Wuxan oral continuity and Resolved #11 ("always knew what year") cover post-Fry continuity; unclear whether BT elites/public knew pre-reset.
   - **Suggested home:** `world-building/facts.md` (Thousand-Year Fallacy / Calendar Resistance); `docs/OUTSTANDING_QUESTIONS.md` if it becomes a lore decision.
 
 - [ ] **#2 — synodic metal fuse system**
@@ -93,7 +93,7 @@ When an idea is accepted into canon: update the relevant world-building or chapt
   - **Suggested home:** `world-building/facts.md` or `world-building/society.md`.
 
 - [ ] **#12 — ff history oral tradition history taught as a virus in a body.**
-  - **Validation:** Oral tradition is strong; Cassia calls Arlo’s influence a “memetic virus”; history-as-virus pedagogy is undeveloped.
+  - **Validation:** Oral tradition is strong; Cassia calls Arlo's influence a "memetic virus"; history-as-virus pedagogy is undeveloped.
   - **Suggested home:** `world-building/society.md`; Ait-Aman / Cassia dialogue beats.
 
 - [ ] **#15 — ghetto paradise**
@@ -117,7 +117,7 @@ When an idea is accepted into canon: update the relevant world-building or chapt
   - **Suggested home:** `world-building/philosophy/wuxing.md` or Long Count / calendar notes in `society.md`.
 
 - [ ] **#20 — they did spin golden age**
-  - **Validation:** “Golden Age” Tun pace appears in drum/ritual prose; “spin” as Core propaganda act is unclear.
+  - **Validation:** "Golden Age" Tun pace appears in drum/ritual prose; "spin" as Core propaganda act is unclear.
   - **Suggested home:** `world-building/society.md` / Thousand-Year Fallacy; ritual chapter beats.
 
 - [ ] **#21 — Holocaust**
@@ -147,12 +147,14 @@ When an idea is accepted into canon: update the relevant world-building or chapt
 ### Character / dialogue
 
 - [ ] **#43 — Khali (the SI) not available in low energy**
-  - **Validation:** Khali persists in Lem’s Aether-drive; energy-availability limits not specified.
+  - **Validation:** Khali persists in Lem's Aether-drive; energy-availability limits not specified.
   - **Suggested home:** `world-building/characters/lynn.md`.
+  - **Chapter anchor:** Chapter 27, The Second Fire City. After Rahu is destroyed by the remote reclamation protocol and the Gorgons block Lem's Core signal, Lem is stranded in the wilderness with his Hive connection severed. This is where Khali goes dark — no power to sustain her, and Lem experiences the absence directly.
 
 - [ ] **#44 — Khali (the SI) listens to music**
   - **Validation:** Not in canon.
   - **Suggested home:** `world-building/characters/lynn.md` or Lem POV chapter beats.
+  - **Chapter anchors:** First notice in Chapter 22, Ashwood — Lem alone in the Archipelago under Cassia's care has quiet hours to register that Khali runs on a schedule: music, data analysis, the same rhythms Lynn used in the past. Full realization in Chapter 40, Exile and Refusal — during the Silent Gardener years in the hidden valley, 100% of Khali's patterns are observable over that time period, confirming she is not a dormant agentic bot but an independent operator with a 24-hour routine.
 
 ---
 
@@ -174,13 +176,13 @@ When an idea is accepted into canon: update the relevant world-building or chapt
   - **Evidence:** Ground Wire briefing — Cassia joins in person (manuscript; Mission 3 = Ground Wire in `missions.md` / narrative).
 
 - [x] **#42 — Mayan long count. legends of Earth story**
-  - **Evidence:** Present as **Tamazight Long Count** / Tun acceleration in `society.md` and ritual prose — not named “Mayan.” Naming differs; substance is in.
+  - **Evidence:** Present as **Tamazight Long Count** / Tun acceleration in `society.md` and ritual prose — not named "Mayan." Naming differs; substance is in.
 
 - [x] **#45 — lem in the dead zone**
   - **Evidence:** Project Counter Fire and Chapter 28 Dead Zone (manuscript / missions).
 
 - [x] **#47 — programming actions are the fault of the programmer, not the programmed**
-  - **Evidence:** Azar: “Responsibility belongs to the programmer, never the programmed.” (Ground Wire / Ait-Aman manuscript prose).
+  - **Evidence:** Azar: "Responsibility belongs to the programmer, never the programmed." (Ground Wire / Ait-Aman manuscript prose).
 
 - [x] **#48 — "signal" during the north village vaporization battle**
   - **Evidence:** `chapters/chapter_50_pillar.md` — Ark Prime ultimatums (no village strike yet); Ku withholds threat text but marks each transmission **"Signal."** on the closed channel; early Signals precede ground setbacks; **last** "Signal." precedes **Ait-Idar** vaporization; later strikes use plain speech. Specific ground surprises tracked as pending **#49**.
@@ -190,11 +192,11 @@ When an idea is accepted into canon: update the relevant world-building or chapt
 ## Needs revision / conflicts
 
 - [ ] **#28 — cassia harnesses wood tech for reincarnation**
-  - **Conflict:** Cassia is a human operator; Wood sovereign reincarnation is Lem’s; reincarnation labs are Core / Elowen tech. Do not adopt as written.
+  - **Conflict:** Cassia is a human operator; Wood sovereign reincarnation is Lem's; reincarnation labs are Core / Elowen tech. Do not adopt as written.
   - **If revised:** reframe as Cassia *observing* or *managing* Wood reincarnation protocols — `characters/cassia_vane.md`, `facts.md` Vessel reincarnation.
 
 - [ ] **#33 — myrr cracks the locket but finds nothing. vane provides clue**
-  - **Conflict:** Chapter 61 — Myrr is still the courier, but he hands Elowen the sealed locket between rounds. She decrypts it and the decryption erases her. Lem, not a clue from a living Vane, finishes the work. “Cracks / finds nothing” still contradicts the ending: the grain is full, and reading it kills her.
+  - **Conflict:** Chapter 61 — Myrr is still the courier, but he hands Elowen the sealed locket between rounds. She decrypts it and the decryption erases her. Lem, not a clue from a living Vane, finishes the work. "Cracks / finds nothing" still contradicts the ending: the grain is full, and reading it kills her.
   - **If revised:** keep Myrr as courier and Vane as the one who opens it. Any failed crack must be an earlier beat that does not empty the locket. Do not have her survive the decryption to explain it.
 
 - [ ] **#38 — moon pyramid floor leads to hollow moon**
