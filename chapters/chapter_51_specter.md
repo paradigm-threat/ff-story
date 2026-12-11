@@ -62,7 +62,7 @@ Maya did not hesitate. She vanished from the Clearing, her sigil burning a path 
 - **The Observer of Recognition:** He notes the "impossible recognition" Maya feels for Arlo, a phenomenon that suggests a deeper aetheric link between the characters that the Core's science cannot explain.
 
 ## World-Building Integration (13_PLUS)
-✅ **Inception Procedure:** A method of stabilizing a neural signature by weaving it into a pre-existing AI or neural-matrix.
+✅ **Inception Procedure:** A method of stabilizing a neural signature by weaving it into a pre-existing SI or neural-matrix.
 ✅ **The Witch Maya:** The synthesis of Khali and the aetheric phantom of Arlo’s village, a being of immense aetheric power and vengeance.
 ✅ **Aetheric Snares:** Filtering protocols like the "Warmest Path" used by the Core to capture and redact souls after physical death.
 ✅ **The Welcoming Path:** An automated, high-traffic data conduit into Cradle Zero, used as a lure for roaming neural signatures.

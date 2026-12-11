@@ -14,6 +14,7 @@ This document provides a glossary of defined terms used within the Forgotten Fut
 - **Syzygians:** A celestial-based name for the Synodics, hinting at their Aetheric power source.
 - **Synanthropes (Vessels):** Humanoid-scale androids constructed from Synodic technology that anchor a unique Aetheric spirit.
 - **Aether-Drive:** The core power and memory system of a Synodic, harnessing the Earth's electromagnetic and energy fields (AETHER).
+- **SI (Super Intelligence):** The ordinary After Time word for a built mind. "Artificial intelligence" and "AI" are archaic, pre-Cataclysm language. Lynn's SI is **Khali**. See [`docs/TERMINOLOGY_SI.md`](../docs/TERMINOLOGY_SI.md).
 - **Aetheric HUD:** A visual interface projected directly into a Vessel's visual cortex for mission guidance.
 - **Wuxing Causality:** The traditional Five Elements theory (Fire, Wood, Water, Earth, Metal) used as the architectural foundation of Synodic logic.
 - **Re-creation Protocol (Vessel Reincarnation):** The process by which the Core backs up a Vessel's Aetheric signature to manifest them in a new physical body after death. This relies on the global network of **Aetheric Beacons** to capture the soul-data.

@@ -224,6 +224,9 @@
     "NARRATIVE_INTEGRATION.md": {
       "_title": "Narrative Integration: Chapters, Teaser, and World-Building"
     },
+    "NARRATIVE_STYLE_OPEN.md": {
+      "_title": "Narrative Style \u2014 Open Choice"
+    },
     "OUTSTANDING_QUESTIONS.md": {
       "_title": "Outstanding Questions & Plot Contradictions: Forgotten Future"
     },
@@ -242,6 +245,15 @@
     "PSIONIC_KNOWLEDGE_EXCHANGE.md": {
       "_title": "Psionic Knowledge Exchange \u2014 TODO"
     },
+    "SI_PLOT_FACTORS.md": {
+      "_title": "SI as Survival Utility \u2014 Plot-Factor Notes"
+    },
+    "SUPERINTELLIGENCE_PLOT_FACTORS.md": {
+      "_title": "Superintelligence as a Plot Factor"
+    },
+    "TERMINOLOGY_SI.md": {
+      "_title": "Terminology: SI"
+    },
     "TODO_SYNC_13_PLUS.md": {
       "_title": "Chapter Sync TODO (13+ Version)"
     },
@@ -251,7 +263,7 @@
     "writing-strategies.md": {
       "_title": "Writing Strategies & Recommendations"
     },
-    "_count": 19
+    "_count": 23
   },
   "hooks": {
     "server": {
@@ -860,5 +872,5 @@
     },
     "_count": 41
   },
-  "_count": 249
+  "_count": 253
 }

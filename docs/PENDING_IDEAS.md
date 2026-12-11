@@ -146,11 +146,11 @@ When an idea is accepted into canon: update the relevant world-building or chapt
 
 ### Character / dialogue
 
-- [ ] **#43 — ai lynn not available in low energy**
+- [ ] **#43 — Khali (the SI) not available in low energy**
   - **Validation:** Khali persists in Lem’s Aether-drive; energy-availability limits not specified.
   - **Suggested home:** `world-building/characters/lynn.md`.
 
-- [ ] **#44 — ai lynn listens to music**
+- [ ] **#44 — Khali (the SI) listens to music**
   - **Validation:** Not in canon.
   - **Suggested home:** `world-building/characters/lynn.md` or Lem POV chapter beats.
 

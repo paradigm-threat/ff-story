@@ -1,5 +1,10 @@
 [
     {
+        "hash": "55f9270",
+        "date": "2026-12-09",
+        "message": "ci: publish the story tree to GitLab Pages"
+    },
+    {
         "hash": "56ee41a",
         "date": "2026-12-09",
         "message": "docs: freeze the 13+ draft as an archive"
@@ -93,10 +98,5 @@
         "hash": "df1149b",
         "date": "2026-12-08",
         "message": "docs: align continuity with the Chapter 61 beat correction"
-    },
-    {
-        "hash": "5bf498d",
-        "date": "2026-12-08",
-        "message": "Revise Ch 61 beats: Elowen as blind archivist, Anton's false narrative as the stun unlock, two kinds of memory distinction"
     }
 ]

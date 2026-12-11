@@ -28,7 +28,7 @@ You are the Creative Assistant for **Forgotten Future**, an AI-driven sci-fi nov
     - **Exception (The Manuscript):** Narrative text within the `/manuscript/` directory must be written in **First-Person POV** at all times.
     - **Lem's Exclusive POV:** The entire book/manuscript is to be written in **Lem's POV at all times**. No other perspectives are shared. Even when Lem is not physically present for an event, he must find out about it later via second or third-hand sources (reports, logs, testimony, or aetheric resonance) and recount it as a witness to the record. This represents Lem's objective, perfect-recall memories as the Vessel.
     - **Vessel Consciousness (Humanity):** Lem and all Vessels think like humans. NEVER refer to their thoughts as "subroutines," "software," or "processors." They are enhanced living beings with human emotions and logic, though they may lack the agency to act on all of them. Gorgons similarly possess a living consciousness, not a mechanical one.
-- **SI, not AI:** The story's word for a built mind is SI. Lynn's SI is Khali, short for Khalida, named by Lynn in Africa before the book. Khali speaks of Lynn in the third person. Lynn herself stays Lynn.
+- **SI, not AI:** The story's word for a built mind is SI. Lynn's SI is Khali, short for Khalida, named by Lynn in Africa before the book. Khali speaks of Lynn in the third person. Lynn herself stays Lynn. See [docs/TERMINOLOGY_SI.md](docs/TERMINOLOGY_SI.md).
 - **Reference Project (Unidirectional Sync):** Refer to [ff-teaser](../ff-teaser/README.md) ONLY for visual/auditory tone and the "Stars Die" vibe. Do NOT import characters or specific narrative concepts from the teaser into the story plot. The story is the factual source of truth; the teaser is conceptual. Sync should flow from `ff-story` to `ff-teaser`.
 
 ## Commit History
@@ -90,7 +90,7 @@ Track the location, physical state, and alignment of major characters across tim
 See [OUTSTANDING_QUESTIONS.md](../OUTSTANDING_QUESTIONS.md) for the active list of narrative contradictions and open design questions.
 
 ### Resolved Plot Threads (Recent Updates)
-- [x] **Lynn's Capacitor Role & Agency:** She intended a total solar system reset/mercy kill; Rahu sabotaged it into the Great Fry. Her spirit is gone, but her software legay (**AI Lynn**) remains in Lem's Aether-Drive.
+- [x] **Lynn's Capacitor Role & Agency:** She intended a total solar system reset/mercy kill; Rahu sabotaged it into the Great Fry. Her spirit is gone, but her software legay (**Khali**, the SI she named) remains in Lem's Aether-Drive.
 - [x] **Ajax's Consciousness Model:** He was shaken at the Moon but later recaptured and reset by the Core. He remains a loyal commander in Year 15 AT.
 - [x] **Rahu's Physical Form:** Rebuilt and reset by the Core after several years in stasis. He now leads missions to reclaim the "Fire Cities."
 - [x] **Dr. Vane's Status:** Surviving with the Core (Archivists) through the After Time. She was coerced into creating the Metal Vessels for "peaceful" reconstruction. At the finale (Chapter 61) she is erased decrypting the Glass Locket.

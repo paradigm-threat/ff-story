@@ -24,6 +24,7 @@ Catalog repo **`ff-story`** · branch **`main`** · publish origin **`pub1`**.
 |------|----------|
 | Consistency playbook (timelines, chapters, lore) | [`docs/AGENT_CONSISTENCY_CHECKLIST.md`](docs/AGENT_CONSISTENCY_CHECKLIST.md) |
 | AI ethics | [`docs/AI_ETHICS.md`](docs/AI_ETHICS.md) |
+| Story term for a built mind (SI) | [`docs/TERMINOLOGY_SI.md`](docs/TERMINOLOGY_SI.md) |
 | YA edition plan | [`docs/PLAN_YOUNG_ADULT.md`](docs/PLAN_YOUNG_ADULT.md) |
 | 13+ edition plan | [`docs/PLAN_13_PLUS.md`](docs/PLAN_13_PLUS.md) |
 | Chapter index | [`chapters/INDEX.md`](chapters/INDEX.md) |
@@ -32,4 +33,4 @@ Catalog repo **`ff-story`** · branch **`main`** · publish origin **`pub1`**.
 
 **Hard rules:** Never rewrite chapter **beats** except grammar/spelling/title when explicitly asked. Never invent calendar systems without updating **`world-building/facts.md`**.
 
-*Last updated: 2026-08-23*
+*Last updated: 2026-12-10*

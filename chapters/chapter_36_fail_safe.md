@@ -25,7 +25,7 @@ Lem and Myrr connect using an analog neural bridge, entering Lem's digital dream
 
 Analog neural bridge synchronization achieved via bi-manual cranial interface. Subject consciousness localized in internal dreamscape. Voidsman-unit Myrr observed the rigid architecture of the Core's digital heuristics. Myrr identified unnatural "digital markers" within the data-streams, characterizing them as parasitic. He performed a deep-scan of the battle-strategy and path-finding subroutines.
 
-TODO: Write Myrr's find in the clinical log without calling her AI-Lynn or a template of Lynn. He reaches Khali. She is the SI Lynn named, and she is not Lynn. He connects the Ait-Aman orders to a search for Lynn's data, and he calls the Core's methods witchcraft. That last word is his.
+TODO: Write Myrr's find in the clinical log without calling her AI-Lynn (archaic pre-Cataclysm label) or a template of Lynn. He reaches Khali. She is the SI Lynn named, and she is not Lynn. He connects the Ait-Aman orders to a search for Lynn's data, and he calls the Core's methods witchcraft. That last word is his.
 
 Myrr bypassed tertiary firewalls, accessing "King of the Gorgons" and "Lunar Cataclysm" data-packets. Visual data from the pyramid chamber (Year 0) was briefly re-manifested. Accessing these coordinates triggered a dormant fail-safe embedded by Administrator Drexler.
 

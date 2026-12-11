@@ -42,3 +42,16 @@ Used primarily by the **Voidsmen** of the White Forest.
 - **Scalar Cannon (Plasma Cannon):** A devastating weapon refitted onto **Ark Prime** (the Iron Pillar). It uses high-amplitude, low-voltage charges to penetrate any known material, causing rapid internal heating and vaporization.
     - **Invisible Strike:** The beam itself is invisible until it causes atmospheric ignition (plasma).
     - **Charging Glow:** The weapon's primary capacitor—a chamber of absolute zero-conductivity—glows with an extremely bright, blinding light during its seven-minute recharge cycle. This makes the weapon's status clear to anyone with a line of sight.
+
+## Planning note (SI_PLOT_FACTORS)
+
+Author planning. Not a rewrite of the technology above. Full note: [`docs/SI_PLOT_FACTORS.md`](../docs/SI_PLOT_FACTORS.md), sections 1 and 2. These points supersede conflicting framing where they differ.
+
+- The Core rebuilt digital technology from the Before Time. It built the psionic slaves and the city SIs.
+- The Core reuses one SI, because that is how the Core prefers it. Khali is a separate build and stays separate (section 3 of the same note).
+- The Hive city SI is a pacifier. It handles justice, conflict resolution, and locating criminals instantly. Citizens live in luxury with everything handled. The rebellion instinct atrophies because there is nothing to push against. Before Time memories are the only crack, and the Core suppresses those hardest.
+- The SI is based on the city's heroes. Rahu is the biggest. He enjoys the worship and the freedom from dealing with fans.
+- Cassia is an unwilling SI image. She has always protested the use of her artificial image, in the way a modern celebrity protests the use of theirs. She stays away from cities and prefers remote village missions. The northern villagers refuse TV and do not know her, and she likes that anonymity.
+- The survival-utility motif (SI as necessary as water or electricity) is planned and unwritten. Its only chapter traces are the "do not write yet" stubs in Chapters 22 and 57. Do not fill those stubs from this note.
+
+**Conflicts with current files.** This page has no city SI. It describes cable-trail digital networks, the Overseer Link, and Gorgon labor presented as a tamed service. [`world-building/characters/cassia_vane.md`](characters/cassia_vane.md) does not record an unwilling public image or a refusal of cities. [`world-building/characters/rahu.md`](characters/rahu.md) records Lamenter worship and field deployment, not enjoyment of a mediated fandom. The Chapter 22 and 57 stubs name a city voice and stop there.
