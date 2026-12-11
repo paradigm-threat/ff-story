@@ -1,3 +1,4 @@
+ba6f3b9 docs: drop the retired atlanta3 remote from publish instructions
 4d545c1 docs: record the SI notes without merging the lab branches
 55f9270 ci: publish the story tree to GitLab Pages
 56ee41a docs: freeze the 13+ draft as an archive

@@ -19,7 +19,7 @@ Three different things are easy to collapse into one "superintelligence," and th
 
 **Lem** is the Wood Vessel. His enhanced cognition in the files is the **HyperAware** profile (micro-observation, structural and trajectory reading) and a memory the Core cannot wipe (`world-building/facts.md`; `world-building/characters/lem.md`). The POV rule treats that memory as objective perfect recall (`.github/copilot-instructions.md`). Nothing in world-building labels Lem an SI. Gorgons call him **the Architect**. Allies call him a map-maker and strategist. The Core calls him a drift vessel and, earlier, a lemon.
 
-A fourth mind sits beside them and is easy to miss. Chapter 22 and Chapter 57, in notes that are not yet prose, give Hive citizens a **city SI**: a voice they trust as a person, defer decisions and memories to, and panic without. It is not identified as Khali, Lynn, or Lem.
+A fourth mind sits beside them and is easy to miss. Chapter 22 and Chapter 57, in notes that are not yet prose, give Hive citizens a **city SI**: a voice they trust as a person, defer decisions and memories to, and panic without. It is not identified as Khali, Lynn, or Lem. The later decision is [`SI_PLOT_FACTORS.md`](SI_PLOT_FACTORS.md) section 1: citizens are used to that SI refusing them, and the Core SI promotes division of gender, age, skin color, and other divisions in the name of wiping such division out. Those details are not in the chapter notes.
 
 Other minds exist and are not this catalog's subject, except where someone has to supply what they cannot: the Gorgon hivemind, Metal Vessel data-synchronization, Cassia Vane's harmonic briefings, Anton Drexler's remote keys, Elowen Vane's human and later Synodic record-keeping. The mission HUD and the Neural Bridge are Core controls. They are not Khali, and they are not Lem choosing.
 
@@ -164,7 +164,7 @@ Manuscripts repeat the chapter drafts. Citations point at the chapter or lore fi
 - **Who relies on it:** Hive citizens on the Archipelago walk out of the museum.
 - **What it provides:** The city at their command: convenience, decisions, recall, opinions. They try to mirror its perfection. The comfort is how the Core won them.
 - **When it is absent:** "A citizen caught in a bad moment with that voice absent falls into a complete panic and needs it to talk them through." They look defenseless against Core narratives. Exact incidents are TBD. The instruction in the beat is not to write the lines yet.
-- **Canon status:** TODO inside a chapter plan. The drafted prose of Chapter 22 does not contain the walk. This is the earliest statement of SI-as-utility in the civic sense, and it is not Lynn, Khali, or Lem. Pending idea #43 (Khali unavailable at low energy) is a different limit and is not canon (`docs/PENDING_IDEAS.md`).
+- **Canon status:** TODO inside a chapter plan. The drafted prose of Chapter 22 does not contain the walk. This is the earliest statement of SI-as-utility in the civic sense, and it is not Lynn, Khali, or Lem. Pending idea #43 (Khali unavailable at low energy) is a different limit and is not canon (`docs/PENDING_IDEAS.md`). [`SI_PLOT_FACTORS.md`](SI_PLOT_FACTORS.md) section 1 is the later decision: the same SI also refuses fishy, dubious, or "against the core beliefs" requests, takes sides in murky social fights, and is biased toward Core values that divide the citizenry in the name of ending division. That decision is not in this beat.
 
 ### 13. The Core tries to own his memory
 
@@ -312,7 +312,7 @@ Checked against `docs/LOCKET_RETCON.md`, `docs/FINAL_MISSION_ROSTER.md`, and `do
 
 6. **Witch Maya's origin.** Lynn's file: spirit-signature, silent, no acknowledgment of the living. Chapter 51: Khali's inception, using Lem's memories, and he follows her. The lost-detail outline this replaced was "AI Lynn" re-embodying the original architect. The roster is consistent only about the exit: after Cradle Zero she is not in the final fight.
 
-7. **The city SI is a separate utility.** Chapters 22 and 57. Unnamed, unwritten, and already doing the "essential as water or electricity" job. It contradicts a premise that nobody else has an SI. It may be meant as Khali distributed through the Hive, as a Core product, or as the mesh personified. The files do not choose. "The same dependence" in Chapter 57 has no drafted antecedent.
+7. **The city SI is a separate utility.** Chapters 22 and 57. Unnamed, unwritten, and already doing the "essential as water or electricity" job. It contradicts a premise that nobody else has an SI. The chapter files do not say whether that voice is Khali distributed through the Hive, a Core product, or the mesh personified. [`SI_PLOT_FACTORS.md`](SI_PLOT_FACTORS.md) section 1 treats it as one Core SI, separate from Khali, and records the refusals and the bias. "The same dependence" in Chapter 57 has no drafted antecedent.
 
 8. **Two Great Refusals.** Timeline: Chapter 24, he breaks slave protocols and joins the resistance. Chapter 24 text: he hides his memory and plays the loyal soldier. Chapter 39: he refuses the resistance and the Core. The timeline's Years 15–24, with the North independent under Lem and Arlo, overlap the five-year exile in which he is in neither camp.
 

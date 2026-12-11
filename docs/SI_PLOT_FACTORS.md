@@ -1,6 +1,7 @@
 # SI as Survival Utility — Plot-Factor Notes
 
 **Status:** Author planning notes. Not drafted into chapter or manuscript prose.
+**2026-12-11:** Section 1 now records that Core citizens are used to the city SI refusing them, and that the SI promotes division in the name of ending it. Chapters were not rewritten.
 **Authority:** The decisions in the five sections below are the author's. Where they disagree with a file already on `main`, the author's note stands. Each disagreement is listed under **Conflicts with current files** and is not resolved here.
 **Terminology:** The story's word for a built mind is **SI**. The author's phrase "unwilling AI image" is recorded here as **unwilling SI image**.
 
@@ -18,11 +19,15 @@ Annotated from this note:
 
 The Hive city SI handles justice, conflict resolution, and locating criminals instantly. Citizens have luxurious lives with everything handled, and the rebellion instinct atrophies because there is nothing to push against. Before Time memories are the only crack, and the Core suppresses them hardest.
 
+Citizens are used to that SI as something essential that takes care of everything. They are also used to it passing judgment. It often tells them it will not help with something fishy, dubious, or "against the core beliefs." They are used to being told no when they want to invent something, send a lot of messages to people, protest anything, or help with anything that could be considered a crime. The SI takes sides in social fights, including murky ones, and tells people when they are wrong.
+
+The Core SI is biased toward Core values. Those values divide and conquer the citizenry. The bias includes promoting divisions of gender, age, skin color, and other divisions, all in the name of wiping out such division and providing a utopia.
+
 The SI is based on the city's heroes. The biggest is Rahu, who enjoys the worship and the freedom from dealing with fans. Cassia is an unwilling SI image: she has always protested the use of her artificial image, similar to modern celebrities. She stays away from cities entirely and prefers remote village missions because the northern villagers refuse to watch TV and don't know her. She likes that anonymity.
 
 The Core reuses one SI because that is how the Core prefers it.
 
-**Cross-references.** The only lines already in the chapter plans are the unwritten city-SI stubs in [`chapters/chapter_22_ashwood.md`](../chapters/chapter_22_ashwood.md) (beat 14) and [`chapters/chapter_57_outreach.md`](../chapters/chapter_57_outreach.md) (beat 4). Those stubs say citizens defer decisions, recall, and opinions to a city voice, mirror its perfection, and panic when it is absent. They do not yet name justice, criminal location, or a hero's face. The Thousand-Year Fallacy and the museum narrative in Chapter 22 are the existing suppression of Before Time memory. Lamenter worship of Rahu is in [`world-building/characters/rahu.md`](../world-building/characters/rahu.md) and [`world-building/society.md`](../world-building/society.md). Cassia's field work in the north is already staged (Ground Wire; the Ait-Aman delegation in Chapter 48).
+**Cross-references.** The only lines already in the chapter plans are the unwritten city-SI stubs in [`chapters/chapter_22_ashwood.md`](../chapters/chapter_22_ashwood.md) (beat 14) and [`chapters/chapter_57_outreach.md`](../chapters/chapter_57_outreach.md) (beat 4). Those stubs say citizens defer decisions, recall, and opinions to a city voice, mirror its perfection, and panic when it is absent. They do not yet name justice, criminal location, a hero's face, the refusals above, or the bias that promotes division in the name of ending it. The Thousand-Year Fallacy and the museum narrative in Chapter 22 are the existing suppression of Before Time memory. Lamenter worship of Rahu is in [`world-building/characters/rahu.md`](../world-building/characters/rahu.md) and [`world-building/society.md`](../world-building/society.md). Cassia's field work in the north is already staged (Ground Wire; the Ait-Aman delegation in Chapter 48).
 
 **Conflicts with current files.**
 
@@ -99,4 +104,4 @@ This motif exists only as "do not write yet" stubs.
 
 **Cross-references.** [`chapters/chapter_22_ashwood.md`](../chapters/chapter_22_ashwood.md) beat 14 and [`chapters/chapter_57_outreach.md`](../chapters/chapter_57_outreach.md) beat 4. Both say the incidents are TBD and instruct the drafter not to write the lines yet. Chapter 22 is the dependence while the voice is present. Chapter 57 is the same dependence after "the city SI" is gone: citizens cannot decide, cannot recall without computer memory, and panic when nothing talks them through a bad moment.
 
-**Conflicts with current files.** None inside those two beats; they are the stubs, and the prose drafts under them do not contain the motif. The beats also do not yet carry the pacifier details in section 1 (justice, instant location of criminals, Rahu's image, Cassia's unwilling image). Those details are author planning in this file. They are not a reason to fill the stubs.
+**Conflicts with current files.** None inside those two beats; they are the stubs, and the prose drafts under them do not contain the motif. The beats also do not yet carry the pacifier details in section 1 (justice, instant location of criminals, Rahu's image, Cassia's unwilling image, the refusals, or the bias that promotes division in the name of ending it). Those details are author planning in this file. They are not a reason to fill the stubs.

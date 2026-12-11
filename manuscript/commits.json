@@ -1,5 +1,10 @@
 [
     {
+        "hash": "ba6f3b9",
+        "date": "2026-12-10",
+        "message": "docs: drop the retired atlanta3 remote from publish instructions"
+    },
+    {
         "hash": "4d545c1",
         "date": "2026-12-10",
         "message": "docs: record the SI notes without merging the lab branches"
@@ -93,10 +98,5 @@
         "hash": "6ffcb0c",
         "date": "2026-12-08",
         "message": "docs: correct the final-mission roster against Chapter 61"
-    },
-    {
-        "hash": "9abee74",
-        "date": "2026-12-08",
-        "message": "Add FINAL_MISSION_ROSTER.md and lunar-mission-debate TODO to Ch 57"
     }
 ]
