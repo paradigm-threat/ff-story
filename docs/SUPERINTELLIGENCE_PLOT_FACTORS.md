@@ -324,7 +324,7 @@ Checked against `docs/LOCKET_RETCON.md`, `docs/FINAL_MISSION_ROSTER.md`, and `do
 
 12. **`world-building/relics.md` says "Lynn Vane."** The Water Vessel's file does not. The grain medium is Elowen's. The hidden databases are Lynn's. The surname ties the archive to the wrong family unless a revision intends a connection the character file never states.
 
-13. **Leftover "AI."** `manuscript/synopsis.md` on the Chapter 49 duel ("AI shadow of Lynn"). Chapter 51's integration line ("pre-existing AI"). Chapter 17's revision note ("the AI's debrief"). `docs/PENDING_IDEAS.md` items #43 and #44 still say "ai lynn." Story text that is current should say Khali or SI. Notes about the writing tools are a different vocabulary and were left alone.
+13. **Leftover "AI."** `manuscript/synopsis.md` on the Chapter 49 duel ("AI shadow of Lynn"). Chapter 51's integration line ("pre-existing AI"). Chapter 17's revision note ("the AI's debrief"). `docs/PENDING_IDEAS.md` items #43 and #44 now say Khali. Story text that is current should say Khali or SI. Notes about the writing tools are a different vocabulary and were left alone.
 
 14. **Chapter 40's dual POV** conflicts with the Lem-only rule. The Arlo half of the exile is written as if the book can see it directly. Under the rule, Lem learns it later or not at all. That changes what "the others were lost" is allowed to show.
 
@@ -354,7 +354,7 @@ These are gaps and setup problems. They are not decisions.
 
 - **Early setup that was deleted.** `docs/LOST_DETAIL_V0.10.40.md` records a removed outline in which Novak orders Lem reconditioned as a cognitive architect for city expansion, later replaced on the page by "map the expansion of Cradle City." That beat is the missing link between his mind and the city voice. It is not current canon. Reopening it would collide with Cassia's naming of Ashwood and with his hidden memory, so it needs a new home if it comes back. It should not be pasted in as fact.
 
-- **Pending, not canon.** `docs/PENDING_IDEAS.md`: #11, he learns too quickly in battle (HyperAware exists; the problem-beat does not). #43, Khali unavailable at low energy (would give her absences a physical cause the plot does not yet use). #44, she listens to music (no support in the chapters). #27, a visit to the suburbs or to the African site where she was named. The naming is asserted from Chapter 8 onward and never shown.
+- **Pending, not canon.** `docs/PENDING_IDEAS.md`: #11, he learns too quickly in battle (HyperAware exists; the problem-beat does not). #43, Khali unavailable at low energy, now a Chapter 28 TODO tied to Lem's own frame failing after dark; the earlier Chapter 27 wording is kept under that item and is not the plant. #44, she listens to music, now unwritten TODOs in Chapters 22 and 40. #27, a visit to the suburbs or to the African site where she was named. The naming is asserted from Chapter 8 onward and never shown.
 
 - **Locket surname and the two ending texts.** "Lynn Vane" in `world-building/relics.md` needs a confirmation or a correction before a prose pass leans on it. Chapter 61's YA draft should not be mined for the shard rule; the beats and `docs/LOCKET_RETCON.md` are the settled note, and they still are not the drafted scene.
 

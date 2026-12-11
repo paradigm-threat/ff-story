@@ -107,7 +107,7 @@ End of Transmission.
 - **The Fatal Decryption:** She knew the three outcomes — never look (safe), look and find nothing (safe), look and find what she sought (killed before warning anyone) — and chose to look. The read erases her. She never delivers the message herself. The death is the discovery.
 
 **Rahu:**
-- **The Stun:** Contact gives him the full record, and it proves the 1971 remote detonation. He gives up. He says Anton misled him into a religious war against a witch, and that the evil was the way the technologies were used. He cannot continue the fight. The chapter does not say whether he lives afterward.
+- **The Stun:** He picks up a shard, and the record proves the 1971 remote detonation. He realizes Anton covered up that part of his memory. He gives up. He does not have to speak. He cannot continue the fight. The chapter does not say whether he lives afterward. The frozen 13+ draft still has him say the religious-war sentence, and that draft is not current.
 - **The Distinction:** His first breakdown came from Lem's lived memory and from Khali's account of Lynn's plan. Khali could not supply this order. Her store was purged of it. This stun is the 1971 record.
 
 **Anton Drexler:**

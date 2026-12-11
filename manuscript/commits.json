@@ -1,5 +1,10 @@
 [
     {
+        "hash": "d3ca427",
+        "date": "2026-12-11",
+        "message": "docs: mark Rahu's redacted-memory realization as done"
+    },
+    {
         "hash": "59966a6",
         "date": "2026-12-11",
         "message": "todo: anchor Khali low-energy blackout to ch27 signal block (PENDING_IDEAS #43)"
@@ -93,10 +98,5 @@
         "hash": "bcf29bb",
         "date": "2026-12-08",
         "message": "docs: update the locket-retcon watchpoint to the revised note"
-    },
-    {
-        "hash": "1fae3d0",
-        "date": "2026-12-08",
-        "message": "Revise locket retcon: Elowen stays in room, warning line, Myrr's insistence, silence, timing logic"
     }
 ]

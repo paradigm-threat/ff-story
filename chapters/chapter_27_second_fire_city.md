@@ -6,7 +6,7 @@
 ## Synopsis
 The mission to clear the second Fire City turns into a lethal trap. As the fire barrier reignites, the Metal Vessels are incapacitated, but Lem discovers a unique ability to survive the flames by using his own internal material as fuel. Once inside, he finds Rahu imprisoned. A Gorgon identifies Lem as "The Architect," the creator of their cities, and warns him that he has been turned into a Core puppet. The resulting conflict between the Gorgon's truth and Rahu's programming triggers Rahu's remote reclamation protocol, causing him to explode. Recognizing Lem's history, the Gorgons block his Core signal and escort him to the edge of the city, releasing him into the wilderness with a defiant message for his former masters.
 
-## Chapter Beats:
+**Chapter Beats:**
 1. **The Lead Shielding:** Upon reaching the second city, Rahu dons his lead suit and enters the fire barrier alone, as the Metal Vessels lack the internal heat resistance to survive the transition.
 2. **The Silence:** Rahu's signal is lost as he enters the flames, leaving the rest of the team to wait outside for the barrier to drop.
 3. **The Trap Springs:** Believing the mission is proceeding as before, the team moves to enter the second city when the fire dies down; however, they are suddenly engulfed in massive heat as the firewall turns back on.
@@ -17,9 +17,8 @@ The mission to clear the second Fire City turns into a lethal trap. As the fire 
 8. **The History Lesson:** The Gorgon explains that they could not have built the cities without Lem and that they all operate under subroutines that enforce the Core's will—a revelation that causes Rahu immense agitation.
 9. **Remote Reclamation:** As Rahu's internal programming clashes with the Gorgon's words, he enters a state of logical failure. The remote reclamation protocol triggers, causing Rahu to writhe in pain before violently detonating. TODO: This beat names a remote blast. Chapter 21 does not call the Fire City collapse a remote detonation, and the 1971 order is proved only by the locket. Confirm whether this second-city blast is a different event that may keep the name. Do not rename it in this pass.
 10. **The Signal Block:** To avoid a similar fate for Lem, the Gorgon agrees to implement a signal block, shielding Lem from the Core's remote detection.
-11. **TODO - Khali Low-Energy Blackout (PENDING_IDEAS #43):** With Lem's Core signal severed and no power infrastructure in the wilderness, Khali — operating independently from the Aether-drive — loses her power source and goes dark. This is the first time Lem experiences her absence. Plant the beat immediately after the signal block: Lem notices the silence where Khali's background processes used to run, music loops cut mid-phrase, data analysis halted. Do not resolve it here; the full pattern-realization comes in Chapter 40 (Silent Gardener years) and the first-notice beat is in Chapter 22. Cross-reference PENDING_IDEAS.md item 43.
-12. **Release into the Wild:** The Gorgons escort Lem's cage to the edge of the city, temporarily dropping the flames to let him out.
-13. **The Final Reminder:** Before Lem departs into the wilderness, the Gorgons give him a message for the Core: they will never lose another Fire City.
+11. **Release into the Wild:** The Gorgons escort Lem's cage to the edge of the city, temporarily dropping the flames to let him out.
+12. **The Final Reminder:** Before Lem departs into the wilderness, the Gorgons give him a message for the Core: they will never lose another Fire City.
 
 **YA Progress:** 34% (341/1000 words)
 **13+ Progress:** 56% (560/1000 words)
@@ -84,7 +83,7 @@ I was cast out into the desert. Behind me, the city vanished behind a wall of wh
 ✅ **The Thermal Barrier:**
 - A high-resonance defensive field that is lethal to Metal Vessels but can be navigated by a specialized Wood Vessel.
 
-## Tone (13_PLUS):
+✅ **Tone (13_PLUS):**
 - High-stakes, existential, and cinematic. The chapter serves as the climax of Lem's time as a Core soldier.
 
 ## Revision Notes (13_PLUS)

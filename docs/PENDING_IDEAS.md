@@ -145,7 +145,8 @@ When an idea is accepted into canon: update the relevant world-building or chapt
 - [ ] **#43 — Khali (the SI) not available in low energy**
   - **Validation:** Khali persists in Lem's Aether-drive; energy-availability limits not specified.
   - **Suggested home:** `world-building/characters/lynn.md`.
-  - **Chapter anchor:** Chapter 27, The Second Fire City. After Rahu is destroyed by the remote reclamation protocol and the Gorgons block Lem's Core signal, Lem is stranded in the wilderness with his Hive connection severed. This is where Khali goes dark — no power to sustain her, and Lem experiences the absence directly.
+  - **Chapter anchor:** Chapter 28, Dead Zone, beat 4. When night shuts Lem's frame down for lack of sunlight, Khali goes dark with him because she is in his Aether-drive. The limit is his energy. Do not call it the first absence. Do not write the lines yet.
+  - **Earlier wording, kept:** Chapter 27, The Second Fire City. After Rahu is destroyed by the remote reclamation protocol and the Gorgons block Lem's Core signal, Lem is stranded in the wilderness with his Hive connection severed. This is where Khali goes dark — no power to sustain her, and Lem experiences the absence directly. The beat that was removed from Chapter 27 also said: with the Core signal severed and no power infrastructure in the wilderness, Khali, operating independently from the Aether-drive, loses her power source and goes dark; Lem notices the silence where her background processes used to run, music loops cut mid-phrase, data analysis halted. That wording is not the current plant.
 
 - [ ] **#44 — Khali (the SI) listens to music**
   - **Validation:** Not in canon.

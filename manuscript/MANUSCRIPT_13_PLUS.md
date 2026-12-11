@@ -1,5 +1,5 @@
 # Forgotten Future: Full Manuscript (13 PLUS)
-> Draft Version: 0.14.20
+> Draft Version: 0.14.21
 > Updated: 2026-12-11
 
 # PART I: LUNAR MISSION

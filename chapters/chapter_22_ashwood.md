@@ -34,6 +34,7 @@ On the Archipelago floating islands, Lem meets Cassia, who becomes his guardian 
     - Incident 2: A white marine seizing control of a transport bus from a segregationist driver to ensure all recruits boarded in their original order.
 25. TODO: Detail the "Great Fry" and its impact on the African continent as a catalyst for the Core's rise and the Archipelago's creation.
 26. TODO: Emphasize that the Core's leadership was mostly white and their role in the evacuation's racial dynamics.
+27. TODO: PENDING_IDEAS #44, not canon. Do not write the lines yet. First notice: Lem alone on the Archipelago under Cassia's care has quiet hours to register that Khali runs on a schedule — music, data analysis, and the same rhythms Lynn used in the past. The full routine is the Chapter 40 TODO. Item 44 stays unchecked.
 
 **YA Progress:** 36% (364/1000 words)
 **13+ Progress:** 65% (650/1000 words)
