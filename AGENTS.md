@@ -14,7 +14,7 @@ Catalog repo **`ff-story`** · branch **`main`** · publish origin **`pub1`**.
 | 2 | **`git push pub1 HEAD:main`** first — server waits for mesh; **push failure = publish failed**. |
 | 3 | **`git push gitlab HEAD:main`** after pub1 succeeds. |
 
-**`atlanta3` is legacy** — use **`pub1`** / **`gitlab`** only.
+Do not add an `atlanta3` remote. That Linode name is retired (`relay-gateway/docs/RELAY_INFRA_OPS.md`). Publish with **`pub1`** and **`gitlab`** only.
 
 ---
 

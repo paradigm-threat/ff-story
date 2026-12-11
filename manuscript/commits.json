@@ -1,5 +1,10 @@
 [
     {
+        "hash": "4d545c1",
+        "date": "2026-12-10",
+        "message": "docs: record the SI notes without merging the lab branches"
+    },
+    {
         "hash": "55f9270",
         "date": "2026-12-09",
         "message": "ci: publish the story tree to GitLab Pages"
@@ -93,10 +98,5 @@
         "hash": "9abee74",
         "date": "2026-12-08",
         "message": "Add FINAL_MISSION_ROSTER.md and lunar-mission-debate TODO to Ch 57"
-    },
-    {
-        "hash": "df1149b",
-        "date": "2026-12-08",
-        "message": "docs: align continuity with the Chapter 61 beat correction"
     }
 ]
