@@ -57,10 +57,6 @@ When an idea is accepted into canon: update the relevant world-building or chapt
   - **Validation:** Myrr reaches the lunar climax with the crew; an early "decides" motivation beat may still be needed.
   - **Suggested home:** `world-building/characters/myrr.md`; late-arc chapter beats before Mission Sideflash lunar phase.
 
-- [ ] **#39 — rahu and Anton foiled by redacted memory**
-  - **Validation:** Memory Clash, remote detonation, and Archive Reset exist; a sharpened "foiled by redacted memory" beat is missing.
-  - **Suggested home:** `world-building/characters/rahu.md`, `world-building/characters/anton_drexler.md`, Extinguish / final-arc beats.
-
 - [ ] **#41 — arguing over the past**
   - **Validation:** Recurring theme (Arlo / Kiran / Cassia); no single focused scene flagged as the home for this idea.
   - **Suggested home:** Archipelago or Ait-Aman diplomacy chapter beats.
@@ -159,6 +155,9 @@ When an idea is accepted into canon: update the relevant world-building or chapt
 ---
 
 ## Done in canon (reference only)
+
+- [x] **#39 — rahu and Anton foiled by redacted memory**
+  - **Evidence:** Rahu realizes Anton covered up the remote-detonation part of his memory. Anton's crew cut the 1971 order out of every memory they restored to him. Chapter 61 synopsis and beat 10; `docs/LOCKET_RETCON.md` (writer context); `docs/PSIONIC_KNOWLEDGE_EXCHANGE.md`; `world-building/characters/rahu.md` (Final Defeat); `world-building/characters/anton_drexler.md` (Finale). He does not have to say it.
 
 - [x] **#9 — ff remote viewing session thought it was a memory of the past but it's real time**
   - **Evidence:** Lem remote-views White Forest sanitization from stasis; later refuses remote-view for the pilgrimage. Manuscript / late Path of Fragments chapters.
