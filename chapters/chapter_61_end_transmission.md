@@ -23,7 +23,7 @@ Inside the Lunar Pyramid, the enemy fights in rounds. Each time Lem and Myrr cle
 
 **Structural choice:** TODO: The old structural note said she decrypts the grain in beat 6 and that this is the first reading. That note is abandoned. Chapter 60 still keeps the locket sealed. The reading is the raw-signal pull in the break, per `docs/LOCKET_RETCON.md`.
 
-**YA note / TODO:** The Young Adult draft below still follows the previous ending, including the contact transfer and the religious-war sentence. It is not current. The beats above supersede it. Do not expand it back into a last-moment handoff, Elowen surviving to narrate a decryption, Rahu erased by a Spirit-Matter discharge, or Anton Drexler fleeing in a shuttle.
+**YA note / TODO:** The Young Adult draft below is the short status log. It is the current readable edition. It does not contain the contact transfer or the religious-war sentence. The frozen 13+ draft still does. The beats above supersede that 13+ draft. Do not expand the Young Adult log back into a last-moment handoff, Elowen surviving to narrate a decryption, Rahu erased by a Spirit-Matter discharge, or Anton Drexler fleeing in a shuttle.
 
 **YA Progress:** 32% (316/1000 words)
 **13+ Progress:** 100% (1269/1000 words)

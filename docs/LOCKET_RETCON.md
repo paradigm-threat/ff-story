@@ -4,7 +4,7 @@
 **Rationale:** The two branch notes disagreed. One reordered the handoff, the fall, the extraction, and the refusal. The other hid Lem's motive during the surrender. This file keeps both as events and constraints. Motives stay writer context. They are not lines to speak. The final record crosses when Rahu picks up a shard of the defeated Lem. That is the manual rule for any defeated Synodic: the knowledge moves on the pickup, not on the destruction. Chapter 20 is the same touch. There is no automatic transfer.
 **Cross-reference:** `docs/FINAL_MISSION_ROSTER.md`, `docs/PSIONIC_KNOWLEDGE_EXCHANGE.md`, `docs/OUTSTANDING_QUESTIONS.md`, Chapter 61.
 
-Chapter 61 still shows the previous ending, including a spoken religious-war sentence. Leave that draft until the prose pass. Do not treat the draft and this note as current at the same time.
+The beats of Chapter 61 match this note. The Young Adult draft is the short status log and does not speak the old ending. The frozen 13+ draft still shows the previous ending, including a spoken religious-war sentence. Do not treat that 13+ draft and this note as current at the same time.
 
 ## Core Principle
 

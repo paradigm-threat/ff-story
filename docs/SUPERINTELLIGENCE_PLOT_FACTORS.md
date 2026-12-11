@@ -123,12 +123,12 @@ Manuscripts repeat the chapter drafts. Citations point at the chapter or lore fi
 
 ### 8. The debrief, the multi-shard sight, the turn toward Earth
 
-- **Reference:** `chapters/chapter_16_fragments.md` (Chapter 16, "Fragments"), synopsis and beats 1–8. `chapters/chapter_17_paths.md` (Chapter 17, "Paths"), HyperAware beats, and the 13+ line "Khali locked onto the terrestrial resonance, and the transit began." Revision note in Chapter 17 still says "the AI's debrief."
+- **Reference:** `chapters/chapter_16_fragments.md` (Chapter 16, "Fragments"), synopsis and beats 1–8. `chapters/chapter_17_paths.md` (Chapter 17, "Paths"), HyperAware beats, and the 13+ line "Khali locked onto the terrestrial resonance, and the transit began." The Chapter 17 revision note now says "the SI's debrief."
 - **Intelligence:** Khali for status, name, the Rahu file, Elowen's upbringing, and the beacon explanation. Lem's HyperAware for seeing the chamber and the Moon base from every shard at once.
 - **Who relies on it:** Lem. The Core is trying to collect the shards and does not have this view. He uses it to leave them.
 - **What it provides:** Mission failure ("the Great Fry was incomplete"). Her name, Khalida, given in Africa. The only Rahu file she still holds: captured, put back under the Core, memory wiped. She does not say remote detonation and does not pretend the file matches the Rahu he just watched remember Lynn. She warns that the beacons which should have guided a reincarnation have been silenced. He refuses the path back to the Core.
 - **When it is absent:** The purged detonation record is already an absence. It becomes decisive in entries 11 and 22. `world-building/facts.md` says she lacks the original spirit's emotional depth or independence. Chapter 16 depicts a bounded archivist, which fits that sentence. Chapter 51 does not (entry 19).
-- **Canon status:** Plan plus drafts. Aligned with `world-building/characters/rahu.md` on what she is allowed to know. The Chapter 17 revision note's "AI" is leftover terminology. `docs/PSIONIC_KNOWLEDGE_EXCHANGE.md` says the Moon-opening salvage is not the knowledge-pickup scene. Technicians gathering shards here is that salvage.
+- **Canon status:** Plan plus drafts. Aligned with `world-building/characters/rahu.md` on what she is allowed to know. The Chapter 17 revision note now says the SI's debrief. `docs/PSIONIC_KNOWLEDGE_EXCHANGE.md` says the Moon-opening salvage is not the knowledge-pickup scene. Technicians gathering shards here is that salvage.
 
 ### 9. The locket, an archive outside either mind
 
@@ -213,19 +213,19 @@ Manuscripts repeat the chapter drafts. Citations point at the chapter or lore fi
 
 ### 18. The map-maker uses her script
 
-- **Reference:** `chapters/chapter_49_duel.md` (Chapter 49, "Duel"), synopsis, beats 7–10, and the 13+ line "But I possessed the one thing Rahu's sanitized memory lacked: the Water-Counter script." `manuscript/synopsis.md` still summarizes that script as "learned from the AI shadow of Lynn."
+- **Reference:** `chapters/chapter_49_duel.md` (Chapter 49, "Duel"), synopsis, beats 7–10, and the 13+ line "But I possessed the one thing Rahu's sanitized memory lacked: the Water-Counter script." `manuscript/synopsis.md` summarizes that script as learned from Khali (the SI).
 - **Intelligence:** Lem's unedited Moon memory, used as tactics, plus a Water-Counter script learned from Khali. Allies knew him for recon and strategy, and for refusing to fight in the North.
 - **Who relies on it:** The Voidsmen and Ait-Aman, once Rahu is inside the perimeter and the Tree Army's interception of the false-flag Gorgons is no longer enough.
 - **What it provides:** An ambush, a shattering that is not a death, three synthesized bodies running her pattern, then a stasis cannon. The valley gets a reprieve.
 - **When it is absent:** The synopsis says he had recently refused to fight. The chapter does not show that earlier refusal as its own scene, or show the valley failing during it. His reputation as a non-combatant is the trace. Beat 8's TODO (someone tries to argue Rahu out of the Core's defensive script, and loses) is unwritten.
-- **Canon status:** Plan plus a short YA draft and a longer 13+ draft. The chapter file says Khali. `manuscript/synopsis.md` still says "AI shadow of Lynn," which the terminology rule retires. `docs/FINAL_MISSION_ROSTER.md` does not remove this battle; Arlo is already dead by the lunar raid, burned with Ait-Aman in Chapter 50, so this duel is earlier. Chapter 49's header says Year 22 AT and Chapter 50 is the pillar that kills the village. The year labels are tight against the roster and were not re-audited for this catalog.
+- **Canon status:** Plan plus a short YA draft and a longer 13+ draft. The chapter file and `manuscript/synopsis.md` both say Khali (the SI). `docs/FINAL_MISSION_ROSTER.md` does not remove this battle; Arlo is already dead by the lunar raid, burned with Ait-Aman in Chapter 50, so this duel is earlier. Chapter 49's header says Year 22 AT and Chapter 50 is the pillar that kills the village. The year labels are tight against the roster and were not re-audited for this catalog.
 
 ### 19. Khali weaves a phantom into Witch Maya
 
 - **Reference:** `chapters/chapter_51_specter.md` (Chapter 51, "Specter"), synopsis, beats 2–3, and the world-building lines "Inception Procedure" and "The Witch Maya."
 - **Intelligence:** Khali. She detects the phantom, explains it, and weaves her history into it.
 - **Who relies on it:** The phantom, which she stabilizes so the Core's filters cannot delete it. Lem follows the result because he will not let her go alone. The Core's snares are trying to capture the same signature.
-- **What it provides:** A new consciousness the chapter calls the Witch Maya: lunar-mission memory, plus a recognition of Arlo taken from Lem's memories. She goes to Cradle Zero in a fury. The integration line still defines the method as weaving a signature "into a pre-existing AI or neural-matrix."
+- **What it provides:** A new consciousness the chapter calls the Witch Maya: lunar-mission memory, plus a recognition of Arlo taken from Lem's memories. She goes to Cradle Zero in a fury. The integration line defines the method as weaving a signature into a pre-existing SI or neural-matrix.
 - **When it is absent:** If she had not bound it, the chapter says the Hive would fragment and redact the signature. That is her own tactical claim, reported by Lem. There is no second witness.
 - **Canon status:** Plan plus drafts. Conflicts with `world-building/characters/lynn.md`, section 5, where Witch Maya is an unstable manifestation of Lynn's spirit-signature, never speaks, and does not acknowledge Lem. Chapter 51 has Khali synthesize the entity and has Lem accompany her. It also conflicts with the TODO in Chapter 36 that Khali is not Lynn and not a template. `docs/LOST_DETAIL_V0.10.40.md` records an older outline in which "AI Lynn" performs the Inception and Maya, "the original 21st-century architect," re-emerges in full. The current chapter is that outline with Khali's name on it. `docs/FINAL_MISSION_ROSTER.md` says Witch Maya exits as a physical presence after Cradle Zero and is not on the lunar raid. `docs/LOCKET_RETCON.md` does not use this synthesis.
 
@@ -254,7 +254,7 @@ Manuscripts repeat the chapter drafts. Citations point at the chapter or lore fi
 - **Who relies on it:** Rahu, who picks up a piece because he has to know. Anton, who after Chapter 20 knows a touch can pass knowledge and, in the retcon, orders the pieces frozen and forbids the touch. The broadcast's later hearers, unnamed in these notes.
 - **What it provides:** At Chapter 20, unexpected knowledge. Contents unset. Not the ending's betrayal. At Chapter 61, the 1971 remote-detonation order, cross-referenced too densely to deny, which Drexler's crew had cut out of every memory they restored to Rahu. He drops the piece, drops the gun, and walks away. Lem then has the window to broadcast. Whether Rahu survives the stun is unset.
 - **When it is absent:** Destruction does not pour the knowledge out. Khali's purged store cannot produce this order; Chapter 21's collapse came from Lem's lived memory and from her account of Lynn's plan, and the chapter does not name it a detonation. Myrr's earlier reach into the same lived memory broke the interface and injured him (Chapter 36). The past is trapped on purpose.
-- **Canon status:** The beats and the two planning docs agree with each other and disagree with the drafted YA prose. The YA note in Chapter 61 says that draft still uses a contact transfer and a spoken religious-war sentence, and that the beats supersede it. `docs/OUTSTANDING_QUESTIONS.md` records the same split. Do not treat the draft and `docs/LOCKET_RETCON.md` as current together. The Chapter 20 pickup is a TODO, not prose.
+- **Canon status:** The beats and the two planning docs agree. The Young Adult draft is the short status log. The frozen 13+ draft still uses a contact transfer and a spoken religious-war sentence, and the beats supersede it. `docs/OUTSTANDING_QUESTIONS.md` records the same split. Do not treat that 13+ draft and `docs/LOCKET_RETCON.md` as current together. The Chapter 20 pickup is a TODO, not prose.
 
 ---
 
@@ -318,13 +318,13 @@ Checked against `docs/LOCKET_RETCON.md`, `docs/FINAL_MISSION_ROSTER.md`, and `do
 
 9. **Final-mission motive.** Lem's file: moral choice over Khali's directive. Chapter 57 and the roster: he goes because of Anton's broadcast through Elowen. The directive is not in the debate note. The roster also says he does not show up; the TODO has him explain the capture risk. Both say the mission stops because the others cannot go without him.
 
-10. **Which text of the ending is current.** Beats of Chapter 61, `docs/LOCKET_RETCON.md`, and `docs/PSIONIC_KNOWLEDGE_EXCHANGE.md`: knowledge moves when a shard is picked up; Khali cannot supply the 1971 order; Rahu walks away; the religious-war sentence is writer context. The YA draft of Chapter 61 still transfers the record on contact and speaks that sentence. The chapter says the draft is not current. `docs/OUTSTANDING_QUESTIONS.md` repeats the warning.
+10. **Which text of the ending is current.** Beats of Chapter 61, `docs/LOCKET_RETCON.md`, and `docs/PSIONIC_KNOWLEDGE_EXCHANGE.md`: knowledge moves when a shard is picked up; Khali cannot supply the 1971 order; Rahu walks away; the religious-war sentence is writer context. The Young Adult draft is the short status log. The frozen 13+ draft still transfers the record on contact and speaks that sentence. The chapter says that draft is not current. `docs/OUTSTANDING_QUESTIONS.md` repeats the warning.
 
 11. **Chapter 27's remote reclamation** still uses the name Chapter 21 and the locket retcon withhold. Open in the chapter's own TODO. It sits on the same page as the Architect speech and should not be treated as settled lore about how Rahu's bodies end.
 
 12. **`world-building/relics.md` says "Lynn Vane."** The Water Vessel's file does not. The grain medium is Elowen's. The hidden databases are Lynn's. The surname ties the archive to the wrong family unless a revision intends a connection the character file never states.
 
-13. **Leftover "AI."** `manuscript/synopsis.md` on the Chapter 49 duel ("AI shadow of Lynn"). Chapter 51's integration line ("pre-existing AI"). Chapter 17's revision note ("the AI's debrief"). `docs/PENDING_IDEAS.md` items #43 and #44 now say Khali. Story text that is current should say Khali or SI. Notes about the writing tools are a different vocabulary and were left alone.
+13. **Leftover "AI."** The three strings this catalog used to flag are already updated: `manuscript/synopsis.md` says Khali (the SI), Chapter 51's integration line says pre-existing SI, and Chapter 17's revision note says the SI's debrief. `docs/PENDING_IDEAS.md` items #43 and #44 say Khali. Story text that is current should say Khali or SI. Notes about the writing tools are a different vocabulary and were left alone.
 
 14. **Chapter 40's dual POV** conflicts with the Lem-only rule. The Arlo half of the exile is written as if the book can see it directly. Under the rule, Lem learns it later or not at all. That changes what "the others were lost" is allowed to show.
 

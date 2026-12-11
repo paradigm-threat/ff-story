@@ -1,5 +1,10 @@
 [
     {
+        "hash": "3a29c9b",
+        "date": "2026-12-11",
+        "message": "docs: park the Khali plants where they belong"
+    },
+    {
         "hash": "d3ca427",
         "date": "2026-12-11",
         "message": "docs: mark Rahu's redacted-memory realization as done"
@@ -93,10 +98,5 @@
         "hash": "8cb56ff",
         "date": "2026-12-08",
         "message": "Add ending beat: Core endless assault on pyramid, hours-long recovery window, Great Broadcast to free all psionic slaves"
-    },
-    {
-        "hash": "bcf29bb",
-        "date": "2026-12-08",
-        "message": "docs: update the locket-retcon watchpoint to the revised note"
     }
 ]

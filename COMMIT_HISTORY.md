@@ -1,3 +1,4 @@
+3a29c9b docs: park the Khali plants where they belong
 d3ca427 docs: mark Rahu's redacted-memory realization as done
 59966a6 todo: anchor Khali low-energy blackout to ch27 signal block (PENDING_IDEAS #43)
 8b19d7a docs: anchor Khali low-energy (#43) to Ch 27 and Khali music (#44) to Ch 22 first-notice + Ch 40 full realization
