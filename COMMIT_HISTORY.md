@@ -1,3 +1,4 @@
+e033bd4 docs: Rahu endures the forbidden shard instead of walking away
 aa8c67e docs: point the instruction files at the current Chapter 61 beats
 3a29c9b docs: park the Khali plants where they belong
 d3ca427 docs: mark Rahu's redacted-memory realization as done

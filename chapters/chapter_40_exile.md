@@ -1,5 +1,7 @@
 # Chapter 40: Exile and Refusal
 
+**Rationale:** The primary-book viewpoint is Myrr. Arlo does not narrate, and Lem is not the viewpoint. The drafts below are left as they are.
+
 **Setting:** Global Landscapes; **Ait-Aman** (Southern Sector)
 **Timeline:** Year 1015–1020 (Year 15–20 AT)
 
@@ -22,7 +24,7 @@ In the south, Arlo accepts the mantle of the village prophet, performing the cre
 
 **YA Progress:** 24% (239/1000 words)
 **13+ Progress:** 61% (609/1000 words)
-**POV:** Lem / Arlo (Dual)
+**POV:** Myrr. Arlo does not narrate, and Lem is not the viewpoint. The drafts below stay as they are.
 
 ***
 ## Draft (YOUNG_ADULT)

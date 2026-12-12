@@ -11,9 +11,10 @@ This repository contains the narrative foundation and manuscript for **Forgotten
 This is an **AI-Driven Story**. This means the bar for narrative depth, consistency, and descriptive fidelity is set extremely high. We leverage AI to maintain complex world-building "facts," simulate character motivations, and ensure causality is never sacrificed for convenience. All AI involvement follows the [AI Ethics Guidelines](AI_ETHICS.md).
 
 **Current Stage: Manuscript Drafting & Refinement (Phase VI/VII)**
-The manuscript has been consolidated and refined for pacing. We are maintaining two distinct versions of the story:
-- **Young Adult (YA) Version:** Follows a **Welsian/Clinical** style (see [PLAN_YOUNG_ADULT.md](PLAN_YOUNG_ADULT.md)). This is the primary version currently under development.
-- **13+ Version:** A more traditional, heroic narrative for younger audiences (see [PLAN_13_PLUS.md](PLAN_13_PLUS.md)).
+The manuscript has been consolidated and refined for pacing. Two older drafts remain in the chapter files, and neither is the current writing track:
+- **Young Adult (YA) Version:** Archived. The clinical draft stays in the chapter files (see [PLAN_YOUNG_ADULT.md](PLAN_YOUNG_ADULT.md)). No further work is planned on it at this time.
+- **13+ Version:** A frozen archive of the earlier heroic draft (see [PLAN_13_PLUS.md](PLAN_13_PLUS.md)).
+- **Primary book:** Limited third person, one named viewpoint per chapter. The map is [docs/NARRATIVE_STYLE_OPEN.md](docs/NARRATIVE_STYLE_OPEN.md).
 
 **Workflow:**
 1. **Phase V (Complete):** Create comprehensive chapter planning documents.

@@ -27,11 +27,11 @@ A raid on Cradle Prime — the lunar base — with **no exit strategy**. Even in
 - **Maya (Witch Maya)** — exits the story as a physical presence after Cradle Zero. Ajax's death is the Ch 60 vaporization above, not this exit.
 
 ### Out of the fight — survival not stated
-- **Rahu** — stunned by the administrative record in Ch 61 and cannot continue. The chapter does not say he dies.
+- **Rahu** — after the Chapter 61 slump, Chapter 62 has him abort a playback of Lynn's reset, send the Broadcast while fractured, recombine, and fall faint. He is not killed. Lem does not send the Broadcast.
 
 ### Location Unknown / Unaccounted
 - **Myrr joins the resistance for the final mission.** He is on that raid and in the pyramid when he gives Elowen the locket. He is not required to have been with them through the desert-base sequence.
-- **Anton Drexler** — alive on Cradle Prime during the assault; his voice still drives the fight until Rahu stops. The revised Ch 61 does not show him leaving in a shuttle. That exit was in the retired draft. Whether he escapes, dies, or is captured after the stun is still open.
+- **Anton Drexler** — his voice orders the fight until Rahu stops, and in Chapter 62 he orders Rahu to fight again and then goes silent. He is not shown on the Moon for the reset. His hold on the pyramid is remote. The book does not say what becomes of him. Myrr's guess that he could be anywhere, even inside the Sun, is a TODO and is not confirmed. The shuttle exit stays retired.
 - **Dr. Elowen Vane** — hard-coded into the Core (Ch 58), unreachable. Dies decrypting the locket in Ch 61. She did not plan that death.
 
 ## Who's For the Mission
@@ -56,5 +56,5 @@ A raid on Cradle Prime — the lunar base — with **no exit strategy**. Even in
 
 - [x] What specifically changes Lem's mind before the launch? Anton's broadcast through Elowen: she is alive, and the Lunar Capacitor is about to fire. The snare is not in the message.
 - [x] Where is Myrr between the Pyramid assault and the desert-base sequence? He is not required there. He joins for the final mission.
-- [ ] Does the mission succeed in taking Cradle Prime, or does it fail into the Ch 61 ending?
+- [ ] Does the mission succeed in taking Cradle Prime? Chapter 62: the base goes quiet and the fight is over for now. They are still trying to leave. The book does not show a later Core attempt.
 - [ ] How do the refugee volunteers factor into the final battle roster?

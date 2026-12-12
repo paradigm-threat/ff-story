@@ -82,3 +82,4 @@
 [Chapter 59: Pyramid](chapter_59_pyramid.md)
 [Chapter 60: Root](chapter_60_root.md)
 [Chapter 61: End Transmission](chapter_61_end_transmission.md)
+[Chapter 62: Aftermath](chapter_62_aftermath.md)

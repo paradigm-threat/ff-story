@@ -195,7 +195,10 @@
     "chapter_61_end_transmission.md": {
       "_title": "Chapter 61: End Transmission"
     },
-    "_count": 62
+    "chapter_62_aftermath.md": {
+      "_title": "Chapter 62: Aftermath"
+    },
+    "_count": 63
   },
   "docs": {
     "AGENT_CONSISTENCY_CHECKLIST.md": {},
@@ -225,7 +228,7 @@
       "_title": "Narrative Integration: Chapters, Teaser, and World-Building"
     },
     "NARRATIVE_STYLE_OPEN.md": {
-      "_title": "Narrative Style \u2014 Open Choice"
+      "_title": "Narrative Style \u2014 Primary Book"
     },
     "OUTSTANDING_QUESTIONS.md": {
       "_title": "Outstanding Questions & Plot Contradictions: Forgotten Future"
@@ -872,5 +875,5 @@
     },
     "_count": 41
   },
-  "_count": 253
+  "_count": 254
 }

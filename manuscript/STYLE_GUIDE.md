@@ -4,11 +4,11 @@ This guide defines the specific narrative voice for the finalized prose of **For
 
 ## Draft status
 
-The Young Adult draft is the edition being brought current. The 13+ draft is frozen in the chapter files as of this note. It is an archive of the flourished version and of what that pass learned. It is not being matched to the locket note, the shard pickup, or the clinical voice. It will be reviewed after the Young Adult draft is finished. It may be retired. Do not treat a 13+ passage as the current story.
+The primary book is the viewpoint map in [docs/NARRATIVE_STYLE_OPEN.md](../docs/NARRATIVE_STYLE_OPEN.md): limited third person, one named viewpoint per chapter. The Young Adult draft stays in the chapter files, and no further work is planned on it at this time. The 13+ draft is a frozen archive. It is not being matched to the locket note, the shard pickup, or the clinical voice. Do not treat either draft as the current story. Do not open either draft for new prose.
 
-## 1. The Perspective: Total Recall (Lem's Exclusive POV)
-The entire book/manuscript is to be written in **Lem's POV at all times**. There are no exceptions. 
-- **Singular Focus:** No other perspectives are shared throughout the story. If Lem is not physically present for an event, he must find out about it later via second or third-hand sources (reports, logs, testimony, or aetheric resonance).
+## 1. The Perspective
+The primary book follows the map above. One viewpoint character per chapter. The chapter contains only what that person perceives, thinks, feels, or remembers. Lem's viewpoint ends when he enters the Fire City as a Gorgon. After that, the chapter is Rahu, then Cassia, then Myrr, then Ku, as the map says.
+- **Closed minds:** Another character's thoughts stay closed. If the viewpoint is not present, the event stays off that page, or it arrives later as something the viewpoint is told. Cassia can play back Lem's or Rahu's memory, and during that playback her chapter includes that person's viewpoint.
 - **The Vessel Lem:** While his physical form is a vessel for digital-aetheric record-keeping, his consciousness remains **entirely human**. Lem does not think like a robot or a computer. There are no "subroutines" or "processors" in his mind—there are only human thoughts, memories, and emotions. He is an enhanced being, but his intent and reflection are that of a living person.
 - **Accuracy:** Descriptions must be precise and unyielding. Lem does not "think" it happened; he records that it happened.
 - **Objective Detachment:** Even when describing his own physical trauma or the destruction of millions, the tone remains clinical and observational. This is not because he is a machine, but because he acts as a witness to his own past self.
@@ -16,7 +16,9 @@ The entire book/manuscript is to be written in **Lem's POV at all times**. There
 - **Distance:** Lem observes the "Lem" of 202X as a separate, albeit perfectly remembered, entity within his system.
 - **The Gorgon Perspective:** Like the Vessels, Gorgons think like living beings. They are not mindless automatons; they have complex internal lives, even if their agency is restricted by their programming.
 
-## 2. Tone: The Welsian Observer
+The sections below describe the archived Young Adult draft. They do not govern the primary book.
+
+## 2. Tone: The Welsian Observer (archived Young Adult draft)
 Inspired by H.G. Wells' *The War of the Worlds*, the prose prioritizes:
 - **Everyday Terms for the Strange:** Avoid scientific or robotic jargon (e.g., skip "subroutines," "processors," "apparatus," or "telemetry"). Use simple, tactile words for what Lem sees (e.g., "a weight at the base of my skull" instead of "aetheric initialization").
 - **Clinical Precision:** Use brief, declarative sentences. Describe the physical evidence of actions and emotions rather than making internal claims. No "she was angry"; instead, "she raised her voice and slammed her hand on the console."

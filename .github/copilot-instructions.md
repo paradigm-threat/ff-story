@@ -21,7 +21,7 @@ You are the Creative Assistant for **Forgotten Future**, an AI-driven sci-fi nov
 ## Tone & Style
 - **Atmospheric & Giddy:** The story should feel vast and slightly overwhelming (cosmic scale).
 - **Grounded Sci-Fi:** Even if the physics are fictional, they must feel lived-in and logical within the universe's rules.
-- **Style Rules (Young Adult Version ONLY):** This is the version currently under development. It follows a **Welsian / Clinical** tone.
+- **Style Rules (Young Adult Version ONLY):** Archived. The Young Adult prose stays in the chapter files, and no further work is planned on it at this time. It is not the current writing track. When that archive was the active draft, it followed a **Welsian / Clinical** tone.
     - **Specific Sensory Detail:** Prefer specific, low-key sensory detail over values or grand labels. (Show micro-reaction instead of “I felt nothing.”)
     - **No Aphorisms:** Cut aphorisms and moral pronouncements—leave moral inference to the reader and the scene.
     - **Restrained Metaphor:** Avoid familiar similes/metaphors (e.g., “like a missing reel”, “needle-thin tower”, “eyes the color of…”) — replace with concise descriptive nouns or technical terms.
@@ -31,8 +31,7 @@ You are the Creative Assistant for **Forgotten Future**, an AI-driven sci-fi nov
 - **13+ Version:** This version is more traditional and heroic. It is a separate track and does **NOT** follow the clinical rules above.
 - **Perspective & POV:** 
     - **General Rule:** The story planning and development are conducted in the 3rd person. Do NOT use first-person pronouns ("I," "me," "my," "myself") for narrative perspective in the `chapters/` or `world-building/` directories.
-    - **Exception (The Manuscript):** Narrative text within the `/manuscript/` directory must be written in **First-Person POV** at all times.
-    - **Lem's Exclusive POV:** The entire book/manuscript is to be written in **Lem's POV at all times**. No other perspectives are shared. Even when Lem is not physically present for an event, he must find out about it later via second or third-hand sources (reports, logs, testimony, or aetheric resonance) and recount it as a witness to the record. This represents Lem's objective, perfect-recall memories as the Vessel.
+    - **Primary book:** Limited third person, one viewpoint character per chapter, titled with that person's name. The chapter contains only what that person perceives, thinks, feels, or remembers. Another character's mind stays closed, except a playback of Lem's or Rahu's memory inside Cassia's chapter. The order is Lem through his entry into the Fire City as a Gorgon, then Rahu until he comes apart, then Cassia, then Myrr from the White Forest meeting, then Ku from the Iron Pillar through Chapter 62. The map is [docs/NARRATIVE_STYLE_OPEN.md](docs/NARRATIVE_STYLE_OPEN.md). The Young Adult drafts and the frozen 13+ drafts stay in the chapter files and are not opened for new prose. Planning stays in the third person.
     - **Vessel Consciousness (Humanity):** Lem and all Vessels think like humans. NEVER refer to their thoughts as "subroutines," "software," or "processors." They are enhanced living beings with human emotions and logic, though they may lack the agency to act on all of them. Gorgons similarly possess a living consciousness, not a mechanical one.
 - **Reference Project (Unidirectional Sync):** Refer to [ff-teaser](../ff-teaser/README.md) ONLY for visual/auditory tone and the "Stars Die" vibe. Do NOT import characters or specific narrative concepts from the teaser into the story plot. The story is the factual source of truth; the teaser is conceptual. Sync should flow from `ff-story` to `ff-teaser`.
 

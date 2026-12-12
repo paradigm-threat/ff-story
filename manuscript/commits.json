@@ -1,5 +1,10 @@
 [
     {
+        "hash": "e033bd4",
+        "date": "2026-12-12",
+        "message": "docs: Rahu endures the forbidden shard instead of walking away"
+    },
+    {
         "hash": "aa8c67e",
         "date": "2026-12-11",
         "message": "docs: point the instruction files at the current Chapter 61 beats"
@@ -93,10 +98,5 @@
         "hash": "3b3437a",
         "date": "2026-12-08",
         "message": "Add psionic knowledge-exchange mechanic TODO: ejection on destruction, remote control, Lem/Rahu reincarnation symmetry"
-    },
-    {
-        "hash": "2164d96",
-        "date": "2026-12-08",
-        "message": "docs: record the Great Broadcast ending from the locket retcon"
     }
 ]

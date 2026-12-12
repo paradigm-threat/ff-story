@@ -53,9 +53,12 @@ The locket's significance is **never revealed to the reader before the reader ca
 - The Core would have continued attacking endlessly to recapture the pyramid — it is the **pinnacle point of communication** to all psionic technology, the only point that lets them control everything.
 - Even with the local army spent, the Core's recovery takes only hours before another force arrives. They have tremendous resources.
 - After Rahu slumps and leaves the fight, the people still standing have the chamber. The remaining Core fighters back off, afraid of being wiped out before relief that is still hours away. The survivors have a window but are unsure what to do about the reinforcements gathering outside.
-- Lem realizes he holds the record with the keys to free all psionic technology.
+- Chapter 62 is the aftermath. Anton orders Rahu to fight. Rahu will not. Anton goes silent. The book does not say where Anton is, or what becomes of him. His hold on the pyramid is remote. He is not shown on the Moon.
+- The pillar flares. It is a playback of Lynn causing the reset in Chapters 14 and 15. Rahu walks into it and aborts the reset. While he is still fractured, before he recombines, he sends the Broadcast. Then he recombines and falls faint. Lem is present and does not send it.
+- The offer is unchanged: the unredacted record and the keys, and the choice to remain in the system or leave it. Rahu already holds that record from the shard. The sending is revenge against Anton's rule. Rahu is the celebrity the remaining Core citizens already know. Those motives are writer context.
+- The room guesses at the range, at the fire cities, and at whatever Elowen did. Those guesses are not a map. TODO: Myrr's guess that Anton could be anywhere, even inside the Sun, and the talk about whether Lem could have entered the pillar. Do not write the lines.
 - The broadcast will create further havoc. Some humans initially disagree because they permanently lose their psionic slaves — but by this point they are already getting used to the idea that enslavement was inevitable to end, that it was wrong in the first place, and that the technology is too dangerous given the Core hijacked it and deceived everyone.
-- The realization culminates: the **only way to stop the war is to free all the slaves in one giant broadcast**. That is how the story ends.
+- The realization culminates: the **only way to stop the war is to free all the slaves in one giant broadcast**. Rahu is the one who sends it.
 
 ## Writer Context (not dialogue)
 
@@ -64,7 +67,7 @@ These points are for the person writing the later pass. They are not lines to pu
 - The record on the shard is the administrative fragment: creation logs of the psionic technology, the secret keys, and the original command protocols. It also contains the 1971 remote-detonation order that Anton's crew cut out of every memory they restored to Rahu. That is why the record matters. Elowen did not give that order.
 - The religious-war explanation is context for what he understands when he picks up the piece. Anton had aimed Rahu at a witch, and the harm Rahu comes to see is the way the technologies were used. Rahu does not have to say this.
 - Lem can take the strike because the lethal reading has already happened to Elowen, and he is not caught by that trap. The page does not give him this thought during the surrender.
-- He survives the protocol. Whether he lives on after the battle is undecided. See `docs/OUTSTANDING_QUESTIONS.md`.
+- He survives the protocol. In Chapter 62 he aborts the playback, sends the Broadcast while fractured, recombines, and falls faint. Anton's fate is untold. See `docs/OUTSTANDING_QUESTIONS.md`.
 
 ## What Changes From Prior Draft
 

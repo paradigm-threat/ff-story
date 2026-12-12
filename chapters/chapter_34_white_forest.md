@@ -1,18 +1,20 @@
 # Chapter 34: White Forest
 
+**Rationale:** Cassia goes on the White Forest mission and stays at the portable field lab. She is present for the reload after the snake. She does not enter the forest. The drafts below still say she is absent, and those drafts are not current.
+
 **Setting:** The Silver Bight (Equatorial Coast); The White Forest (**Voidsmen** Territory)
 **Timeline:** Year 1015 (Year 15 AT) (Third Mission Continuation)
 
 ## Synopsis
 Lem travels to the **Silver Bight** along the equatorial coast, accompanied by a small detachment of Metal Vessels under the command of Vector. Following his previous disobedience in **Ait-Aman**, the soldiers perform their preparatory duties in stony silence, while Vector maintains a constant, cold tactical oversight. Lem enters the **White Forest**, a luminescent sanctuary of biomechanical "Cloud-Piercer" trees that provide networked heat and energy even when the Hive's smog blankets the sky. The forest is home to the **Voidsmen**, who use the signal-deadening "Void" of the trees to shield themselves from the Core. Once inside, he encounters an Electronic Snake, which consumes him, leading to his remote termination.
 
-Following the termination, Lem re-awakens in a portable field lab at the forest periphery. With Cassia Vane absent, automated systems and Vector handle his reload. Vector treats the failure as a data point to be analyzed, offering no comfort or frustration. Without any new parameters or equipment, Lem is forced to repeat the infiltration of the **Voidsmen** domain under Vector's unwavering watch.
+Following the termination, Lem re-awakens in a portable field lab at the forest periphery. Cassia Vane is at that lab for the reload. She does not enter the forest. Vector and the machines handle the reload with her. Vector treats the failure as a data point to be analyzed, offering no comfort or frustration. Without any new parameters or equipment, Lem is forced to repeat the infiltration of the **Voidsmen** domain under Vector's unwavering watch.
 
 **Chapter Beats:**
 1. **The Silent Outpost:** Lem travels to the Silver Bight with a detachment of Metal Vessels led by Vector. They set up on a high cliff overlooking the luminescent canopy of the White Forest where it meets the sea. The soldiers are pointedly silent.
 2. **The Forest Path:** Lem enters the White Forest. He records the landscape of luminescent, massive "Cloud-Piercer" trees—artificial ecosystems that reach into the smog-choked sky to gather aetheric energy. They generate a widespread signal-drowning "Void."
 3. **The Electronic Snake:** Lem encounters a large mechanical snake made of copper cables and sensors, an apex predator of the analog woods. It chases after Lem and consumes him whole.
-4. **The Field Reconstitution:** Lem re-awakens in a portable lab operated by Metal Vessel soldiers at the forest periphery. No humans are not present; only automated systems and grumpy Metal Vessel units handle the reload.
+4. **The Field Reconstitution:** Lem re-awakens in a portable lab operated by Metal Vessel soldiers at the forest periphery. Cassia is at the lab for the reload. She does not enter the forest. Vector and the machines handle the reload with her.
 5. **Retry:** He repeats the mission. Again, Vector oversees the reconstitution, his presence a constant reminder of the Core's surveillance. He expresses no frustration, only a clinical interest in why Lem's tactical response failed to predict the snake's attack.
 6. **The Voidsman Vows:** In the deep silence of the retry, Lem reflects on the philosophical schism between the Voidsmen and the Core—the rejection of the "Programmed" for the "Programmer."
 7. **The Sensory Void:** Detailed description of how the forest feels to a Vessel—the lack of signal, the heavy air, the scent of ozone and ancient loam.
@@ -20,7 +22,7 @@ Following the termination, Lem re-awakens in a portable field lab at the forest 
 
 **YA Progress:** 19% (191/1000 words)
 **13+ Progress:** 46% (463/1000 words)
-**POV:** Lem
+**POV:** Cassia, at the field lab. She does not enter the forest. The drafts below are the archived text and still follow Lem.
 
 ***
 ## Draft (YOUNG_ADULT)

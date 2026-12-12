@@ -34,7 +34,7 @@ Lem is broken into pieces. The record he carries does not cross on the strike. A
 
 Rahu disobeys that order. He has to know the truth. The confusion from the first pickup is more than he can keep carrying. He picks up a piece. The shard is still forbidden. He breaks down the way he did at the Fire City, realizes the truth itself is what the programming forbids, and endures it. The remote detonation does not complete. He is emptied, hobbles to a corner, slumps, and is out of the fight. The 1971 order and the religious-war explanation are writer context for that realization. They are not lines he has to speak. See `docs/LOCKET_RETCON.md`.
 
-Lem then has a chance to reincarnate through the tree machinery.
+By Chapter 62, Lem has recombined through the tree machinery. That return is still not a scene. He is in the chamber. He does not send the Broadcast. Rahu sends it while fractured, then recombines and falls faint. Anton's fate is untold. His hold on the pyramid is remote.
 
 ## Open Questions
 
