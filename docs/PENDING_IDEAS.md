@@ -21,137 +21,128 @@ When an idea is accepted into canon: update the relevant world-building or chapt
 
 ### Story beats / plot
 
-- [ ] **#4 — ff village raiders**
-  - **Validation:** Ground Wire false-flags and Synodic "attacks" exist; no distinct "raiders" faction.
-  - **Suggested home:** `world-building/missions.md` (Ground Wire) and/or northern village chapter beats.
-
-- [ ] **#8 — lem Autointerrogation**
-  - **Validation:** Not in canon.
-  - **Suggested home:** `world-building/characters/lem.md` or a BT/AT interrogation chapter beat.
-
-- [ ] **#10 — war of the worlds radio broadcast style media blackout in forgotten Future story**
-  - **Validation:** Wellsian Striders and Voidsmen-noted media blackouts during "rescues" exist; no Wells-style broadcast episode.
-  - **Suggested home:** chapter beats (BT First Wave or AT propaganda arc); cross-check `world-building/facts.md` Media Flood.
-
-- [ ] **#11 — ff Lem learns too quickly in battle**
-  - **Validation:** HyperAware Profile and fast reincarnation exist; "learns too quickly" as a problem beat is not framed.
-  - **Suggested home:** `world-building/characters/lem.md`, `world-building/facts.md` (HyperAware / Reincarnation Efficiency).
-
-- [ ] **#14 — ff reset like an atom splitting**
-  - **Validation:** Reset / Great Fry / Moon Crack exist; atom-splitting metaphor not used.
-  - **Suggested home:** lunar reset chapter beats or `world-building/facts.md` (Failed Reset / Moon Crack).
-
-- [ ] **#26 — new sky Savior appears from glowing light at the bottom of floating islands**
-  - **Validation:** Saviors / Archipelago floating islands exist; this specific apparition beat is not written.
-  - **Suggested home:** Archipelago chapter beats; `world-building/settings/after-time/archipelago.md`.
-
-- [ ] **#27 — lem visits his old home town in the BT. also Africa?**
-  - **Validation:** BT suburbs + Africa developmental site appear in Khali archives; a visit-home beat is not written.
-  - **Suggested home:** BT chapter beats; `world-building/characters/lem.md`, `world-building/settings/before-time/suburbs.md`.
-
-- [ ] **#36 — Mike stayed on the Archie palago**
-  - **Validation:** No character "Mike" found in world-building; identity unclear.
-  - **Suggested home:** clarify identity first, then `world-building/settings/after-time/archipelago.md` or a character file.
-
-- [ ] **#37 — myrr decides to go to the moon**
-  - **Validation:** Myrr reaches the lunar climax with the crew; an early "decides" motivation beat may still be needed.
-  - **Suggested home:** `world-building/characters/myrr.md`; late-arc chapter beats before Mission Sideflash lunar phase.
-
-- [ ] **#41 — arguing over the past**
-  - **Validation:** Recurring theme (Arlo / Kiran / Cassia); no single focused scene flagged as the home for this idea.
-  - **Suggested home:** Archipelago or Ait-Aman diplomacy chapter beats.
-
-- [ ] **#46 — retelling of moon cataclysm story in the city**
-  - **Validation:** Forbidden 202X truth and final Broadcast exist; city-side oral retelling is not a dedicated beat.
-  - **Suggested home:** Hive City chapter beats; `world-building/society.md` / Thousand-Year Fallacy notes.
-
 - [ ] **#49 — ground surprises after early "Signal." calls (Ch.50)**
   - **Idea:** Invent specific on-the-ground surprises that briefly tip the northern battle toward the Core after Ku's first couple of **"Signal."** announcements (before any village vaporization). Purpose: teach reader/viewer that "Signal" means something bad follows. Surprises should spend the enemy's ground tricks so that Ku's **last** "Signal." can precede the first island strike (**Ait-Idar**).
   - **Validation:** Cadence scaffolded in `chapters/chapter_50_pillar.md` (beats 4–5 + draft placeholders); concrete surprises not chosen yet.
   - **Suggested home:** `chapters/chapter_50_pillar.md` Chapter Beats 4–5 and both drafts.
 
-### World-building / lore
+- [ ] **#46 — retelling of moon cataclysm story in the city**
+  - **Validation:** Forbidden 202X truth and final Broadcast exist; city-side oral retelling is not a dedicated beat.
+  - **Suggested home:** Hive City chapter beats; `world-building/society.md` / Thousand-Year Fallacy notes.
 
-- [ ] **#1 — true history was known before reset**
-  - **Validation:** Indigenous/Wuxan oral continuity and Resolved #11 ("always knew what year") cover post-Fry continuity; unclear whether BT elites/public knew pre-reset.
-  - **Suggested home:** `world-building/facts.md` (Thousand-Year Fallacy / Calendar Resistance); `docs/OUTSTANDING_QUESTIONS.md` if it becomes a lore decision.
-
-- [ ] **#2 — synodic metal fuse system**
-  - **Validation:** Not in canon (Liquid Sync-Metal / Fuse metaphor at climax are unrelated).
-  - **Suggested home:** `world-building/technology.md` or `world-building/facts.md` (Metal Anomaly).
-
-- [ ] **#3 — ff sin eater "no different"**
+- [ ] **#44 — Khali (the SI) listens to music**
   - **Validation:** Not in canon.
-  - **Suggested home:** character dialogue beat or `world-building/philosophy/wuxing.md` / society faith notes — clarify speaker and meaning first.
-
-- [ ] **#5 — ff Earth Life span shorter**
-  - **Validation:** Not in canon.
-  - **Suggested home:** `world-building/facts.md` or `world-building/society.md`.
-
-- [ ] **#12 — ff history oral tradition history taught as a virus in a body.**
-  - **Validation:** Oral tradition is strong; Cassia calls Arlo's influence a "memetic virus"; history-as-virus pedagogy is undeveloped.
-  - **Suggested home:** `world-building/society.md`; Ait-Aman / Cassia dialogue beats.
-
-- [ ] **#15 — ghetto paradise**
-  - **Validation:** Not in canon as a named concept (Fire City / Archipelago irony may be adjacent).
-  - **Suggested home:** clarify setting first — likely `world-building/settings/after-time/` or society notes.
-
-- [ ] **#16 — purgatory book of the Dead**
-  - **Validation:** Not in canon.
-  - **Suggested home:** `world-building/society.md` or relics/faith notes — clarify in-world text vs metaphor.
-
-- [ ] **#17 — ano Domini was jesuits?**
-  - **Validation:** Not in canon.
-  - **Suggested home:** `world-building/facts.md` chronology notes or `world-building/fallacy_narrative.md` if framed as Archivist revisionism.
-
-- [ ] **#18 — Jupiter not lightning God**
-  - **Validation:** Jupiter appears only as classical planet / Wuxing correspondence in `philosophy/wuxing.md`; lightning-god framing not used in story.
-  - **Suggested home:** `world-building/philosophy/wuxing.md` or sermon/dialogue beats.
-
-- [ ] **#19 — Jupiter not once per day**
-  - **Validation:** Not in story chronology; may relate to planetary/calendar pedagogy.
-  - **Suggested home:** `world-building/philosophy/wuxing.md` or Long Count / calendar notes in `society.md`.
-
-- [ ] **#20 — they did spin golden age**
-  - **Validation:** "Golden Age" Tun pace appears in drum/ritual prose; "spin" as Core propaganda act is unclear.
-  - **Suggested home:** `world-building/society.md` / Thousand-Year Fallacy; ritual chapter beats.
-
-- [ ] **#21 — Holocaust**
-  - **Validation:** Not present as an in-story historical beat; handle only with explicit author direction.
-  - **Suggested home:** TBD — do not invent into chapters without a dedicated lore decision.
-
-- [ ] **#22 — no pole shift**
-  - **Validation:** Not addressed; current cataclysm model is Great Fry / EMP / Moon Crack, not pole shift.
-  - **Suggested home:** `world-building/facts.md` (Physics & Astronomy) as an explicit negative constraint if adopted.
-
-- [ ] **#25 — metal vessel can subdue a crowd of humans without injuring them.**
-  - **Validation:** Paralysis gun / non-lethal Vessel tech exists in `terms.md`; crowd-control scene not specified.
-  - **Suggested home:** `world-building/technology.md` / `terms.md`; mission or city chapter beat.
-
-- [ ] **#31 — Schumann Resonances (SR) are natural, extremely low-frequency (ELF) electromagnetic standing waves, with a fundamental frequency of approximately [value missing], echoing between the Earth's surface and the ionosphere**
-  - **Validation:** Not in canon. Real-world fundamental ≈ 7.83 Hz if adopted.
-  - **Suggested home:** `world-building/facts.md` (Local Aether / atmospheric physics) or `technology.md`.
-
-- [ ] **#32 — to Gorgons humanity is a disease that enslaves them. they see themselves as the antibodies representing nature against the artificial**
-  - **Validation:** Gorgons are enslaved Builders under Core control; antibody / disease framing is not canon.
-  - **Suggested home:** `world-building/entities/gorgons.md`.
-
-- [ ] **#34 — in the 1,000 year policy all of the events that happened in the great fry are spread out over a thousand years**
-  - **Validation:** Thousand-Year Fallacy projects the cataclysm date to 102X via *New Chronology*; it does not stretch Fry events across 1000 years.
-  - **Suggested home:** refine against `world-building/facts.md` (Thousand-Year Fallacy) before writing; may belong in fallacy_narrative.md.
-
-### Character / dialogue
+  - **Suggested home:** `world-building/characters/lynn.md` or Lem POV chapter beats.
+  - **Chapter anchors:** First notice in Chapter 22, Ashwood — Lem alone in the Archipelago under Cassia's care has quiet hours to register that Khali runs on a schedule: music, data analysis, the same rhythms Lynn used in the past. Full realization in Chapter 40, Exile and Refusal — during the Silent Gardener years in the hidden valley, 100% of Khali's patterns are observable over that time period, confirming she is not a dormant agentic bot but an independent operator with a 24-hour routine. Do not write the lines yet.
 
 - [ ] **#43 — Khali (the SI) not available in low energy**
   - **Validation:** Khali persists in Lem's Aether-drive; energy-availability limits not specified.
   - **Suggested home:** `world-building/characters/lynn.md`.
   - **Chapter anchor:** Chapter 28, Dead Zone, beat 4. When night shuts Lem's frame down for lack of sunlight, Khali goes dark with him because she is in his Aether-drive. The limit is his energy. Do not call it the first absence. Do not write the lines yet.
-  - **Earlier wording, kept:** Chapter 27, The Second Fire City. After Rahu is destroyed by the remote reclamation protocol and the Gorgons block Lem's Core signal, Lem is stranded in the wilderness with his Hive connection severed. This is where Khali goes dark — no power to sustain her, and Lem experiences the absence directly. The beat that was removed from Chapter 27 also said: with the Core signal severed and no power infrastructure in the wilderness, Khali, operating independently from the Aether-drive, loses her power source and goes dark; Lem notices the silence where her background processes used to run, music loops cut mid-phrase, data analysis halted. That wording is not the current plant.
 
-- [ ] **#44 — Khali (the SI) listens to music**
+- [ ] **#41 — arguing over the past**
+  - **Validation:** Recurring theme across culture clashes (northern villages, woods people / Voidsmen, Core cities). Every meeting of isolated cultures becomes an argument about history. Woodsmen insist history can only be recorded in analog (infinite resolution, hard to tamper); digital is structurally suspect of forgery.
+  - **Suggested home:** All culture-meeting arcs — Part II (Hive vs buried memory), Part III (northern refusal), Part IV (Voidsmen / White Forest), Part V (final Broadcast as resolution). Archipelago / Ait-Aman diplomacy chapters as focal points.
+
+- [ ] **#36 — Mike stayed on the Archie palago**
+  - **Validation:** No character "Mike" found in world-building; identity unclear.
+  - **Suggested home:** clarify identity first, then `world-building/settings/after-time/archipelago.md` or a character file.
+
+- [ ] **#32 — to Gorgons humanity is a disease that enslaves them. they see themselves as the antibodies representing nature against the artificial**
+  - **Validation:** Gorgons are enslaved Builders under Core control; antibody / disease framing is not canon.
+  - **Suggested home:** `world-building/entities/gorgons.md`.
+
+- [ ] **#31 — Schumann Resonances (SR) are natural, extremely low-frequency (ELF) electromagnetic standing waves, with a fundamental frequency of approximately [value missing], echoing between the Earth's surface and the ionosphere**
+  - **Validation:** Not in canon. Real-world fundamental ≈ 7.83 Hz if adopted.
+  - **Suggested home:** `world-building/facts.md` (Local Aether / atmospheric physics) or `technology.md`.
+
+- [ ] **#27 — lem visits his old home town in the BT. also Africa?**
+  - **Validation:** BT suburbs + Africa developmental site appear in Khali archives; a visit-home beat is not written.
+  - **Suggested home:** BT chapter beats; `world-building/characters/lem.md`, `world-building/settings/before-time/suburbs.md`.
+
+- [ ] **#26 — new sky Savior appears from glowing light at the bottom of floating islands**
+  - **Validation:** Saviors / Archipelago floating islands exist; this specific apparition beat is not written.
+  - **Suggested home:** Archipelago chapter beats; `world-building/settings/after-time/archipelago.md`.
+
+- [ ] **#25 — metal vessel can subdue a crowd of humans without injuring them.**
+  - **Validation:** Paralysis gun / non-lethal Vessel tech exists in `terms.md`; crowd-control scene not specified.
+  - **Suggested home:** `world-building/technology.md` / `terms.md`; mission or city chapter beat.
+
+- [ ] **#22 — no pole shift**
+  - **Validation:** Not addressed; current cataclysm model is Great Fry / EMP / Moon Crack, not pole shift.
+  - **Suggested home:** `world-building/facts.md` (Physics & Astronomy) as an explicit negative constraint if adopted.
+
+- [ ] **#21 — Holocaust**
+  - **Validation:** Not present as an in-story historical beat; handle only with explicit author direction.
+  - **Suggested home:** TBD — do not invent into chapters without a dedicated lore decision.
+
+- [ ] **#20 — they did spin golden age**
+  - **Validation:** "Golden Age" Tun pace appears in drum/ritual prose; "spin" as Core propaganda act is unclear.
+  - **Suggested home:** `world-building/society.md` / Thousand-Year Fallacy; ritual chapter beats.
+
+- [ ] **#19 — Jupiter not once per day**
+  - **Validation:** Not in story chronology; may relate to planetary/calendar pedagogy.
+  - **Suggested home:** `world-building/philosophy/wuxing.md` or Long Count / calendar notes in `society.md`.
+
+- [ ] **#18 — Jupiter not lightning God**
+  - **Validation:** Jupiter appears only as classical planet / Wuxing correspondence in `philosophy/wuxing.md`; lightning-god framing not used in story.
+  - **Suggested home:** `world-building/philosophy/wuxing.md` or sermon/dialogue beats.
+
+- [ ] **#17 — ano Domini was jesuits?**
   - **Validation:** Not in canon.
-  - **Suggested home:** `world-building/characters/lynn.md` or Lem POV chapter beats.
-  - **Chapter anchors:** First notice in Chapter 22, Ashwood — Lem alone in the Archipelago under Cassia's care has quiet hours to register that Khali runs on a schedule: music, data analysis, the same rhythms Lynn used in the past. Full realization in Chapter 40, Exile and Refusal — during the Silent Gardener years in the hidden valley, 100% of Khali's patterns are observable over that time period, confirming she is not a dormant agentic bot but an independent operator with a 24-hour routine.
+  - **Suggested home:** `world-building/facts.md` chronology notes or `world-building/fallacy_narrative.md` if framed as Archivist revisionism.
+
+- [ ] **#16 — purgatory book of the Dead**
+  - **Validation:** Not in canon.
+  - **Suggested home:** `world-building/society.md` or relics/faith notes — clarify in-world text vs metaphor.
+
+- [ ] **#15 — ghetto paradise**
+  - **Validation:** Not in canon as a named concept (Fire City / Archipelago irony may be adjacent).
+  - **Suggested home:** clarify setting first — likely `world-building/settings/after-time/` or society notes.
+
+- [ ] **#14 — ff reset like an atom splitting**
+  - **Validation:** Reset / Great Fry / Moon Crack exist; atom-splitting metaphor not used.
+  - **Suggested home:** lunar reset chapter beats or `world-building/facts.md` (Failed Reset / Moon Crack).
+
+- [ ] **#12 — ff history oral tradition history taught as a virus in a body.**
+  - **Validation:** Oral tradition is strong; Cassia calls Arlo's influence a "memetic virus"; history-as-virus pedagogy is undeveloped.
+  - **Suggested home:** `world-building/society.md`; Ait-Aman / Cassia dialogue beats.
+
+- [ ] **#11 — ff Lem learns too quickly in battle**
+  - **Validation:** HyperAware Profile and fast reincarnation exist; "learns too quickly" as a problem beat is not framed.
+  - **Suggested home:** `world-building/characters/lem.md`, `world-building/facts.md` (HyperAware / Reincarnation Efficiency).
+
+- [ ] **#10 — war of the worlds radio broadcast style media blackout in forgotten Future story**
+  - **Validation:** Wellsian Striders and Voidsmen-noted media blackouts during "rescues" exist; no Wells-style broadcast episode.
+  - **Suggested home:** chapter beats (BT First Wave or AT propaganda arc); cross-check `world-building/facts.md` Media Flood.
+
+- [ ] **#9 — ff remote viewing session thought it was a memory of the past but it's real time**
+  - **Validation:** Chapter 37 is a live remote view of the White Forest heat ray. The beats do not say he mistakes that view for a memory of the past. Still pending.
+  - **Suggested home:** Chapter 37 or related remote-view beats.
+
+- [ ] **#8 — lem Autointerrogation**
+  - **Validation:** Not in canon.
+  - **Suggested home:** `world-building/characters/lem.md` or a BT/AT interrogation chapter beat.
+
+- [ ] **#5 — ff Earth Life span shorter**
+  - **Validation:** Not in canon.
+  - **Suggested home:** `world-building/facts.md` or `world-building/society.md`.
+
+- [ ] **#4 — ff village raiders**
+  - **Validation:** Ground Wire false-flags and Synodic "attacks" exist; no distinct "raiders" faction.
+  - **Suggested home:** `world-building/missions.md` (Ground Wire) and/or northern village chapter beats.
+
+- [ ] **#3 — ff sin eater "no different"**
+  - **Validation:** Not in canon.
+  - **Suggested home:** character dialogue beat or `world-building/philosophy/wuxing.md` / society faith notes — clarify speaker and meaning first.
+
+- [ ] **#2 — synodic metal fuse system**
+  - **Validation:** Not in canon (Liquid Sync-Metal / Fuse metaphor at climax are unrelated).
+  - **Suggested home:** `world-building/technology.md` or `world-building/facts.md` (Metal Anomaly).
+
+- [ ] **#1 — true history was known before reset**
+  - **Validation:** Indigenous/Wuxan oral continuity and Resolved #11 ("always knew what year") cover post-Fry continuity; unclear whether BT elites/public knew pre-reset.
+  - **Suggested home:** `world-building/facts.md` (Thousand-Year Fallacy / Calendar Resistance); `docs/OUTSTANDING_QUESTIONS.md` if it becomes a lore decision.
 
 ---
 
@@ -160,8 +151,8 @@ When an idea is accepted into canon: update the relevant world-building or chapt
 - [x] **#39 — rahu and Anton foiled by redacted memory**
   - **Evidence:** Rahu realizes Anton covered up the remote-detonation part of his memory. Anton's crew cut the 1971 order out of every memory they restored to him. Chapter 61 synopsis and beat 10; `docs/LOCKET_RETCON.md` (writer context); `docs/PSIONIC_KNOWLEDGE_EXCHANGE.md`; `world-building/characters/rahu.md` (Final Defeat); `world-building/characters/anton_drexler.md` (Finale). He does not have to say it.
 
-- [x] **#9 — ff remote viewing session thought it was a memory of the past but it's real time**
-  - **Evidence:** Lem remote-views White Forest sanitization from stasis; later refuses remote-view for the pilgrimage. Manuscript / late Path of Fragments chapters.
+- [x] **#37 — myrr decides to go to the moon**
+  - **Evidence:** Chapter 57. Ku and Myrr pitch the raid, and he joins it.
 
 - [x] **#29 — Arlo Black?**
   - **Evidence:** `world-building/characters/arlo.md` — Ethnicity: Black (African descent).
@@ -192,12 +183,16 @@ When an idea is accepted into canon: update the relevant world-building or chapt
 ## Needs revision / conflicts
 
 - [ ] **#28 — cassia harnesses wood tech for reincarnation**
-  - **Conflict:** Cassia is a human operator; Wood sovereign reincarnation is Lem's; reincarnation labs are Core / Elowen tech. Do not adopt as written.
+  - **Conflict:** Cassia is a human operator; Wood sovereign reincarnation is Lem's; reincarnation labs are Core / Elowen tech. She can run a reload. She does not reincarnate. Do not adopt as written.
   - **If revised:** reframe as Cassia *observing* or *managing* Wood reincarnation protocols — `characters/cassia_vane.md`, `facts.md` Vessel reincarnation.
 
 - [ ] **#33 — myrr cracks the locket but finds nothing. vane provides clue**
-  - **Conflict:** The settled Chapter 61 beats have Myrr keep the locket, Elowen pull the raw signal without decoding it, and the grain stay full. Lem finishes the Broadcast. "Cracks / finds nothing" still contradicts that. The frozen 13+ draft still has the old decrypt-and-erase ending and is not current.
-  - **If revised:** keep Myrr as courier. Any failed crack must be an earlier beat that does not empty the locket. Do not have her survive a decoding to explain it.
+  - **Conflict:** The settled beats keep the grain full. Myrr is the courier. Elowen pulls the raw signal. Rahu sends the Broadcast in Chapter 62. "Cracks / finds nothing" still contradicts that. Do not have her survive a decoding to explain it.
+  - **If revised:** keep Myrr as courier. Any failed crack must be an earlier beat that does not empty the locket.
+
+- [ ] **#34 — in the 1,000 year policy all of the events that happened in the great fry are spread out over a thousand years**
+  - **Conflict:** The Thousand-Year Fallacy moves the date. It does not stretch the events. Do not adopt as written.
+  - **If revised:** refine against `world-building/facts.md` (Thousand-Year Fallacy) before writing; may belong in fallacy_narrative.md.
 
 - [ ] **#38 — moon pyramid floor leads to hollow moon**
   - **Conflict:** Moon is shattered fragments with Cradle Prime intact; no hollow-moon interior model (`settings/after-time/moon.md`).
