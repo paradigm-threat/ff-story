@@ -10,8 +10,8 @@ Realizing that Rahu has been neutralized and the terrestrial purge of the North 
 1. **The Whitewashing Maneuver:** The Core authorizes Plan B: total vaporization of the survivors under the guise of machine failure.
 2. **Ground Loss / Island Pivot:** The false-flag ground assault has failed; **Ark Prime** abandons the mute horizon and begins open ultimatums, last warnings, and angry threats. The island does **not** strike a village yet.
 3. **Closed Channel Discipline:** Ku monitors the island broadcasts but refuses to relay their text on the Voidsmen closed channel. She will not omit the fact of each transmission from the intel net: every time the island sends something, she says **"Signal."**
-4. **Signal → Ground Surprise (1):** After the first Signal, an on-the-ground setback briefly turns the battle in the enemy’s favor. *(Specific surprise TBD — see PENDING_IDEAS #49.)* The channel learns that "Signal" means something bad follows.
-5. **Signal → Ground Surprise (2):** Another ultimatum; Ku says "Signal." again; a second ground surprise spends more of the Core’s remaining tricks. *(Specific surprise TBD — see PENDING_IDEAS #49.)*
+4. **Signal → Ground Surprise (1):** After the first Signal, an on-the-ground setback briefly turns the battle in the enemy’s favor. *(Specific surprise not chosen yet. The backlog item is closed.)* The channel learns that "Signal" means something bad follows.
+5. **Signal → Ground Surprise (2):** Another ultimatum; Ku says "Signal." again; a second ground surprise spends more of the Core’s remaining tricks. *(Specific surprise not chosen yet. The backlog item is closed.)*
 6. **Last Signal / Ait-Idar:** Ground tricks are used up. Ku says **"Signal."** one final time. **Ait-Idar** is erased in a silent white incision of plasma—the first island vaporization. The code word is retired after this.
 7. **The Final Defection:** Cassia refuses to use her escape window. She chooses the mud of the village over the sterile data of the Hive.
 8. **The Island Weapon:** Description of **Ark Prime**—a lunar fragment refactored into a city-sized scalar cannon.

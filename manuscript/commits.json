@@ -1,5 +1,15 @@
 [
     {
+        "hash": "336d563",
+        "date": "2026-12-12",
+        "message": "Resolve conflicts #28 and #34 in PENDING_IDEAS: reject Cassia reincarnation, revise Great Fry thousand-year lie"
+    },
+    {
+        "hash": "09b8ced",
+        "date": "2026-12-12",
+        "message": "docs: record who tells each part, and move the Broadcast to the aftermath"
+    },
+    {
         "hash": "e033bd4",
         "date": "2026-12-12",
         "message": "docs: Rahu endures the forbidden shard instead of walking away"
@@ -88,15 +98,5 @@
         "hash": "719a63a",
         "date": "2026-12-08",
         "message": "feat: restore the Fire City interrogation and name Khali"
-    },
-    {
-        "hash": "8dea6f4",
-        "date": "2026-12-08",
-        "message": "docs: record the psionic knowledge-exchange plan"
-    },
-    {
-        "hash": "3b3437a",
-        "date": "2026-12-08",
-        "message": "Add psionic knowledge-exchange mechanic TODO: ejection on destruction, remote control, Lem/Rahu reincarnation symmetry"
     }
 ]
