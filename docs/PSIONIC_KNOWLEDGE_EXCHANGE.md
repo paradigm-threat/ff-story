@@ -23,15 +23,16 @@ What that first touch passes is unexpected knowledge. It is not the betrayal he 
 ## The Final Battle Symmetry
 
 - The last battle is between Lem and Rahu and their respective allies.
-- **Only Lem and Rahu are capable of reincarnation.**
-- Rahu uses the **pyramid itself**, as at the beginning of the story.
-- Lem uses **all of the tree machinery** the allies brought with them.
+- **Only Lem and Rahu are capable of reincarnation** in this battle.
+- Rahu can reconstruct only in that pyramid chamber. If the resistance holds the chamber, he cannot come back.
+- Lem uses **all of the tree machinery** the allies brought with them. The Core's success is preventing that recombination.
+- The fight's moves are later work. The resistance does not know what to do about the reinforcements gathering outside. The battle ends only when Rahu gives up. They try to hold him in stasis. It fails. He is too nimble for that tactic now.
 
 ## Lem's Sacrifice Play
 
 Lem is broken into pieces. The record he carries does not cross on the strike. Anton knows a touch can pass knowledge, because it happened in Chapter 20. He orders Rahu to freeze the pieces in stasis and to stay away from them.
 
-Rahu disobeys that order. He has to know the truth. The confusion from the first pickup is more than he can keep carrying. He picks up a piece, understands that he was betrayed, drops the piece, drops the gun, and walks away from the fight. The 1971 order and the religious-war explanation are writer context for that realization. They are not lines he has to speak. See `docs/LOCKET_RETCON.md`.
+Rahu disobeys that order. He has to know the truth. The confusion from the first pickup is more than he can keep carrying. He picks up a piece. The shard is still forbidden. He breaks down the way he did at the Fire City, realizes the truth itself is what the programming forbids, and endures it. The remote detonation does not complete. He is emptied, hobbles to a corner, slumps, and is out of the fight. The 1971 order and the religious-war explanation are writer context for that realization. They are not lines he has to speak. See `docs/LOCKET_RETCON.md`.
 
 Lem then has a chance to reincarnate through the tree machinery.
 

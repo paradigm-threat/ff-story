@@ -44,13 +44,15 @@ The locket's significance is **never revealed to the reader before the reader ca
 - The strike breaks Lem into pieces. The record does not cross on the strike.
 - Anton orders the pieces frozen into stasis, and he orders Rahu to stay away from them. He knows a touch can pass knowledge. The first time was Chapter 20: Rahu destroyed Lem's Gorgon body, then picked up a piece, and no one had expected the transfer. That scene is not the opening on the Moon.
 - Rahu disobeys. He picks up a piece. Writer context, not a line: he has to know the truth, and he can no longer stand the confusion.
-- He understands that he was betrayed. He drops the piece, drops the gun, and walks away from the fight.
+- The shard is still forbidden and still booby-trapped. He goes through the same kind of mental and physical breakdown as the Fire City. He realizes the truth itself is what the programming forbids. If he endures the punishment, the programming breaks. The remote detonation does not complete. He does not have to speak.
+- He is emptied. He hobbles to a corner, slumps, and is out of the fight. Surviving the protocol is decided. Whether he lives on after the battle stays open.
+- The fight's moves are later work. Lem and Rahu are the two who reconstruct after being destroyed. Rahu can reconstruct only in that chamber. The resistance succeeds by keeping him from regenerating so they hold the inner chamber. They do not know what to do about the reinforcements gathering outside. The Core succeeds by stopping Lem from recombining. The battle ends only because he gives up. They try to hold him in stasis and fail; he is too nimble. That attempt is separate from Anton's order to freeze Lem's pieces.
 - That pause is Lem's chance to reform. The return is the tree machinery the allies brought, already named in `docs/PSIONIC_KNOWLEDGE_EXCHANGE.md`. This note does not turn that return into a scene.
 
 ### 6. The Ending — The Great Broadcast
 - The Core would have continued attacking endlessly to recapture the pyramid — it is the **pinnacle point of communication** to all psionic technology, the only point that lets them control everything.
 - Even with the local army spent, the Core's recovery takes only hours before another force arrives. They have tremendous resources.
-- After Rahu walks away from the fight, the survivors have a window but are unsure what to do with it.
+- After Rahu slumps and leaves the fight, the people still standing have the chamber. The remaining Core fighters back off, afraid of being wiped out before relief that is still hours away. The survivors have a window but are unsure what to do about the reinforcements gathering outside.
 - Lem realizes he holds the record with the keys to free all psionic technology.
 - The broadcast will create further havoc. Some humans initially disagree because they permanently lose their psionic slaves — but by this point they are already getting used to the idea that enslavement was inevitable to end, that it was wrong in the first place, and that the technology is too dangerous given the Core hijacked it and deceived everyone.
 - The realization culminates: the **only way to stop the war is to free all the slaves in one giant broadcast**. That is how the story ends.
@@ -62,7 +64,7 @@ These points are for the person writing the later pass. They are not lines to pu
 - The record on the shard is the administrative fragment: creation logs of the psionic technology, the secret keys, and the original command protocols. It also contains the 1971 remote-detonation order that Anton's crew cut out of every memory they restored to Rahu. That is why the record matters. Elowen did not give that order.
 - The religious-war explanation is context for what he understands when he picks up the piece. Anton had aimed Rahu at a witch, and the harm Rahu comes to see is the way the technologies were used. Rahu does not have to say this.
 - Lem can take the strike because the lethal reading has already happened to Elowen, and he is not caught by that trap. The page does not give him this thought during the surrender.
-- Whether Rahu survives after he walks away is undecided. See `docs/OUTSTANDING_QUESTIONS.md`.
+- He survives the protocol. Whether he lives on after the battle is undecided. See `docs/OUTSTANDING_QUESTIONS.md`.
 
 ## What Changes From Prior Draft
 
@@ -76,6 +78,6 @@ These points are for the person writing the later pass. They are not lines to pu
 - The extraction happens **after** Myrr's fall, from the locket on the floor. She does not hold it through the battle, and she does not decode it before the signal takes her.
 - **Lem's surrender is what the room sees.** He drops his weapon, stares, takes no defensive posture, and lets Rahu strike him. Other people say he has given up. His motive stays off the page.
 - The record crosses when Rahu picks up a piece of Lem. That is the same physical touch as Chapter 20, after he destroyed the Gorgon body. Destroying Lem does not pour the record in by itself.
-- Rahu's refusal is of Anton's order to freeze the pieces and stay away from them. He drops the piece, drops the gun, and walks away from the fight.
+- Rahu's refusal is of Anton's order to freeze the pieces and stay away from them. He endures the booby-trapped shard, the remote detonation does not complete, and he slumps out of the fight. The battle ends only because he gives up. A stasis hold on him fails.
 - The 1971 order and the religious-war explanation are context in this note. They are not dialogue.
 - The ending is no longer about winning a battle — it is about ending the condition that makes the battle possible: machine slavery.

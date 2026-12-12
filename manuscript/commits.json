@@ -1,5 +1,10 @@
 [
     {
+        "hash": "aa8c67e",
+        "date": "2026-12-11",
+        "message": "docs: point the instruction files at the current Chapter 61 beats"
+    },
+    {
         "hash": "3a29c9b",
         "date": "2026-12-11",
         "message": "docs: park the Khali plants where they belong"
@@ -93,10 +98,5 @@
         "hash": "2164d96",
         "date": "2026-12-08",
         "message": "docs: record the Great Broadcast ending from the locket retcon"
-    },
-    {
-        "hash": "8cb56ff",
-        "date": "2026-12-08",
-        "message": "Add ending beat: Core endless assault on pyramid, hours-long recovery window, Great Broadcast to free all psionic slaves"
     }
 ]

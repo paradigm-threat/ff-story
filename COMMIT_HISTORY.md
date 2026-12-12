@@ -1,3 +1,4 @@
+aa8c67e docs: point the instruction files at the current Chapter 61 beats
 3a29c9b docs: park the Khali plants where they belong
 d3ca427 docs: mark Rahu's redacted-memory realization as done
 59966a6 todo: anchor Khali low-energy blackout to ch27 signal block (PENDING_IDEAS #43)
