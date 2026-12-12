@@ -60,6 +60,7 @@ When an idea is accepted into canon: update the relevant world-building or chapt
 - [ ] **#41 — arguing over the past**
   - **Validation:** Recurring theme (Arlo / Kiran / Cassia); no single focused scene flagged as the home for this idea.
   - **Suggested home:** Archipelago or Ait-Aman diplomacy chapter beats.
+  - **Through-line (2026-12-12):** Three epistemologies collide whenever the isolated cultures meet — northern villagers refuse to engage with any intelligence they see as a spy, woodsmen insist history is only valid in analog (infinite resolution, physically verifiable, tamper-evident), and Core cities run on digital records the Core rebuilt from Before Time salvage. Every diplomacy scene becomes a fight over what evidence even is. The analog crystal database is the woodsmen's proof: stand in front of it, verify nothing was swapped.
 
 - [ ] **#46 — retelling of moon cataclysm story in the city**
   - **Validation:** Forbidden 202X truth and final Broadcast exist; city-side oral retelling is not a dedicated beat.
@@ -136,9 +137,10 @@ When an idea is accepted into canon: update the relevant world-building or chapt
   - **Validation:** Gorgons are enslaved Builders under Core control; antibody / disease framing is not canon.
   - **Suggested home:** `world-building/entities/gorgons.md`.
 
-- [ ] **#34 — in the 1,000 year policy all of the events that happened in the great fry are spread out over a thousand years**
-  - **Validation:** Thousand-Year Fallacy projects the cataclysm date to 102X via *New Chronology*; it does not stretch Fry events across 1000 years.
-  - **Suggested home:** refine against `world-building/facts.md` (Thousand-Year Fallacy) before writing; may belong in fallacy_narrative.md.
+- [x] **#34 — in the 1,000 year policy all of the events that happened in the great fry are spread out over a thousand years**
+  - **Status:** Revised and adopted as lore direction (2026-12-12).
+  - **Revised take:** Everything across the 1000-year span is hypothetical — a lie, not the truth. The Core manufactured a sequence of smaller "subsequent Fry events" to bury the single strike, so every generation inherits a different piece of a fake timeline and nobody can assemble the real one. The protagonist investigates and realizes it cannot possibly be true: only one part of the planet was actually hit, even though the entire planet collapsed ecologically. The Great Fry was a single event, lied about as multiple events over a thousand years. The Thousand-Year Fallacy moves the date via New Chronology; the thousand-year policy is the narrative cover that hides the Core's guilt.
+  - **Suggested home:** `world-building/facts.md` (Thousand-Year Fallacy); `world-building/fallacy_narrative.md`.
 
 ### Character / dialogue
 
@@ -191,13 +193,11 @@ When an idea is accepted into canon: update the relevant world-building or chapt
 
 ## Needs revision / conflicts
 
-- [ ] **#28 — cassia harnesses wood tech for reincarnation**
-  - **Conflict:** Cassia is a human operator; Wood sovereign reincarnation is Lem's; reincarnation labs are Core / Elowen tech. Do not adopt as written.
-  - **If revised:** reframe as Cassia *observing* or *managing* Wood reincarnation protocols — `characters/cassia_vane.md`, `facts.md` Vessel reincarnation.
+- [x] **#28 — cassia harnesses wood tech for reincarnation**
+  - **Status:** Rejected (2026-12-12). Cassia does not reincarnate; she is gone when she dies. She does not work on White Forest Wood technology and stays out of the battle. No chance to harness Wood reincarnation protocols. Closed as not adopting.
 
-- [ ] **#33 — myrr cracks the locket but finds nothing. vane provides clue**
-  - **Conflict:** The settled Chapter 61 beats have Myrr keep the locket, Elowen pull the raw signal without decoding it, and the grain stay full. Lem finishes the Broadcast. "Cracks / finds nothing" still contradicts that. The frozen 13+ draft still has the old decrypt-and-erase ending and is not current.
-  - **If revised:** keep Myrr as courier. Any failed crack must be an earlier beat that does not empty the locket. Do not have her survive a decoding to explain it.
+- [x] **#33 — myrr cracks the locket but finds nothing. vane provides clue**
+  - **Status:** Rejected (2026-12-12). The settled Chapter 61 beats have Myrr keep the locket, Elowen pull the raw signal without decoding it, and the grain stay full. Lem finishes the Broadcast. "Cracks / finds nothing" contradicts that. Not adopting.
 
 - [ ] **#38 — moon pyramid floor leads to hollow moon**
   - **Conflict:** Moon is shattered fragments with Cradle Prime intact; no hollow-moon interior model (`settings/after-time/moon.md`).
