@@ -25,10 +25,12 @@ Open items, highest number first.
   - **Validation:** The argument shows up in pieces (Arlo, Kiran, Cassia, the Thousand-Year Fallacy). No single scene is marked as the home for this idea.
   - **Suggested home:** Archipelago or Ait-Aman diplomacy chapter beats.
   - **Through-line (2026-12-12):** Three epistemologies collide whenever the isolated cultures meet. Northern villagers refuse to engage with any intelligence they see as a spy. Woodsmen insist history is only valid in analog form: infinite resolution, physically verifiable, tamper-evident. Core cities run on digital records the Core rebuilt from Before Time salvage. Every diplomacy scene becomes a fight over what evidence even is. The analog crystal database is the woodsmen's proof: stand in front of it, and verify that nothing was swapped.
+  - **Through-line (2026-12-14):** The Archipelago is the first collision point. Lem is told the Core's version while recently rescued villagers — including Mike — are being indoctrinated into it. They clearly believe their own version of the past. This gives the Core narrative its hardest test: convincing people who lived the real Before Time that they must have been mistaken.
 
-- [ ] **#36 — Mike stayed on the Archie palago**
-  - **Validation:** No character "Mike" found in world-building; identity unclear.
-  - **Suggested home:** clarify identity first, then `world-building/settings/after-time/archipelago.md` or a character file.
+- [ ] **#36 — Mike stayed on the Archipelago**
+  - **Validation (2026-12-14):** Defined. Mike is a veteran from the Before Time, old enough to remember the world as it was prior to the cataclysm. He was rescued and brought to the Archipelago. Core citizens don't know what to do with him — they think he's insane for acting like a period over a thousand years ago was every day. They can't place where he got his facts because so much was lost. He represents the broader class of rescued Before Time survivors who challenge the Core narrative: you cannot debunk a lived memory with a museum exhibit.
+  - **Suggested home:** `world-building/characters/mike.md` (new); Chapter 22 Archipelago beats; `world-building/settings/after-time/archipelago.md`.
+  - **Chapter anchor:** Chapter 22, Ashwood — Lem's first encounter with Mike among the rescued villagers being indoctrinated.
 
 - [ ] **#32 — to Gorgons humanity is a disease that enslaves them. they see themselves as the antibodies representing nature against the artificial**
   - **Validation:** Gorgons are enslaved Builders under Core control. The antibody / disease framing is not in `world-building/entities/gorgons.md`.
@@ -186,7 +188,7 @@ Highest number first.
 
 Highest number first. Do not adopt these as written.
 
-- [ ] **#38 — moon pyramid floor leads to hollow moon**
+- [x] **#38 — moon pyramid floor leads to hollow moon**
   - **Conflict:** The Moon is shattered fragments, and Cradle Prime is intact. `settings/after-time/moon.md` has no hollow-moon interior.
   - **Status:** Resolved (2026-12-14). Not hollow. The floor is solid; energy passes through it as a focal point / transmission nexus. The pending idea is rejected as written.
   - **If revised:** map it to the pyramid nexus or the lunar debris, not a hollow sphere.
