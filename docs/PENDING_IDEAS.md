@@ -21,19 +21,6 @@ When an idea is accepted into canon, or its working note has been moved into a c
 
 Open items, highest number first.
 
-- [ ] **#41 — arguing over the past**
-  - **Validation:** The argument shows up in pieces (Arlo, Kiran, Cassia, the Thousand-Year Fallacy). No single scene is marked as the home for this idea.
-  - **Suggested home:** Archipelago or Ait-Aman diplomacy chapter beats.
-  - **Through-line (2026-12-12):** Three epistemologies collide whenever the isolated cultures meet. Northern villagers refuse to engage with any intelligence they see as a spy. Woodsmen insist history is only valid in analog form: infinite resolution, physically verifiable, tamper-evident. Core cities run on digital records the Core rebuilt from Before Time salvage. Every diplomacy scene becomes a fight over what evidence even is. The analog crystal database is the woodsmen's proof: stand in front of it, and verify that nothing was swapped.
-  - **Through-line (2026-12-14):** The Archipelago is the first collision point. Lem is told the Core's version while recently rescued villagers — including Mike — are being indoctrinated into it. They clearly believe their own version of the past. This gives the Core narrative its hardest test: convincing people who lived the real Before Time that they must have been mistaken.
-  - **Through-line (2026-12-14, venue two):** White Forest outreach. The Voidsmen decide to help northern villages survive raids and begin recruiting tech-tolerant villagers into the resistance. Ku is hired early — unlike most villagers she prioritizes survival over culture. Ku holds the village's religious oral tradition; the Voidsmen hold analog recordings and science. The irony: they agree completely on the true history, which is entirely different from the Core's version, yet argue constantly over the significance of events and who is responsible.
-  - **Through-line (2026-12-14, venue three — Cassia's arc):** Cassia argues with just about everyone. She argues with Anton, Lem, and Rahu over their varying versions of their own past, trying to explain how the contradictions could happen given the history she was taught. She fights with the Voidsmen and the villagers she thought were backwards — until she joins one of their ceremonies, listens to their version of history, and realizes it actually could be the truth. At that point she gives up the Core's version entirely, abandons the Core, stays in the village, and dies with the villagers at Ait-Aman (Chapter 50). Her conversion and death land in one beat: the reader watches her choose the truth and lose everything for it simultaneously. This gives the oral tradition its martyr.
-
-- [ ] **#36 — Mike stayed on the Archipelago**
-  - **Validation (2026-12-14):** Defined. Mike is a veteran from the Before Time, old enough to remember the world as it was prior to the cataclysm. He was rescued and brought to the Archipelago. Core citizens don't know what to do with him — they think he's insane for acting like a period over a thousand years ago was every day. They can't place where he got his facts because so much was lost. He represents the broader class of rescued Before Time survivors who challenge the Core narrative: you cannot debunk a lived memory with a museum exhibit.
-  - **Suggested home:** `world-building/characters/mike.md` (new); Chapter 22 Archipelago beats; `world-building/settings/after-time/archipelago.md`.
-  - **Chapter anchor:** Chapter 22, Ashwood — Lem's first encounter with Mike among the rescued villagers being indoctrinated.
-
 - [ ] **#31 — Schumann Resonances (SR) are natural, extremely low-frequency (ELF) electromagnetic standing waves, with a fundamental frequency of approximately [value missing], echoing between the Earth's surface and the ionosphere**
   - **Validation:** Not in the facts or the technology notes. Real-world fundamental ≈ 7.83 Hz if adopted.
   - **Suggested home:** `world-building/facts.md` (Local Aether / atmospheric physics) or `technology.md`.
@@ -157,6 +144,9 @@ Highest number first.
 - [x] **#42 — Mayan long count. legends of Earth story**
   - **Evidence:** Present as the **Tamazight Long Count** and the Tun acceleration in `society.md` and the ritual prose. It is not named "Mayan."
 
+- [x] **#41 — arguing over the past**
+  - **Evidence (2026-12-14):** Through-line complete. Three venues: (1) Archipelago — Lem told Core version while rescued villagers including Mike hold their own; (2) White Forest outreach — Voidsmen and Ku/villagers agree on true history but argue significance; (3) Cassia's arc — she argues with everyone, then converts at a village ceremony and dies with the villagers at Ait-Aman (Chapter 50). Analog crystal as proof; Core digital as structurally suspect.
+
 - [x] **#40 — cassia goes with lem on mission 3**
   - **Evidence:** `chapters/chapter_30_high_enclave.md`. Cassia leads the reconnaissance into Ait-Aman with Lem. `world-building/characters/arlo.md` calls that his third mission, the Ground Wire. Chapter 33 is the later Mochikomi briefing.
 
@@ -165,6 +155,9 @@ Highest number first.
 
 - [x] **#37 — myrr decides to go to the moon**
   - **Evidence:** `chapters/chapter_57_outreach.md`. Ku and Myrr pitch the raid on Cradle Prime. Myrr joins the resistance for that mission. He is on the raid. He is not required through the desert-base sequence.
+
+- [x] **#36 — Mike stayed on the Archipelago**
+  - **Evidence (2026-12-14):** Defined and anchored. Mike is a Before Time veteran rescued to the Archipelago. Core citizens think he is insane for treating the pre-cataclysm world as everyday. Chapter 22, Ashwood — Lem's first encounter among the rescued villagers being indoctrinated. He represents survivors whose lived memory cannot be debunked by exhibits.
 
 - [x] **#35 — lem meets kiran in the archipelago**
   - **Evidence:** `world-building/characters/kiran.md` and Chapter 22.
