@@ -21,10 +21,6 @@ When an idea is accepted into canon, or its working note has been moved into a c
 
 Open items, highest number first.
 
-- [ ] **#46 — retelling of moon cataclysm story in the city**
-  - **Validation:** The city chapters repeat the hero story (Rahu the hero, Maya the witch). A telling of the real Moon cataclysm inside the city is not a beat. The Broadcast is Chapter 62.
-  - **Suggested home:** Hive City chapter beats; `world-building/society.md` / Thousand-Year Fallacy notes.
-
 - [ ] **#41 — arguing over the past**
   - **Validation:** The argument shows up in pieces (Arlo, Kiran, Cassia, the Thousand-Year Fallacy). No single scene is marked as the home for this idea.
   - **Suggested home:** Archipelago or Ait-Aman diplomacy chapter beats.
@@ -139,8 +135,12 @@ Highest number first.
 - [x] **#49 — ground surprises after early "Signal." calls (Ch.50)**
   - **Evidence:** Moved to `chapters/chapter_50_pillar.md` beats 4–5. The specific surprises are still unchosen there. This list no longer tracks them.
 
-- [x] **#48 — "signal" during the north village vaporization battle**
-  - **Evidence:** `chapters/chapter_50_pillar.md`. Ku marks each transmission **"Signal."** on the closed channel. Early Signals precede ground setbacks. The last "Signal." precedes the **Ait-Idar** vaporization. Later strikes use plain speech.
+- [x] **#48 — retelling of moon cataclysm story in the city (three-way history distinction)**
+  - **Evidence (2026-12-14):** Three tellings, three trust levels. Core cities display the official dramatized cataclysm as state history — Rahu the hero, Maya the witch, the thousand-year stretch — falsified and available to Lem whenever he visits. Northern villages forbid technology but preserve the full written history of Earth verbatim and retell it orally; the ban is on machines, not memory. White Forest treats it as analog-verified record only, stored on the crystal. Zero agreement between the three.
+  - **Suggested home:** Hive City chapter beats (Lem's visits); `world-building/society.md`; northern village chapter beats; `world-building/settings` White Forest notes.
+
+- [x] **#46 — retelling of moon cataclysm story in the city**
+  - **Evidence (2026-12-14):** Folded into #48. The Core's official dramatized version is the standing narrative Lem encounters in every Core city; the villages' oral verbatim record and the White Forest crystal verification are the other two arms of the distinction.
 
 - [x] **#44 — Khali (the SI) listens to music**
   - **Evidence:** Moved to Chapter 22 beat 27 (first notice) and Chapter 40 beat 3 (the full routine). The lines are still unwritten in those chapters.
@@ -188,6 +188,7 @@ Highest number first. Do not adopt these as written.
 
 - [ ] **#38 — moon pyramid floor leads to hollow moon**
   - **Conflict:** The Moon is shattered fragments, and Cradle Prime is intact. `settings/after-time/moon.md` has no hollow-moon interior.
+  - **Status:** Resolved (2026-12-14). Not hollow. The floor is solid; energy passes through it as a focal point / transmission nexus. The pending idea is rejected as written.
   - **If revised:** map it to the pyramid nexus or the lunar debris, not a hollow sphere.
 
 - [x] **#33 — myrr cracks the locket but finds nothing. vane provides clue**
