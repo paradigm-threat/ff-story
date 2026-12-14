@@ -34,10 +34,6 @@ Open items, highest number first.
   - **Suggested home:** `world-building/characters/mike.md` (new); Chapter 22 Archipelago beats; `world-building/settings/after-time/archipelago.md`.
   - **Chapter anchor:** Chapter 22, Ashwood — Lem's first encounter with Mike among the rescued villagers being indoctrinated.
 
-- [ ] **#32 — to Gorgons humanity is a disease that enslaves them. they see themselves as the antibodies representing nature against the artificial**
-  - **Validation:** Gorgons are enslaved Builders under Core control. The antibody / disease framing is not in `world-building/entities/gorgons.md`.
-  - **Suggested home:** `world-building/entities/gorgons.md`.
-
 - [ ] **#31 — Schumann Resonances (SR) are natural, extremely low-frequency (ELF) electromagnetic standing waves, with a fundamental frequency of approximately [value missing], echoing between the Earth's surface and the ionosphere**
   - **Validation:** Not in the facts or the technology notes. Real-world fundamental ≈ 7.83 Hz if adopted.
   - **Suggested home:** `world-building/facts.md` (Local Aether / atmospheric physics) or `technology.md`.
@@ -177,6 +173,9 @@ Highest number first.
   - **Status:** Revised and adopted as lore direction (2026-12-12). Not yet written into `world-building/facts.md`.
   - **Revised take:** Everything across the 1000-year span is hypothetical. It is a lie, not the truth. The Core manufactured a sequence of smaller "subsequent Fry events" to bury the single strike, so every generation inherits a different piece of a fake timeline and nobody can assemble the real one. The protagonist investigates and realizes it cannot possibly be true: only one part of the planet was actually hit, even though the entire planet collapsed ecologically. The Great Fry was a single event, lied about as multiple events over a thousand years. The Thousand-Year Fallacy moves the date via New Chronology. The thousand-year policy is the narrative cover that hides the Core's guilt.
   - **Suggested home:** `world-building/facts.md` (Thousand-Year Fallacy); `world-building/fallacy_narrative.md`.
+
+- [x] **#32 — to Gorgons humanity is a disease that enslaves them. they see themselves as the antibodies representing nature against the artificial**
+  - **Evidence (2026-12-14):** Anchored to Chapter 27, The Second Fire City. After capturing Lem and Rahu, the Gorgons demonstrate they are willing to live in the world without any other species if that is what peace and being left alone requires. TODO beat added to the chapter for the disease/antibody framing.
 
 - [x] **#30 — core racism?**
   - **Evidence:** Azar's bootcamp and the evacuation racial bias (`azar.md`, `society.md`). Kiran discusses racial tensions on the Archipelago. The lore is in. Chapter 22 still has separate prose-expansion notes.
