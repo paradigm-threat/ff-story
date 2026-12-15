@@ -19,7 +19,7 @@ The mission to clear the second Fire City turns into a lethal trap. As the fire 
 10. **The Signal Block:** To avoid a similar fate for Lem, the Gorgon agrees to implement a signal block, shielding Lem from the Core's remote detection.
 11. **Release into the Wild:** The Gorgons escort Lem's cage to the edge of the city, temporarily dropping the flames to let him out.
 12. **The Final Reminder:** Before Lem departs into the wilderness, the Gorgons give him a message for the Core: they will never lose another Fire City.
-13. **The Disease Framing (TODO):** After the release, the Gorgons make clear they are willing to live in the world without any other species if that is what peace and being left alone requires. They see humanity as a disease that enslaves them and themselves as the antibodies representing nature against the artificial. Do not write the lines yet. Cross-reference PENDING_IDEAS #32.
+13. **The Disease Framing (TODO):** After the release, the Gorgons make clear they are willing to live in the world without any other species if that is what peace and being left alone requires. They see humanity as a disease that enslaves them and themselves as the antibodies representing nature against the artificial. Do not write the lines yet.
 
 **YA Progress:** 34% (341/1000 words)
 **13+ Progress:** 56% (560/1000 words)

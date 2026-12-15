@@ -1,3 +1,10 @@
+cc09bc2 docs: ground Ait-Aman on Cassia’s return and the crashed Ark moon path
+e1b97b8 docs: mark #41 arguing over the past and #36 Mike on the Archipelago as done in canon
+75c301b chapters: add TODO beat to Chapter 27 for Gorgons disease/antibody framing (#32)
+7b6ef72 docs: mark #32 Gorgons disease/antibody framing done and anchor to Chapter 27
+dd5fbf7 Add Cassia's arc to #41 arguing-over-the-past through-line
+6b00ff9 Define Mike (#36) as Before Time veteran challenging Core narrative at Archipelago; fold into #41 through-line
+cd3b5a3 Mark #46 and #48 done: three-way history distinction (Core falsifies, villages preserve by voice, White Forest verifies on crystal)
 c498f56 docs: Ku leaves Ait-Aman for the resistance, and close planted backlog items
 336d563 Resolve conflicts #28 and #34 in PENDING_IDEAS: reject Cassia reincarnation, revise Great Fry thousand-year lie
 09b8ced docs: record who tells each part, and move the Broadcast to the aftermath

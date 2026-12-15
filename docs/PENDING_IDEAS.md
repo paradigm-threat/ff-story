@@ -2,24 +2,27 @@
 
 Creative backlog for undeveloped story ideas. Keep unfinished brainstorming here; keep resolved lore Q&A and contradictions in [`OUTSTANDING_QUESTIONS.md`](OUTSTANDING_QUESTIONS.md).
 
-**Source:** screenshot capture `/media/ari/HD/Downloads/deduplicated_todos.txt`. Rechecked 2026-12-12 against the chapter beats. Open lists are numbered descending.
+**Source:** screenshot capture `/media/ari/HD/Downloads/deduplicated_todos.txt`. Rechecked 2026-12-15: Done-in-canon and rejected items removed from this file once planted in chapters/world-building (or explicitly rejected). Open lists are numbered descending.
 
 ## How to use
 
 | Status | Meaning |
 | --- | --- |
 | **Pending** | Not yet decided, or not yet written into canon |
-| **Done in canon** | Already supported by facts/chapters (reference only; do not re-adopt as new work) |
-| **Needs revision** | Conflicts with current story; rewrite before adopting |
 | **Park meta** | Non-story / production tooling |
 
-When an idea is accepted into canon, or its working note has been moved into a chapter, move the checkbox to **Done in canon** with a citation. The chapter then owns any lines that are still unwritten. Do not invent new canon from this list without an explicit author pass.
+When an idea is accepted, **move its working note into the chapter or world-building file that owns it**, then **delete it from this list**. Do not keep a Done archive here. Do not invent new canon from this list without an explicit author pass.
 
 ---
 
 ## Pending
 
 Open items, highest number first.
+
+- [ ] **#34 — in the 1,000 year policy all of the events that happened in the great fry are spread out over a thousand years**
+  - **Validation:** New Chronology (date push to 102X) is in `facts.md`. The adopted cover that the Core invented a sequence of smaller “subsequent Fry events” across the millennium—so each generation inherits a different fake piece—is **not yet written into** `facts.md` / `fallacy_narrative.md`.
+  - **Revised take (adopted direction):** Everything across the 1000-year span is hypothetical. It is a lie. Only one strike hit; the whole planet collapsed ecologically. Protagonist realizes the multi-event cover cannot be true.
+  - **Suggested home:** `world-building/facts.md` (Thousand-Year Fallacy); `world-building/fallacy_narrative.md`. Delete this item once that paragraph is in.
 
 - [ ] **#31 — Schumann Resonances (SR) are natural, extremely low-frequency (ELF) electromagnetic standing waves, with a fundamental frequency of approximately [value missing], echoing between the Earth's surface and the ionosphere**
   - **Validation:** Not in the facts or the technology notes. Real-world fundamental ≈ 7.83 Hz if adopted.
@@ -115,86 +118,6 @@ Open items, highest number first.
 
 ---
 
-## Done in canon (reference only)
-
-Highest number first.
-
-- [x] **#49 — ground surprises after early "Signal." calls (Ch.50)**
-  - **Evidence:** Moved to `chapters/chapter_50_pillar.md` beats 4–5. The specific surprises are still unchosen there. This list no longer tracks them.
-
-- [x] **#48 — retelling of moon cataclysm story in the city (three-way history distinction)**
-  - **Evidence (2026-12-14):** Three tellings, three trust levels. Core cities display the official dramatized cataclysm as state history — Rahu the hero, Maya the witch, the thousand-year stretch — falsified and available to Lem whenever he visits. Northern villages forbid technology but preserve the full written history of Earth verbatim and retell it orally; the ban is on machines, not memory. White Forest treats it as analog-verified record only, stored on the crystal. Zero agreement between the three.
-  - **Suggested home:** Hive City chapter beats (Lem's visits); `world-building/society.md`; northern village chapter beats; `world-building/settings` White Forest notes.
-
-- [x] **#46 — retelling of moon cataclysm story in the city**
-  - **Evidence (2026-12-14):** Folded into #48. The Core's official dramatized version is the standing narrative Lem encounters in every Core city; the villages' oral verbatim record and the White Forest crystal verification are the other two arms of the distinction.
-
-- [x] **#44 — Khali (the SI) listens to music**
-  - **Evidence:** Moved to Chapter 22 beat 27 (first notice) and Chapter 40 beat 3 (the full routine). The lines are still unwritten in those chapters.
-
-- [x] **#43 — Khali (the SI) not available in low energy**
-  - **Evidence:** Moved to `chapters/chapter_28_dead_zone.md` beat 4. When night shuts Lem's frame down for lack of sunlight, Khali goes dark with him because she is in his Aether-drive. The lines are still unwritten. The earlier Chapter 27 wording is not this plant.
-
-- [x] **#47 — programming actions are the fault of the programmer, not the programmed**
-  - **Evidence:** Azar: "Responsibility belongs to the programmer, never the programmed." Ground Wire / Ait-Aman.
-
-- [x] **#45 — lem in the dead zone**
-  - **Evidence:** `chapters/chapter_28_dead_zone.md`. Project Counter Fire leaves him in the Equatorial Dead Zone. Vector finds him.
-
-- [x] **#42 — Mayan long count. legends of Earth story**
-  - **Evidence:** Present as the **Tamazight Long Count** and the Tun acceleration in `society.md` and the ritual prose. It is not named "Mayan."
-
-- [x] **#41 — arguing over the past**
-  - **Evidence (2026-12-14):** Through-line complete. Three venues: (1) Archipelago — Lem told Core version while rescued villagers including Mike hold their own; (2) White Forest outreach — Voidsmen and Ku/villagers agree on true history but argue significance; (3) Cassia's arc — she argues with everyone, then converts at a village ceremony and dies with the villagers at Ait-Aman (Chapter 50). Analog crystal as proof; Core digital as structurally suspect.
-
-- [x] **#40 — cassia goes with lem on mission 3**
-  - **Evidence:** `chapters/chapter_30_high_enclave.md`. Cassia leads the reconnaissance into Ait-Aman with Lem. `world-building/characters/arlo.md` calls that his third mission, the Ground Wire. Chapter 33 is the later Mochikomi briefing.
-
-- [x] **#39 — rahu and Anton foiled by redacted memory**
-  - **Evidence:** Rahu realizes Anton covered up the remote-detonation part of his memory. Anton's crew cut the 1971 order out of every memory they restored to him. Chapter 61 synopsis and beat 10; `docs/LOCKET_RETCON.md`; `world-building/characters/rahu.md` (Final Defeat). He does not have to say it. He endures the shard and slumps. He is not erased.
-
-- [x] **#37 — myrr decides to go to the moon**
-  - **Evidence:** `chapters/chapter_57_outreach.md`. Ku and Myrr pitch the raid on Cradle Prime. Myrr joins the resistance for that mission. He is on the raid. He is not required through the desert-base sequence.
-
-- [x] **#36 — Mike stayed on the Archipelago**
-  - **Evidence (2026-12-14):** Defined and anchored. Mike is a Before Time veteran rescued to the Archipelago. Core citizens think he is insane for treating the pre-cataclysm world as everyday. Chapter 22, Ashwood — Lem's first encounter among the rescued villagers being indoctrinated. He represents survivors whose lived memory cannot be debunked by exhibits.
-
-- [x] **#35 — lem meets kiran in the archipelago**
-  - **Evidence:** `world-building/characters/kiran.md` and Chapter 22.
-
-- [x] **#34 — in the 1,000 year policy all of the events that happened in the great fry are spread out over a thousand years**
-  - **Status:** Revised and adopted as lore direction (2026-12-12). Not yet written into `world-building/facts.md`.
-  - **Revised take:** Everything across the 1000-year span is hypothetical. It is a lie, not the truth. The Core manufactured a sequence of smaller "subsequent Fry events" to bury the single strike, so every generation inherits a different piece of a fake timeline and nobody can assemble the real one. The protagonist investigates and realizes it cannot possibly be true: only one part of the planet was actually hit, even though the entire planet collapsed ecologically. The Great Fry was a single event, lied about as multiple events over a thousand years. The Thousand-Year Fallacy moves the date via New Chronology. The thousand-year policy is the narrative cover that hides the Core's guilt.
-  - **Suggested home:** `world-building/facts.md` (Thousand-Year Fallacy); `world-building/fallacy_narrative.md`.
-
-- [x] **#32 — to Gorgons humanity is a disease that enslaves them. they see themselves as the antibodies representing nature against the artificial**
-  - **Evidence (2026-12-14):** Anchored to Chapter 27, The Second Fire City. After capturing Lem and Rahu, the Gorgons demonstrate they are willing to live in the world without any other species if that is what peace and being left alone requires. TODO beat added to the chapter for the disease/antibody framing.
-
-- [x] **#30 — core racism?**
-  - **Evidence:** Azar's bootcamp and the evacuation racial bias (`azar.md`, `society.md`). Kiran discusses racial tensions on the Archipelago. The lore is in. Chapter 22 still has separate prose-expansion notes.
-
-- [x] **#29 — Arlo Black?**
-  - **Evidence:** `world-building/characters/arlo.md`. Ethnicity: Black (African descent).
-
----
-
-## Needs revision / conflicts
-
-Highest number first. Do not adopt these as written.
-
-- [x] **#38 — moon pyramid floor leads to hollow moon**
-  - **Conflict:** The Moon is shattered fragments, and Cradle Prime is intact. `settings/after-time/moon.md` has no hollow-moon interior.
-  - **Status:** Resolved (2026-12-14). Not hollow. The floor is solid; energy passes through it as a focal point / transmission nexus. The pending idea is rejected as written.
-  - **If revised:** map it to the pyramid nexus or the lunar debris, not a hollow sphere.
-
-- [x] **#33 — myrr cracks the locket but finds nothing. vane provides clue**
-  - **Status:** Rejected (2026-12-12). Not adopting. The settled beats have Myrr keep the locket, Elowen pull the raw signal without decoding it, and the grain stay full. Rahu sends the Broadcast in Chapter 62. Lem does not. "Cracks / finds nothing" contradicts that.
-
-- [x] **#28 — cassia harnesses wood tech for reincarnation**
-  - **Status:** Rejected (2026-12-12). Cassia does not reincarnate. She is gone when she dies. She does not work on White Forest Wood technology and stays out of the battle. No chance to harness Wood reincarnation protocols. Closed as not adopting.
-
----
-
 ## Park meta (non-story)
 
 - [ ] **#24 — remove author thesis text** — manuscript cleanup. Locate and strip thesis prose when that pass is scheduled.
@@ -202,5 +125,3 @@ Highest number first. Do not adopt these as written.
 - [ ] **#13 — Dumas** — likely a literary reference. Clarify the intent before any story use.
 - [ ] **#7 — dk rap freestyle voice - DKthon** — a voice experiment. Not a story beat.
 - [ ] **#6 — r2d2 subtitles llm** — subtitle tooling. Not a story beat.
-
----
