@@ -23,16 +23,18 @@ The forest's primary towers are the **Cloud-Piercers**, massive trees that reach
 ## Wood tech limits
 White Forest tech is grounded. Voidsmen grow and refashion living metal-wood into walkers, structures, armor, and **Wooden Shields**; they sustain analog power through Cloud-Piercers; they can root into foreign machines once those machines are on the ground. They do **not** invent antigravity or field Wood flyers. Core gunships, hovercrafts, Archipelago islands, and Synodic AG remain Core assets. Flight for Wood comes only after **Myrr** studies the crashed **Ark Prime** reactors and grafts Analog Wood into that damaged Core plant (see [`technology.md`](../../technology.md) Wood-Water limits).
 
+## Elowen’s incomplete lab signal
+All Voidsmen technology and know-how comes from Core laboratory work under **Elowen Vane**—not independent invention. Around the Fry / early After Time, White Forest founders secured a **pure analog copy** of that lab record: inventions and use cases imprinted into Analog Wood. The indexed **crystal** (local-only; physical presence required; answers questions like an analog search engine) is that same archive—not a separate digital store.
+
+They can rebuild from what’s in the signal without needing a Core laboratory. They are **limited to what’s in the signal**. They never learn the copy is incomplete: **redacted and hidden Core material was never in it**. Their picture of “the Core” is mostly **Elowen**—her research, mannerisms, and lab life. The recordings never show councils, military command, or Anton-scale politics. That blindness lasts until the Core’s heat ray destroys the White Forest (Chapter 37): capacity outside the labs was never in the imprint.
+
+The Analog Code still holds: energy conduits and no long-range encrypted comms. The archive is resonant/indexed blueprint knowledge for fabrication and verification, not packet surveillance. The Analog Mind Link remains a person-to-person honesty device, separate from the crystal.
+
 ## Characteristics
 The forest serves as a safe haven for those who wish to avoid Core surveillance, as its internal composition naturally blocks electronic signals. Unlike the "Wood" technology of the Synodics, which grows like fungi and never corrodes, the **Analog Wood** and recycled metal within the forest are susceptible to oxidation. **Null-Walkers**—specialized Voidsmen scouts—navigate the perimeter of the forest, monitoring the "Signal-Shore" where the Core's reach ends.
 
 ## Planning note (SI_PLOT_FACTORS)
 
-Author planning. Not a rewrite of the setting above. The "woods people" in the note are the Voidsmen of this forest. Full note: [`docs/SI_PLOT_FACTORS.md`](../../../docs/SI_PLOT_FACTORS.md), section 2. These points supersede conflicting framing where they differ.
+Author planning. The "woods people" in [`docs/SI_PLOT_FACTORS.md`](../../../docs/SI_PLOT_FACTORS.md) section 2 are the Voidsmen. Crystal contents = the incomplete **Elowen Lab Signal** above. Local-only limits stay deliberate.
 
-- The woods people embrace technology. They built their own analog SI.
-- That SI is a giant crystal. It stores infinite indexed paths and frequencies. A device routes it by interpreting questions. The comparison the author used is a search engine, built analog.
-- It is local-only. It has no wireless. A person must be physically present with it. The limits are deliberate, to protect the people and the technology.
-- That system, and the northern villagers' refusal of every SI, is the author's account of the complete isolation between the groups. Each side may see the other's technology as the same kind of threat.
-
-**Conflicts with current files.** The Analog Code on this page, and the Wood-Water section of [`world-building/technology.md`](../../technology.md), define their signals as energy rather than data, and forbid long-range communication. The Analog Mind Link is a person-to-person honesty device, not this crystal. [`world-building/characters/ku.md`](../../characters/ku.md) gives Ku a long-range headset. [`world-building/society.md`](../../society.md) has them trading with independent villages, and Chapters 35–48 stage contact with the High Enclave.
+**Remaining friction.** [`world-building/characters/ku.md`](../../characters/ku.md) gives Ku a long-range headset. [`world-building/society.md`](../../society.md) has trade with independent villages; Chapters 35–48 stage High Enclave contact—not total isolation.

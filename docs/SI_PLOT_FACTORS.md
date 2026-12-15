@@ -1,6 +1,7 @@
 # SI as Survival Utility — Plot-Factor Notes
 
 **Status:** Author planning notes. Not drafted into chapter or manuscript prose.
+**2026-12-15:** §2 crystal contents locked as the incomplete Elowen Lab Signal (Voidsmen rebuild from lab imprint only; Core redactions never included).
 **2026-12-11:** Section 1 now records that Core citizens are used to the city SI refusing them, and that the SI promotes division in the name of ending it. Chapters were not rewritten.
 **Authority:** The decisions in the five sections below are the author's. Where they disagree with a file already on `main`, the author's note stands. Each disagreement is listed under **Conflicts with current files** and is not resolved here.
 **Terminology:** The story's word for a built mind is **SI**. The author's phrase "unwilling AI image" is recorded here as **unwilling SI image**.
@@ -39,7 +40,7 @@ The Core reuses one SI because that is how the Core prefers it.
 
 Northern villagers deny all technology and are completely afraid and unwilling to talk to any SI, believing it is devious, duplicitous, and a spying influence that can't be trusted.
 
-The woods people embrace technology and built their own analog SI: a giant crystal that stores infinite indexed paths and frequencies, routed by a device that interprets questions — like a search engine but analog. It is local-only, with no wireless, and a person must be physically present with it. The limitations are deliberate, to protect themselves and their technology.
+The woods people embrace technology and built their own analog SI: a giant crystal that stores infinite indexed paths and frequencies, routed by a device that interprets questions — like a search engine but analog. **Its contents are the incomplete Elowen Lab Signal** (analog copy of her Core lab inventions and use cases; redacted Core secrets never included). It is local-only, with no wireless, and a person must be physically present with it. The limitations are deliberate, to protect themselves and their technology.
 
 The Core rebuilt digital technology from the Before Time and built the psionic slaves and the city SIs.
 
@@ -50,7 +51,7 @@ The northern villagers' rejection and the woods people's analog system account f
 **Conflicts with current files.**
 
 - `society.md` has the Voidsmen trading with independent villages (knowledge is their highest-valued trade good). Chapters 35–48 stage meetings: Myrr, the forest perimeter, the return from exile, the Ait-Aman parley and siege. Those pages are contact, not complete isolation.
-- The Analog Code and `technology.md` define Voidsman signals as heat and power, and say they purposefully lack the metadata of communication or surveillance. A crystal that answers questions is a knowledge system. The Analog Mind Link is a different device: two people sharing a thought-landscape. [`world-building/characters/ku.md`](../world-building/characters/ku.md) gives Ku a headset for long-range communication.
+- The Analog Code and `technology.md` define Voidsman energy conduits as heat and power without surveillance metadata. The crystal is the Elowen lab imprint (blueprint knowledge), not packet comms; the Analog Mind Link remains a separate person-to-person device. [`world-building/characters/ku.md`](../world-building/characters/ku.md) still gives Ku a headset for long-range communication—friction with the no-long-range rule.
 - `world-building/terms.md` says the Voidsmen reject digital technology as witchcraft. The author's note is that they embrace technology and built an analog SI, with the limits above kept on purpose.
 
 ## 3. Khali's independence

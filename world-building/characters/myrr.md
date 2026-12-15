@@ -20,6 +20,7 @@
 - **Direct & Analytical:** He doesn't care for the "Standard Narrative" or mission parameters. He focuses on what he can observe and measure through his analog sensors.
 - **Curious Observer:** He is fascinated by things that shouldn't exist—like Lem. His interest in Lem isn't just scientific; he sees Lem as a potential tool to "put an end to all this" by unlocking the Synodic technology the Core has hoarded.
 - **Flight Speculation:** Science-minded about Core lift. He watches the Archipelago and **Ark Prime** and names what he still does not understand—how Synodic anti-gravity engines keep moon-fragments aloft. He wants that secret. Until Ark Prime crashes, he has never stood inside a working flight reactor. After the crash he studies those reactors, grafts Wood into the damaged Core plant, and reverse-engineers workable lift **for Wood**. Core already had AG; Wood gains it only through that graft.
+- **Trust in the Imprint:** Like other Voidsmen, he treats the **Elowen Lab Signal** in Analog Wood / the crystal as a complete record of usable tech. It is not. Redacted Core material was never in it. His curiosity about Core lift is him reaching past what the signal ever held—toward capacity the White Forest burn already proved they had misread.
 
 ## Narrative Role
 - **The Truth-Seeker:** Myrr is the one who identifies Lem's true status as the **"King of the Gorgons."** 

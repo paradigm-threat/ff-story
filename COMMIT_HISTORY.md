@@ -1,3 +1,4 @@
+08c19a0 docs: drop resolved PENDING_IDEAS once planted in chapters
 cc09bc2 docs: ground Ait-Aman on Cassia’s return and the crashed Ark moon path
 e1b97b8 docs: mark #41 arguing over the past and #36 Mike on the Archipelago as done in canon
 75c301b chapters: add TODO beat to Chapter 27 for Gorgons disease/antibody framing (#32)

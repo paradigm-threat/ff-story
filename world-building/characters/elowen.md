@@ -14,6 +14,9 @@ Vane’s rise to leadership was anomalous for the 1940s. While her male colleagu
 ### The 1968 Refusal
 In 1968, the four primary Vessels (Lem, Rahu, Lynn, and Ajax) were successfully stabilized. When the Core leadership demanded a fifth "Metal" Vessel to serve as a pure martial enforcer, Vane refused. She believed the Metal element was too dangerous—a frequency of absolute obedience and zero empathy that would inevitably be used to further the Core's agenda of world domination.
 
+## Voidsmen and the lab imprint
+The **Voidsmen** of the White Forest rebuild their technology from an incomplete analog copy of her Core **laboratory** record (inventions and use cases). From that imprint they know her research voice and mannerisms intimately; she is their mental model of “the Core.” The copy never held redacted Core secrets, councils, or military politics, and it does not contain her later Archivist solitude in the Lunar Pyramid. Their blindness to what the Core could do outside the labs lasts until the White Forest burn. See [`settings/after-time/white_forest.md`](../settings/after-time/white_forest.md) and **Elowen Lab Signal** in [`terms.md`](../terms.md).
+
 ## Fate & Reincarnation
 Following the Moon Cataclysm (Year 0 / 202X), Vane was 100+ years old. Recognizing her impending natural death, she spent her final biological years designing a specialized artificial Synodic body. Shortly after her natural death, her consciousness was transferred into this machine.
 

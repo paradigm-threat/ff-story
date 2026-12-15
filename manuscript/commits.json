@@ -1,5 +1,10 @@
 [
     {
+        "hash": "08c19a0",
+        "date": "2026-12-15",
+        "message": "docs: drop resolved PENDING_IDEAS once planted in chapters"
+    },
+    {
         "hash": "cc09bc2",
         "date": "2026-12-15",
         "message": "docs: ground Ait-Aman on Cassia\u2019s return and the crashed Ark moon path"
@@ -93,10 +98,5 @@
         "hash": "4d545c1",
         "date": "2026-12-10",
         "message": "docs: record the SI notes without merging the lab branches"
-    },
-    {
-        "hash": "55f9270",
-        "date": "2026-12-09",
-        "message": "ci: publish the story tree to GitLab Pages"
     }
 ]
