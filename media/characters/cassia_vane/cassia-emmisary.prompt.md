@@ -1,0 +1,1 @@
+Chapter storyboard. Cassia as Core emissary with Lem and Vector. Do not call Cassia Elowen's daughter. Do not label Elowen as Mother. Elowen need not appear.

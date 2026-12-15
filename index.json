@@ -299,327 +299,420 @@
         "ajax-cradle-alpha.png": {
           "_lqip": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADwAQCdASoQAAsABUB8JYwCdAD0l0qVSAAA/quu85NRsvvRYnJg3dzlARNiR3uo/28rj62Pu++qU/rYAAA="
         },
+        "ajax-cradle-alpha.prompt.md": {},
         "ajax-descent.png": {
           "_lqip": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAACQAQCdASoQAAsABUB8JZQAAjP+fgAA/uXsrrAVdokxduHsG0iD2FIuHc3y81TsGBeNYNsqyLPR94joEAA="
         },
+        "ajax-descent.prompt.md": {},
         "ajax-landscape.png": {
           "_lqip": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAACwAQCdASoQAAsABUB8JYgCdAC1jnTQAP2bvasQTQ+VUS1JuDE4SpzhpuW4WKKse00If28tcRIhRuqlRuT9LrsH4AA="
         },
+        "ajax-landscape.prompt.md": {},
         "ajax-nexus.png": {
           "_lqip": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADQAQCdASoQAAsABUB8JYgCdAEHPFzogAD+5gFLPHndrXA+GtP6Rn5fYVaEacC0QFrvRMpmLo0W7LoAAAA="
         },
+        "ajax-nexus.prompt.md": {},
         "ajax-portrait.png": {
           "_lqip": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoLABAABUB8JZACdAELZM0l6gAA+pjtE+ZfmNVe/tPZWb+cQkDGY8Eg/SW275zO0W1sOY0WkgV1ygNUzQZgAAAA"
         },
-        "_count": 5
+        "ajax-portrait.prompt.md": {},
+        "_count": 10
       },
       "anton_drexler": {
         "anton_drexler-landscape.png": {
           "_lqip": "data:image/webp;base64,UklGRjQAAABXRUJQVlA4ICgAAABQAQCdASoQAAsABUB8JZwABAAAAP7vXv5ylqG0HhFSyo68CV6jtxQA"
         },
+        "anton_drexler-landscape.prompt.md": {},
         "anton_drexler_character_sheet.png": {
           "_lqip": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAABwAQCdASoQAAkABUB8JYwCdAFAAAD+76BftpdL+V7rtCFPxEbNI+HccjFcQP+AAAA="
         },
+        "anton_drexler_character_sheet.prompt.md": {},
         "anton_drexler_storyboard.png": {
           "_lqip": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAAAQAgCdASoQAAkABUB8JYwCdAEf6RVr2DoQAP6mf0/UElqYBSMDIWPa0YpRKHB8Ujq2J51qVko/7gAA"
         },
-        "_count": 3
+        "anton_drexler_storyboard.prompt.md": {},
+        "_count": 6
       },
       "arlo": {
         "arlo-high-enclave.png": {
-          "_lqip": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoLABAABUB8JYgCdAEX6RRMHuAAzh9H9Wt9xVOB4Jy+uFNijyg3jn2S9tBebKdnjKrsmYa87xMdsgsneIAAAA=="
+          "_lqip": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADwAQCdASoQAAsABUB8JZACdAEfjdcGAAAA9pEiFFx0BdgBbW83nz8HsjM1eSO6yA6qTrOlq2orx0BmAAA="
         },
+        "arlo-high-enclave.prompt.md": {},
         "arlo-landscape.png": {
           "_lqip": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAAAQAgCdASoQAAsABUB8JZACdAECmK/AXBMAAP033Edecxly4gEE3RrZ/DZFvUAp/RLT5hbs8ysazm8HWdZO8QAA"
         },
+        "arlo-landscape.prompt.md": {},
         "arlo-pillar.png": {
-          "_lqip": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoLABAABUB8JYgCdAEPRlLNxYAAzaToRUgAiOPy8K0/RChombJ5iVPvzhOrWtOsJuOg2f1x2NaW1C23fm72mFFE/AAAAA=="
+          "_lqip": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADwAQCdASoQAAgABUB8JQBOgCIckRm1yIAA+3KRi+z3yb3JQJoNA3mvTBshPogKDpFGL0lie1wAAA=="
         },
-        "_count": 3
+        "arlo-pillar.prompt.md": {},
+        "_count": 6
       },
       "azar": {
         "azar-ground-wire.png": {
           "_lqip": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADQAQCdASoQAAsABUB8JZQCdADOf+saQAD9mppEeqSNCAk3ZezlYQvNeEBZUuyr8ZkwkggJl3TsaAAA"
         },
+        "azar-ground-wire.prompt.md": {},
         "azar-landscape.png": {
           "_lqip": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAACwAQCdASoQAAsABUB8JaACdAB5JiSAAPElDsqUJFzUygVlv84Pmh5nWRAGPdWlhMAykEaxD7yKcKN9VgAAAA=="
         },
-        "_count": 2
+        "azar-landscape.prompt.md": {},
+        "_count": 4
       },
       "cassia_vane": {
         "cassia-awakened.png": {
           "_lqip": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACQAQCdASoLABAABUB8JZwAApmOsEAAzepErTTn+/5j7jvN+BN3GRcpz8X8PMD3gsUx9OBg9+4L90QmTwN1KYbfzYAAAA=="
         },
+        "cassia-awakened.prompt.md": {},
         "cassia-emmisary.png": {
           "_lqip": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAACQAQCdASoLABAABUB8JZwAApeQwIAA+ONBQirk8KNlSPTwtMWatcJ8U9ewfQTsArJZVqYC0YtSl2u0nOiOHWZ4A+h6AAAA"
         },
+        "cassia-emmisary.prompt.md": {},
         "cassia_vane-landscape.png": {
-          "_lqip": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAACwAQCdASoQAAsABUB8JZwAAiyvL0wAAPzRIs0bwizo9FqAVf8CwTiDHTgYj4JPk/xca7FbmigiIk9EoJJGJDVzGuTHupnAgAA="
+          "_lqip": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAACQAQCdASoQAAsABUB8JZwAAvtaLEAA/MwnhD3OGUSQrQGHCdmbbvsOSPXVw+XVrK4hatFN04USnjKh9o5PhAAA"
         },
+        "cassia_vane-landscape.prompt.md": {},
         "cassia_vane_landscape2.png": {
           "_lqip": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoQAAsABUB8JZwAAxZLpPCvsAAA/NEixOCMeBwEcqXwWREFV89KJ1pvbmDesAASGhtMIp9Tjwcy8SrV3oQAAA=="
         },
-        "_count": 4
+        "cassia_vane_landscape2.prompt.md": {},
+        "_count": 8
       },
       "elowen": {
         "elowen-diurnal-cycle.png": {
           "_lqip": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAQAgCdASoQAAsABUB8JbACdAEKzLpnHU8gAM2hKe0bMfqHtsYDz1WF63HjELFjCs1WVKjNnx92QGxRRiyY6h6QwAA="
         },
+        "elowen-diurnal-cycle.prompt.md": {},
         "elowen-feng-shui.png": {
           "_lqip": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADQAQCdASoQAAsABUB8JYgCdACnb7DEAAD+ln/50xXFCKMgOIy0mJMIVEx2yCyd4gAAAA=="
         },
+        "elowen-feng-shui.prompt.md": {},
         "elowen-five-animals.png": {
           "_lqip": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAQCdASoQAAsABUB8JZACdAC7gJik0AD8eMeMmvXh695dflhw5gAJirabivoPjK1j1+AA"
         },
+        "elowen-five-animals.prompt.md": {},
         "elowen-landscape.png": {
           "_lqip": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACQAQCdASoQAAsABUB8JQBWAB1sV0AA/nK7LMYme3Ro78SM/uMS+g92gRrQOCiYL3+kItlp62gQhad0JGW9ZyloowAAAA=="
         },
+        "elowen-landscape.prompt.md": {},
         "elowen-ming-nayin.png": {
           "_lqip": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADwAQCdASoQAAsABUB8JZACdAC4Zz2mEsAA/pE2DR7P8x9QDlae42mIbMgkp3ZNHtnE2kQ64EqwAA=="
         },
+        "elowen-ming-nayin.prompt.md": {},
         "elowen-phases-of-year.png": {
           "_lqip": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADQAQCdASoQAAsABUB8JbACdADZPzwAAAD4wgyTTJSflmOD8kVo86ZG1g4eL+Y9pPC2xCfz0QAAAA=="
         },
+        "elowen-phases-of-year.prompt.md": {},
         "elowen-wuxing-landscape.png": {
           "_lqip": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAABwAQCdASoQAAsABUB8JbACdAAAAAD+kFKjP2G5lay1npF2B7GZwMwZLxuHoVHtlbo8DW87jdJxBSZG2WC5AAAA"
         },
+        "elowen-wuxing-landscape.prompt.md": {},
         "elowen-wuxing-music.png": {
           "_lqip": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADQAQCdASoQAAsABUB8JYgCdADpzEcwAAD+l8vys3MBh3vYOP5litnJ+sesneIAAAA="
         },
+        "elowen-wuxing-music.prompt.md": {},
         "elowen_storyboard.png": {
           "_lqip": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAACwAQCdASoQAAsABUB8JYgC7ADv2HkAAP66b6820l4hONtkhfT1zzDS2EDhOBTHfHocLmHlfLR+VR8AAAA="
         },
+        "elowen_storyboard.prompt.md": {},
         "elowen_storyboard_gorgon.png": {
           "_lqip": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAQCdASoQAAkABUB8JQBOgBuKhTDngAD+6/j81ZPQySLtUO/xOb1pYDoHzTqyU4nlzAAA"
         },
-        "_count": 10
+        "elowen_storyboard_gorgon.prompt.md": {},
+        "_count": 20
       },
       "iris_novak": {
         "iris_novak-abortion.png": {
           "_lqip": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoQAAsABUB8JYgCdAEflT1ea1AA/sJKRId66W0ASTmosFh+g6KdGE6ZjfgsQSiYNStrJmSCdMlxER8HsqqoAA=="
         },
+        "iris_novak-abortion.prompt.md": {},
         "iris_novak-landscape.png": {
           "_lqip": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAABwAQCdASoQAAsABUB8JZQAAVx9gAD+SWd98LlUu2g98OfmTjTGWVMkpHyGC0dM0JNJYs/wAAA="
         },
+        "iris_novak-landscape.prompt.md": {},
         "iris_novak-portrait.png": {
           "_lqip": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAACQAQCdASoLABAABUB8JZQAApujHgAA/bXKrSlzIVygHnJdyasup6ou6GAMgNZgt2Vvrg3FhDNJAgAA"
         },
+        "iris_novak-portrait.prompt.md": {},
         "iris_novak-reset.png": {
           "_lqip": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAAAQAgCdASoQAAsABUB8JYwC7AELjbMSwmUAAP7Q6RfpZ6qJyJVGc1T5bVaDkMR/HVVV7H6kd0DU0iXKxgAAAA=="
         },
-        "_count": 4
+        "iris_novak-reset.prompt.md": {},
+        "_count": 8
       },
       "kiran": {
         "kiran-ashwood.png": {
           "_lqip": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAQAgCdASoQAAsABUB8JYwCw7D5G0iGz+OAAP6f39dQdN5A1TJtEThrIj5X5k3Dhw1MVMXPgxoG4dVAXF7SDHnmTAAAAA=="
         },
+        "kiran-ashwood.prompt.md": {},
         "kiran-desktop.png": {
           "_lqip": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoQAAsABUB8JZgC7ACVma1qAAD+P7kZyZyErtOv19nZ/h3iK2dn0DAMEtUW6Th6Fp1w267D3kciWxFQVwcAAA=="
         },
+        "kiran-desktop.prompt.md": {},
         "kiran-forge.png": {
           "_lqip": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADQAQCdASoQAAsABUB8JYwC/ODD2s4UAAD+0NkrCe3nloebpQOUvhG02Xby04YeSbhx7y48a6gAAA=="
         },
+        "kiran-forge.prompt.md": {},
         "kiran-new-hero.png": {
           "_lqip": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADQAQCdASoQAAsABUB8JZwAAgVMda8V0AD+0eMlA4dt16Va9JgoP651axHjoQltEW6p+gGUGEFNUWMzQIAAAA=="
         },
+        "kiran-new-hero.prompt.md": {},
         "kiran-parley.png": {
           "_lqip": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAQAgCdASoQAAsABUB8JZwAAveFhU4MZEgAAP7ATzY/g42q7V1uV0BF7ONs+SbOhR8zX2FMljee2sXsqvGTtVkcAAA="
         },
-        "_count": 5
+        "kiran-parley.prompt.md": {},
+        "_count": 10
       },
       "ku": {
         "ku-landscape.png": {
-          "_lqip": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAQCdASoQAAsABUB8JZwAAtCyn9I5AAD+ZMWvOMLOnei/kF+vIp+EKSpZuJWSHRAIC/xzpIxwCBFP8rzzwJ4AAAA="
+          "_lqip": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoQAAsABUB8JQBOgBjx+JliW0gAzgjlITbxrdJ8bBUV2Y/y65OpXsslRhaXMibz3Ddxp5JBxf4eELKAAAA="
         },
+        "ku-landscape.prompt.md": {},
         "ku-outreach.png": {
-          "_lqip": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoQAAsABUB8JYwCdAEMWd9SigAA+51qhBOUnRuEF2kyz3lzPX2n6E1MpN5jZmk778/N3lJkQ9MZmImqoqgAAA=="
+          "_lqip": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAADQAQCdASoQAAUABUB8JQBOgCPnuJO9AAD9mkPSFZXDJ+h0eJzJLQhgAAA="
         },
+        "ku-outreach.prompt.md": {},
         "ku-pillar.png": {
-          "_lqip": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoQAAsABUB8JYwAAuu72qMP9yEAAP6BttlxqodJzEjuMM0dv+uyJfBChXryDuOEx/IazIuwB8mYuvnqluzVWJ03EUAAAA=="
+          "_lqip": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADwAQCdASoQAAsABUB8JYgCw7DpEOP41QAA3I+QdFpLI39gj/4NwtwwEk3v4YgYU+EzgAAA"
         },
+        "ku-pillar.prompt.md": {},
         "ku-portrait.png": {
-          "_lqip": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoLABAABUB8JZQAAj0yPPEeQAD+af8xxOo8vvLAScDPKW+yCuXjo4+6PylHFZpiVGWuCVy1xqM+R89dgOQgAA=="
+          "_lqip": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoPABAABUB8JQBOgBdNnfvYygAAzgiFodglMrLb0N5hr/cN4w2y3+ijZZQjTChHeNs7/YV7gEliWF7UxQP9uNwmS3EyCMAA"
         },
-        "_count": 4
+        "ku-portrait.prompt.md": {},
+        "_count": 8
       },
       "lem": {
         "lem-landscape-variant.png": {
           "_lqip": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoQAAsABUB8JYwCw7CeuYSZ7gAA/SaSUhxPuVWJ+DcRXCW7038xSIP/Z9MyvETuuB84is8aUunMH51Llw69NvqI+eAAAA=="
         },
+        "lem-landscape-variant.prompt.md": {},
         "lem-landscape-variant2.png": {
           "_lqip": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoQAAsABUB8JQBOgB6jxgEb0QAA/e0i5hW/mpe60RcB0XYpPUy2loK8zF7xEq65QoDX+gKCnZJ42P8k3D2EOQWovCwj3Ac7fGnjSEDpUAAAAA=="
         },
+        "lem-landscape-variant2.prompt.md": {},
         "lem-landscape.png": {
           "_lqip": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAACwAQCdASoQAAsABUB8JQBOgBPAD78AAOHs8PAml/S0NjzO1Yt4emeXNXdncV54RhfGxAAA"
         },
-        "_count": 3
+        "lem-landscape.prompt.md": {},
+        "_count": 6
       },
       "lynn": {
         "glass-locket-portrait.png": {
           "_lqip": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoLABAABUB8JagCdAEOeIS6saQAAP6YCqFj18fxfU35fQK8namyK+lGM2vTCkpnbFlt/0HFFz0D2Dqh0l0ua2JuyqAAAA=="
         },
+        "glass-locket-portrait.prompt.md": {},
         "lynn-blackout.png": {
           "_lqip": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAACwAQCdASoQAAsABUB8JaACdADpe9KAAP5ABSY6qyrmil7Hmilnle8R2a/FVhIiZvzoC/JkfnroM2nv4WjcwJpnIAA="
         },
+        "lynn-blackout.prompt.md": {},
         "lynn-fragments.png": {
           "_lqip": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADwAQCdASoQAAsABUB8JYgCdAEO/D8YIgAA/un4teeOFYVUSoOogfV2nVNgcv7grz1OgAAA"
         },
+        "lynn-fragments.prompt.md": {},
         "lynn-glass-locket-landscape.png": {
           "_lqip": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAABwAQCdASoQAAsABUB8JZgCdABbgAD+AzKnY6Z2SBz7Mj439uMq7HOEa9K95Qri5jfBeddIUH8lLLzZcxcMhhex7XAAAA=="
         },
+        "lynn-glass-locket-landscape.prompt.md": {},
         "lynn-landscape2.png": {
           "_lqip": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAACwAQCdASoQAAsABUB8JZwAAm2DF5kAAPx3JFndlOfscYU5MffcnQ0BCD0RejBtcfTXlpd4gtFoe49TnK8HCoAA"
         },
+        "lynn-landscape2.prompt.md": {},
         "lynn-nexus.png": {
           "_lqip": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAACwAQCdASoQAAsABUB8JYgCw7CpXwYAAP7p8+/90sEc6ESab503g12+E0fkHYIXS8/uIC0xNSLTAAAA"
         },
+        "lynn-nexus.prompt.md": {},
         "lynn-reset.png": {
           "_lqip": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAQAgCdASoQAAsABUB8JZgCw7DPJQLftJAAAP7SXCdYqUuQcjvwQZTc43khMqVyhbmjBfySFYLs8EIf+bHN5zN3GG6C0esAEAA="
         },
+        "lynn-reset.prompt.md": {},
         "lynn-zenith.png": {
           "_lqip": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADwAQCdASoQAAsABUB8JZQCdAD8HpahzAAA/uxDTNCXmnQE35L7H4qfgrM4ZB1WHea/HHqJ3NuZAAAA"
         },
+        "lynn-zenith.prompt.md": {},
         "lynn-zero.png": {
           "_lqip": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAAAQAgCdASoQAAsABUB8JagCdAEO6uv1su8wAP7R223t2f07IQiDmHioKs1OTXTgRPWptue92AJFT2ZckbajUwAA"
         },
-        "_count": 9
+        "lynn-zero.prompt.md": {},
+        "_count": 18
       },
       "myrr": {
         "myrr-landscape-blonde.png": {
           "_lqip": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADQAQCdASoQAAsABUB8JYgCdACjMF9WAADNoT5TTBIve6w/bkaW/S9t8UX/F59SOvaP6UqZMq0c1FGAAAA="
         },
+        "myrr-landscape-blonde.prompt.md": {},
         "myrr-landscape.png": {
           "_lqip": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADQAQCdASoQAAsABUB8JQBOgBZwvs8+iADOJOnlObSJLKvjZJrgGPE52tEbumn6lRVFmxGXIX/ARhoCL4gAAA=="
         },
+        "myrr-landscape.prompt.md": {},
         "myrr-portrait.png": {
           "_lqip": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoLABAABUB8JQBOgBocpogEXoAA9dGajWSb1jOsiDc5+Al7+P3nMXSj4XaPdyBL34m+HfyJd7wNeQSMM/YFAAAA"
         },
-        "_count": 3
+        "myrr-portrait.prompt.md": {},
+        "_count": 6
       },
       "rahu": {
         "rahu-ambush.png": {
           "_lqip": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoLABAABUB8JagCdADZuS3x/gAA/oIc5328Guy3pp95t5HHWUUOW0d1z+qQtXd5Ntz7g4QjNWKnZYGtsVfwQZbbBAAAAA=="
         },
+        "rahu-ambush.prompt.md": {},
         "rahu-colonization.png": {
           "_lqip": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwAQCdASoLABAABUB8JaACdAEQEF3t2gAA/tHjH0mjVraKXwuPx6OEXRQqIpfs+rFbFTQ4uXPVUHo2PTvQEGjsxvfsxgVYAAA="
         },
+        "rahu-colonization.prompt.md": {},
         "rahu-duel.png": {
           "_lqip": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAQCdASoLABAABUB8JYwCdAEedUgugAD+qdQrqMaE5IQmV8Pw0/vrz595rNbEqVgX/tfXHfagObXKxXLzjnoF7TchVpSSoAA="
         },
+        "rahu-duel.prompt.md": {},
         "rahu-landscape.png": {
           "_lqip": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAACwAQCdASoQAAsABUB8JbACdAEVT8gAAP7Q73fI8GqEj3s7iAV449OIvgJEAw5Jo4Agz9ci1ngTFIwuyOZ3FAAA"
         },
+        "rahu-landscape.prompt.md": {},
         "rahu-landscape2.png": {
           "_lqip": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoQAAsABUB8JagCdAEfnS9o2tegAP7kXY8DdvhOTaUdwvznQYwUedw4D0tRb/Lsmg7WROnprOQXSld5xtis+GtEha7wlpvuDAAAAA=="
         },
+        "rahu-landscape2.prompt.md": {},
         "rahu-landscape3.png": {
           "_lqip": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAACwAQCdASoQAAsABUB8JQBOgCP5NXgAAP7kXY8DODldSWkpF7iNuHOCR5fbGj+IvyYLUonWz3m8SRyABgAAAA=="
         },
+        "rahu-landscape3.prompt.md": {},
         "rahu-landscape4.png": {
           "_lqip": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAQAgCdASoQAAsABUB8JYgCdAEfU8nzvERgAP7sTawiG41CpAo2EC+6pqL76yGEOntnqAAr2rcQCT5DftpKQ9IAAAA="
         },
+        "rahu-landscape4.prompt.md": {},
         "rahu-nexus.png": {
           "_lqip": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoLABAABUB8JYwCdAEU996xGAAA/t2CojQRDZ5Br+Huvz+p0NRJQ5lBQ3ZQK5E3Al7DtVFb23yD5TrxbwAAAA=="
         },
+        "rahu-nexus.prompt.md": {},
         "rahu-sacrifice.png": {
           "_lqip": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACwAQCdASoLABAABUB8JZQAAsZ5bRwAAP7Qpbui4c5NHIbc/aZMdI9MlEgIyAwanQkORAejWAYkgD5ey+L6azBkrYAAAA=="
         },
+        "rahu-sacrifice.prompt.md": {},
         "rahus-blade.png": {
           "_lqip": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoQAAsABUB8JbACdAC9V7dBgADeKrhfdPkPJvPK6zqn3WffExwuOj8IoEyjBALRkPk5cTwsleqjscnLblF1NqAA"
         },
-        "_count": 10
+        "rahus-blade.prompt.md": {},
+        "_count": 20
       },
       "vector": {
         "vector-breach.png": {
           "_lqip": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAwAgCdASoQAAsABUB8JQBYdiPuPyyxKWPagAD+wWpbyTW3ZrSXYhzGH1W/wT3Ja2ipseLYOTjSvuBcvxBu5+aAAAA="
         },
+        "vector-breach.prompt.md": {},
         "vector-purge.png": {
           "_lqip": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoQAAsABUB8JaACdAEOjeoVgAD+6fnP4e/7B/6g4YnniUPJzqWtI28ic4UpCWo3gdrPegmp3gDw/hi0iig0Mpzj8AAAAA=="
         },
+        "vector-purge.prompt.md": {},
         "vector-white-forest.png": {
           "_lqip": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAQAgCdASoQAAsABUB8JYwCw7EPSgfhjsEAAP7Rtl0XU3rTvd0QuLixMUJA8i+6KrlMKikDlHReedn7y/EoJsUv2Si8AA=="
         },
+        "vector-white-forest.prompt.md": {},
         "vector-wide.png": {
           "_lqip": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAACwAQCdASoQAAsABUB8JZwAAu1ioivQAP7kR7IqIfdWPMISNJVRrxFGk54QAA=="
         },
+        "vector-wide.prompt.md": {},
         "vector-wide2.png": {
           "_lqip": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoQAAsABUB8JbACdAEWwIy3gAD+qqYEtNNXMhOSZcba8oIlwjbW2NEvb6GT/WKkvjp4o4G1Dwx2NmQo9ch34yAA"
         },
-        "_count": 5
+        "vector-wide2.prompt.md": {},
+        "_count": 10
       },
-      "_count": 70
+      "_count": 140
     },
     "entities": {
       "gorgons": {
         "gorgon_character_sheet.png": {
           "_lqip": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADQAQCdASoQAAkABUB8JQBYdhuEgTCjgAD+7P+iWN2lxAdXmuKZLeKXfhiomRbUg/MXYVvFpsyAAA=="
         },
+        "gorgon_character_sheet.prompt.md": {},
         "gorgon_character_sheet_visual.png": {
           "_lqip": "data:image/webp;base64,UklGRjIAAABXRUJQVlA4ICYAAABQAQCdASoQAAkABUB8JQBOgCgAAP7sycz7VNKN53zfOEPiq4AAAA=="
         },
+        "gorgon_character_sheet_visual.prompt.md": {},
         "gorgons-landscape.png": {
           "_lqip": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAACwAQCdASoQAAsABUB8JZAAAhWphRZAAP7l7SwFn1MEtRadKqJmqr18p5FkdR/TJeHVxwpbAX8FMJ92EzAAAA=="
         },
+        "gorgons-landscape.prompt.md": {},
         "gorgons-landscape2.png": {
           "_lqip": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAACwAQCdASoQAAsABUB8JZQAAh928EsAAP7sQuZiaHDcniZPvoqScq80liIZePN+WAAAAA=="
         },
-        "_count": 4
+        "gorgons-landscape2.prompt.md": {},
+        "_count": 8
       },
-      "_count": 4
+      "_count": 8
     },
     "geography": {
       "map1.png": {
         "_lqip": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADQAQCdASoQAAsABUB8JQBOgB0/YQG2AAD+7NfbYRrO/BnRB/wC9f0l9B601P6yAAA="
       },
+      "map1.prompt.md": {},
       "map2.png": {
         "_lqip": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAACQAQCdASoQAAsABUB8JYgCdABVCAAA/qmxjOI5miLTP4ZrYoFbK9cRuVvno8B2639fz3JL4gA="
       },
+      "map2.prompt.md": {},
       "map3.png": {
         "_lqip": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADwAQCdASoQAAkABUB8JYgCdADwt/fWEAAA/tzW5VJevvU/QMCRLIDMQ6yncdplb4ySKCCCTlySviUAAAA="
       },
+      "map3.prompt.md": {},
       "map4.png": {
         "_lqip": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAQCdASoQAAsABUB8JYwAAu1gyUZzgAD+3Z75VTKPi6g9s5ak89A1JRv6Dy7w/pjjvQgA"
       },
+      "map4.prompt.md": {},
       "map5.png": {
         "_lqip": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAAAQAgCdASoQAAsABUB8JYgC7AEfkhLhrckAAP7mABR4sJxC6x2pGY8t24WydtgaLfPHvJZ9IAAAAA=="
       },
-      "_count": 5
+      "map5.prompt.md": {},
+      "map_prompt.md": {
+        "_title": "GPT 5.2 Map Generation Prompt"
+      },
+      "_count": 11
     },
     "logo": {
       "ff-logo-concept.png": {
         "_lqip": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoQABAABUB8JYwAAl3GV3myyfAA/uaS5tiLopj80YA3uUd4PrMWjzwVudN4DuWXYPXY6qFu2dKrwLhm11opnVZUTcLovjzMtrXA8kFuZAAAAA=="
       },
+      "ff-logo-concept.prompt.md": {},
       "ff-logo-notext.png": {
         "_lqip": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAACwAQCdASoQAAsABUB8JQAARDOBXqwAAP7ytCIzOh935cL94n7AwzXG8f03E+e26dTZ5VQhJS5DQ4vukAAAAA=="
       },
+      "ff-logo-notext.prompt.md": {},
       "ff-logo2.png": {
         "_lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACwAQCdASoQABAABUB8JYgCw7Drj7GcAP7zNODP2RCUT/b/JyESAAIF0Xmpi95+s2y8Wvxfwhz38pGIgF0vZJFkaALuBbvSW0OVSuk1M6060E7TlVmsU0VghX3wbAAA"
       },
+      "ff-logo2.prompt.md": {},
       "ff-logo3-notext.png": {
         "_lqip": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACwAQCdASoQABAABUB8JQAARojFjNOMAP7yuYpa+WbAEw1yBK5iDxbuqAPIdMkkvZ/8IRCLJJz4TLaWoab7vfIKCUzwWnwtSz3OAN6AIpgAAA=="
       },
+      "ff-logo3-notext.prompt.md": {},
       "ff-logo4-notext.png": {
         "_lqip": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADwAQCdASoLABAABUB8JZwAAt0Lg39cwAAA/vKlK30Edph/Iq2W8q5Jo079nLuD8sWF8PXoI8AAAA=="
       },
+      "ff-logo4-notext.prompt.md": {},
       "ff-logo5-notext-transparent.png": {
         "_lqip": "data:image/webp;base64,UklGRioBAABXRUJQVlA4WAoAAAAQAAAADwAADwAAQUxQSJ8AAAABgFtt27LmwX0CdxZwPtwGoeIwgtdeuq8ALR1JSvfUqbRze3EYISImAHuVczWTsUWyQTe8Pnokej3v1C0ArBe05Y0W3BFt/CeiGuQnm1bvFcqH7X59ptftKB783e7LoTgmov//DTMBEmv+16UBcfaXaN1XVggAyekbrR5EsJ5jSxaKKSYCALFEIhHzAIArkkgkYo/X5/Mxt4d5mM/n8zEAVlA4IGQAAAAQAgCdASoQABAABUB8JbACsADMnWuBz3oAAP6e0BtnfsMDydnSsHExAx02jie+vmOvGCdT5vd6VOnhGdlfdUnd+r21auSTbO4lUQ6dca7IgdO6OiTkuMgG1nHNCB8M0ZO6AAAA"
       },
+      "ff-logo5-notext-transparent.prompt.md": {},
       "ff-logo5-notext.png": {
         "_lqip": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAwAgCdASoQABAABUB8JZgC7H8AGZ/g6Poa0AD+8YGUxsgkXxtRVGIOy9Q980V2P3rKXd5abmHJja5ooJ15xabijqbOxRd4WOvS3Dd8QO5Qq2ef+YOAAA=="
       },
+      "ff-logo5-notext.prompt.md": {},
       "ff-text.png": {
         "_lqip": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAACwAQCdASoQAAQABUB8JZwAAn22tHTAAP7Bw/wWfSL/nQ44JcJ83ZoZgIy0RDpmBAA="
       },
+      "ff-text.prompt.md": {},
       "ff-title.png": {
         "_lqip": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAACwAQCdASoQAAsABUB8JZQAApMoO14AAP7ytI0gju+G+cUAa75ViOcsC6nVuot6eW6QAAAA"
       },
+      "ff-title.prompt.md": {},
       "forgotten_future_site_icon_192.png": {
         "_lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4WAoAAAAQAAAADwAADwAAQUxQSCMAAAABHyAkIET7/P/iRkQEJxS1bQON5EiGZF47EUT0P6Oo5htAFABWUDggNAAAALABAJ0BKhAAEAAFQHwljAAC51L9BIAA/vDwuD6KbntIcm8PO25XaIrEHosXaalQf5HVsAA="
       },
+      "forgotten_future_site_icon_192.prompt.md": {},
       "forgotten_future_site_icon_512.png": {
         "_lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4WAoAAAAQAAAADwAADwAAQUxQSCMAAAABHyAkIDT//P/iRkQEJxS1bQON5EiGZF47EUT0P6Oo5htAFABWUDggNAAAALABAJ0BKhAAEAAFQHwllAAC51L9BIAA/vDwuD6KbntIcm8PO25XaIrEHosXaalQf5HVsAA="
       },
-      "_count": 11
+      "forgotten_future_site_icon_512.prompt.md": {},
+      "_count": 22
     },
     "settings": {
       "after-time": {
@@ -627,103 +720,129 @@
           "archipelago-desktop.png": {
             "_lqip": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADQAQCdASoQAAsABUB8JZwAAvh7rPmaAAD+qgMt/YCuLjp/CsSfrFAXBXiNM8Icf+CAAA=="
           },
+          "archipelago-desktop.prompt.md": {},
           "archipelago-portrait.png": {
             "_lqip": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADQAQCdASoLABAABUB8JQAAXutHkZE+WAD+hAyjMA+g2PnCzsGjhVesSQCgUOAmCyd6A0oH08rl0uveomad5A4A"
           },
+          "archipelago-portrait.prompt.md": {},
           "archipelago_storyboard.png": {
             "_lqip": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADQAQCdASoQAAcABUB8JQBOgCPx3+7kGAD+6QNf+4m+/Walel28+ucDmjjhc+NBQAA="
           },
-          "_count": 3
+          "archipelago_storyboard.prompt.md": {},
+          "_count": 6
         },
         "fire_city": {
           "cradle_zero_as_fire_city.png": {
             "_lqip": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADwAQCdASoQAAsABUB8JbACdAEPDYHmFgAA/qjKCvP9K0mX6NEiIYsoq9ZAm2zZcJdLMctJmRpqa50GR3gAAA=="
           },
+          "cradle_zero_as_fire_city.prompt.md": {},
           "dead_zone.png": {
             "_lqip": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADQAQCdASoQAAsABUB8JbACdADHS7CJ+AD+5FkwhfVxaNWaYIVKhBMUy+QKbJcPY70SUlpJZiLKtmTswgA="
           },
+          "dead_zone.prompt.md": {},
           "fire_city.png": {
             "_lqip": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoQAAsABUB8JbACdAECscgQYAD+5CH122sEcz7KC6jChanuM8msdkhtq7zpwyu5KbbH5gkylQl5xBn4COy9eAAA"
           },
+          "fire_city.prompt.md": {},
           "fire_city2.png": {
             "_lqip": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAQAgCdASoQAAsABUB8JZACdAC3yIcJDwwAAP7ZQ/D3gdhJqeVTbfUjHc/SpO0TJCoVEZdAYbe/ChFHlWSxKXAAAAA="
           },
+          "fire_city2.prompt.md": {},
           "fire_city3.png": {
             "_lqip": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADwAQCdASoQAAkABUB8JZgCdAEO9f87RgAA/s1m6Uouyw1sLQIxG/KDbHvRgzMBlKUAAA=="
           },
-          "_count": 5
+          "fire_city3.prompt.md": {},
+          "_count": 10
         },
         "megacities": {
           "gorgon-builders.png": {
             "_lqip": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAQCdASoQAAsABUB8JYwCdADv/H+jgAD+0d3cZ0LUFwraI9HY89UcWfI5178jH0qVAAAA"
           },
+          "gorgon-builders.prompt.md": {},
           "lunar-lament.png": {
             "_lqip": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAABwAQCdASoQAAsABUB8JYwCdAFAAAD+7WOgKsP9rldW9+bQaZljRLjiOAiQAA=="
           },
+          "lunar-lament.prompt.md": {},
           "maya-leaf-hunt.png": {
             "_lqip": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADwAQCdASoQAAsABUB8JYwCdAEVF1CE0wAA/tzj+P8gLmm4eFMXzf6olIugLR1Pfz8nPzIkuDagAA=="
           },
+          "maya-leaf-hunt.prompt.md": {},
           "megacities.png": {
             "_lqip": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAACwAQCdASoQAAsABUB8JQBOgBUBVJ8AAP7avxTyGgA8VcuLEvw5Y8cFYBsWThj7DQsx7xNQXo80y1JaGgAAAA=="
           },
+          "megacities.prompt.md": {},
           "megacities2.png": {
             "_lqip": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAAAQAgCdASoQAAsABUB8JQBOkDgC4myNFGMAAP4nj53dtP+kCSIrgtg2HSjxiAnKwHazMfVCkecz7skJd/9RkAAA"
           },
+          "megacities2.prompt.md": {},
           "megacities3.png": {
             "_lqip": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADQAQCdASoQAAkABUB8JYgCdAECty5IQADLIrxKcsv+nH8CiWYN2Zf2V2thVkD3C9NHgwfvKGxoT2LsvAA="
           },
+          "megacities3.prompt.md": {},
           "rahu-sword-exhibit.png": {
             "_lqip": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAABwAQCdASoQAAsABUB8JZQCw7GIQAD+7Du7JRrOAf+9GNhuAEltx3or3gM1RXJWV2oX+yWE6OAAAA=="
           },
-          "_count": 7
+          "rahu-sword-exhibit.prompt.md": {},
+          "_count": 14
         },
         "moon": {
           "moon.png": {
             "_lqip": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAQCdASoQAAsABUB8JaQAAvdQBXDaAAD+6QZv/VzzucPYj+PK4noF3vammuY8CytaQAAA"
           },
+          "moon.prompt.md": {},
           "moon1.png": {
             "_lqip": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAABwAQCdASoQAAkABUB8JQBOgApQAAD+2sQQiPvbpQxVpxpMnaZYAISRZGwfceQDNZZ4sFMGmloAAA=="
           },
+          "moon1.prompt.md": {},
           "moon2.png": {
             "_lqip": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADQAQCdASoQAAkABUB8JQBOgCfOlBI2AAD+0MEooRYBowsCVKVkq+vtoEvQbUOwC39EXUV7/BFsYAAA"
           },
+          "moon2.prompt.md": {},
           "moon4.png": {
             "_lqip": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADQAQCdASoQAAkABUB8JZQCdADjWpUxAAD+8rSNBRL3OoVX1llh7XjNG3rhd2wWJ9ETcFMhIZ7JnAAA"
           },
-          "_count": 4
+          "moon4.prompt.md": {},
+          "_count": 8
         },
         "northern_villages": {
           "northern_villages.png": {
             "_lqip": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADQAQCdASoQAAsABUB8JYwCw7Ch/UR68AD+qVDYUA3B5Q4WrGVva0KYY18VVGaxYsdUFqsAhmyLigjV+AA="
           },
+          "northern_villages.prompt.md": {},
           "northern_villages2.png": {
             "_lqip": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAACwAQCdASoQAAsABUB8JZQAAxeC/LwwAM3Y0lqaPPNKvh5GzlHrsgPQSKdmay4Ip70IAA=="
           },
+          "northern_villages2.prompt.md": {},
           "northern_villages_ait_aman.png": {
             "_lqip": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAABwAQCdASoQAAsABUB8JYwAAaO5gADwkMkhuwVLkB63w8nct7rmY6Zo4q8pRvTzBVIHAAAA"
           },
+          "northern_villages_ait_aman.prompt.md": {},
           "northern_villages_storyboard.png": {
             "_lqip": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADwAQCdASoQAAkABUB8JZwAAvmqTGTgY8gA/lYAqf3jdHq6ds1K/6BwC7IYOseGK+skN6v3ZQAAAA=="
           },
-          "_count": 4
+          "northern_villages_storyboard.prompt.md": {},
+          "_count": 8
         },
         "white_forest": {
           "white_forest.png": {
             "_lqip": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAACwAQCdASoQAAsABUB8JQBYdhikMXPgAP7cbQCBl9DLRQCQJjxS54tRfnAx6FDfl51yVt2M6Z9oAA=="
           },
+          "white_forest.prompt.md": {},
           "white_forest2.png": {
             "_lqip": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAAAQAgCdASoQAAsABUB8JQBYdiPgP4Pf/iOAAPkiqGIWMy/OBB8Dh5bDtjv3PAgY4URP8c4QwTY8OPmkAAA="
           },
+          "white_forest2.prompt.md": {},
           "white_forest3.png": {
             "_lqip": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAACwAQCdASoQAAkABUB8JZQAAtzhVQewAP6TuetNjcCAnnTgHpgsbvXiO5fmRkZd81bYAA=="
           },
-          "_count": 3
+          "white_forest3.prompt.md": {},
+          "_count": 6
         },
-        "_count": 26
+        "_count": 52
       },
-      "_count": 26
+      "_count": 52
     },
-    "_count": 116
+    "_count": 233
   },
   "world-building": {
     "appendix_vessel_history.md": {
@@ -796,9 +915,7 @@
       "geography.md": {
         "_title": "After Time (AT) Geography"
       },
-      "map_prompt.md": {
-        "_title": "GPT 5.2 Map Generation Prompt"
-      },
+      "map_prompt.md": {},
       "_count": 2
     },
     "major-sections.md": {
@@ -875,5 +992,5 @@
     },
     "_count": 41
   },
-  "_count": 254
+  "_count": 371
 }

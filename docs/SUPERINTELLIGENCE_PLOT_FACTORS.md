@@ -211,23 +211,23 @@ Manuscripts repeat the chapter drafts. Citations point at the chapter or lore fi
 - **When it is absent:** During the same years, Arlo's Pentad loses two of five villages to sanitization strikes. The text gives the cause as the Core and as Arlo's refusal of any technological alliance, including a mindlink to Lynn's memories. When Lem brings that refusal back, the Voidsmen decide they are at a dead end and vote for Mission Sideflash against Cradle Zero. They do not say they were lost without him. On his return, Myrr's band is stunned, and they are themselves exiles from their sanctuary (`chapters/chapter_42_return.md`). Myrr's later line that Lem is the only one who can walk through the Ait-Aman gate is about the absence of metal in his frame, not about his intellect.
 - **Canon status:** Plan plus drafts. The "lost without him" half of this walk-away is not in the text. Discussed in the dedicated section. Chapter 40's header lists a dual Lem/Arlo POV; the composition rule is Lem only, with other events reaching him afterward. The timeline's "Great Refusal" points at Chapter 24, not here (entry 13). No conflict with the locket or roster notes; those govern the end of the book.
 
-### 18. The map-maker uses her script
+### 18. Cassia’s return stops Rahu (not Lem’s script)
 
-- **Reference:** `chapters/chapter_49_duel.md` (Chapter 49, "Duel"), synopsis, beats 7–10, and the 13+ line "But I possessed the one thing Rahu's sanitized memory lacked: the Water-Counter script." `manuscript/synopsis.md` summarizes that script as learned from Khali (the SI).
-- **Intelligence:** Lem's unedited Moon memory, used as tactics, plus a Water-Counter script learned from Khali. Allies knew him for recon and strategy, and for refusing to fight in the North.
-- **Who relies on it:** The Voidsmen and Ait-Aman, once Rahu is inside the perimeter and the Tree Army's interception of the false-flag Gorgons is no longer enough.
-- **What it provides:** An ambush, a shattering that is not a death, three synthesized bodies running her pattern, then a stasis cannon. The valley gets a reprieve.
-- **When it is absent:** The synopsis says he had recently refused to fight. The chapter does not show that earlier refusal as its own scene, or show the valley failing during it. His reputation as a non-combatant is the trace. Beat 8's TODO (someone tries to argue Rahu out of the Core's defensive script, and loses) is unwritten.
-- **Canon status:** Plan plus a short YA draft and a longer 13+ draft. The chapter file and `manuscript/synopsis.md` both say Khali (the SI). `docs/FINAL_MISSION_ROSTER.md` does not remove this battle; Arlo is already dead by the lunar raid, burned with Ait-Aman in Chapter 50, so this duel is earlier. Chapter 49's header says Year 22 AT and Chapter 50 is the pillar that kills the village. The year labels are tight against the roster and were not re-audited for this catalog.
+- **Reference:** `chapters/chapter_49_duel.md` (Chapter 49, "Duel"), current synopsis/beats. Archived 13+ draft still shows Lem’s Water-Counter / Triple Synthesis win—**not** primary-book canon.
+- **Intelligence:** Not an SI combat script. The hinge is Cassia returning mid–false-flag fight, knowing the Core must destroy her with the village; Rahu is stunned and stands down.
+- **Who relies on it:** White Forest grounded defense (already holding Gorgons until Rahu wrecked Wood tech); villages; Cassia as ideology leak.
+- **What it provides:** Rahu stops fighting until Maya’s revenge (Ch 51). False flag fails. Core pivots to open threats and Iron Pillar (Ch 50), including sanitizing Cassia.
+- **When it is absent:** Without Cassia’s return, Rahu keeps dismantling Wood advantage; Lem is not written as a fighter who can replace that hinge.
+- **Canon status:** Live beats + map. Lem-as-duelist is archive-only.
 
-### 19. Khali weaves a phantom into Witch Maya
+### 19. Lynn and Khali reform into Maya (ground sighting)
 
-- **Reference:** `chapters/chapter_51_specter.md` (Chapter 51, "Specter"), synopsis, beats 2–3, and the world-building lines "Inception Procedure" and "The Witch Maya."
-- **Intelligence:** Khali. She detects the phantom, explains it, and weaves her history into it.
-- **Who relies on it:** The phantom, which she stabilizes so the Core's filters cannot delete it. Lem follows the result because he will not let her go alone. The Core's snares are trying to capture the same signature.
-- **What it provides:** A new consciousness the chapter calls the Witch Maya: lunar-mission memory, plus a recognition of Arlo taken from Lem's memories. She goes to Cradle Zero in a fury. The integration line defines the method as weaving a signature into a pre-existing SI or neural-matrix.
-- **When it is absent:** If she had not bound it, the chapter says the Hive would fragment and redact the signature. That is her own tactical claim, reported by Lem. There is no second witness.
-- **Canon status:** Plan plus drafts. Conflicts with `world-building/characters/lynn.md`, section 5, where Witch Maya is an unstable manifestation of Lynn's spirit-signature, never speaks, and does not acknowledge Lem. Chapter 51 has Khali synthesize the entity and has Lem accompany her. It also conflicts with the TODO in Chapter 36 that Khali is not Lynn and not a template. `docs/LOST_DETAIL_V0.10.40.md` records an older outline in which "AI Lynn" performs the Inception and Maya, "the original 21st-century architect," re-emerges in full. The current chapter is that outline with Khali's name on it. `docs/FINAL_MISSION_ROSTER.md` says Witch Maya exits as a physical presence after Cradle Zero and is not on the lunar raid. `docs/LOCKET_RETCON.md` does not use this synthesis.
+- **Reference:** `chapters/chapter_51_specter.md` (Chapter 51, "Specter"), current synopsis/beats; `world-building/characters/lynn.md` §5.
+- **Intelligence:** Lem states Lynn and Khali have reformed into Maya; Maya forms from Core machine-building tech (first sighting). Not a Clearing Inception-to-desert path.
+- **Who relies on it:** Ku and crew as witnesses; Maya then kills Rahu in revenge (he had stood down since Cassia).
+- **What it provides:** Rahu destroyed on the ground; Maya vanishes; later inferred Ark sabotage (Ch 52). Maya/Lynn/Khali do not return.
+- **When it is absent:** Without Maya, Rahu remains standing down after Cassia; no revenge duel; Ark crash deduction changes.
+- **Canon status:** Live beats. Archived drafts still show Welcoming Path / Cradle Zero inception—ignore for primary book.
 
 ### 20. The city voice is gone
 
@@ -288,7 +288,7 @@ The flip is not their helplessness. Anton uses Elowen's voice to say she is aliv
 - **Chapter 19.** The Gorgons were already lost, and he arrives. Inverse of a walk-away. It is the best setup the book has for either later refusal, and neither refusal points back at it.
 - **Chapter 27.** The Gorgons put him out because he is compromised. He is not the one walking away from humanity.
 - **Chapter 42.** "The only one who can walk through the gate" is his materials, not his mind.
-- **Chapter 49.** "Recently refusing to fight" is a reputation, not a scene, and he then fights.
+- **Chapter 49.** Lem is not a fighter; Cassia’s return stuns Rahu. Archived draft still has Lem duel—ignore for primary book.
 - **Chapter 61 and `docs/LOCKET_RETCON.md`.** Rahu endures the shard, slumps, and leaves the fight. Lem does not.
 - **The city SI.** Its withdrawal is the civic disaster. It is a different mind, and it is unwritten.
 

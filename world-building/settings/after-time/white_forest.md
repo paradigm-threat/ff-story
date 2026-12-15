@@ -20,6 +20,9 @@ The Voidsmen believe that digital signals are a corruption of true energy. They 
 ## The Cloud-Piercers
 The forest's primary towers are the **Cloud-Piercers**, massive trees that reach above the smog layer to harvest aetheric energy. They provide networked heat and sustinence to the entire forest, allowing it to thrive even when the Core's global smog blankets the sky. The **Voidsmen** use "Wood-Water" analog technology, making the forest a "bright area" visible for miles from the coastal deserts.
 
+## Wood tech limits
+White Forest tech is grounded. Voidsmen grow and refashion living metal-wood into walkers, structures, armor, and **Wooden Shields**; they sustain analog power through Cloud-Piercers; they can root into foreign machines once those machines are on the ground. They do **not** invent antigravity or field Wood flyers. Core gunships, hovercrafts, Archipelago islands, and Synodic AG remain Core assets. Flight for Wood comes only after **Myrr** studies the crashed **Ark Prime** reactors and grafts Analog Wood into that damaged Core plant (see [`technology.md`](../../technology.md) Wood-Water limits).
+
 ## Characteristics
 The forest serves as a safe haven for those who wish to avoid Core surveillance, as its internal composition naturally blocks electronic signals. Unlike the "Wood" technology of the Synodics, which grows like fungi and never corrodes, the **Analog Wood** and recycled metal within the forest are susceptible to oxidation. **Null-Walkers**—specialized Voidsmen scouts—navigate the perimeter of the forest, monitoring the "Signal-Shore" where the Core's reach ends.
 

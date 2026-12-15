@@ -1,3 +1,4 @@
+c498f56 docs: Ku leaves Ait-Aman for the resistance, and close planted backlog items
 336d563 Resolve conflicts #28 and #34 in PENDING_IDEAS: reject Cassia reincarnation, revise Great Fry thousand-year lie
 09b8ced docs: record who tells each part, and move the Broadcast to the aftermath
 e033bd4 docs: Rahu endures the forbidden shard instead of walking away

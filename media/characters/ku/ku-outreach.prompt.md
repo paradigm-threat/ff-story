@@ -1,0 +1,1 @@
+Use only the resistance state: same Black woman, dark skin, forest-blonde hair, headset, fiber armor. She is at a field console or on a ridge, watching the strike, not inside the burning square. Face matches ku-portrait.prompt.md.

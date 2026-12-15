@@ -1,27 +1,26 @@
 # Chapter 55: Blackout
 
-**Setting:** White Forest Outpost / Cradle Zero Gates
+**Setting:** White Forest Outpost / remaining terrestrial Core perimeters
 **Timeline:** Year 1022 (Year 22 AT - The Surface Climax)
 
 ## Synopsis
-The false victory of the Core is short-lived as the desert wreckage liquefies and reforms into a fleet of silver hover bikes. These autonomous units swarm toward Cradle Zero, engaging Rahu in a high-speed sky battle. After losing his flaming sword to the swarm, Rahu is forced to retreat, leaving the *Obsidian Sledge* to be dismantled and crashed into the base gates. As the swarm breaches the inner walls, the riders are revealed to be a multitude of Maya entities. A soaring Maya seizes Rahu’s lost sword and executes General Ajax, shattering both of them in a final explosive confrontation. The remaining defenders flee in terror as the Core cuts the feed, plunging the world into a final digital blackout.
+<!-- Rationale: Maya/Rahu duel already happened on Ark; no Maya on page after Ch 52. Swarm still uses Core/sync-metal AG forms. -->
+The false victory dissolves as battlefield wreckage liquefies into silver swarm forms—including high-speed sync-metal craft (Core/liquid metamorphism stays). They hit remaining terrestrial fortifications. The *Obsidian Sledge* is dismantled and driven into gates or perimeters. **Maya does not appear**; Rahu is not in this fight. General Ajax makes a last stand and is destroyed by the swarm (not by a Maya apparition). Remaining defenders flee. The Core cuts the global feed—final digital blackout. The crashed Ark still waits as physical truth beyond the screen.
 
 **Chapter Beats:**
-1. **The Liquefying Graveyard:** The apparent victory broadcast is interrupted as the wreckage field ripples and liquefies into unified silver masses.
-2. **The Sovereign Ascension:** The silver masses form into high-speed hover bikes that speed toward the desert base.
-3. **Rahu Falls:** Rahu attempts to intercept the bikes. A direct collision causes him to lose his flaming sword and flee back toward the base. TODO: if he speaks in this fight, the line is the same twisted defense, and an attempt to argue him down fails. The exact sentences are TBD. The Core news already calls him the savior. The brainwashing stays off screen.
-4. **The Fall of the Sledge:** The swarm dismantles the *Obsidian Sledge*'s engines, causing the flagship to crash directly into the primary gates.
-5. **Maya:** The news cameras zoom in to reveal hundreds of Maya apparitions riding the bikes. One Maya retrieves Rahu's sword.
-6. **The Breach of the Threshold:** The silver swarm surges through the crashed flagship into the secondary fortifications.
-7. **Ajax's Last Stand:** General Ajax attempts to defend the inner gates with kinetic suppressors.
-8. **The Aerial Assault:** A Maya figure soars from the bike fleet, brandishing the flaming sword.
-9. **The Shattering:** Maya slices through Ajax. Both entities shatter into molecular dust, leaving the sword behind.
-10. **The Deployment Scatter:** The remaining Core vessels scatter in fear.
-11. **The Final Blackout:** The Core cuts the global feed, plunging the Hive into digital silence.
+1. **The Liquefying Graveyard:** Victory broadcast breaks as wreckage ripples into unified silver masses.
+2. **The Sovereign Ascension:** Silver masses form speeders/hover craft and surge toward remaining Core perimeters (Core AG allowed).
+3. **No Rahu on the Feed:** Propaganda still names him; he does not intercept. Maya already destroyed him on the ground at Ait-Aman.
+4. **The Fall of the Sledge:** The swarm kills the *Obsidian Sledge*'s engines; the flagship crashes into primary gates or a held perimeter.
+5. **The Breach:** Swarm surges through the breach into secondary fortifications—machines and multiplicity without Witch Maya faces.
+6. **Ajax's Last Stand:** Ajax defends with kinetic suppressors.
+7. **Ajax Falls:** Swarm overwhelms him; he shatters or burns without a Maya duel partner.
+8. **The Deployment Scatter:** Remaining Core vessels flee.
+9. **The Final Blackout:** Core cuts the global feed.
 
 **YA Progress:** 9% (86/1000 words)
 **13+ Progress:** 36% (356/1000 words)
-**POV:** Lem
+**POV:** Ku
 
 ***
 
@@ -62,7 +61,7 @@ The war was no longer being televised. It was becoming a lived reality.
 - **The Witness of Dissolution:** He notes the specific way Ajax and Maya shatter, recognizing a fundamental shift in the material reality of the world as the two forces cancel each other out.
 
 ## World-Building Integration (13_PLUS)
-✅ **The Maya Multiplicity:** The ability of the distributed consciousness to manifest multiple physical apparitions simultaneously, each capable of high-level interaction.
+✅ **Sync-metal swarm:** Liquid metamorphism into Core/AG speeder forms remains; no Witch Maya riders (Maya already exited at Ark crash).
 ✅ **Total Blackout:** A Core protocol used to sever all public communication and data feeds when a narrative breach becomes irreversible.
 ✅ **Molecular Liquefaction:** A process by which Synodic material can be broken down and reformed into new high-utility units in real-time.
-✅ **Mirror Vessel Agility:** The specific combat profile of Rahu, which relies on reflection and high-speed redirection, proven ineffective against a distributed swarm.
+✅ **Ajax falls to swarm:** Surface kill without Maya apparition; *Obsidian Sledge* remains Core gunship tech.

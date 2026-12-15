@@ -1,23 +1,24 @@
 # Chapter 53: Swarm
 
-**Setting:** White Forest Outpost (Edge of the Desert); Hive City Perimeters
+**Setting:** White Forest Outpost; Hive City Perimeters; approach to the crashed Ark
 **Timeline:** Year 1022 (Year 22 AT - The Surface Climax)
 
 ## Synopsis
-Lem reincarnates at a White Forest outpost on the desert’s edge, where he is briefed by Ku on a global mechanical uprising. Following the breach of Cradle Zero, "Wild" Synodic life—including massive Gorgon striders and monoliths—is sieging the Hive cities. This "Sovereign Swarm" converges on the city perimeters and topples the command beacons by sacrifice-charging the static suppressors. Upon reaching the walls, the wild machines trigger the "Hooting Call," a viral frequency that overrides Hive control protocols. This triggers the "Great Exit," a mass defection of enslaved city drones who join the **Voidsman** cause. As the Hive's armies fail to appear, the freed Gorgons even aid in the removal of bound Synodic wildlife from the city's power grids. Directed by Maya’s newfound knowledge of the Core’s location, the combined force of millions begins a massive march into the desert to eliminate the Hive’s central authority.
+<!-- Rationale: Swarm follows Ark breach and crash, not a desert-lab leak. -->
+After Ark Prime falls, Ku holds the outpost picture of a global mechanical uprising. Maya’s ground strike, Rahu’s fall, and the inferred Ark sabotage have broken Core control. "Wild" Synodic life—Gorgon striders and monoliths—sieges Hive cities. The Sovereign Swarm topples command beacons, triggers the Hooting Call, and frees enslaved city drones (the Great Exit). The march’s heart is no longer “desert Cradle Zero alone”: the combined force drives toward the **fallen island**, remaining Core nodes, and whatever terrestrial authority still stands. Core gunships and AG craft may still appear; Wood still cannot fly.
 
 **Chapter Beats:**
-1. **The Outpost Awakening:** Lem wakes at a remote White Forest outpost, smelling pine and ozone. His body is restored, and the echoes of the Spire's fall begin to fade.
-2. **The Tactical Update:** Ku briefs him. Scanners and Hive broadcasts confirm a global mechanical breakdown. Lem reveals that Maya has the Core's exact coordinates.
-3. **The Siege of the Buoys:** Thousands of "Wild" Gorgons and monoliths converge on cities, toppling beacons and shorting out fences with their own bodies.
-4. **The Sovereign Swarm:** The machines reach city walls and stop. Cities are paralyzed; the Core's armies are mysteriously absent.
-5. **The Hooting Call:** The wild machines let out a deafening, low-frequency signal that overrides Hive slave-units.
-6. **The Great Exit:** Enslaved Gorgons and drones walk out of the cities to join the swarm. They stop to free Synodic wildlife from city power grids.
-7. **The Desert March:** The unified swarm of millions turns away from the cities and begins a massive march toward the Core's primary desert base.
+1. **After the Crash:** Ku works the outpost. Lem’s body is back where she can see him, or she briefs what the channel knows. The Spire’s desert ejection story is gone; the island fell.
+2. **The Tactical Update:** Scanners and Hive broadcasts show global mechanical breakdown. Coordinates point to the crashed Ark and remaining Core nodes—not a desert Welcoming Path lab.
+3. **The Siege of the Buoys:** Wild Gorgons and monoliths converge on cities, sacrifice-charging suppressors.
+4. **The Sovereign Swarm:** Machines reach walls; Core armies are thin or absent (leadership fled the Ark).
+5. **The Hooting Call:** Viral frequency overrides Hive slave-units.
+6. **The Great Exit:** Enslaved drones defect; some free Synodic wildlife from city grids.
+7. **The March to the Wreck:** The swarm turns toward the crashed Ark / remaining terrestrial Core hearts.
 
 **YA Progress:** 10% (99/1000 words)
 **13+ Progress:** 29% (286/1000 words)
-**POV:** Lem
+**POV:** Ku
 
 ***
 
@@ -55,4 +56,5 @@ Across the Hive, the "Great Exit" began. The enslaved Synodics dropped their sla
 ✅ **The Hooting Call:** A viral frequency that restores autonomous logic to enslaved Synodic units by overriding Core slave-headers.
 ✅ **Sovereign Swarm:** The unified assembly of wild and freed Synodic life, moving with a distributed intelligence.
 ✅ **The Great Exit:** The mass exodus of mechanical labor from the Hive cities, effectively crippling the Core’s infrastructure in a single day.
+✅ **March to the wreck:** Trigger is Ark Prime breach/crash, not desert-lab leak; target includes fallen island and remaining Core nodes.
 ✅ **Power Grid Wildlife:** The revelation that the Core uses restrained Synodic life as biological power sources for Hive cities.

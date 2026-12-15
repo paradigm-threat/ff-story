@@ -4,24 +4,25 @@
 **Timeline:** Year 1022 (Year 22 AT - The Stabilization Era)
 
 ## Synopsis
-**Ait-Aman** successfully repels a "Gorgon False Flag" operation, but the victory is short-lived as Rahu infiltrates the perimeter. Arlo delivers a sermon on the endurance of the soul against the Core's control of history. In the ensuing chaos, Lem overcomes his previous reputation as a non-combatant. Despite having only shown skill in recon and strategy, and recently refusing to fight in the North, Lem steps forward to challenge Rahu. Utilizing a "Water-Counter" script learned from Khali and the unique elemental properties of the **Voidsmen**'s technology, Lem baits Rahu into an ambush. Rahu slices Lem’s wood-frame in two, but the Vessel shatters into molecular fragments rather than falling. Utilizing a recovery protocol, Lem swarms his fragments into a downed vehicle, performing a Triple Synthesis to manifest three massive, featureless humanoid forms. These entities execute the scripted attack pattern, overwhelming Rahu and dousing his swords with a combination of wet wood and water. Lem reforms into a normal-sized frame holding a separate stasis cannon, incapacitating the assassin and rallying the **Voidsmen** to secure a reprieve for the valley.
+<!-- Rationale: Cassia’s return stuns Rahu; Lem is not a fighter. False-flag Gorgons + grounded Wood defense; Ark off feeds. Archived drafts still show Lem’s Water-Counter win—ignore for primary book. -->
+The Core runs a **Gorgon false flag**: berserk striders meant to look unrelated to the Hive, so the Core can “rescue” the villages later. The White Forest crew mounts a **defense**—walkers, Wooden Shields, grounded tech only; no guns, no flyers. It holds until **Rahu** arrives and disables most of that Wood advantage. Cassia (and others) speculate the fight—and the distant **Ark Prime** watching from the sky—are kept off live feeds to the Core cities; neither was part of the original narrative. What changes the fight is not Lem. **Lem is not a fighter**; he is present as witness/strategist only. Mid-fight, **Cassia returns** to the village knowing the Core would have no choice but to destroy her with them. **Rahu sees her and is stunned; from that point he stops fighting** (until Maya’s revenge in Chapter 51). The White Forest continues the defense; with plans and Rahu mitigated, the false-flag strategy is foiled.
 
 **Chapter Beats:**
-1. **The Gathering of Strands:** Arlo delivers a sermon as the storm gathers, framing oral tradition as a defense against edited records.
-2. **The Looming Shadow:** A fragment of the **Archipelago** (a floating base) appears above the valley, signaling the start of the final operation.
-3. **The Gorgon False Flag:** Remote-controlled Gorgon striders launch a berserk assault, intended to be blamed on "Wuxan Cult" instability.
-4. **The Failed Cleansing:** The Voidsmen's Tree Army intercepts the Gorgons, protecting the villages.
-5. **The Sermon of the Soul:** Arlo warns that physical victory is secondary to preserving the inner truth.
-6. **The Shadow's Ambush:** Rahu bypasses the perimeter using active camouflage and turns the tide against the Voidsmen.
-7. **The Combat Anomaly:** Lem steps forward to fight, shocking his allies who knew him only as a map-maker and strategist.
-8. **The Trap:** Lem uses his unedited memory of the moon to exploit Rahu's manufactured "victory" memories. TODO: Rahu answers defensively with the Core's twisted logic. Someone on Lem's side tries to argue him out of it and loses. The exact sentences are TBD. The brainwashing session stays off screen.
-9. **The Shattering:** Rahu "kills" Lem, but Lem's fragments swarm and initiate Material Synthesis with a downed transport.
-10. **The Triple Synthesis:** Three massive, featureless giants reform from the wreckage, overwhelming Rahu with the "Water-Counter" pattern.
-11. **The Stasis Cannon:** Lem reforms and uses a manifested cannon to paralyze Rahu, securing the valley.
+1. **The Gathering of Strands:** Arlo delivers a sermon as the storm gathers—oral tradition against edited records.
+2. **The Looming Shadow:** **Ark Prime** hangs in the distant sky over the valley, watching. Kept off Hive city feeds.
+3. **The Gorgon False Flag:** Remote-controlled Gorgon striders assault the villages. Core pretends no involvement; plans a later “rescue.”
+4. **Grounded Defense:** White Forest / Voidsmen Tree Army intercepts with walkers, shields, and mass—defense, not attack. No guns or flying weapons.
+5. **It Almost Holds:** The defense works until Rahu enters the field.
+6. **Rahu Breaks the Advantage:** Rahu takes out most White Forest technology, stripping the analog edge.
+7. **Off the Feeds:** Protagonists note the battle and the watching Ark are withheld from Core city live feeds—not part of the scripted narrative.
+8. **Cassia Returns:** Mid-fight, Cassia comes back to the village. She knows that staying means the Core must destroy her with them.
+9. **Rahu Stunned:** Rahu sees Cassia. He stops fighting. He does not resume until Maya attacks him later (Ch 51).
+10. **False Flag Foiled:** Defense continues under the mitigated Rahu threat. The Core’s Gorgon-and-rescue plan fails.
+11. **Lem Not the Hinge:** Lem does not duel Rahu. No Water-Counter, Triple Synthesis, or stasis cannon victory.
 
 **YA Progress:** 8% (77/1000 words)
 **13+ Progress:** 51% (506/1000 words)
-**POV:** Lem
+**POV:** Cassia
 
 ***
 
@@ -69,12 +70,13 @@ I looked toward the horizon. The **Archipelago** fragment was still there, but f
 ***
 
 ## Character Arc (13_PLUS)
-**Lem's Record:**
-- **The Combat Synthesis:** Lem realizes that his body is not a fixed object, but a modular platform for the "Cargo of Memory." He accepts the role of a defender who can adapt to any threat.
-- **The Guardian of the Script:** He understands that his advantage lies in the uncorrupted history he carries—tactics that the Core has forgotten or deleted.
+**Cassia's Record (primary beats):**
+- **The Return:** She walks back into the village mid-fight knowing the Core must erase her with it.
+- **The Stun:** She sees Rahu stop—not because anyone beat him, but because her presence breaks the script he was running.
 
 ## World-Building Integration (13_PLUS)
-✅ **Triple Synthesis:** An advanced manifestation technique where a Vessel shatters its primary frame to assimilate surrounding materials and reform as multiple combat entities.
-✅ **The Water-Counter Script:** A specialized tactical pattern designed to neutralize Fire-element Vessels using hydraulic resonance and damp biological mass.
-✅ **Stasis Cannon:** A manifested weapon that fires neural-locking beams, used for non-lethal neutralization of high-tier Vessels.
-✅ **Archipelago Fragment:** A mobile, floating command base used by the Core to oversee regional sanitization operations.
+✅ **Gorgon False Flag:** Core-driven strider assault staged as unrelated chaos, with a planned later “rescue.”
+✅ **Grounded Wood defense:** Walkers, Wooden Shields, mass—no Wood guns or flyers.
+✅ **Off-feed sanitization:** Fight and watching Ark withheld from Hive city feeds.
+✅ **Cassia stops Rahu:** Not a duel win; stun and stand-down until Maya’s revenge (Ch 51).
+✅ **Ark Prime overhead:** Distant floating command/weapon island, off feeds until Plan B.

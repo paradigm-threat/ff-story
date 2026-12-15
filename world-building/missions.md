@@ -71,24 +71,21 @@ This document tracks the "Missions"—coordinated operations conducted by the Te
 - **The Crash:** When Myrr encounters the "Moon Cataclysm" record within Lem, the dreamscape turns red. A massive noise/interference strikes, snapping Myrr out of the connection in pain. Lem's shell explodes, shattering into millions of fragments.
 
 ## Mission Sideflash (Year 25 AT)
-- **Location:** The Desert Base (Cradle Zero), Hive City Nodes, and Earth Orbit.
-- **Premise (Resistance):** After regrouping in the North, Lem (now as Analog Lem/Gorgon) and the White Forest crew launch a coordinated assault to dismantle the Core's infrastructure. This was the only mission Lem chose to do.
-- **The Hybrid Strategy:** Lem's manifestations allow for "Hybrid Blueprints"—Core machine logic overwritten by Wood/Water protocols, enabling the movement of the "Tree Army."
-- **Plan B (The Node Assault):** A diversionary attack on the automated "City Nodes" surrounding Cradle Zero. This triggers a city-wide blackout and the "Terrorist" propaganda campaign, but it fails to draw out the Core's main force.
-- **The Direct Assault:** A massive mobilization (50% of the Tree Army) attacks **Cradle Zero**. 
-- **The Core's Counter:** The Core deploys **General Ajax** in his flagship, the **Iron Pillar**. They utilize a camouflaged **Rahu** in a "reincarnation loop"—if Rahu is neutralized, he is immediately redeployed from a nearby lab, making him effectively undefeatable.
-- **The Lunar Assault:** As detailed in the final records, the resistance ascends to the Moon to confront the Core at its source. This final phase of Mission Sideflash represents Lem's ultimate choice to end the cycle.
+- **Location:** Hive City Nodes; crashed **Ark Prime**; Earth Orbit / Lunar Pyramid.
+- **Premise (Resistance):** After the pillar and Ark crash, Lem and the White Forest crew move to stop the Archive Reset. This was the only mission Lem chose to do.
+- **The Hybrid Strategy:** Lem's manifestations allow for "Hybrid Blueprints"—Core machine logic overwritten by Wood/Water protocols, enabling the movement of the grounded "Tree Army" (walkers/shields; no Wood flyers until Myrr’s graft).
+- **Plan B (The Node Assault):** Diversionary attacks on automated city nodes trigger blackout and "Terrorist" propaganda; Core main force is already broken by the Ark fall.
+- **Ait-Aman Maya and Ark Crash (prior):** After the last village falls, Maya appears on the ground (Lynn+Khali reformed), destroys Rahu in a field duel, and vanishes. Ark Prime still floats; it later blows—survivors infer Rahu reincarnated aboard and Maya sabotaged the plant. Anton evacuates. Ruins find Rahu and Maya gone; Maya/Lynn/Khali do not return.
+- **The Lunar Assault:** Myrr grafts Wood into the crashed Ark’s Synodic AG reactors; the scarred island lifts as one fortress toward Cradle Prime. Core AG/gunships were never removed from Core inventory—only Wood lacked flight before this graft.
 - **Result:** Lem's chosen mission culminates in the final transmission and the resolution of the cosmic conflict.
 
 ## The Final Uprising: The Analog Dawn (Year 25 AT+)
-- **Location:** Cradle Zero, the Hive Cities, and the Equatorial Desert.
-- **Premise:** The spontaneous rebellion of all Synodic life forms and the final breach of the Core's headquarters.
-- **The Laboratory Sabotage:** Reawakened as a Wood Vessel at Cradle Zero, Lem manages to alert the White Forest Crew that the reincarnation labs have been disabled following the destruction of the ejection-module lab.
-- **The Synodic Migration:** Triggered by a "Hooting Call," all terrestrial machines—from Striders to wild Monoliths—converge on the Hive Cities. This call triggers the "Gorgon Rebellion," as enslaved machines in the cities abandon their posts to join the uprising.
-- **The Beacon War:** The makeshift Synodic army systematically destroys the Aetheric Beacons, shattering the Core's remote control network. 
-- **The Ancient Shield Battle:** The Core activates hidden 21st-century countermeasures (cannons and missiles) around Cradle Zero. General Ajax's forces slaughter the initial wave of Synodics, but the victory is short-lived.
-- **The Liquid Metamorphosis:** The fallen Monolith carcasses collapse into liquid sync-metal, reconfiguring into a massive swarm of kamikaze speeder bikes.
-- **The Breach and the Fall:** Led by the distributed silhouette-spirit of **Maya**, the swarm overwhelms the ancient gun barriers. Maya materializes at the gate and strikes down **General Ajax**, whose body disintegrates. Inside the base, **Rahu** attempt to defend the Core personnel but is overwhelmed by Maya's apparitions. She seizes his own flaming blade and strikes him down, triggering a final, thermal explosion that destroys the Fire Vessel. The base falls into a hollow, quiet ruin.
+- **Location:** Hive Cities; approaches to the crashed Ark; remaining terrestrial Core nodes.
+- **Premise:** Spontaneous rebellion of Synodic life after the Ark breach and crash; final clearance of Core terrestrial holdouts.
+- **The Synodic Migration:** Triggered by a "Hooting Call," terrestrial machines converge on Hive Cities—the Gorgon Rebellion / Great Exit.
+- **The Beacon War:** Synodic army destroys Aetheric Beacons, shattering remote control.
+- **Ajax and the Sledge:** Core gunships (including *Obsidian Sledge*) and sync-metal speeder forms fight the swarm; Ajax falls to the swarm without a Maya apparition (Maya already exited at the Ark crash).
+- **Empty Wreck:** Entrants to the crashed Ark find Rahu and Maya gone. No living Witch on the desert Fire City climax path.
 
 ## The Great Stalemate & The Diplomats (Years 15 - 22 AT)
 - **Status:** Following the Red Tide failure, the world enters a period of stagnant tension. 

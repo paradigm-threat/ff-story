@@ -1,25 +1,26 @@
 # Chapter 51: Specter
 
-**Setting:** The Clearing (White Forest) / Dreamscape
+**Setting:** Ground after Ait-Aman; nearby growth / tree reincarnation
 **Timeline:** Year 1022 (Year 22 AT - The Stabilization Era)
 
 ## Synopsis
-Following the incineration of **Ait-Aman**, Lem's consciousness anchors to "The Clearing," a high-resonance sanctuary in the White Forest. Khali detects a high-resonance aetheric phantom flaring over the ruins of the village—a "ghost from the old world" born of the tragedy’s massive energy release. She initiates the "Inception Procedure," binding this resonance to her own data-matrix to stabilize it. By weaving her own history into the aetheric trauma, she effectively synthesizes a new consciousness. The result is the "Witch Maya"—a spectral entity that carries the memories of the lunar mission but also experiences a sudden, impossible recognition of the boy Arlo after viewing Lem's memories. Driven by a cold, aetheric fury, the entity abandons caution and heads directly toward the "Welcoming Path" of Cradle Zero, seeking a final confrontation with the Core. Lem, unwilling to let her go alone, follows her into the heart of the Hive.
+<!-- Rationale: Rahu stood down after Cassia (Ch 49); Maya’s revenge is the first time he fights again. First Maya sighting on the ground. -->
+After **Ait-Aman** is destroyed, **Rahu is still on the field but not fighting**—stunned since Cassia’s return—with much of the Core army held off to the side. Ku’s viewpoint continues from the blast. Lem reincarnates in a nearby tree and tells Ku and the crew that **Lynn and Khali have reformed into Maya**. As he is saying it, they see Maya appear for the first time—forming out of the technology the Core uses to build its machines. Multiple Mayas attack. One engages Rahu in an epic ground fight (**revenge**; he had stopped until now) and **destroys him there**. Maya looks around, then vanishes into particles. In the silence that follows, the Core army is defeated and running. **Ark Prime still floats** overhead. The protagonists have no idea what to do next and prepare to evacuate. (Anton never understood the Maya phenomenon; that confusion stays off-page.)
 
 **Chapter Beats:**
-1. **The Clearing Sanctuary:** Lem wakes in the Clearing, his consciousness preserved by the resonance of the White Forest trees.
-2. **Khali Activates:** Khali's interface flares, her processes sharp with clinical urgency as she tracks a signal over the smoking ruins of the North.
-3. **The Inception Procedure:** Khali explains the flaring "ghost" from **Ait-Aman**. She begins weaving her data into the trauma to stabilize the resonance.
-4. **Markers:** She casts guiding markers to steer the spirit away from both the Core's "Warmest Path" snares and the natural cycle of reincarnation.
-5. **The Return of the Witch:** The stabilized resonance returns to the Clearing. The synchronization hits 60% and pauses.
-6. **The Recognition:** The newly manifest Witch Maya speaks Lem's name. She speed-reads his memories of the North.
-7. **The Impossible Memory:** Maya sees Arlo standing in the mountain wind. She experiences a visceral, impossible recognition for the boy.
-8. **The Welcoming Path:** Maya abandoned all tactical caution, heading directly for the "Welcoming Path" of Cradle Zero—the shortest route to the Hive heart.
-9. **The Descent:** Lem realizes it's a trap but follows her into the heart of the enemy.
+1. **After the Last Village:** Ait-Aman is ash. Cassia, Lem, and Arlo are gone from the square. Ku holds the channel.
+2. **Rahu Standing Down:** Rahu remains in the field but has not resumed combat since Cassia stunned him. Core army waits aside.
+3. **Tree Return:** Lem reincarnates in a nearby tree. Ku and the crew see him whole again.
+4. **Lynn and Khali → Maya:** Lem tells them Lynn and Khali have reformed into Maya—the first explanation of what is coming.
+5. **First Sighting:** Mid-speech, Maya appears, forming out of Core machine-building tech. This is the first place Maya is seen.
+6. **Multiplicity:** Multiple Mayas attack the field.
+7. **Revenge Duel:** One Maya fights Rahu on the ground—the first time he fights again after the stun. Rahu is destroyed there.
+8. **Vanishing:** Maya looks around, then dissolves into particles. She is gone from the field.
+9. **Silence and Flight:** Core army breaks and runs. Ark Prime still hangs in the sky. Protagonists prepare to evacuate—no plan yet for the island.
 
 **YA Progress:** 11% (112/1000 words)
 **13+ Progress:** 36% (361/1000 words)
-**POV:** Lem
+**POV:** Ku
 
 ***
 
@@ -62,7 +63,6 @@ Maya did not hesitate. She vanished from the Clearing, her sigil burning a path 
 - **The Observer of Recognition:** He notes the "impossible recognition" Maya feels for Arlo, a phenomenon that suggests a deeper aetheric link between the characters that the Core's science cannot explain.
 
 ## World-Building Integration (13_PLUS)
-✅ **Inception Procedure:** A method of stabilizing a neural signature by weaving it into a pre-existing SI or neural-matrix.
-✅ **The Witch Maya:** The synthesis of Khali and the aetheric phantom of Arlo’s village, a being of immense aetheric power and vengeance.
-✅ **Aetheric Snares:** Filtering protocols like the "Warmest Path" used by the Core to capture and redact souls after physical death.
-✅ **The Welcoming Path:** An automated, high-traffic data conduit into Cradle Zero, used as a lure for roaming neural signatures.
+✅ **First Maya sighting:** Forms from Core machine-building tech on the ground after Ait-Aman—not desert Welcoming Path.
+✅ **Lynn + Khali → Maya:** Lem states the reformation; multiplicity attacks; Maya’s revenge kills Rahu (he had stood down since Cassia); Maya vanishes to particles.
+✅ **Ark still up:** After the ground fight, Core army flees; island remains; evacuation prep—not a boarding duel.

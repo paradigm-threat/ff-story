@@ -1,5 +1,10 @@
 [
     {
+        "hash": "c498f56",
+        "date": "2026-12-12",
+        "message": "docs: Ku leaves Ait-Aman for the resistance, and close planted backlog items"
+    },
+    {
         "hash": "336d563",
         "date": "2026-12-12",
         "message": "Resolve conflicts #28 and #34 in PENDING_IDEAS: reject Cassia reincarnation, revise Great Fry thousand-year lie"
@@ -93,10 +98,5 @@
         "hash": "9845305",
         "date": "2026-12-08",
         "message": "docs: name Lynn's SI Khali in the story instructions"
-    },
-    {
-        "hash": "719a63a",
-        "date": "2026-12-08",
-        "message": "feat: restore the Fire City interrogation and name Khali"
     }
 ]

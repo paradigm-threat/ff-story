@@ -1,5 +1,7 @@
 # Character Profile: Cassia Vane
 
+<!-- Rationale: Cassia is Elowen's distant relative (great-grandniece), not her daughter. Timeline and elowen.md already say that. Clear the Mother labels. -->
+
 **Role:** The Harmonizer / Aetheric Resonance Specialist
 **Affiliation:** The Technocratic Core (Archivists)
 **Status:** Active (Year 15 AT)
@@ -13,13 +15,13 @@
 - **Key Features:** A specialized "Harmonic" headset that she rarely removes, which hums with a faint Aetheric pulse.
 
 ## Background & Origin
-- **The Vane Dynasty:** Cassia is a member of the Vane family, a distant relative (great-grandniece) of **Dr. Elowen Vane**. She was born shortly before the Moon Cataclysm (The Great Fry).
+- **The Vane Dynasty:** Cassia is a member of the Vane family, a distant relative (great-grandniece) of **Dr. Elowen Vane**. She was born shortly before the Moon Cataclysm (The Great Fry). She is not Elowen's daughter.
 - **Academic Indoctrination:** Cassia grew up entirely within the framework of the Core's rise to power. She was taught that Elowen Vane was a legendary figure who died long ago, never realizing that the "machine voice" guiding her research was her own ancestor.
 - **The Harmonizer Role:** She was selected for the specialized role of Harmonizer due to her natural affinity for Aetheric frequencies—an ability she uses to "sing" command codes into the Synodic field to pacify wild units or stabilize Vessel spirits.
 
 ## Personality & Psychology
 - **Analytical Compassion:** Cassia displays a practicing, almost clinical compassion. She genuinely cares for the mental stability of the Vessels, but she views their suffering as a technical problem to be solved rather than a moral horror.
-- **Curiosity over Morality:** She is deeply fascinated by her mother's claims that the Vessels possess a "spirit" or "soul." To Cassia, this is a fascinating design curiosity—a ghost in the machine that makes her job more challenging and rewarding.
+- **Curiosity over Morality:** She is deeply fascinated by her ancestor Elowen's claims that the Vessels possess a "spirit" or "soul." To Cassia, this is a fascinating design curiosity—a ghost in the machine that makes her job more challenging and rewarding.
 - **Personal Stake:** Cassia takes a personal interest in the success of Core missions. She views the Vessels as "her" charges and feels a maternal (if clinical) pride when they perform well.
 - **Restricted Dreamer:** Despite her high status, Cassia is restricted to the Core's primary bases for her own "safety." She serves as the voice of authority and calm in the ears of every mission team during briefings, but she longs for a world where the "Optmized Order" is complete so she can finally travel the Earth freely.
 
@@ -34,7 +36,7 @@
 - **Vessel Diagnostics:** Specialized knowledge of Vessel Aether-Drives and memory sanitation protocols.
 
 ## Relationships
-- **Dr. Elowen Vane (Mother):** Respected but viewed as overly sentimental regarding the "human" nature of the Vessels.
+- **Dr. Elowen Vane (Ancestor / great-grandniece line):** Respected as a legendary matriarch of the Vane line, but viewed as overly sentimental regarding the "human" nature of the Vessels. Cassia does not know her as a living mother.
 - **Commander Novak (Superior):** A relationship of professional necessity; Cassia manages the assets that Novak deploys.
 - **Lem (Subject 01):** Cassia takes an extra interest in Lem because his survival was a mathematical impossibility. She views him as her most important "project."
 

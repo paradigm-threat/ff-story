@@ -4,19 +4,20 @@
 **Timeline:** Year 1022 (Year 22 AT - The Surface Climax)
 
 ## Synopsis
-The siege of Cradle Zero concludes on screen as Lem watches from the White Forest outpost. On flickering feeds, he witnesses General Ajax use kinetic weapon systems to shred the initial wave of machines, while Ajax and Rahu are deployed as Core champions to protect the cities. The mechanical army appears to be systematically dismantled by Rahu’s high-speed strikes and the flagship’s massive batteries. Despite a portion of the Gorgon force diverting toward the **Fire Cities** ruins, the Core media declares an absolute victory, praising Rahu and Ajax for saving the Hive from the "Wuxan Cult" invasion.
+<!-- Rationale: Rahu already fought on Ark Prime and fell with it; media false victory uses Ajax/Sledge against the swarm near remaining nodes / crash zone. -->
+From the White Forest outpost, Ku watches Core media try to rewrite the war after Ark Prime’s fall. General Ajax’s *Obsidian Sledge* and kinetic batteries shred the first swarm waves around remaining terrestrial nodes and approaches to the crash. Rahu is not on these feeds as a living field champion—Ku saw Maya destroy him on the ground at Ait-Aman. Propaganda still names old heroes and frames the fight as victory against a “Wuxan Cult” invasion. A Gorgon diversion toward the **Fire Cities** ruins is dismissed. The Hive celebrates Ajax while the wreck of Ark Prime smolders off-screen as “terrorist sabotage.”
 
 **Chapter Beats:**
-1. **The Iron Rain:** General Ajax’s flagship, the *Obsidian Sledge*, uses "Ancient Arsenal" ballistics to shred the first wave of machines.
-2. **The Hero of the Hive:** Rahu is celebrated by the media as he carves through the Voidsman-aligned units with impossible speed. TODO: his defensive answers, if he speaks, are the twisted logic of the off-screen cover. Someone on Lem's side tries to out-argue him and loses. The exact sentences are TBD. The news already names him the savior.
-3. **Clearing the Field:** Rahu disables the light speeders, allowing the flagship’s heavy guns to focus on the slow-moving monoliths.
-4. **The Base Perimeter:** Every machine that reaches the base wall is destroyed. The desert is a graveyard of silver and steel.
-5. **The Fire City Diversion:** A massive group of Gorgons breaks away, heading for the ruins of the **Fire Cities**.
-6. **The Declaration of Victory:** Core media declares the threat neutralized. The Hive celebrates the heroes Rahu and Ajax.
+1. **The Iron Rain:** The *Obsidian Sledge* uses "Ancient Arsenal" ballistics against the first swarm wave (Core AG/gunships stay).
+2. **Hero Narrative Without Rahu:** Media recycles Rahu’s image or claims he still fights; Ku saw him fall to Maya on the ground. TODO: if anyone tries to argue the cover story live, they lose. Exact sentences TBD.
+3. **Clearing the Field:** Ajax’s batteries and remaining Core craft (including speeders) focus monoliths and walkers.
+4. **Perimeter Theater:** Machines that reach declared perimeters are destroyed on camera. The crash mountain is cropped out of the narrative.
+5. **The Fire City Diversion:** A massive Gorgon group breaks toward the **Fire Cities** ruins.
+6. **The Declaration of Victory:** Core media declares the threat neutralized. Hive celebrates Ajax (and a ghost of Rahu).
 
 **YA Progress:** 11% (108/1000 words)
 **13+ Progress:** 30% (305/1000 words)
-**POV:** Lem
+**POV:** Ku
 
 ***
 
@@ -55,7 +56,8 @@ I looked at Ku, and I saw the same doubt in her eyes that was vibrating in my pr
 - **The Media Analyst:** He notes how easily the Hive's population accepts the "Hero" narrative, proving that the psychological control of the Core is more dangerous than their kinetic weapons.
 
 ## World-Building Integration (13_PLUS)
-✅ **The Obsidian Sledge:** General Ajax’s command flagship, equipped with primitive ballistic arrays to circumvent high-tech electronic countermeasures.
-✅ **The Ancient Arsenal:** A collection of mid-Stabilization kinetic weaponry used for planetary "pacification" where high-tech methods are redundant.
-✅ **The Fire City Diversion:** The strategic movement of a significant Synodic force toward the ruins of the original Fire Cities, ignored by Core media to maintain a "total victory" narrative.
-✅ **Hive Propaganda:** The real-time editing of battlefield telemetry to frame the Core as the defender of human civilization against "cultist" machine aggression.
+✅ **The Obsidian Sledge:** General Ajax’s command flagship (Core AG/gunship stays).
+✅ **The Ancient Arsenal:** Mid-Stabilization kinetic weaponry for planetary "pacification."
+✅ **Rahu off the living feed:** Media recycles his image; Ku saw Maya destroy him on the ground before the Ark fell.
+✅ **The Fire City Diversion:** Gorgon movement toward Fire City ruins, ignored by Core media.
+✅ **Hive Propaganda:** Real-time editing of telemetry; crash mountain cropped from the narrative.

@@ -1,23 +1,23 @@
 # Chapter 56: Zero
 
-**Setting:** Cradle Zero ; The Desert Base
+**Setting:** Crashed Ark Prime (forest tech-mountain)
 **Timeline:** Year 1024 (Year 24 AT - The Surface Climax)
 
 ## Synopsis
-Following the global network collapse that has severed all digital records, Lem and Ku travel to the desert base to find the truth beyond the screen. They arrive at Cradle Zero—the facility reduced to a ruin of melted metal and shattered glass. Lem descends into the base’s radioactive primary core to witness the final duel between Maya and the **Hive's** last protectors: Rahu and Vector. The two Vessels are eventually overwhelmed by the relentless silver swarm. Following the termination of the **Hive's** last terrestrial guardians, Maya’s form shatters.
+<!-- Rationale: Same empty-ruins beat; site is crashed Ark. Duel already caused the crash in Ch 52. -->
+Following the blackout, Ku and Lem travel to the **crashed Ark** to find the truth beyond the screen. They enter a ruin of melted decks, shattered flight reactors, and forest growing through a fallen city. They do not witness a living duel—the ground Maya–Rahu fight already happened at Ait-Aman; the Ark fall was sabotage they only deduced. **Rahu and Maya are gone.** Residues remain; the bodies and the Witch do not. Maya, Lynn, and Khali never appear again after this confirmation of absence. Myrr (or Ku hearing Myrr) begins to name the Core flight reactors still buried in the wreck.
 
 **Chapter Beats:**
-1. **The Journey to the Grave:** Lem travels to the desert facility with Ku. He finds the perimeter littered with shells and the scrap of the machine armies.
-2. **The Blasted Threshold:** By the time Lem arrives at Cradle Zero, the heavy iron gates have already been ripped off their hinges and the entrances blown open by the swarm.
-3. **The Interior Ruin:** Lem enters the base. Much of the high-security interior has been destroyed—melted corridors, shattered labs, and the "Witch Maya" residues from a battle he did not see.
-4. **The Descent to the Core:** Following the sounds of echoing thunder, Lem descends into the base’s radioactive primary core.
-5. **The Duel in the Deep:** Lem finds Maya and Rahu in the center of the core. Maya is a shaggy, flickering manifestation of silver daggers. Rahu fights to protect the remaining base staff who are trapped behind sealed doors and to prevent Maya from reaching the Lunar Shuttle controls.
-8. **Overwhelming the Mirror:** Rahu is overwhelmed by the multiplicity of Mayas. He vanishes in a final, thermal shockwave as his core integrity is breached by the sync-metal swarm.
-9. **The Final Dissolution:** Maya stares at the remaining base staff hiding behind a sealed observation room. Her eyes flare with revenge, but she takes no further action; her form crystallizes into brittle shards and shatters and she is never seen again.
+1. **The Journey to the Grave:** Ku travels with Lem to the forest crash site. Perimeter is scrap, shells, and warped island hull.
+2. **The Blasted Threshold:** Entrances into the tech-mountain are torn open—crash damage and swarm aftermath.
+3. **The Interior Ruin:** Melted corridors, cracked AG plant, scalar capacitor chambers cold or leaking. Witch/Maya residues, not Maya herself.
+4. **The Empty Core:** They reach the heart of the wreck where the duel must have been. **Rahu is gone. Maya is gone.**
+5. **No Return:** Confirmation: Maya / Lynn / Khali will not walk back into the story.
+6. **Reactor Sight:** Myrr studies (or Ku hears him study) Synodic anti-gravity engines for the first time—what Wood might graft later.
 
 **YA Progress:** 7% (66/1000 words)
 **13+ Progress:** 15% (153/1000 words)
-**POV:** Lem
+**POV:** Ku
 
 ***
 ## Draft (YOUNG_ADULT)
@@ -48,7 +48,9 @@ Maya stood among the ruins, her silver eyes reflecting the end of the base. Then
 <!-- TODO: Detail what background characters are doing or saying during this moment. -->
 
 ## World-Building Integration (13_PLUS)
-✅ **Physical Zero:** The term for Cradle Zero once its digital and aetheric layers have been stripped away, leaving only the physical ruin.
+✅ **Crashed Ark ruins:** Physical truth beyond the blackout—fallen Ark Prime as tech-mountain in the forest.
+✅ **Rahu and Maya gone:** Empty wreck confirms the duel-crash exit; no living Witch on page again.
+✅ **Core flight reactors:** Myrr’s first look at Synodic AG plant Wood may later graft.
 
 <!-- TODO: Add a technical sidebar or explanation of how the equipment/nature here functions. -->
 

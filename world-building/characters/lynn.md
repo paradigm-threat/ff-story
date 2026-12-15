@@ -56,11 +56,12 @@ Lynn was the architect of a long-term information resistance. Knowing the Core w
 - **The Stolen Archive:** While the Core focused on the "empty" locket, she hid hacked and stolen Core databases inside its microscopic grain and in other secret locations across the planet. The grain is not a unique secret. It is one fragment of the same forbidden history, and opening that history is lethal. In Chapter 61, Elowen Vane decrypts this fragment and is erased. 
 - **Protecting the Witness:** By framing the locket as a vessel for "spiritual memories," she ensured the villagers would be safe from the Core's automated Sanitization protocols, as the Core viewed the relic as technologically worthless.
 
-### 5. The Witch Manifestation (Cradle Zero Climax)
-Near the story's end, during the siege of **Cradle Zero**, a physical entity known as **Maya** (matching the survivor myths of "Maya") begins to manifest within the facility's high-security labs. This is an unstable, emergent Synodic anomaly—a final manifestation of Lynn's spirit-signature fueled by an obsessive fury and a desire for revenge against the Core.
-- **The Silent Avenger:** In this form, Maya never speaks. She is a non-verbal, instinctive force of destruction. She makes no acknowledgement of Lem, Anton, or any other living being, focused entirely on the systemic dismantling of the Core's terrestrial heart.
-- **Unstable Persistence:** The form is physically unstable and can only persist for a short duration. It draws on the programmable biosynthetic fluid of the Cradle Zero labs to maintain a "Witch Maya" presence, but the aetheric density required to sustain it eventually causes the form to crystallize and shatter.
-- **Surface Pulse Shield:** The entity maintains a massive electromagnetic surface charge. Upon contact, metal bullets receive a focused pulse that causes them to instantly liquefy or ricochet, making the Witch effectively immune to traditional small arms fire.
+### 5. The Witch Manifestation (Ait-Aman Ground, then Ark Sabotage)
+Near the story's end, after the Iron Pillar burns Ait-Aman, Lem reincarnates nearby and states that **Lynn and Khali have reformed into Maya**. Maya then appears for the first time on the ground—forming out of Core machine-building tech. Multiple Mayas attack; one destroys **Rahu** in an epic ground fight; Maya looks around and vanishes into particles.
+- **Ark Aftermath:** With the Core army routed and Ark Prime still floating, the protagonists prepare to evacuate. The island then unexpectedly blows and crashes. They deduce Rahu was reincarnated aboard, Maya got in somehow, took over the technology, sabotaged it, and crashed the ship. Anton and Core staff evacuate. Later ruins find Rahu and Maya gone.
+- **No Return:** After the ground vanishing and inferred Ark sabotage, **Maya, Lynn, and Khali never appear again** in the story.
+- **The Silent Avenger:** In the Witch form, Maya is a non-verbal, instinctive force of destruction.
+- **Surface Pulse Shield:** The entity maintains a massive electromagnetic surface charge. Upon contact, metal bullets receive a focused pulse that causes them to instantly liquefy or ricochet.
 - **Atmospheric Distortion:** Her presence causes the air to hum with a violent, violet resonance—a "scream" in the Thinking-Link that replaces her voice.
 
 ## Abilities & Elemental Nature (Water)

@@ -4,26 +4,29 @@
 **Timeline:** Year 1022 (Year 22 AT - The Stabilization Era)
 
 ## Synopsis
-Realizing that Rahu has been neutralized and the terrestrial purge of the North has failed, the Core authorizes "Plan B"—a total kinetic redaction via the **Iron Pillar**. No longer a distant satellite but a massive floating island—the refactored capital **Ark Prime**—it maneuvers into position over the valley and begins broadcasting a series of surrender ultimatums, last warnings, and angry threats. On the Voidsmen closed channel, **Ku** refuses to rebroadcast the island’s text—she will not let the threats themselves panic the net—but she will not hide that traffic arrived. Each time the island transmits, she says only **"Signal."** The island does not vaporize a village yet. After the first couple of Signals, on-the-ground surprises briefly tip the battle toward the enemy, teaching everyone on the channel what the word means: something bad follows. When those ground tricks are spent, Ku’s last **"Signal."** precedes the erasure of a village—**Ait-Idar**—the first Iron Pillar strike. After that, she drops the code word and warns later vaporization strikes in plain speech. As neighboring settlements are erased by invisible scalar discharges, Arlo leads a final vigil in the central square of **Ait-Aman**, rejecting evacuation in favor of a spiritual stand. Cassia Vane definitively breaks with the Hive, refusing her escape window to remain with the villagers. Ku confirms the weapon's precise seven-minute recharge rhythm, marked by the blinding glow of its zero-conductivity capacitor. The chapter concludes with the "Stoic Trinity"—Lem, Cassia, and Arlo—standing in the center of the square as high-frequency scalar interference boils the well-water and the island's base ignites. The Iron Pillar discharges, incinerating the village in an instantaneous atmospheric ignition.
+<!-- Rationale: Plan B follows foiled false flag + Cassia already returned (Ch 49). Not “Lem neutralized Rahu.” Anton sanitizes Cassia as ideology leak; his confusion about Maya stays off-page. -->
+The Gorgon false flag has failed: White Forest defense held once Rahu stood down after Cassia’s return. The Core pivots to open threats—villages will be destroyed if **Cassia** does not leave. **Anton** chooses to destroy Cassia anyway: long-term strategy is to erase the village revolution (and with the White Forest sanctuary already burned earlier, finish the anchors of that ideology). Cassia now represents the biggest leak forcing Synodic assets—Gorgons, slaves, even Rahu—toward disobedience. The Core authorizes "Plan B"—total kinetic redaction via the **Iron Pillar** (**Ark Prime**). Ultimatums and angry threats fill the channels. On the Voidsmen closed net, **Ku** refuses to rebroadcast the island’s text but marks each transmission with **"Signal."** After ground tricks are spent, Ku’s last **"Signal."** precedes **Ait-Idar**—the first strike. Later vaporization warnings go in plain speech. Arlo holds a final vigil in **Ait-Aman**. Cassia is already among them (returned in Ch 49); she does not leave. Ku confirms the seven-minute recharge. The "Stoic Trinity"—Lem, Cassia, and Arlo—stand as the island locks and fires. Cassia’s viewpoint ends before the discharge; she does not narrate her own death.
 
 **Chapter Beats:**
-1. **The Whitewashing Maneuver:** The Core authorizes Plan B: total vaporization of the survivors under the guise of machine failure.
-2. **Ground Loss / Island Pivot:** The false-flag ground assault has failed; **Ark Prime** abandons the mute horizon and begins open ultimatums, last warnings, and angry threats. The island does **not** strike a village yet.
-3. **Closed Channel Discipline:** Ku monitors the island broadcasts but refuses to relay their text on the Voidsmen closed channel. She will not omit the fact of each transmission from the intel net: every time the island sends something, she says **"Signal."**
-4. **Signal → Ground Surprise (1):** After the first Signal, an on-the-ground setback briefly turns the battle in the enemy’s favor. *(Specific surprise not chosen yet. The backlog item is closed.)* The channel learns that "Signal" means something bad follows.
-5. **Signal → Ground Surprise (2):** Another ultimatum; Ku says "Signal." again; a second ground surprise spends more of the Core’s remaining tricks. *(Specific surprise not chosen yet. The backlog item is closed.)*
-6. **Last Signal / Ait-Idar:** Ground tricks are used up. Ku says **"Signal."** one final time. **Ait-Idar** is erased in a silent white incision of plasma—the first island vaporization. The code word is retired after this.
-7. **The Final Defection:** Cassia refuses to use her escape window. She chooses the mud of the village over the sterile data of the Hive.
-8. **The Island Weapon:** Description of **Ark Prime**—a lunar fragment refactored into a city-sized scalar cannon.
-9. **Plain Warning / Ait-Ignan:** Seven minutes later, Ku warns plainly that they are attacking again. **Ait-Ignan** vanishes into columns of glass; Ku confirms the fixed seven-minute recharge cycle. Arlo realizes there is no escape.
-10. **The Vigil of the Square:** Arlo maintains a calm sermon, turning the square into a site of stoic resistance and focusing on internal strength.
-11. **Plain Warning / Lock on Ait-Aman:** Ku warns in plain speech that another attack is coming. The base of the island glows with zero-conductivity white light as the final targeting lock settles on **Ait-Aman**.
-12. **The Stoic Trinity:** Lem, Cassia, and Arlo stand together. Scalar interference causes the water to boil and metal to sing.
-13. **The Descent of the Iron:** The Pillar discharges. The world becomes a blinding white void of pure energy.
+1. **Threats After the Foil:** False flag failed. Core sends direct threats: leave Cassia, or the villages burn.
+2. **Anton Sanitizes Cassia:** Off-page choice, on-page result—Plan B includes destroying Cassia with the North. White Forest sanctuary already hit earlier; this finishes villages + the leak.
+3. **Island Pivot:** **Ark Prime** (already watching) opens ultimatums, last warnings, angry threats. Does **not** vaporize a village yet.
+4. **Closed Channel Discipline:** Ku will not relay threat text on the Voidsmen net; each island transmission = **"Signal."**
+5. **Signal → Ground Surprise (1):** After the first Signal, a ground setback. Channel learns Signal means something bad follows. *(Specific surprise TBD; backlog closed.)*
+6. **Signal → Ground Surprise (2):** Second Signal; second ground surprise spends more Core tricks.
+7. **Last Signal / Ait-Idar:** Tricks spent. Ku’s last **"Signal."** **Ait-Idar** erased. Code word retired.
+8. **Cassia Stays:** She already returned (Ch 49). No escape window she will take. She remains with the villagers.
+9. **The Island Weapon:** Ark Prime as lunar fragment / city-sized scalar cannon.
+10. **Plain Warning / Ait-Ignan:** Ku warns plainly. **Ait-Ignan** glassed; seven-minute recharge confirmed.
+11. **The Vigil of the Square:** Arlo’s stoic stand; Cassia and Lem with him.
+12. **Plain Warning / Lock on Ait-Aman:** Final lock. Zero-conductivity glow.
+13. **The Stoic Trinity:** Lem, Cassia, Arlo. Water boils; metal sings. Cassia’s chapter ends before the beam.
+14. **The Descent of the Iron:** Pillar discharges (seen by others—Ku’s next movement). Village incinerated.
+15. **After the Last Village (bridge):** Ait-Aman gone. **Rahu is on the field but still standing down** (stunned since Cassia), Core army mostly aside. Maya’s revenge lands in Chapter 51.
 
 **YA Progress:** — (Signal → ground setbacks, then last Signal = first village)
 **13+ Progress:** — (Signal → ground setbacks, then last Signal = first village)
-**POV:** Lem
+**POV:** Cassia (stops before the pillar fires)
 
 ***
 

@@ -19,6 +19,7 @@
 - **Digital Distrust:** Myrr views digital technology as a "soul-trap"—unreadable, secretive, and inherently slave-bound. He believes analog waves are the only way for humans to truly remain in control of their tools.
 - **Direct & Analytical:** He doesn't care for the "Standard Narrative" or mission parameters. He focuses on what he can observe and measure through his analog sensors.
 - **Curious Observer:** He is fascinated by things that shouldn't exist—like Lem. His interest in Lem isn't just scientific; he sees Lem as a potential tool to "put an end to all this" by unlocking the Synodic technology the Core has hoarded.
+- **Flight Speculation:** Science-minded about Core lift. He watches the Archipelago and **Ark Prime** and names what he still does not understand—how Synodic anti-gravity engines keep moon-fragments aloft. He wants that secret. Until Ark Prime crashes, he has never stood inside a working flight reactor. After the crash he studies those reactors, grafts Wood into the damaged Core plant, and reverse-engineers workable lift **for Wood**. Core already had AG; Wood gains it only through that graft.
 
 ## Narrative Role
 - **The Truth-Seeker:** Myrr is the one who identifies Lem's true status as the **"King of the Gorgons."** 

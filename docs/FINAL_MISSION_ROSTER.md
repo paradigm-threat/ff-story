@@ -14,23 +14,23 @@ A raid on Cradle Prime — the lunar base — with **no exit strategy**. Even in
 ### Confirmed Alive
 - **Lem** — protagonist. Post-Maya disillusionment. Refuses at first.
 - **Ku** — ally. Pushes for the assault; Core leadership fled to the lunar tether.
-- **Myrr** — Voidsman. Coordinated Mission 5 (the Wood-Water fleet to the Lunar Pyramid in Ch 58). Alive and with Lem through the outreach phase.
+- **Myrr** — Voidsman. Coordinated Mission 5 (grafts Wood into crashed Ark Core AG; launches the rebuilt island to the Lunar Pyramid in Ch 58). Alive and with Lem through the outreach phase.
 - **Freed Gorgons / Sovereign Swarm remnants** — autonomous, but pivoted to rescue and Hearth Spire construction, not assault.
 - **White Forest relief teams** — abandoned weapons for rescue ops. Against another assault.
-- **City-born refugee volunteers** — hundreds stepped forward in Ch 58 to crew the flyers.
+- **City-born refugee volunteers** — hundreds stepped forward in Ch 58 to crew the **rebuilt Ark**, not a Wood flyer navy.
 
 ### Confirmed Dead by This Point
 - **Arlo** — burned with Ait-Aman (Ch 50), Stoic Trinity.
-- **Lynn (physical body)** — gone. Her original body does not survive into the After Time. Khali persists inside Lem's Aether-drive as a fail-safe, not a combatant. Cassia Vane is not Lynn and was not dissolved into the capacitor. Her fate after the Iron Pillar is separate from this line.
-- **General Ajax** — vaporized by Rahu in Ch 60 alongside Vector.
-- **Vector** — vaporized holding Ajax.
-- **Maya (Witch Maya)** — exits the story as a physical presence after Cradle Zero. Ajax's death is the Ch 60 vaporization above, not this exit.
+- **Lynn (physical body)** — gone from the present after reforming into Maya with Khali (ground vanishing + inferred Ark sabotage). Her original body does not survive into the After Time as a living character. Cassia Vane is not Lynn. No Lynn/Maya/Khali on-page after Ch 51–52 exit / Ch 56’s empty wreck.
+- **General Ajax** — falls to the swarm in the surface blackout arc (Ch 55); lunar Ch 60 may still use other vaporization beats for remaining Metal units.
+- **Vector** — as in lunar beats if still required; not Maya’s desert-gate kill.
+- **Maya (Witch Maya)** — first seen after Ait-Aman; destroys Rahu on the ground; vanishes; inferred Ark sabotage; ruins find her and Rahu gone. Ajax’s surface death is swarm, not Maya.
 
 ### Out of the fight — survival not stated
 - **Rahu** — after the Chapter 61 slump, Chapter 62 has him abort a playback of Lynn's reset, send the Broadcast while fractured, recombine, and fall faint. He is not killed. Lem does not send the Broadcast.
 
 ### Location Unknown / Unaccounted
-- **Myrr joins the resistance for the final mission.** He is on that raid and in the pyramid when he gives Elowen the locket. He is not required to have been with them through the desert-base sequence.
+- **Myrr joins the resistance for the final mission.** He is on that raid and in the pyramid when he gives Elowen the locket (map may move the offer to Ku). He is not required to have been with them through the crashed-Ark ruin sequence.
 - **Anton Drexler** — his voice orders the fight until Rahu stops, and in Chapter 62 he orders Rahu to fight again and then goes silent. He is not shown on the Moon for the reset. His hold on the pyramid is remote. The book does not say what becomes of him. Myrr's guess that he could be anywhere, even inside the Sun, is a TODO and is not confirmed. The shuttle exit stays retired.
 - **Dr. Elowen Vane** — hard-coded into the Core (Ch 58), unreachable. Dies decrypting the locket in Ch 61. She did not plan that death.
 
