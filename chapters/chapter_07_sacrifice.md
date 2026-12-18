@@ -9,7 +9,7 @@
 4. **The Transit of *Hermes*:** The flagship *Hermes* moves from its orbital position and enters the lower atmosphere crashing through the debris field and taking a lot of damage. It descends directly into the path of the plasma spheres which are magnetically attracted to the ship's hull.
 5. **Rahu Destroyed:** Hermes has decended low enough that it can now fire on Rahu and all cannons fire in unison. Lem com shows a networked shot of Rahu close up being engulfed in light as he disintegrates along with the nearby weapon station he was using.
 6. **The Collision:** Thousands of plasma spheres divert from the plain and converge on the *Hermes*. The ship’s hull glows blue before a large thermal discharge occurs. The peak of the mountain and the ship are obscured by light. When the smoke clears, neither Rahu nor the *Hermes* are visible.
-7. **Command Shift:** Iris Novak’s voice comes over the general channel. She suggests Tor's sacrifice was necessary to defend the mission and the Earth. She states that the corridor is clear and orders all units to advance toward the central pyramid.
+7. **Command Shift:** Iris Novak’s voice comes over the general channel. She suggests Ajax's sacrifice was necessary to defend the mission and the Earth. She states that the corridor is clear and orders all units to advance toward the central pyramid.
 8. **The Advance:** Lem drives his hovercraft across the plain. He passes the wreckage of the bikes and the remains of several Striders. The ground vibrates as if the rock itself is fracturing.
 9. **Entry:** The strike force reaches the pyramid. The massive doors are open. The entire structure is humming with a faint fluorescence. 
 10. **Securing the Perimeter:** Ground teams deploy heavy metal seals across the entry jambs. They lock the plates into position. The sound of the moon's destructive chaos outside is muffled by the seal. They couldn't leave part of the crew outside the seal because the environment outside the pyramid was too unstable.
@@ -29,7 +29,7 @@ The flagship *Hermes* moved from its orbital position and entered the lower atmo
 
 Thousands of plasma spheres then diverted from the plain and converged on the *Hermes*. The ship’s hull glowed blue before a large thermal discharge occurred. The peak of the mountain and the ship were obscured by light. When the smoke cleared, neither Rahu nor the *Hermes* were visible.
 
-Iris Novak’s voice came over the general channel, steady and assertive. She suggested that Tor's sacrifice was necessary to defend the mission and the Earth. She stated that the corridor was clear and ordered all units to advance toward the central pyramid.
+Iris Novak’s voice came over the general channel, steady and assertive. She suggested that Ajax's sacrifice was necessary to defend the mission and the Earth. She stated that the corridor was clear and ordered all units to advance toward the central pyramid.
 
 I drove my hovercraft across the plain, passing the wreckage of the bikes and the remains of several Striders. The ground vibrated as if the rock itself was fracturing. We reached the pyramid, where the massive doors were open. The entire structure was humming with a faint fluorescence. Once inside, the ground teams deployed heavy metal seals across the entry jambs and locked the plates into position. The sound of the moon's destructive chaos outside was muffled by the seal. We were inside, and the environment outside had become too unstable to leave anyone behind.
 
@@ -73,5 +73,5 @@ Once inside, the ground teams deployed heavy metal seals across the entry jambs 
 - **Discovery-First:** Experience the activation of the pyramid as a mysterious, grand event.
 - **Agency:** The team acts with a sense of sacred duty.
 - **Avoid Clinical Tone:** Describe the transition into the pyramid as an entry into a holy or ancient space.
-- **Humanity:** Focus on the shared emotional weight of Tor's sacrifice.
+- **Humanity:** Focus on the shared emotional weight of Ajax's sacrifice.
 - Frame the "Project Alpha" shards as mysterious relics of awakening rather than just technical "infection."

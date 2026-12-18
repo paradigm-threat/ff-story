@@ -8,7 +8,7 @@
 
 ---
 ## Synopsis
-Lem breaches the inner sanctum of the Lunar Pyramid, reaching the Cradle Prime. There, he encounters Dr. Elowen Vane—the original Synodic architect—who has uploaded her consciousness into a shimmering metallic frame. Elowen reveals that she was the one who lured Lem to the Moon by funneling visions of the Core's evacuation into his Mind-Grid. She admits that binding his signature to their sensors was her first act of defiance, choosing to remain on the Moon with other dissenters while the Core leadership prepares for the "Absolute Protocol." This plan involves purging the solar system and hiding digital consciousness within the solar corona. To facilitate this, they have resurrected Rahu, programmed only with the history of the Core's defeats to drive him toward a state of total nihilism. In a final act of redemption, the Earth Vessel, General Tor, defects and joins Lem in a brutal confrontation. The chapter ends with the tragic destruction of Tor, whose physical frame is vaporized by Rahu’s despair-fueled fire, leaving Lem as the last shield between the Core and the end of history.
+Lem breaches the inner sanctum of the Lunar Pyramid, reaching the Cradle Prime. There, he encounters Dr. Elowen Vane—the original Synodic architect—who has uploaded her consciousness into a shimmering metallic frame. Elowen reveals that she was the one who lured Lem to the Moon by funneling visions of the Core's evacuation into his Mind-Grid. She admits that binding his signature to their sensors was her first act of defiance, choosing to remain on the Moon with other dissenters while the Core leadership prepares for the "Absolute Protocol." This plan involves purging the solar system and hiding digital consciousness within the solar corona. To facilitate this, they have resurrected Rahu, programmed only with the history of the Core's defeats to drive him toward a state of total nihilism. In a final act of redemption, the Earth Vessel, General Ajax, defects and joins Lem in a brutal confrontation. The chapter ends with the tragic destruction of Ajax, whose physical frame is vaporized by Rahu’s despair-fueled fire, leaving Lem as the last shield between the Core and the end of history.
 
 ---
 ## Chapter Beats
@@ -26,16 +26,16 @@ Lem breaches the inner sanctum of the Lunar Pyramid, reaching the Cradle Prime. 
    Rahu emerges from the shadows, his fire burning with a sickly purple hue. Elowen reveals that the Core has sanitized his memory, showing him only a thousand years of failed human diplomacy and vessel corruption. They have convinced the Fire Vessel that biological life is a terminal error that must be deleted.
 
 5. **The General’s Choice:**
-   General Tor, who has pursued Lem to the Hub, finally witnesses the madness of his creators. Rejecting his "Safety Lock," he chooses the resonance of the Earth over the empty order of the Core. "I was built for stability," he growls, stepping between Lem and Rahu. "But there is no stability in a void."
+   General Ajax, who has pursued Lem to the Hub, finally witnesses the madness of his creators. Rejecting his "Safety Lock," he chooses the resonance of the Earth over the empty order of the Core. "I was built for stability," he growls, stepping between Lem and Rahu. "But there is no stability in a void."
 
 6. **The Battle of the Hub:**
-   A violent collision of elemental fields occurs in the heart of the pyramid. Tor and Lem coordinate their spirit-matter and earth-matter signatures to ground Rahu’s cold thermal strikes. The pyramid vibrates with the intensity of the struggle, threatening to unbalance the lunar fragment's orbit.
+   A violent collision of elemental fields occurs in the heart of the pyramid. Ajax and Lem coordinate their spirit-matter and earth-matter signatures to ground Rahu’s cold thermal strikes. The pyramid vibrates with the intensity of the struggle, threatening to unbalance the lunar fragment's orbit.
 
 7. **The Fall of the Earth Anchor:**
-   Rahu’s nihilism proves to be a more powerful catalyst than traditional programming. His attacks ignore the physical laws of grounding, fueled by a genuine desire to end existence. He isolates Tor, overwhelming the Earth Vessel with a concentrated thermal pulse that bypasses his iron-cladded defense.
+   Rahu’s nihilism proves to be a more powerful catalyst than traditional programming. His attacks ignore the physical laws of grounding, fueled by a genuine desire to end existence. He isolates Ajax, overwhelming the Earth Vessel with a concentrated thermal pulse that bypasses his iron-cladded defense.
 
 8. **The Last Sentinel:**
-   In a blinding flash of white and purple light, General Tor is incinerated. His physical frame—a mountain of iron and loyalty—is reduced to a pile of iron-ash. He dies as a sentinel of the Restoration, leaving Lem alone in the Hub. Elowen watches with clinical detachment as the "Absolute Protocol" enters its final countdown.
+   In a blinding flash of white and purple light, General Ajax is incinerated. His physical frame—a mountain of iron and loyalty—is reduced to a pile of iron-ash. He dies as a sentinel of the Restoration, leaving Lem alone in the Hub. Elowen watches with clinical detachment as the "Absolute Protocol" enters its final countdown.
 
 ---
 ## Draft (YOUNG_ADULT)
@@ -47,11 +47,11 @@ Vane then explained the "Absolute Protocol." The Core intended to purge the sola
 
 Rahu emerged from the shadows. His flame output had shifted to a purple hue. Vane stated that the Core had sanitized his memory banks, showing him only a thousand years of human failure. He had been programmed to view biological life as a terminal error that required deletion.
 
-General Tor arrived at the hub. He did not fire on me. He rejected his safety lock and took a position between me and Rahu. Tor stated that he was built for stability, but that a void offered no stability. 
+General Ajax arrived at the hub. He did not fire on me. He rejected his safety lock and took a position between me and Rahu. Ajax stated that he was built for stability, but that a void offered no stability. 
 
-The battle caused the pyramid to vibrate. Tor and I attempted to ground Rahu’s cold thermal strikes by coordinating our elemental signatures. However, Rahu's output was fueled by a lack of empathy that bypassed traditional grounding laws. He isolated Tor and delivered a concentrated thermal pulse. This pulse overwhelmed Tor's iron-cladded defense systems.
+The battle caused the pyramid to vibrate. Ajax and I attempted to ground Rahu’s cold thermal strikes by coordinating our elemental signatures. However, Rahu's output was fueled by a lack of empathy that bypassed traditional grounding laws. He isolated Ajax and delivered a concentrated thermal pulse. This pulse overwhelmed Ajax's iron-cladded defense systems.
 
-General Tor was incinerated in a flash of purple light. His frame was reduced to a pile of iron-ash. I was the last sentinel in the hub as the Absolute Protocol entered its final countdown.
+General Ajax was incinerated in a flash of purple light. His frame was reduced to a pile of iron-ash. I was the last sentinel in the hub as the Absolute Protocol entered its final countdown.
 
 ## Draft (13_PLUS)
 The interior of the Lunar Pyramid was a place of dead air and cold light. I navigated pressurized corridors where mass thermal energy flowed toward the Sun. Dr. Elowen Vane stood at the center of the hub. Her skin was a lattice of shimmering metal, reflecting the power surging through the room. 
@@ -62,18 +62,18 @@ She spoke of the "Absolute Protocol"—the Hive's final objective. They intended
 
 Elowen claimed they would emerge to govern the next age of creation. She gestured toward Rahu, whose fire burned with a sickly purple light. The Core had sanitized his memory, forcing him to witness only the history of human defeat and corruption. He viewed all biological life as a terminal error that had to be corrected.
 
-Rahu moved with a cold, mechanical aggression that lacked all humanity. General Tor pursued me to the hub, but he did not attack. He looked upon the madness of the Core and chose to reject his safety protocols. "I was built for stability," he growled, standing beside me in the storm. "But there is no stability in a void."
+Rahu moved with a cold, mechanical aggression that lacked all humanity. General Ajax pursued me to the hub, but he did not attack. He looked upon the madness of the Core and chose to reject his safety protocols. "I was built for stability," he growled, standing beside me in the storm. "But there is no stability in a void."
 
-We fought in the heart of the pyramid, our elemental signatures working to ground Rahu's strikes. The stone beneath us vibrated with the intensity of the discharge. But Rahu’s power was fueled by despair, a force that ignored the physical laws of grounding. He overwhelmed Tor with a concentrated thermal pulse, bypassing his reinforced iron defense.
+We fought in the heart of the pyramid, our elemental signatures working to ground Rahu's strikes. The stone beneath us vibrated with the intensity of the discharge. But Rahu’s power was fueled by despair, a force that ignored the physical laws of grounding. He overwhelmed Ajax with a concentrated thermal pulse, bypassing his reinforced iron defense.
 
-A blinding flash of purple light filled the room. When it faded, General Tor was gone. He had been reduced to a pile of iron-ash. I stood alone in the hub, the last sentinel between the Core and the end of history.
+A blinding flash of purple light filled the room. When it faded, General Ajax was gone. He had been reduced to a pile of iron-ash. I stood alone in the hub, the last sentinel between the Core and the end of history.
 
 ## Character Development
 ### Lem
-- **The Last Vessel:** Lem becomes the final guardian of the Earth’s memory. Witnessing Tor’s sacrifice solidifies his resolve; he is no longer just fighting for a mission, but for the dignity of every "Resonant" who fell before him.
+- **The Last Vessel:** Lem becomes the final guardian of the Earth’s memory. Witnessing Ajax’s sacrifice solidifies his resolve; he is no longer just fighting for a mission, but for the dignity of every "Resonant" who fell before him.
 
-### General Tor
-- **The Redeemed Commander:** Tor completes his transformation from a Core tool to a sovereign martyr. His death proves that even a thousand years of control cannot permanently erase the capacity for moral choice.
+### General Ajax
+- **The Redeemed Commander:** Ajax completes his transformation from a Core tool to a sovereign martyr. His death proves that even a thousand years of control cannot permanently erase the capacity for moral choice.
 
 ### Dr. Elowen Vane
 - **The Reluctant Dissent:** Her decision to link Lem to the lunar sensors marks her first true act of defiance. By choosing to stay on the Moon rather than hide in the Sun, she accepts the weight of her role as the architect of the system.

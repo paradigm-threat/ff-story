@@ -5,9 +5,9 @@
 **Chapter Beats:**
 1. **The Armed Watch:** As Lem stands by the crashed transport at the forest's edge, a squad of White Forest soldiers emerges from the shimmering foliage. They are armed with pulse-rifles and look at Lem's new analog frame with deep suspicion. They debate whether to eliminate him, as he has witnessed their secret evacuation route.
 2. **Myrr’s Advocacy:** Myrr appears, his face bandaged and his steps heavy from the previous mission's injuries. He stops the soldiers, explaining that they are moving to a new sanctuary. While the others blame Lem for the "Sanitization" strike and the ultimatum he delivered, Myrr defends him, identifying Lem as an unwitting tool of the Core.
-3. **The Aetheric Clue:** Myrr reveals a discovery from their brief neural link. He explains that the dreamscape data uses "aetheric signatures"—residual spiritual self-images—to ID individuals. He tells Lem that the signature for Maya from the Moon mission is an exact match for Arlo, the boy from the Northern Village.
+3. **The Aetheric Clue:** Myrr reveals a discovery from their brief neural link. He explains that the dreamscape data uses "aetheric signatures"—residual spiritual self-images—to ID individuals. He tells Lem that the signature for Kira from the Moon mission is an exact match for Arlo, the boy from the Northern Village.
 4. **The Molecular Dissolve:** As they speak, Myrr’s team activates a recovery protocol on the crashed transport. The vehicle doesn't blow up; it dissolves into a stream of silver fragments that flow into the root systems of the nearby trees, physically merging with the forest's bulk.
-5. **The Warning:** Myrr warns Lem that the Core likely didn't overlook this connection. Since they knew to embed the failsafe at the Northern Village after his 3rd mission, they almost certainly know Arlo is the reincarnation of the Water Vessel Lynn—the same soul as the "Witch" Maya. He urges Lem to reach Arlo before the Core does.
+5. **The Warning:** Myrr warns Lem that the Core likely didn't overlook this connection. Since they knew to embed the failsafe at the Northern Village after his 3rd mission, they almost certainly know Arlo is the reincarnation of the Water Vessel Lynn—the same soul as the "Witch" Kira. He urges Lem to reach Arlo before the Core does.
 6. **The Departure:** Lem refuses to promise anything. He remains silent as Myrr’s team informs him that their window for evacuation is closing. They board a silent vehicle and vanish into the northern shadows, leaving Lem alone.
 7. **The Great Refusal:** Despite the urgency of the revelation and the stirrings of the AI Lynn in his mind, Lem is consumed by a cold exhaustion. He decides he is done being a pawn for both the Core and the resistance. He ignores the clue about Arlo and wanders deeper into the untouched forest, seeking isolation from humanity.
 **POV:** Lem
@@ -15,7 +15,7 @@
 
 ---
 ## Synopsis
-Confronted by suspicious resistance soldiers at the edge of the burning White Forest, Lem is saved by a wounded Myrr. Myrr provides a critical revelation: the "aetheric signature" of Maya on the Moon matches Arlo from the Northern Village. Myrr warns that the Core likely already knows Arlo is a reincarnation of Lynn and urges Lem to reach him first. Disillusioned and refusing to be a pawn any longer, Lem ignores the warning and wanders into the wilderness alone.
+Confronted by suspicious resistance soldiers at the edge of the burning White Forest, Lem is saved by a wounded Myrr. Myrr provides a critical revelation: the "aetheric signature" of Kira on the Moon matches Arlo from the Northern Village. Myrr warns that the Core likely already knows Arlo is a reincarnation of Lynn and urges Lem to reach him first. Disillusioned and refusing to be a pawn any longer, Lem ignores the warning and wanders into the wilderness alone.
 
 ## Draft (YOUNG_ADULT)
 I stood by the wreckage of the white ship, my new crystal-wood body feeling light and strange. Suddenly, men with glowing pulse-rifles stepped out of the shimmering foliage. They didn't look like the Metal Vessels of the Hive. They looked human, and they were very angry.
@@ -24,7 +24,7 @@ I stood by the wreckage of the white ship, my new crystal-wood body feeling ligh
 
 "Wait!" a voice rasped. It was Myrr. He looked terrible—his face was wrapped in white bandages, and he was leaning on a staff of white wood. "He isn't their spy. He was just the bridge they used to reach us. He is sovereign now."
 
-Myrr walked up to me, his eyes tired but sharp with a secret. "Lem, I saw something in your head when we were linked. Everyone has an 'aetheric signature'—a fingerprint for the soul that doesn't change when you die. Maya, the girl from your Moon mission? She has the exact same signature as Arlo, the boy from the northern village. They are the same person."
+Myrr walked up to me, his eyes tired but sharp with a secret. "Lem, I saw something in your head when we were linked. Everyone has an 'aetheric signature'—a fingerprint for the soul that doesn't change when you die. Kira, the girl from your Moon mission? She has the exact same signature as Arlo, the boy from the northern village. They are the same person."
 
 Behind him, a recovery team sang a low note, and the crashed ship began to dissolve. It didn't explode; it turned into a stream of silver stardust that flowed into the roots of the trees, physically merging with the forest.
 
@@ -39,7 +39,7 @@ The keepers of the forest emerged from the shimmering foliage like sentries, the
 
 Myrr intervened, his broken form silhouetted against the pale morning light. He moved with a heavy grace, leaning on a staff of white wood. "He is a sovereign agent now," he rasped, his eyes filled with a weary wisdom. "The Core used him as a remote-controlled asset. He did not choose the fire that consumed our home."
 
-Myrr beckoned me closer, his voice dropping to a whisper that felt like a secret from another age. "In the moment we touched, the truth was as bright as a star. The aetheric signature of the one you knew as Maya—the spirit from your dreams of the Moon—is the same signature as Arlo, the boy from the northern village. They are the same individual, Lem. And there is a darkness you must face: the Core does not move without purpose. They saw your memories after the third mission. They knew exactly why they placed a shadow over the boy's home. They were waiting for him to wake."
+Myrr beckoned me closer, his voice dropping to a whisper that felt like a secret from another age. "In the moment we touched, the truth was as bright as a star. The aetheric signature of the one you knew as Kira—the spirit from your dreams of the Moon—is the same signature as Arlo, the boy from the northern village. They are the same individual, Lem. And there is a darkness you must face: the Core does not move without purpose. They saw your memories after the third mission. They knew exactly why they placed a shadow over the boy's home. They were waiting for him to wake."
 
 Behind us, the recovery team sang a low note, and the crashed transport began to dissolve. It did not break; it cascaded into the root lattice like a stream of silver stardust, returning to the ancient trees as a song in the earth.
 
@@ -76,5 +76,5 @@ I chose to ignore the navigation prompts of my own mind, those persistent instru
 - **Agency:** Lem’s refusal is a profound exercise of his new sovereignty.
 - **Technical Tone:** Use "termination," "carrier wave," and "navigation prompts" instead of metaphoric descriptors.
 - **Humanity:** Emphasize the beauty of the dissolving ship and the heavy exhaustion of the hero.
-- Use "Lynn" and "Maya" as the names associated with the hero's lost love.
+- Use "Lynn" and "Kira" as the names associated with the hero's lost love.
 - The chapter ends with Lem choosing the "emerald depths" of the woods.

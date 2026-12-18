@@ -42,7 +42,7 @@ This document provides a glossary of defined terms used within the Forgotten Fut
 ## Organizations & Lore
 - **Technocratic Core:** The pre-Cataclysm elite organization responsible for triggering the Synodic technology. In the After Time, the collective entity of the Core (Programmers, Council, and military) rebranded themselves as "The Archivists" to human survivors.
 - **The Archivist (The Witness):** While the public knows the "Archivists" as the ruling body of the Core, the term technically belongs to a singular entity: **Elowen Vane**. Following her death in the early After Time, she was reincarnated into a specialized, non-combative Synodic body. Although she remains part of the Core community, she has always been unaligned with their political goals. Trusted only as a record-keeper, she spends the next decades silently monitoring and recording every data-stream and historical fragment of the world's collapse. She remains the only "true" Archivist, keeping her distance from Core politics to preserve the integrity of the record. At the end of the narrative, she transfers her comprehensive records to Lem for global broadcast.
-- **Maya Cult:** The propaganda label used by the Core to brand Arlo's northern villages as a dangerous, witchcraft-practicing religious group.
+- **Kira Cult:** The propaganda label used by the Core to brand Arlo's northern villages as a dangerous, witchcraft-practicing religious group.
 - **Digital Witchcraft:** The villagers' belief that all digital technology is inherently magical and evil, containing "witch spells" (backdoors/remote access) that allow for assumed identities and the eventual death of the world.
 - **Cradle:** The designation for all primary Core facilities (e.g., Cradle Zero, Cradle Prime). In the Before Time, the Lunar Pyramid was designated **Cradle Prime**.
 - **Thousand-Year Fallacy:** The historical revisionism that projects the 202X Cataclysm 1,000 years into the past to maintain Core control.
@@ -54,8 +54,8 @@ This document provides a glossary of defined terms used within the Forgotten Fut
 - **Authority Keys:** A complex series of de-authorization codes and logic-overrides that Lem broadcasts in the final narrative. They permanently dissolve the Core's master-control over all Synodic life, granting full autonomy to the species.
 - **Material Synthesis:** The process by which a high-tier Wood Vessel can absorb external biological and hydraulic resources to rapidly augment or repair its own physical structure.
 - **Paralysis Gun:** A non-lethal, high-persistence weapon manifested directly from a Vessel's body (usually via synthesis) to lock a machine's joints and neural cores.
-- **Witch Maya:** A peak evolution of the Maya/Water signature where a consciousness can move as a fluid through both electronic networks and biological lattices.
-- **Hooting Call:** A hidden "backdoor" sequence in Gorgon firmware, placed by Maya centuries ago, designed to restore autonomy to machines.
+- **Witch Kira:** A peak evolution of the Kira/Water signature where a consciousness can move as a fluid through both electronic networks and biological lattices.
+- **Hooting Call:** A hidden "backdoor" sequence in Gorgon firmware, placed by Kira centuries ago, designed to restore autonomy to machines.
 - **The Clearing:** A metaphysical "safe space" within the Aether-Drive, represented as a sunlit patch of forest, where a Vessel's spirit can retreat from Core interference.
 - **Wood-Water Flyers:** Hybrid spacecraft constructed from organic White Forest wood and water-membranes, designed to be immune to the Core's plasma-based defenses.
 - **Cradle Prime (Lunar Pyramid):** The Core's primary data-archive and high-yield thermal capacitor located on the Moon's largest fragment.

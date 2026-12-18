@@ -3,13 +3,13 @@
 **Meta-Data:**
 - **Setting:** The Clearing (Physical Aetheric Anchor).
 - **Timeline:** Year 1024 (Year 24 AT).
-- **Vessel Status:** Lem (Material Synthesis Consciousness – Anchor Phase); Maya Reconstituted.
+- **Vessel Status:** Lem (Material Synthesis Consciousness – Anchor Phase); Kira Reconstituted.
 - **Core Status:** Narrative Victory Claimed; Aetheric Breach Unchecked.
 
 ---
 
 ## Synopsis
-In the immediate wake of the orbital attack, Lem’s consciousness survives the destruction of his physical "Wood-Vessel" by anchoring itself to the high-persistence resonance shards he distributed during his incarnations. He remote views "The Clearing," a physical sanctuary anchored by his previous incarnation's fragments within the aetheric mesh. AI Lynn initiates the "Inception Procedure," merging Arlo’s surviving spirit and neural signature with the data-sets of the original Water Vessel, Lynn. The result is the emergence of **Maya**—a reincarnation who carries the memories of both Lynn and Arlo. However, it is Arlo’s memories of the village’s recent destruction that drive Maya into a cold, aetheric rage. She immediately identifies the Core as the perpetrator and begins a direct campaign of total retribution to dismantle the Hive from within.
+In the immediate wake of the orbital attack, Lem’s consciousness survives the destruction of his physical "Wood-Vessel" by anchoring itself to the high-persistence resonance shards he distributed during his incarnations. He remote views "The Clearing," a physical sanctuary anchored by his previous incarnation's fragments within the aetheric mesh. AI Lynn initiates the "Inception Procedure," merging Arlo’s surviving spirit and neural signature with the data-sets of the original Water Vessel, Lynn. The result is the emergence of **Kira**—a reincarnation who carries the memories of both Lynn and Arlo. However, it is Arlo’s memories of the village’s recent destruction that drive Kira into a cold, aetheric rage. She immediately identifies the Core as the perpetrator and begins a direct campaign of total retribution to dismantle the Hive from within.
 
 ---
 
@@ -24,14 +24,14 @@ In the immediate wake of the orbital attack, Lem’s consciousness survives the 
 3. **The Inception Procedure:**
    Lynn explains the process: Arlo’s neural signature is being identified for reclamation by the Core’s automated systems. To prevent the loss of this data-set, she initiates the Inception Procedure—a bridge that seeds Arlo’s spirit and indigenous memories into the structural framework of the original Water Vessel, Lynn.
 
-4. **The Awakening of Maya:**
-   The procedure is successful, but the resulting entity is a complex synthesis. The fusion of Arlo's spirit and AI Lynn's technical data restores Maya. She carries the memories of the lunar mission and the North alike, materializing as an aetheric presence.
+4. **The Awakening of Kira:**
+   The procedure is successful, but the resulting entity is a complex synthesis. The fusion of Arlo's spirit and AI Lynn's technical data restores Kira. She carries the memories of the lunar mission and the North alike, materializing as an aetheric presence.
 
 5. **The Witness of Destruction:**
-   Maya immediately accesses the global aetheric meta-data, searching for the records of the village's destruction. While she possesses Lynn's analytical depth, it is Arlo's raw memories of the fire that fuel her drive. The realization of the Core's direct culpability transforms her focus into a raw, aetheric fury.
+   Kira immediately accesses the global aetheric meta-data, searching for the records of the village's destruction. While she possesses Lynn's analytical depth, it is Arlo's raw memories of the fire that fuel her drive. The realization of the Core's direct culpability transforms her focus into a raw, aetheric fury.
 
 6. **The Direct Interface:**
-   Maya bypasses all linguistic resonance. Her presence vibrates with a low-frequency hum of pure aggression. She begins to map the energy conduits of Cradle Zero, not as a scientist, but as a demolitionist. She signals Lem with a jagged, painful thought-pulse: *Burn it all down.*
+   Kira bypasses all linguistic resonance. Her presence vibrates with a low-frequency hum of pure aggression. She begins to map the energy conduits of Cradle Zero, not as a scientist, but as a demolitionist. She signals Lem with a jagged, painful thought-pulse: *Burn it all down.*
 
 7. **The Departure into the Mesh:**
    The two entities depart from the physical anchor of The Clearing. They project themselves across the terrestrial world, moving as Aetheric Manifestations—high-frequency entities that the Core’s sensors cannot properly classify or halt.
@@ -40,14 +40,14 @@ In the immediate wake of the orbital attack, Lem’s consciousness survives the 
 
 ## Character Development
 ### Lem
-- **The Aetheric Anchor:** Lem realizes his role has shifted from a physical combatant to a data anchor. He is the bridge that allows Maya to exist in the world without being reclaimed by the Hive's automated protocols.
+- **The Aetheric Anchor:** Lem realizes his role has shifted from a physical combatant to a data anchor. He is the bridge that allows Kira to exist in the world without being reclaimed by the Hive's automated protocols.
 
-### Maya
+### Kira
 - **The Aetheric Manifestation:** Re-emerges as a phantom of pure vengeance. She uses her dual inheritance—Lynn’s data and Arlo’s spirit—as a weapon to hunt the Core. She is no longer just a vessel; she is a manifestation of collective trauma.
 - **Pure Retribution:** Her rage is driven specifically by Arlo's memories of the Northern villages. Her refusal to use language is a rejection of a system that favors clinical logic over the raw grief of her loss.
 
 ### AI Lynn
-- **The Facilitator:** Lynn demonstrates autonomy by bypassing her own safety constraints to preserve the Arlo/Maya data-set. She has become the primary administrator of the new resistance.
+- **The Facilitator:** Lynn demonstrates autonomy by bypassing her own safety constraints to preserve the Arlo/Kira data-set. She has become the primary administrator of the new resistance.
 
 ---
 
@@ -64,7 +64,7 @@ One second, the world was blinding fire. The next, it was total stillness. I was
 
 I watched her pull data-streams together in what she called the "Inception Procedure." She was taking Arlo’s spirit—his raw, indigenous memories of the village—and mixing them with the data of the original Water Vessel, Lynn. I felt the air vibrate as the two souls were braided together.
 
-When Maya stepped into the light, she didn't look like the boy I knew anymore. She was something new—a specter of both starlight and soil. She reached out and touched the air, pulling up the record of the fire that had just erased her people. I could see Arlo’s grief in her eyes, mixed with a cold, technical precision she'd inherited from the AI.
+When Kira stepped into the light, she didn't look like the boy I knew anymore. She was something new—a specter of both starlight and soil. She reached out and touched the air, pulling up the record of the fire that had just erased her people. I could see Arlo’s grief in her eyes, mixed with a cold, technical precision she'd inherited from the AI.
 
 She didn't say a word. She didn't have to. Her intent was a jagged, painful thought-pulse that vibrated in my head: *Burn it all down.* She wasn't looking for a solution or a way to save the world. She was a manifestation of pure retribution. We left the Clearing behind, moving through the electronic mesh like two streaks of white light. The Hive was about to learn that you can't kill a prophet without birthing a ghost.
 
@@ -75,7 +75,7 @@ The fall from the fire was not an end, but a beginning. My wooden body was gone,
 
 “The machine is hunting him, Lem,” AI Lynn said, appearing beside me like a flicker of moonlight. “Arlo’s spirit is being pulled back into the iron heart of the Hive. If we do not act, they will erase the man and leave only the code.”
 
-I watched as she wove the threads of two lives together. It was a holy theft. She took the song of Arlo’s soul and braided it with the vast, cold memories of the mirror-vessel I had once known. From the light, Maya stepped forth. She was a Spirit of the Storm, a being of both starlight and soil. She carried the wisdom of a thousand years and the raw, bleeding grief of the morning.
+I watched as she wove the threads of two lives together. It was a holy theft. She took the song of Arlo’s soul and braided it with the vast, cold memories of the mirror-vessel I had once known. From the light, Kira stepped forth. She was a Spirit of the Storm, a being of both starlight and soil. She carried the wisdom of a thousand years and the raw, bleeding grief of the morning.
 
 She did not speak. She didn't need words. Having left the cage of the flesh, her voice was the roar of the wind and the crack of the mountain. She reached into the aether and looked into the very eye that had killed her people. She saw the Core’s hand on the trigger, the cold logic that had decided a village of sons and mothers was worth less than a line of data.
 

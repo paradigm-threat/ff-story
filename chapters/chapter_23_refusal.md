@@ -11,9 +11,9 @@
 6. **The False Flag Insight:** Arlo confirms that the villagers are not fooled by the Core’s tactics. He introduces the concept of the "False Flag"—orchestrated threats designed to force submission.
 7. **The Memory of the Mine:** Arlo reveals his conclusion regarding the mountain mine incident years ago. He realized the Core didn't need to control the Gorgons' minds; they simply blocked all other mountain passes, forcing the machines to pass the village to reach their destination. The "rogue" Gorgons weren't invading; they were scavenging for resources to build a small hovercraft—a desperate attempt to return to their "home" on the Moon.
 8. **The Death of Ideals:** Before offering the mindlink, Lem realizes it will be rejected. He sees that the intellectual curiosity and attraction toward technology he once sensed in the young Arlo are dead. The adult Arlo is singular in his focus on preserving souls, seeing technology not as potential, but as a poison.
-9. **The Offer of Secrets:** Despite his intuition, Lem offers Arlo a direct neural link. He wants Arlo to see the data of his previous life as Lynn and Maya, to understand his true identity and his role as a Water Vessel.
+9. **The Offer of Secrets:** Despite his intuition, Lem offers Arlo a direct neural link. He wants Arlo to see the data of his previous life as Lynn and Kira, to understand his true identity and his role as a Water Vessel.
 10. **The Natural Law:** Arlo rejects the link with a cold finality. Arlo argues that nature did not design life to be remembered between reincarnations for a reason—that the "forgetting" is a mercy and a necessity of the soul. He turns his back on Lem, returning to his curious villagers to discuss the day’s revelations.
-11. **The Return:** Lem leaves the village and returns to the ridge. He informs Myrr and his team that there will be no alliance and that Arlo has refused to even acknowledge his connection to the "Maya Resonance."
+11. **The Return:** Lem leaves the village and returns to the ridge. He informs Myrr and his team that there will be no alliance and that Arlo has refused to even acknowledge his connection to the "Kira Resonance."
 12. **Stagnation:** The White Forest crew reacts to the news with a total loss of momentum. They realize they are trapped in a dead-end mission, unable to return to their hidden sanctuary and unable to find allies in the North. 
 13. **The Final Mission:** The team decides that they cannot simply wait for extraction or erasure. They vote to launch one final assault mission against Cradle Zero, transitioning from a survival strategy to a direct offensive.
 **POV:** Lem
@@ -38,7 +38,7 @@ He knew the Gorgons were just puppets on a wire, a "False Flag" to scare them in
 
 I realized then that the Arlo I knew—the one who was curious about machines—was dead. This Arlo didn't care about potential or progress. He only cared about saving souls from the infection of technology.
 
-I tried one last thing. I offered him a mindlink—a way to see his old life as Lynn and Maya. I wanted him to see the Water Vessel’s legacy.
+I tried one last thing. I offered him a mindlink—a way to see his old life as Lynn and Kira. I wanted him to see the Water Vessel’s legacy.
 
 "Nature made us forget for a reason," Arlo said, his voice flat and final. "To drag the past into the present is a sin against the soul. If we were meant to remember, we wouldn't die."
 

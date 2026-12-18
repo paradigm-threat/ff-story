@@ -32,7 +32,7 @@ Goal: Rewrite and sync the 13+ draft track across all chapters based on the YA d
 - [x] Chapter 27: The Orbital Strike
 - [x] Chapter 28: The Gathering of Strands
 - [x] Chapter 29: The Aetheric Wake
-- [x] Chapter 30: The Witch Maya
+- [x] Chapter 30: The Witch Kira
 - [x] Chapter 31: Swarm
 - [x] Chapter 32: Zero
 - [x] Chapter 33: Fleet

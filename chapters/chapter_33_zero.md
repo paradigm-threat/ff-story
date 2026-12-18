@@ -22,7 +22,7 @@ Following the global network collapse that has severed all digital records, Lem 
    By the time Lem arrives at Cradle Zero, the heavy iron gates have already been ripped off their hinges and the entrances blown open by the swarm.
 
 3. **The Interior Ruin:**
-   Lem enters the base. Much of the high-security interior has been destroyed—melted corridors, shattered labs, and the "Witch Maya" residues from a battle he did not see.
+   Lem enters the base. Much of the high-security interior has been destroyed—melted corridors, shattered labs, and the "Witch Kira" residues from a battle he did not see.
 
 4. **The Descent to the Core:**
    Following the sounds of echoing thunder, Lem descends into the base’s radioactive primary core. 

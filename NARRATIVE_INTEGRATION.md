@@ -52,7 +52,7 @@ This document tracks how the manuscript chapters align with the teaser's visual 
 
 ### Critical (Must Resolve Before Next Section)
 1. **The Archivist Survival Mechanism** — The Core preserves their data in shielded subterranean vaults (Cradle Zero). However, the "True Archivist" (Elowen Vane) maintains her own independent records within her specialized Synodic body, which are impervious to Core censorship.
-2. **Tor's Year 15 AT Departure** — How does the General leave the Moon's surface to become the "After Time wanderer" on Earth?
+2. **Ajax's Year 15 AT Departure** — How does the General leave the Moon's surface to become the "After Time wanderer" on Earth?
 3. **Lem's "Fracture"** — Does the merger with Lynn leave Lem permanently altered (e.g., carrying Water traces) or merely exhausted?
 
 ### High Priority (Strongly Recommended Before "The Silence")
@@ -67,7 +67,7 @@ This document tracks how the manuscript chapters align with the teaser's visual 
 - [X] **Before Next Section:** Clarify Lynn's knowledge of the Cataclysm timing (Ch 13 reveals her as architect)
 - [X] **Before Next Section:** Define what Lem learns vs. knows instinctively (Ch 3-13 shows his gradual realization)
 - [X] **Next Section (The Silence):** Document the immediate sensory aftermath of the Reset (The silence of the electromagnetic void)
-- [ ] **Transition to After Time:** Explain the physical mechanism for Tor and Lem's return to Earth (if applicable)
+- [ ] **Transition to After Time:** Explain the physical mechanism for Ajax and Lem's return to Earth (if applicable)
 
 ---
 

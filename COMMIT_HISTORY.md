@@ -1,4 +1,3 @@
-fb03dbd Refactor: Refine Lem narrative voice and update tactical beats for Chapters 01-09 and 31-35
 3f10c3d update chapters 34, 35, and 36 with new narrative beats
 26f423b tiny changes
 cdda69b add detail
@@ -15,11 +14,11 @@ e0de23c Finalized Heroic 13+ drafts for Chapters 1-34, updated Chapter 10 HyperA
 c492883 Update 13+ drafts and synchronize narrative consistency for chapters 01, 02, 03, 08, 10, 13, 14
 12a0284 Final sync for story
 64c43fd Sync story changes and update manuscripts
-4bee257 Rename Part II to 'The Path of Fragments' and Part III to 'The Great Stalemate' and update 'The Great Update' to 'the Broadcast'
+4bee257 Lemame Part II to 'The Path of Fragments' and Part III to 'The Great Stalemate' and update 'The Great Update' to 'the Broadcast'
 630bf37 Restore Ch 31 tactical beats, update Ch 32 alliance logic, and rename 'The Great Update' to 'the Broadcast' across all files
 9fcee4f Update Rahu to use forest camouflage in Chapter 27 (v0.13.30)
 4180b1b Update Chapter 24 with Node Trap details (v0.13.29)
-7cb8ce1 Rename all chapters to simple short names (v0.13.28)
+7cb8ce1 Lemame all chapters to simple short names (v0.13.28)
 b742805 Update Northern Trial beats and replace orbital strike with heat ray array
 d4cfd74 Refine Chapter 10 and implement new 4-part structure
 77cdf8b Refactor: Humanize Lem's narrative voice, update Rahu lore, and align chapter synopses
@@ -49,7 +48,7 @@ efd613d v0.10.42: Update assembly script to exclusive prose (Draft) extraction
 b91f39c v0.10.40: Refactor chapters to 34 count, synchronize metadata, and humanize Lem's voice
 5855379 Consolidate manuscript drafts and chapter plans into single files in ff-story/chapters
 e2669ae Correct chapter numbering to match the new 34-chapter structure
-a8aa2d0 Renumber chapter plans and update INDEX.md
+a8aa2d0 Lemumber chapter plans and update INDEX.md
 17854d6 Add Chapter 9: The Reincarnation, renumber subsequent chapters, and format Chapter 10 as a numbered list
 8c5a458 Update manuscript assembly script to pull version from VERSION file
 6d5dda9 Update Novak's weapon to clunky experimental launcher in Chapters 3, 6, and 8
@@ -63,7 +62,7 @@ a29fcdd Refine Chapter 4: Soften crewman failure and bridge reaction
 5853f86 Refine terminology in Chapter 2 revision notes
 f228b6a Cleanup chapter plans, update headers, and fix terminology in revision notes
 06c148b Update full manuscript with new Chapter 1 and renumbered chapters
-7786557 Renumber chapters to make room for the new Chapter 1
+7786557 Lemumber chapters to make room for the new Chapter 1
 8d727df Update synopsis with new timeline and 'Alien Moon Base' terminology
 f900790 docs: add AI Ethics document and update strategies
 7edeb1d docs: finalize outstanding questions and clean up resolved threads
@@ -97,8 +96,8 @@ ea6bf0d Finalize Chapter 72: Orbital strike destruction and the final sermon
 e166821 Update Ch 72: Add orbital strike technical details and Plan C revelation
 3a02110 Add chapters 69-72: The Northern Siege and the Final Lesson
 e9e8818 Create comprehensive Gorgon entity sheet documenting civilization, society, and operations
-88f0498 Rename character images based on orientation (portrait/landscape)
-5c678b9 Rename character images to character names and organize character media
+88f0498 Lemame character images based on orientation (portrait/landscape)
+5c678b9 Lemame character images to character names and organize character media
 e43523f Update manuscript and synopsis (Chapters 65-68), bump v0.8.0
 22a4f93 Fix Ch 67: Correct dream-state logic and Gorgon exit sequence (v0.7.2)
 993ea95 Update Ch 67: Add interaction with Gorgon regarding northern villages (v0.7.1)
@@ -175,22 +174,22 @@ e854dc3 feat: refine Vessel backgrounds (AI Lynn, Infancy Reset) and Aris Vane s
 a1c85af feat: establish Archivist rebranding, Cradle reclamation, and Utopian endgame lore
 f9e6759 feat: rename flagship to Hermes and update lore hardening (Bourne Profile, Great Fry, Sovereign Reincarnation)
 d307e32 Lore Hardening: Update synopsis with Bourne Profile, unique Wood Vessel status, and add Question Resolution system
-9b30050 Rename chapter 2 to Lynn
+9b30050 Lemame chapter 2 to Lynn
 9c70401 Clarify Lem's history: Memory reset and unique Wood Vessel status in early chapters
-5bd1587 Sync lore: Integrate Sovereign Reincarnation, the Great Fry, and Rahu/Tor dialogue refinements for Pt 1
+5bd1587 Sync lore: Integrate Sovereign Reincarnation, the Great Fry, and Rahu/Ajax dialogue refinements for Pt 1
 7df1583 Refine Lem's character (Bourne-profile) and Moon arc (agency restoration).
 e2a40fb Update Chapter 1 planning and manuscript with hyper-observance notes
 6196664 Batch generate manuscript chapters 5-13, 15 and update FULL_MANUSCRIPT
 c8bab52 Generate Chapter 4 and update FULL_MANUSCRIPT
 74fd6b7 Update Chapter 13 narrative, character history, and planning prompts
 e85907f feat: add chapter 13 planning document 'The Confrontation'; establish Linn's reset plan and solar system cascade; update all supporting documentation
-2d87044 feat: add chapter 12 planning document 'The Pyramid'; establish Tor's mysterious return and Rahu's presence inside pyramid; update all supporting documentation
-996ec78 feat: add chapters 10-11 planning documents 'Alone on the Moon' and 'Rahu'; expand lunar engagement sequence; establish Tor's sacrifice and Novak's command
+2d87044 feat: add chapter 12 planning document 'The Pyramid'; establish Ajax's mysterious return and Rahu's presence inside pyramid; update all supporting documentation
+996ec78 feat: add chapters 10-11 planning documents 'Alone on the Moon' and 'Rahu'; expand lunar engagement sequence; establish Ajax's sacrifice and Novak's command
 3c81b1c docs: update CHAPTER_PLANNING_PROMPT.md with narrative details from completed chapters 1-9; expand unresolved questions and timeline
 7d8a87e docs: clarify that chapters are planning documents, not prose; outline Phase V→VI→VII workflow and eventual software-like iteration model
 f8b622e docs: update README.md with chapter progress, project structure, and Phase V completion
 34206e1 docs: update synopsis.md with narrative details from chapters 1-9; restructure acts to reflect Cataclysm sequence
-f9b2f48 feat: introduce Hercules as General Tor's command flagship; distinguish from The Caucasian Eagle (Linn/Novak/Lem); add Prometheus narrative thematic note
+f9b2f48 feat: introduce Hercules as General Ajax's command flagship; distinguish from The Caucasian Eagle (Linn/Novak/Lem); add Prometheus narrative thematic note
 4000983 refactor: rename ship 'Lemezon' to 'The Caucasian Eagle' (unofficial: 'The Eagle') throughout all chapters and character profiles
 3b5071f feat: add chapter 9 planning document 'Waking in the Dream and the Rescue'; update chapters/INDEX.md
 db5dde6 refactor: replace all 'Chen' references with 'Novak' in chapter_07_zenith.md
@@ -206,7 +205,7 @@ bd8c203 refactor: convert chapters to planning documents (Phase A/B)
 2e424c6 Cleanup: remove duplicate lead_scientist.md and finalize character renames
 412529e Update Fire machine behavior: clustering around Fire Cities for survival
 be35a0a Introduce Fire Tripod ecology, Gorgons, and Fire Cities; define mechanical solar-dependency
-9184f2c Update Earth Vessel (General Tor) and Lead Scientist (Dr. Aris Vane); revise Metal Vessel lore
+9184f2c Update Earth Vessel (General Ajax) and Lead Scientist (Dr. Aris Vane); revise Metal Vessel lore
 3dc1410 Switch to 3rd person perspective; assign humble self-name 'Ria' to Water Vessel
 7b25483 Create project synopsis in memoir style
 905c999 Assign cynical alias 'Prometheus' to Rahu

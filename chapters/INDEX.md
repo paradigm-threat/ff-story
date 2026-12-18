@@ -34,7 +34,7 @@ This directory contains the narrative foundation of **Forgotten Future**, featur
 
 ---
 
-## PART III: THE GREAT STALEMATE
+## PART III: THE GREAT STARENATE
 *Lem aligns with Arlo to form a resistance using hybrid Wood-Metal technology. A massive attempt to siege Cradle Zero leads to a decade-long stalemate and a narrative war against the "Thousand-Year Fallacy." The Core eventually authorizes the "Orbital Strike" to sanitize the Northern Dead Zone.*
 
 19. [Clue](chapter_19_clue.md) — Declaration of independence.
@@ -51,15 +51,15 @@ This directory contains the narrative foundation of **Forgotten Future**, featur
 ---
 
 ## PART IV: THE FINAL TRANSMISSION
-*Following the orbital strike, Arlo/AI Lynn combine into the "Which Maya." The resistance launches the final assault on the Moon. Lem reaches the Lunar Pyramid to face the Core and provide "the Broadcast" to the world.*
+*Following the orbital strike, Arlo/AI Lynn combine into the "Which Kira." The resistance launches the final assault on the Moon. Lem reaches the Lunar Pyramid to face the Core and provide "the Broadcast" to the world.*
 
-29. [Specter](chapter_29_specter.md) — The return of Maya.
+29. [Specter](chapter_29_specter.md) — The return of Kira.
 30. [Breach](chapter_30_breach.md) — The breach of the Core.
 31. [Swarm](chapter_31_swarm.md) — The Gorgon Rebellion.
 32. [Grid-Death](chapter_32_grid_death.md) — The total digital blackout.
 33. [Zero](chapter_33_zero.md) — The fallout of the Fall.
 34. [Fleet](chapter_34_fleet.md) — The launch of Mission 5.
-35. [Pyramid](chapter_35_pyramid.md) — Redemption of Tor.
+35. [Pyramid](chapter_35_pyramid.md) — Redemption of Ajax.
 36. [Message](chapter_36_message.md) — The Broadcast.
 
 

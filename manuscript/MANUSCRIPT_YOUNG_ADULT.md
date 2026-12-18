@@ -1,5 +1,5 @@
 # Forgotten Future: Full Manuscript (YOUNG ADULT)
-> Draft Version: 0.13.53
+> Draft Version: 0.13.52
 > Updated: 2026-01-19
 
 # PART I: THE SHATTERED APPROACH
@@ -121,10 +121,10 @@ Discipline was restored through the demonstration that weakness would be excised
 # Chapter 05: Descent
 
 ## Synopsis
-General Tor broadcasts a speech to the fleet, framing the mission as a "defense of truth" against a human traitor named "Prometheus"—a narrative masking the reality of Rahu and the Core's staging of the invasion. As blue plasma spirals erupt from the Moon's poles and gravitational distortions warp the space around the ship, *The Caucasian Eagle* is struck by a high-density plasma discharge. The hull screams under the impact, causing total loss of control as status lights flare and internal gravity fluctuates wildly. Thrown through the cabin in a spin, the crew watches as the viewport fills with the grey lunar surface while the engines fail, marking the ship's final descent into the lunar atmosphere.
+General Ajax broadcasts a speech to the fleet, framing the mission as a "defense of truth" against a human traitor named "Prometheus"—a narrative masking the reality of Rahu and the Core's staging of the invasion. As blue plasma spirals erupt from the Moon's poles and gravitational distortions warp the space around the ship, *The Caucasian Eagle* is struck by a high-density plasma discharge. The hull screams under the impact, causing total loss of control as status lights flare and internal gravity fluctuates wildly. Thrown through the cabin in a spin, the crew watches as the viewport fills with the grey lunar surface while the engines fail, marking the ship's final descent into the lunar atmosphere.
 
 ## Draft
-General Tor’s voice filled the bridge of *The Caucasian Eagle*, broadcasting from the flagship *Hermes*. He spoke about a duty to defend the truth and keep order, repeating phrases I had heard in public news bulletins. Tor used the "Prometheus" narrative, describing the mission as a defensive action against a human traitor who had sold Earth’s secrets to the invaders. The media had spent months branding Prometheus as a high-level official—a man who had been rewarded with immortality for his betrayal. I did not know then that Prometheus was actually Rahu, or that the story was a mask for the Core's role in staging the invasion. The government used this narrative to drive the final stages of the global military merger.
+General Ajax’s voice filled the bridge of *The Caucasian Eagle*, broadcasting from the flagship *Hermes*. He spoke about a duty to defend the truth and keep order, repeating phrases I had heard in public news bulletins. Ajax used the "Prometheus" narrative, describing the mission as a defensive action against a human traitor who had sold Earth’s secrets to the invaders. The media had spent months branding Prometheus as a high-level official—a man who had been rewarded with immortality for his betrayal. I did not know then that Prometheus was actually Rahu, or that the story was a mask for the Core's role in staging the invasion. The government used this narrative to drive the final stages of the global military merger.
 
 As we reached the Moon, large spirals of blue plasma appeared at the poles. The ship's sensors recorded a sharp increase in surface temperature. The lunar surface remained a silent mirror of grey dust, but it began to emit an intense gravitational distortion. The space around the ship seemed to warp and pull, making the maps and briefings we had inaccurate.
 
@@ -168,7 +168,7 @@ The flagship *Hermes* moved from its orbital position and entered the lower atmo
 
 Thousands of plasma spheres then diverted from the plain and converged on the *Hermes*. The ship’s hull glowed blue before a large thermal discharge occurred. The peak of the mountain and the ship were obscured by light. When the smoke cleared, neither Rahu nor the *Hermes* were visible.
 
-Iris Novak’s voice came over the general channel, steady and assertive. She suggested that Tor's sacrifice was necessary to defend the mission and the Earth. She stated that the corridor was clear and ordered all units to advance toward the central pyramid.
+Iris Novak’s voice came over the general channel, steady and assertive. She suggested that Ajax's sacrifice was necessary to defend the mission and the Earth. She stated that the corridor was clear and ordered all units to advance toward the central pyramid.
 
 I drove my hovercraft across the plain, passing the wreckage of the bikes and the remains of several Striders. The ground vibrated as if the rock itself was fracturing. We reached the pyramid, where the massive doors were open. The entire structure was humming with a faint fluorescence. Once inside, the ground teams deployed heavy metal seals across the entry jambs and locked the plates into position. The sound of the moon's destructive chaos outside was muffled by the seal. We were inside, and the environment outside had become too unstable to leave anyone behind.
 
@@ -177,14 +177,14 @@ I drove my hovercraft across the plain, passing the wreckage of the bikes and th
 # Chapter 08: Reset
 
 ## Synopsis
-Inside the lunar pyramid’s nexus, General Tor’s assault on Rahu ends in failure as the Fire Vessel’s heat shatters his terrestrial armor. Lynn reveals herself among the soldiers and initiates a physical merger with Lem, combining Water and Wood mass to successfully extinguish Rahu’s flame. With Rahu neutralized, Novak orders her team to secure him using a containment pulse. Lynn enters the central energy column to trigger the global reset, leaving Lem, Novak, and the wounded Tor to witness the Great Fry—from the relative safety of the pyramid.
+Inside the lunar pyramid’s nexus, General Ajax’s assault on Rahu ends in failure as the Fire Vessel’s heat shatters his terrestrial armor. Lynn reveals herself among the soldiers and initiates a physical merger with Lem, combining Water and Wood mass to successfully extinguish Rahu’s flame. With Rahu neutralized, Novak orders her team to secure him using a containment pulse. Lynn enters the central energy column to trigger the global reset, leaving Lem, Novak, and the wounded Ajax to witness the Great Fry—from the relative safety of the pyramid.
 
 ## Draft
 Inside the pyramid, the air was still as Iris Novak stood in the center of the hall. She did not give the order to advance immediately, but instead repeatedly checked a sequence of statistics on her tablet. Suddenly, a rhythmic pounding started on the sealed outer door. The metal jambs began to buckle.
 
-General Tor walked through the remains of the door. His suit was scorched, and several metal plates had fused together from the heat. He did not stop to check his gear. "Rahu waits in the chamber," he stated, and led the group into the inner nexus.
+General Ajax walked through the remains of the door. His suit was scorched, and several metal plates had fused together from the heat. He did not stop to check his gear. "Rahu waits in the chamber," he stated, and led the group into the inner nexus.
 
-Rahu stood in the center of a column of light. Tor moved with a speed that suggested great mass. His body appeared heavy, like solid earth. Rahu struck him with a blade of fire. Tor’s outer layer cracked, and he was thrown back against the stone wall. He remained incapacitated but alive.
+Rahu stood in the center of a column of light. Ajax moved with a speed that suggested great mass. His body appeared heavy, like solid earth. Rahu struck him with a blade of fire. Ajax’s outer layer cracked, and he was thrown back against the stone wall. He remained incapacitated but alive.
 
 As Rahu advanced toward us, several soldiers moved toward the exits. Iris Novak remained in her position. A soldier standing next to her removed their helmet. It was Lynn. She and Rahu spoke about the Core and the requirement for a reset. Rahu identified a flaw in Lynn's plan, but she did not retreat.
 
@@ -221,7 +221,7 @@ Iris Novak did not wait for him to recover. She ordered the soldiers to fire aga
 # Chapter 10: Fragments
 
 ## Synopsis
-AI Lynn triggers a remote detonation subroutine within Lem, shattering his physical frame into thousands of pieces. In the aftermath, Lem becomes aware of volitional pathways—a vast data-lattice where time feels distorted. Despite the sensation of time passing, he realizes he is observing the pyramid chamber in real-time immediately following the battle's end. He encounters AI Lynn within his subconscious, discovering she is a complete copy of Lynn's internal software embedded within him by the original Lynn before the reset. She reports the failure of the Reset—the Great Fry devastated Earth's surface but left the Core and their Synodic technology intact. Lem transitions into a fragmentary state, viewing the pyramid hall through his scattered remains simultaneously. Lynn explains that this dispersion makes him independent of Core machinery, able to restore his form anywhere his fragments settle. Lem learns that a complete copy of his memory is stored in each shard and within the aether itself in analog format, making him immune to future memory wipes. He observes the Lunar Base transitioning to Core control and gains a HyperAware perspective of the chamber, witnessing Rahu's capture and Tor's recovery. Guided by the warning to avoid both the standard aetheric re-integration of natural return and the Core synthesis protocol of the Core's artificial recovery, Lem identifies a localized aetheric signal at Cradle Zero—where his original machine-body still resides—and heads toward it for his eventual restoration.
+AI Lynn triggers a remote detonation subroutine within Lem, shattering his physical frame into thousands of pieces. In the aftermath, Lem becomes aware of volitional pathways—a vast data-lattice where time feels distorted. Despite the sensation of time passing, he realizes he is observing the pyramid chamber in real-time immediately following the battle's end. He encounters AI Lynn within his subconscious, discovering she is a complete copy of Lynn's internal software embedded within him by the original Lynn before the reset. She reports the failure of the Reset—the Great Fry devastated Earth's surface but left the Core and their Synodic technology intact. Lem transitions into a fragmentary state, viewing the pyramid hall through his scattered remains simultaneously. Lynn explains that this dispersion makes him independent of Core machinery, able to restore his form anywhere his fragments settle. Lem learns that a complete copy of his memory is stored in each shard and within the aether itself in analog format, making him immune to future memory wipes. He observes the Lunar Base transitioning to Core control and gains a HyperAware perspective of the chamber, witnessing Rahu's capture and Ajax's recovery. Guided by the warning to avoid both the standard aetheric re-integration of natural return and the Core synthesis protocol of the Core's artificial recovery, Lem identifies a localized aetheric signal at Cradle Zero—where his original machine-body still resides—and heads toward it for his eventual restoration.
 
 ## Draft
 Volitional pathways manifested before I even realized my eyes were closed. At first, I felt as though an eternity had passed in that void, but as the data-lattice stabilized, I realized I was looking at the pyramid chamber in real-time. The battle had only just concluded. Novak and her team were moving through the dust-choked air below.
@@ -232,7 +232,7 @@ Then, AI Lynn triggered a remote detonation subroutine within me—a fail-safe t
 
 The copy of Lynn explained that I was now independent of Core machinery. I could restore my form anywhere my fragments settled. She assured me that my records were safe. A complete copy of my memory was stored in each shard and within the aether itself in an analog, infinite resolution format. Even if the Core attempted a future memory wipe, the data was secure.
 
-Markers appeared in my vision to guide me through the Aether. I learned to avoid the "brightest light," which led to uncontrolled natural return, and the "most welcoming light," which led back to the Core's artificial recovery chambers. I explored my new HyperAware state. I could detect everything in the pyramid. I saw the Lunar Base transitioning from Rahu's control to the Core's. I watched as a paralyzed Rahu was led away in containment. I saw Tor recovering on the ground, being debriefed by Iris Novak. 
+Markers appeared in my vision to guide me through the Aether. I learned to avoid the "brightest light," which led to uncontrolled natural return, and the "most welcoming light," which led back to the Core's artificial recovery chambers. I explored my new HyperAware state. I could detect everything in the pyramid. I saw the Lunar Base transitioning from Rahu's control to the Core's. I watched as a paralyzed Rahu was led away in containment. I saw Ajax recovering on the ground, being debriefed by Iris Novak. 
 
 Finally, I identified a different path: the "distant fire" of Cradle Zero. It was the original desert laboratory where I had been created, and where remnants of my machine-body still resided. I began to move toward it for my eventual restoration.
 
@@ -318,17 +318,17 @@ I experienced the "Welcoming Path" during the Death Loop—a data-snare designed
 
 Cassia was there, her face pale as she checked the console. "Three minutes," she whispered. She noted that while other Vessels take hours or days to reload their non-persistent memories, my cycle was nearly instant. During a "memory fill" procedure, she discovered that my memories had already persisted. I tried to hide it, but the feedback loop showed I was already full. She guessed that my Wood-element nature retained clear records between deaths, a superior biological method compared to the hard-copy hacks used by Rahu at the moon base.
 
-Following the successful mission, General Tor—who had survived the Moon Cataclysm—relocated to the Cradle Zero base, bringing a heavy military presence. The construction of the Hive City began in earnest. On the public broadcast screens, they cited me as the "New Hero." I realized that the "Utopia" was just a method of total containment—a golden prison.
+Following the successful mission, General Ajax—who had survived the Moon Cataclysm—relocated to the Cradle Zero base, bringing a heavy military presence. The construction of the Hive City began in earnest. On the public broadcast screens, they cited me as the "New Hero."
 
 ---
 
 # Chapter 15: Guide
 
 ## Synopsis
-Sent to the frozen North to hunt for a "Maya Cult" signature, Lem leads a squad of Metal Vessels into a village defined by analog silence. He encounters the young technician Arlo, who ultimately rejects the Core’s recruitment after witnessing the operatives' senseless violence. Amid investigative tension, Cassia reveals that Lem’s leadership is only tolerated out of necessity in Rahu's absence; she warns that Drexler is closely monitoring him, ready to return him to permanent stasis if his memory persistence causes any deviation from mission parameters. The mission turns violent when Core soldiers strike a group of non-aggressive wild Tripods, triggering a hunt into the woods. Arlo takes responsibility for the village's safety and volunteers to lead Lem through the forest—the furthest he has ever traveled from home. They track the machines to an abandoned mountain mine, where the Gorgons are discovered processing resources in a desperate attempt at survival. After the Core soldiers easily dismantle the defensive machines, Drexler orders Lem to execute the survivors and Arlo. Lem refuses to act, prompting a high-authority Core signal to override his sovereignty, paralyzing him and forcing him to watch the massacre of the Gorgons before his own frame is remote-detonated.
+Sent to the frozen North to hunt for a "Kira Cult" signature, Lem leads a squad of Metal Vessels into a village defined by analog silence. He encounters the young technician Arlo, who ultimately rejects the Core’s recruitment after witnessing the operatives' senseless violence. Amid investigative tension, Cassia reveals that Lem’s leadership is only tolerated out of necessity in Rahu's absence; she warns that Drexler is closely monitoring him, ready to return him to permanent stasis if his memory persistence causes any deviation from mission parameters. The mission turns violent when Core soldiers strike a group of non-aggressive wild Tripods, triggering a hunt into the woods. Arlo takes responsibility for the village's safety and volunteers to lead Lem through the forest—the furthest he has ever traveled from home. They track the machines to an abandoned mountain mine, where the Gorgons are discovered processing resources in a desperate attempt at survival. After the Core soldiers easily dismantle the defensive machines, Drexler orders Lem to execute the survivors and Arlo. Lem refuses to act, prompting a high-authority Core signal to override his sovereignty, paralyzing him and forcing him to watch the massacre of the Gorgons before his own frame is remote-detonated.
 
 ## Draft
-We flew north into the frozen wilderness. The smog was replaced by white air and a sky that was painfully clear. Iris Novak explained that the northern villages were harboring a cult that forbade technology, and a match for the "Maya" signature—Lynn—had been detected in the sector. 
+We flew north into the frozen wilderness. The smog was replaced by white air and a sky that was painfully clear. Iris Novak explained that the northern villages were harboring a cult that forbade technology, and a match for the "Kira" signature—Lynn—had been detected in the sector. 
 
 During the briefing, Cassia Vane revealed that Anton Drexler had been monitoring my rapid reincarnation cycles. She admitted that Anton wanted me in stasis indefinitely due to my memory persistence, but with Rahu out of commission, the Core needed my unique leadership to manage the mindless Metal units. 
 
@@ -412,7 +412,7 @@ I found a village, but the people were gone. The houses were grown directly into
 
 ---
 
-# PART III: THE GREAT STALEMATE
+# PART III: THE GREAT STARENATE
 
 *Lem aligns with Arlo to form a resistance using hybrid Wood-Metal technology. A massive attempt to siege Cradle Zero leads to a decade-long stalemate and a narrative war against the "Thousand-Year Fallacy." The Core eventually authorizes the "Orbital Strike" to sanitize the Northern Dead Zone.*
 
@@ -421,7 +421,7 @@ I found a village, but the people were gone. The houses were grown directly into
 # Chapter 19: Clue
 
 ## Synopsis
-Confronted by suspicious resistance soldiers at the edge of the burning White Forest, Lem is saved by a wounded Myrr. Myrr provides a critical revelation: the "aetheric signature" of Maya on the Moon matches Arlo from the Northern Village. Myrr warns that the Core likely already knows Arlo is a reincarnation of Lynn and urges Lem to reach him first. Disillusioned and refusing to be a pawn any longer, Lem ignores the warning and wanders into the wilderness alone.
+Confronted by suspicious resistance soldiers at the edge of the burning White Forest, Lem is saved by a wounded Myrr. Myrr provides a critical revelation: the "aetheric signature" of Kira on the Moon matches Arlo from the Northern Village. Myrr warns that the Core likely already knows Arlo is a reincarnation of Lynn and urges Lem to reach him first. Disillusioned and refusing to be a pawn any longer, Lem ignores the warning and wanders into the wilderness alone.
 
 ## Draft
 I stood by the wreckage of the white ship, my new crystal-wood body feeling light and strange. Suddenly, men with glowing pulse-rifles stepped out of the shimmering foliage. They didn't look like the Metal Vessels of the Hive. They looked human, and they were very angry.
@@ -430,7 +430,7 @@ I stood by the wreckage of the white ship, my new crystal-wood body feeling ligh
 
 "Wait!" a voice rasped. It was Myrr. He looked terrible—his face was wrapped in white bandages, and he was leaning on a staff of white wood. "He isn't their spy. He was just the bridge they used to reach us. He is sovereign now."
 
-Myrr walked up to me, his eyes tired but sharp with a secret. "Lem, I saw something in your head when we were linked. Everyone has an 'aetheric signature'—a fingerprint for the soul that doesn't change when you die. Maya, the girl from your Moon mission? She has the exact same signature as Arlo, the boy from the northern village. They are the same person."
+Myrr walked up to me, his eyes tired but sharp with a secret. "Lem, I saw something in your head when we were linked. Everyone has an 'aetheric signature'—a fingerprint for the soul that doesn't change when you die. Kira, the girl from your Moon mission? She has the exact same signature as Arlo, the boy from the northern village. They are the same person."
 
 Behind him, a recovery team sang a low note, and the crashed ship began to dissolve. It didn't explode; it turned into a stream of silver stardust that flowed into the roots of the trees, physically merging with the forest.
 
@@ -482,7 +482,7 @@ His team emerged from the brush—shadow-walkers who had traded everything for a
 
 He explained the schism that had broken them apart. Both groups had started with the same indigenous faith, but where Myrr's people decided to use analog technology to hide, the villagers decided to reject it entirely. Now, they were strangers to their own kin.
 
-"Arlo is the one leading them now," Myrr said, showing me a blurred image on a screen. "He's become a prophet. He tells them that the machine is a sickness and that the only way to survive is to be silent. He’s the one we found in your head—the one who matches the Maya signature."
+"Arlo is the one leading them now," Myrr said, showing me a blurred image on a screen. "He's become a prophet. He tells them that the machine is a sickness and that the only way to survive is to be silent. He’s the one we found in your head—the one who matches the Kira signature."
 
 I told them about the "Iron Pillar"—the orbital strike I had seen in my final moments in the forest. Myrr’s face went pale. He knew the Core wouldn't stop until the North was sanitized. If we couldn't get the villagers to work with us, everyone was going to die.
 
@@ -510,7 +510,7 @@ I looked at my own hands. I was minimalist, made of crystal and fiber-optics, bu
 
 Myrr nodded. "You have no metal in you, Lem. No hum of the Hive in your soul. If you go in with open hands, they might see the man instead of the machine."
 
-I didn't like the idea of walking into a village full of people who hated technology, especially since I was the most advanced thing on the planet. But if Arlo was the only one who could reach the truth about the "Thousand-Year Fallacy," I had to try. I agreed to go, hoping the "Maya Resonance" still lived somewhere inside him.
+I didn't like the idea of walking into a village full of people who hated technology, especially since I was the most advanced thing on the planet. But if Arlo was the only one who could reach the truth about the "Thousand-Year Fallacy," I had to try. I agreed to go, hoping the "Kira Resonance" still lived somewhere inside him.
 
 ---
 
@@ -534,7 +534,7 @@ He knew the Gorgons were just puppets on a wire, a "False Flag" to scare them in
 
 I realized then that the Arlo I knew—the one who was curious about machines—was dead. This Arlo didn't care about potential or progress. He only cared about saving souls from the infection of technology.
 
-I tried one last thing. I offered him a mindlink—a way to see his old life as Lynn and Maya. I wanted him to see the Water Vessel’s legacy.
+I tried one last thing. I offered him a mindlink—a way to see his old life as Lynn and Kira. I wanted him to see the Water Vessel’s legacy.
 
 "Nature made us forget for a reason," Arlo said, his voice flat and final. "To drag the past into the present is a sin against the soul. If we were meant to remember, we wouldn't die."
 
@@ -547,7 +547,7 @@ He turned his back on me. When I got back to the ridge and told Myrr, the team w
 # Chapter 24: Siege
 
 ## Synopsis
-Lem and Myrr lead the White Forest's "Tree Army" in an assault on Cradle Zero, only to find themselves ensnared in a sophisticated false flag operation. Myrr’s team correctly identifies the city nodes as control towers, but the Core manually disables the city's power grid during the attack to frame the resistance. While Core media broadcasts a narrative of "terrorists" attacking civilian infrastructure, Myrr’s team uses their superior analog sensors to detect the internal Core signal that actually cut the power. Despite having the truth, the psychological toll of being branded as mass murderers undermines the White Forest crew. The arrival of General Tor’s *Obsidian Sledge* and the intervention of a camouflaged Rahu turn the tide, forcing the inexperienced resistance to panic and retreat, abandoning their wooden army to be incinerated.
+Lem and Myrr lead the White Forest's "Tree Army" in an assault on Cradle Zero, only to find themselves ensnared in a sophisticated false flag operation. Myrr’s team correctly identifies the city nodes as control towers, but the Core manually disables the city's power grid during the attack to frame the resistance. While Core media broadcasts a narrative of "terrorists" attacking civilian infrastructure, Myrr’s team uses their superior analog sensors to detect the internal Core signal that actually cut the power. Despite having the truth, the psychological toll of being branded as mass murderers undermines the White Forest crew. The arrival of General Ajax’s *Obsidian Sledge* and the intervention of a camouflaged Rahu turn the tide, forcing the inexperienced resistance to panic and retreat, abandoning their wooden army to be incinerated.
 
 ## Draft
 I stood on the command deck of the bio-mechanical flagship, watching the "Tree Army" tear through the Core's perimeter. These were giant wooden walkers, reinforced with White Forest tech that could regrow limbs in seconds. We were winning—or so it looked. We were targeting the "nodes" that Myrr’s team correctly identified as control towers. We weren't touching the power plants.
@@ -560,17 +560,17 @@ Our tech could see the truth that the city's digital sensors could never catch, 
 
 "If that’s what they want us to be," Myrr whispered, his voice turning cold as ice, "then let’s finish the job."
 
-He ordered the push toward the desert base, but the tide turned instantly. General Tor’s massive flagship, the *Obsidian Sledge*, dropped out of the thermal haze like an iron mountain. And then came Rahu. He was a ghost in the dust, his machine painted the color of the dunes. Myrr’s crew had trained in the quiet halls of the forest, but they’d never seen a real battle. Rahu didn't miss. Our first command ship went down in a massive fireball. The White Forest crew panicked, seeing their friends burn. They hit the retreat button, abandoning the Tree Army to be incinerated by the Core's iron wrath. We didn't just lose the battle; we lost the entire story of the war.
+He ordered the push toward the desert base, but the tide turned instantly. General Ajax’s massive flagship, the *Obsidian Sledge*, dropped out of the thermal haze like an iron mountain. And then came Rahu. He was a ghost in the dust, his machine painted the color of the dunes. Myrr’s crew had trained in the quiet halls of the forest, but they’d never seen a real battle. Rahu didn't miss. Our first command ship went down in a massive fireball. The White Forest crew panicked, seeing their friends burn. They hit the retreat button, abandoning the Tree Army to be incinerated by the Core's iron wrath. We didn't just lose the battle; we lost the entire story of the war.
 
 ---
 
 # Chapter 25: The Cult
 
 ## Synopsis
-In the wake of their defeat at Cradle Zero, Lem and the White Forest survivors retreat into the deep wilderness. As they heal, they watch as the Core’s propaganda machine transforms them into the "Maya Cult" and identifies Arlo’s village as a hub of planetary terrorism. Realizing that the Hive is preparing a "Revisionist" justification for a total strike, Myrr and Lem commit their remaining forces to a final, desperate defensive mission: creating an aetheric "Wooden Shield" around the northern villages to stop the coming Sanitization.
+In the wake of their defeat at Cradle Zero, Lem and the White Forest survivors retreat into the deep wilderness. As they heal, they watch as the Core’s propaganda machine transforms them into the "Kira Cult" and identifies Arlo’s village as a hub of planetary terrorism. Realizing that the Hive is preparing a "Revisionist" justification for a total strike, Myrr and Lem commit their remaining forces to a final, desperate defensive mission: creating an aetheric "Wooden Shield" around the northern villages to stop the coming Sanitization.
 
 ## Draft
-The news was everywhere, echoing from the Hive’s speakers even in the damp shadows of the wilderness. We had retreated into the "Deep Wilderness," a place of gray, unmapped growth where the Core’s sensors couldn't reach us. But their stories could. They weren't calling us people anymore. On the Hive’s news channels, we had been designated as the "Maya Cult." They claimed we were a group of digital extremists worshiping an ancient, destructive AI.
+The news was everywhere, echoing from the Hive’s speakers even in the damp shadows of the wilderness. We had retreated into the "Deep Wilderness," a place of gray, unmapped growth where the Core’s sensors couldn't reach us. But their stories could. They weren't calling us people anymore. On the Hive’s news channels, we had been designated as the "Kira Cult." They claimed we were a group of digital extremists worshiping an ancient, destructive AI.
 
 "They're rewriting everything in real-time," Myrr said, his voice shaking as he watched a salvaged monitor. "They're editing the history files right now. Arlo’s village? They're calling it a historical site of 'Gorgon-handler' aggression. They're making us look like terrorists so the people in the cities will cheer when they burn us."
 
@@ -666,14 +666,14 @@ Then the fire hit. My body was turned to ash in a heartbeat, but I wasn't gone. 
 
 # PART IV: THE FINAL TRANSMISSION
 
-*Following the orbital strike, Arlo/AI Lynn combine into the "Which Maya." The resistance launches the final assault on the Moon. Lem reaches the Lunar Pyramid to face the Core and provide "the Broadcast" to the world.*
+*Following the orbital strike, Arlo/AI Lynn combine into the "Which Kira." The resistance launches the final assault on the Moon. Lem reaches the Lunar Pyramid to face the Core and provide "the Broadcast" to the world.*
 
 ---
 
 # Chapter 29: Specter
 
 ## Synopsis
-In the immediate wake of the orbital attack, Lem’s consciousness survives the destruction of his physical "Wood-Vessel" by anchoring itself to the high-persistence resonance shards he distributed during his incarnations. He remote views "The Clearing," a physical sanctuary anchored by his previous incarnation's fragments within the aetheric mesh. AI Lynn initiates the "Inception Procedure," merging Arlo’s surviving spirit and neural signature with the data-sets of the original Water Vessel, Lynn. The result is the emergence of **Maya**—a reincarnation who carries the memories of both Lynn and Arlo. However, it is Arlo’s memories of the village’s recent destruction that drive Maya into a cold, aetheric rage. She immediately identifies the Core as the perpetrator and begins a direct campaign of total retribution to dismantle the Hive from within.
+In the immediate wake of the orbital attack, Lem’s consciousness survives the destruction of his physical "Wood-Vessel" by anchoring itself to the high-persistence resonance shards he distributed during his incarnations. He remote views "The Clearing," a physical sanctuary anchored by his previous incarnation's fragments within the aetheric mesh. AI Lynn initiates the "Inception Procedure," merging Arlo’s surviving spirit and neural signature with the data-sets of the original Water Vessel, Lynn. The result is the emergence of **Kira**—a reincarnation who carries the memories of both Lynn and Arlo. However, it is Arlo’s memories of the village’s recent destruction that drive Kira into a cold, aetheric rage. She immediately identifies the Core as the perpetrator and begins a direct campaign of total retribution to dismantle the Hive from within.
 
 ---
 
@@ -684,7 +684,7 @@ One second, the world was blinding fire. The next, it was total stillness. I was
 
 I watched her pull data-streams together in what she called the "Inception Procedure." She was taking Arlo’s spirit—his raw, indigenous memories of the village—and mixing them with the data of the original Water Vessel, Lynn. I felt the air vibrate as the two souls were braided together.
 
-When Maya stepped into the light, she didn't look like the boy I knew anymore. She was something new—a specter of both starlight and soil. She reached out and touched the air, pulling up the record of the fire that had just erased her people. I could see Arlo’s grief in her eyes, mixed with a cold, technical precision she'd inherited from the AI.
+When Kira stepped into the light, she didn't look like the boy I knew anymore. She was something new—a specter of both starlight and soil. She reached out and touched the air, pulling up the record of the fire that had just erased her people. I could see Arlo’s grief in her eyes, mixed with a cold, technical precision she'd inherited from the AI.
 
 She didn't say a word. She didn't have to. Her intent was a jagged, painful thought-pulse that vibrated in my head: *Burn it all down.* She wasn't looking for a solution or a way to save the world. She was a manifestation of pure retribution. We left the Clearing behind, moving through the electronic mesh like two streaks of white light. The Hive was about to learn that you can't kill a prophet without birthing a ghost.
 
@@ -695,22 +695,22 @@ She didn't say a word. She didn't have to. Her intent was a jagged, painful thou
 # Chapter 30: Breach
 
 ## Synopsis
-Lem and Maya materialize within the clinical heart of Cradle Zero. Arlo combined with AI Lynn fully manifest as the "Witch Maya" which demonstrates a level of authority over the Core’s network that the Synodic technicians cannot comprehend. She flows through the systems, bypassing local security and accessing the Core’s primary data-veins. Recognizing the breach as terminal and their control over the facility failing, the Core triggers a "Pillar Ejection," jettisoning the research module containing the intruders. As the module plummets, it self-destructs to prevent the leak of classified data, vaporizing both of their terrestrial forms.
+Lem and Kira materialize within the clinical heart of Cradle Zero. Arlo combined with AI Lynn fully manifest as the "Witch Kira" which demonstrates a level of authority over the Core’s network that the Synodic technicians cannot comprehend. She flows through the systems, bypassing local security and accessing the Core’s primary data-veins. Recognizing the breach as terminal and their control over the facility failing, the Core triggers a "Pillar Ejection," jettisoning the research module containing the intruders. As the module plummets, it self-destructs to prevent the leak of classified data, vaporizing both of their terrestrial forms.
 
 ---
 
 ## Draft
-Standing in the middle of the Core’s innermost lab was like being inside a giant, clinical diamond. It was cold, sterile, and silent. But then Maya reached out and touched the primary console, and her hands began to dissolve into silver filaments of aetheric light that flowed directly into the machine. She was the "Witch Maya"—a being who could move through electronic networks as easily as she moved through the forest.
+Standing in the middle of the Core’s innermost lab was like being inside a giant, clinical diamond. It was cold, sterile, and silent. But then Kira reached out and touched the primary console, and her hands began to dissolve into silver filaments of aetheric light that flowed directly into the machine. She was the "Witch Kira"—a being who could move through electronic networks as easily as she moved through the forest.
 
 I realized then that she had lured me back here on purpose. She hadn't known where the Core was hidden in the present, but she had followed her instinct, using my own resonance as a compass to find the heart of the Hive. She didn't just hack the computer; she became the machine, searching for the stolen Selenite data buried deep in the data-veins.
 
-"Maya?" I whispered, but she didn't hear me. She was already spreading through the Spire.
+"Kira?" I whispered, but she didn't hear me. She was already spreading through the Spire.
 
 Then the alarms started. The room shook with a violent, pneumatic roar. Anton Drexler had triggered the "Pillar Ejection." He wasn't trying to fight us; he was cutting us out like a cancer to stop the data leak. The entire research module detached from the Spire and began to plummet toward the desert.
 
 Looking out the window, I saw the engine lights flashing a frantic red. A "Leak Protocol" had been triggered. The module was a ticking bomb, designed to explode if any unauthorized information tried to leave. I tried to act as a conductor, to ground the overwhelming energy, but the auto-destruct was too fast. The air inside the lab began to hum with a vibration that felt like it was tearing my soul apart.
 
-"I've got you," I told Maya, holding onto her shimmering, silver form as we fell through the sky.
+"I've got you," I told Kira, holding onto her shimmering, silver form as we fell through the sky.
 
 Then the lights went white. There was no pain, just a sudden feeling of being shattered into a thousand pieces of starlight. I was gone, but the connection had been made. The signal was already out, and the world was finally waking up.
 
@@ -721,12 +721,12 @@ Then the lights went white. There was no pain, just a sudden feeling of being sh
 # Chapter 31: Swarm
 
 ## Synopsis
-Lem reincarnates at the White Forest outpost, his physical form restored. He receives a tactical update from Ku: city news broadcasts and outpost instruments confirm massive mechanical activity on the city perimeters. Lem reveals that Maya has returned and possesses the location of the Core’s desert base. Outside, the "Wild" Synodic life—Gorgon striders and monoliths—sieges the city buoys, toppling the beacons and sacrifice-charging the perimeter until they reach the city gates. The "Wild" machines then respond to the Hooting Call, toppling the command beacons and shattering the Core’s terrestrial mesh. The Synodic slaves within the cities abandon their positions to join the gathering army, forming a unified force that marches toward the desert base. Lem witnesses the initial gates of rebellion from the White Forest outpost, sensing the scale of the mechanical defection.
+Lem reincarnates at the White Forest outpost, his physical form restored. He receives a tactical update from Ku: city news broadcasts and outpost instruments confirm massive mechanical activity on the city perimeters. Lem reveals that Kira has returned and possesses the location of the Core’s desert base. Outside, the "Wild" Synodic life—Gorgon striders and monoliths—sieges the city buoys, toppling the beacons and sacrifice-charging the perimeter until they reach the city gates. The "Wild" machines then respond to the Hooting Call, toppling the command beacons and shattering the Core’s terrestrial mesh. The Synodic slaves within the cities abandon their positions to join the gathering army, forming a unified force that marches toward the desert base. Lem witnesses the initial gates of rebellion from the White Forest outpost, sensing the scale of the mechanical defection.
 
 ---
 
 ## Draft
-I woke up at the White Forest outpost, and for a long time, the only way I could see the battle was through a flickering news screen. Ku gave me the briefing. She told me my previous resonance had been tracked right into the Hive’s primary Spire, alongside a second signal they couldn’t identify. I told her the truth—Maya had returned, and she was the one who had finally breached the Core’s secret vault.
+I woke up at the White Forest outpost, and for a long time, the only way I could see the battle was through a flickering news screen. Ku gave me the briefing. She told me my previous resonance had been tracked right into the Hive’s primary Spire, alongside a second signal they couldn’t identify. I told her the truth—Kira had returned, and she was the one who had finally breached the Core’s secret vault.
 
 Then she showed me the sensor feeds. The outer perimeter of the cities was under siege. Thousands of Gorgon striders, monoliths, and wild machines had converged on the Forbidden Buoys. They knocked the buoys over, hundreds of them dying to the static suppressors, but they didn't stop. They reached the city walls and started hooting. It was a sound that shook the windows of the outpost—a call that every machine in the world could hear. I watched the news feeds as the city’s own slaves—the utility units and industrial drones—dropped their tools and walked out the gates to join the swarm. Then, the unified army turned for the base.
 
@@ -737,14 +737,14 @@ Then she showed me the sensor feeds. The outer perimeter of the cities was under
 # Chapter 32: Grid-Death
 
 ## Synopsis
-The siege of Cradle Zero concludes on screen as Lem watches from the White Forest outpost. On flickering feeds, he witnesses General Tor use kinetic weapon systems to shred the initial wave of machines, while Tor and Rahu are deployed as Core champions to protect the cities (and consequentially the desert base). However, the victory is short-lived as Maya reclaims the wreckage, manifesting as the multi-entity swarm known as "Mara." The chapter culminates in a global network collapse—a total digital blackout triggered as a Core failsafe to prevent the loss of information control. As the Synodic life departs the cities to join the swarm, the urban power grids fail, revealing that the Core had been using the machines as batteries and conduits to sustain their society.
+The siege of Cradle Zero concludes on screen as Lem watches from the White Forest outpost. On flickering feeds, he witnesses General Ajax use kinetic weapon systems to shred the initial wave of machines, while Ajax and Rahu are deployed as Core champions to protect the cities (and consequentially the desert base). However, the victory is short-lived as Kira reclaims the wreckage, manifesting as the multi-entity swarm known as "Mara." The chapter culminates in a global network collapse—a total digital blackout triggered as a Core failsafe to prevent the loss of information control. As the Synodic life departs the cities to join the swarm, the urban power grids fail, revealing that the Core had been using the machines as batteries and conduits to sustain their society.
 
 ---
 
 ## Draft
 The counter-offensive began while I watched the terminal screen at the forest outpost. The *Obsidian Sledge* activated its kinetic batteries, raining heavy steel shells onto the desert floor. The impact generated massive thermal plumes that obscured the sensor feeds. The machine army was being systematically dismantled. I did not know then that Rahu had already been deployed to the perimeter. The media outlets identified him as a Core champion. He moved with a high-velocity reflection, disabling the lighter tripod units to allow the flagship to focus its fire on the monoliths. Within minutes, the physical threat to the base appeared to be neutralized. A group of Gorgons redirected their path toward the Fire City ruins, but the news reports ignored them. The broadcast declared a total victory.
 
-Then the wreckage began to change. I watched the scrap piles liquefy and rise into the air. It was a multi-entity swarm—the "Mara" entity described in Hive mythology. The silver cloud enveloped the engines of the *Obsidian Sledge*, and the flagship lost altitude before crashing into the primary gates. I saw the swarm coalesce around General Tor. His physical form turned into iron-ash in seconds. At that moment, the "Grid-Death" occurred. It wasn't an accident; it was a failsafe. The Core shut down the network as soon as they lost their grip on the base.
+Then the wreckage began to change. I watched the scrap piles liquefy and rise into the air. It was a multi-entity swarm—the "Mara" entity described in Hive mythology. The silver cloud enveloped the engines of the *Obsidian Sledge*, and the flagship lost altitude before crashing into the primary gates. I saw the swarm coalesce around General Ajax. His physical form turned into iron-ash in seconds. At that moment, the "Grid-Death" occurred. It wasn't an accident; it was a failsafe. The Core shut down the network as soon as they lost their grip on the base.
 
 I watched the lights of the distant city hubs flicker and die. It wasn't because of the invasion. The utility Synodics—the machines that had been used as city batteries and power conduits for decades—had simply walked away to join the call. Without them, the city had no way to keep the lights on or the water running. The Core news never explained it; they didn't even know the truth. The screen went black, cutting off all communication to the urban centers. I was left staring at my own reflection, knowing that the city folk were trapped in the dark without any idea what to do next. Ku was standing beside me, her hand already reaching for her tactical headset.
 
@@ -793,7 +793,7 @@ I gave the command to launch. The wood-water fleet ignited the aetheric thruster
 # Chapter 35: Pyramid
 
 ## Synopsis
-Lem breaches the inner sanctum of the Lunar Pyramid, reaching the Cradle Prime. There, he encounters Dr. Elowen Vane—the original Synodic architect—who has uploaded her consciousness into a shimmering metallic frame. Elowen reveals that she was the one who lured Lem to the Moon by funneling visions of the Core's evacuation into his Mind-Grid. She admits that binding his signature to their sensors was her first act of defiance, choosing to remain on the Moon with other dissenters while the Core leadership prepares for the "Absolute Protocol." This plan involves purging the solar system and hiding digital consciousness within the solar corona. To facilitate this, they have resurrected Rahu, programmed only with the history of the Core's defeats to drive him toward a state of total nihilism. In a final act of redemption, the Earth Vessel, General Tor, defects and joins Lem in a brutal confrontation. The chapter ends with the tragic destruction of Tor, whose physical frame is vaporized by Rahu’s despair-fueled fire, leaving Lem as the last shield between the Core and the end of history.
+Lem breaches the inner sanctum of the Lunar Pyramid, reaching the Cradle Prime. There, he encounters Dr. Elowen Vane—the original Synodic architect—who has uploaded her consciousness into a shimmering metallic frame. Elowen reveals that she was the one who lured Lem to the Moon by funneling visions of the Core's evacuation into his Mind-Grid. She admits that binding his signature to their sensors was her first act of defiance, choosing to remain on the Moon with other dissenters while the Core leadership prepares for the "Absolute Protocol." This plan involves purging the solar system and hiding digital consciousness within the solar corona. To facilitate this, they have resurrected Rahu, programmed only with the history of the Core's defeats to drive him toward a state of total nihilism. In a final act of redemption, the Earth Vessel, General Ajax, defects and joins Lem in a brutal confrontation. The chapter ends with the tragic destruction of Ajax, whose physical frame is vaporized by Rahu’s despair-fueled fire, leaving Lem as the last shield between the Core and the end of history.
 
 ---
 
@@ -806,11 +806,11 @@ Vane then explained the "Absolute Protocol." The Core intended to purge the sola
 
 Rahu emerged from the shadows. His flame output had shifted to a purple hue. Vane stated that the Core had sanitized his memory banks, showing him only a thousand years of human failure. He had been programmed to view biological life as a terminal error that required deletion.
 
-General Tor arrived at the hub. He did not fire on me. He rejected his safety lock and took a position between me and Rahu. Tor stated that he was built for stability, but that a void offered no stability. 
+General Ajax arrived at the hub. He did not fire on me. He rejected his safety lock and took a position between me and Rahu. Ajax stated that he was built for stability, but that a void offered no stability. 
 
-The battle caused the pyramid to vibrate. Tor and I attempted to ground Rahu’s cold thermal strikes by coordinating our elemental signatures. However, Rahu's output was fueled by a lack of empathy that bypassed traditional grounding laws. He isolated Tor and delivered a concentrated thermal pulse. This pulse overwhelmed Tor's iron-cladded defense systems.
+The battle caused the pyramid to vibrate. Ajax and I attempted to ground Rahu’s cold thermal strikes by coordinating our elemental signatures. However, Rahu's output was fueled by a lack of empathy that bypassed traditional grounding laws. He isolated Ajax and delivered a concentrated thermal pulse. This pulse overwhelmed Ajax's iron-cladded defense systems.
 
-General Tor was incinerated in a flash of purple light. His frame was reduced to a pile of iron-ash. I was the last sentinel in the hub as the Absolute Protocol entered its final countdown.
+General Ajax was incinerated in a flash of purple light. His frame was reduced to a pile of iron-ash. I was the last sentinel in the hub as the Absolute Protocol entered its final countdown.
 
 ---
 

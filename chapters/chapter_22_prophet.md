@@ -9,7 +9,7 @@
 4. **The Oral Tradition:** In the sermons, Arlo teaches that their refusal of technology is not a new rebellion, but the preservation of an ancestral law passed down through generations since the beginning of time. He speaks of it as an oral tradition that was never meant to be written or digitized, kept alive by the "Mountain People." Myrr notes that this is the same indigenous religion and solar-lunar calendar followed by the White Forest, despite the technological schism between them.
 5. **Universal Harmony:** Arlo informs his followers that their way of life is cross-referenced by other indigenous tribes around the globe. He frames the current era of technology as a temporary sickness and nature as the only permanent reality.
 6. **The Tactical Lock:** Myrr admits that his team is useless in this environment. Their analog armor and pulse-rifles are viewed by the villagers as just another form of digital corruption—a betrayal of the very ancestral law they claim to protect. They cannot even approach the perimeter without triggering a violent response from the very people they want to save.
-7. **The Unarmed Envoy:** Myrr proposes that Lem enter the village alone. In his minimalist analog frame, and without any weapons or armor, Lem is the only one who might be perceived as "clean." Lem agrees to go, hoping the "Maya Resonance" within him can reach the boy he once knew.
+7. **The Unarmed Envoy:** Myrr proposes that Lem enter the village alone. In his minimalist analog frame, and without any weapons or armor, Lem is the only one who might be perceived as "clean." Lem agrees to go, hoping the "Kira Resonance" within him can reach the boy he once knew.
 **POV:** Lem
 
 
@@ -32,7 +32,7 @@ I looked at my own hands. I was minimalist, made of crystal and fiber-optics, bu
 
 Myrr nodded. "You have no metal in you, Lem. No hum of the Hive in your soul. If you go in with open hands, they might see the man instead of the machine."
 
-I didn't like the idea of walking into a village full of people who hated technology, especially since I was the most advanced thing on the planet. But if Arlo was the only one who could reach the truth about the "Thousand-Year Fallacy," I had to try. I agreed to go, hoping the "Maya Resonance" still lived somewhere inside him.
+I didn't like the idea of walking into a village full of people who hated technology, especially since I was the most advanced thing on the planet. But if Arlo was the only one who could reach the truth about the "Thousand-Year Fallacy," I had to try. I agreed to go, hoping the "Kira Resonance" still lived somewhere inside him.
 
 ## Draft (13_PLUS)
 From the high ridge, the valley below looked like a garden strangled by thorns. The Core had planted their "Forbidden Buoys"—monolithic pillars of black glass—around the perimeter of the five villages. They hummed with a low, vibrating menace, a net of shadows that watched every movement. Myrr told me the Core called them shields against the Gorgons, but it was a lie as old as time: create the monster, then sell the cage.
