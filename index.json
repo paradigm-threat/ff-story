@@ -517,6 +517,10 @@
           "_lqip": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAABwAQCdASoQAAsABUB8JZgCdABbgAD+AzKnY6Z2SBz7Mj439uMq7HOEa9K95Qri5jfBeddIUH8lLLzZcxcMhhex7XAAAA=="
         },
         "lynn-glass-locket-landscape.prompt.md": {},
+        "lynn-landscape.png": {
+          "_lqip": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADQAQCdASoQAAsABUB8JZwAAn/l1Q3LAAD+YBY/AtZJ4hqPwFa5u8CG7BE5yblNLJzrKZky1uflUncIAAA="
+        },
+        "lynn-landscape.prompt.md": {},
         "lynn-landscape2.png": {
           "_lqip": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAACwAQCdASoQAAsABUB8JZwAAm2DF5kAAPx3JFndlOfscYU5MffcnQ0BCD0RejBtcfTXlpd4gtFoe49TnK8HCoAA"
         },
@@ -537,7 +541,7 @@
           "_lqip": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAAAQAgCdASoQAAsABUB8JagCdAEO6uv1su8wAP7R223t2f07IQiDmHioKs1OTXTgRPWptue92AJFT2ZckbajUwAA"
         },
         "lynn-zero.prompt.md": {},
-        "_count": 18
+        "_count": 20
       },
       "myrr": {
         "myrr-landscape-blonde.png": {
@@ -620,7 +624,7 @@
         "vector-wide2.prompt.md": {},
         "_count": 10
       },
-      "_count": 140
+      "_count": 142
     },
     "entities": {
       "gorgons": {
@@ -845,7 +849,7 @@
       },
       "_count": 52
     },
-    "_count": 233
+    "_count": 235
   },
   "world-building": {
     "appendix_vessel_history.md": {
@@ -995,5 +999,5 @@
     },
     "_count": 41
   },
-  "_count": 372
+  "_count": 374
 }
