@@ -2,6 +2,8 @@
 
 **Role:** Leader of the White Forest Sanctuary / Analog Specialist
 **Affiliation:** White Forest Inhabitants (Analog Sanctuary)
+**Nature:** Human. Symbolic **Metal** element—networking, building, refashioning, and culling (analog engineering, grove weapons, reactor graft).
+**Affiliation element (viewpoint map):** Metal — primary-book sequence Lem (Wood) → Rahu (Fire) → Cassia (Water) → Myrr (Metal) → Ku (Earth).
 **Status:** Active (Year 15 AT)
 **Location:** The White Forest
 

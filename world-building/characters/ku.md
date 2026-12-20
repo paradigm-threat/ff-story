@@ -12,7 +12,7 @@
 ## Physical Description
 - **Age:** Mid-20s by the late book (born roughly Year 0–2 AT; same generation as Arlo).
 - **Appearance:** Wiry and athletic, wearing high-density fiber armor woven with conductive silver after she joins the resistance. **Hair stays natural dark black** in the village and in the forest—short practical locs or tight natural style. She never bleaches to the Voidsmen forest-blonde. She is often seen wearing a specialized headset for long-range communication.
-- **Key Features:** Her movements are characterized by a singular, focused efficiency. Her "Water-Element" spiritual signature is noted for its high degree of processing stability. She wears the **Glass Locket** (Invisible Grain) Arlo entrusted to her—village heirloom and partnership token at once.
+- **Key Features:** Her movements are characterized by a singular, focused efficiency. Her spiritual mark is **Earth**—grounded, stable, oriented to what is actually happening. She wears the **Glass Locket** (Invisible Grain) Arlo entrusted to her—village heirloom and partnership token at once.
 
 ## Background & Origin
 - **Ait-Aman:** Ku is born After Time in Arlo's village. She and Arlo grow up in the same streets, same rites, same elders' warnings. She does not grow up inside the White Forest.
@@ -22,9 +22,10 @@
 - **Tactical Training:** After she joins, she rises in Myrr's crew through coordination, not through mechanical skill. Those years are enough for the commander she is when she reaches the page.
 
 ## Personality & Psychology
-- **Efficient & Resolute:** Ku does not engage in the philosophical debates common in the sanctuary. She focuses on objective, tactical reality. When the "Suns Fall," she is the one who keeps the evacuation orderly.
-- **The "Water" Balance:** Although not a Vessel, Ku possesses a natural "Water-Element" resonance that makes her an excellent counterpart to Lem’s "Wood" volatility. She provides the calm, analytical flow during high-stress combat.
-- **Protective:** Intensely dedicated to Arlo, to the northern villages, and to the survival of the northern groves and her fellow crew. The resistance is not abstraction for her; it is the only way left to stand beside him after their bodies and home were already drafted into the Core's war.
+- **Efficient & Resolute:** Ku does not engage in the philosophical debates common in the sanctuary. She focuses on objective, tactical reality—never dogma. When the "Suns Fall," she is the one who keeps the evacuation orderly.
+- **Earth grounding:** Although not a Vessel, Ku carries **Earth** as her chapter element (Ajax remains the Earth Vessel). She is the counterpart to Lem’s Wood volatility and Myrr’s Metal systems: solid footing, what works now, what the ground will hold.
+- **Arlo’s nonviolence:** She respects Arlo’s nonviolent village resistance mostly because no better solution is available yet. Where that gap opens, she fights with the White Forest so he can hold the no-tech line at home.
+- **Protective:** Intensely dedicated to Arlo, to the northern villages, and to the survival of the northern groves and her fellow crew. The resistance is not abstraction for her; it is the only way left to stand beside him.
 
 ## Narrative Role
 - **Field Commander:** Whenever Myrr is focused on engineering or leadership, Ku is the one in the field directing the Striders and Monoliths.

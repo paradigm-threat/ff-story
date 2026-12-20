@@ -13,7 +13,7 @@ Labels, short and exact:
 - Later role: resistance tactical commander
 - Hair: natural black throughout (never forest blonde)
 - Gear: silver-weave fiber armor, headset, glass locket
-- Mark: Water, a simple blue spiral, not a logo
+- Mark: Earth, a simple ochre/yellow-brown square or mountain motif, not a blue spiral
 
 Small scenes along the bottom (relationship first): Ku and Arlo as partners in Ait-Aman—same village clothes, standing close, easy familiarity of people who grew up together; he presses the small glass locket into her hand as she leaves for the White Forest while he stays (her hair still black in resistance armor); she stands outside the square as the Iron Pillar burns Ait-Aman and says one word, “Signal.”; she is in the lunar pyramid chamber, still that same woman with black hair, holding the glass locket out toward an older scientist.
 

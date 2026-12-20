@@ -40,8 +40,11 @@
 ## The Third Path (The Analog Sanctuary)
 
 *   **Myrr:**
-    *   **Appearance:** Weathered and lean (early 40s), wearing "Analog Shunts"—copper-threaded garments that dissipate static. He is festooned with vacuum tubes, analog dials, and copper gear.
+    *   **Appearance:** Weathered and lean (early 40s), wearing "Analog Shunts"—copper-threaded garments that dissipate static. He is festooned with vacuum tubes, analog dials, and copper gear. Human **Metal** carrier in the primary-book viewpoint map (not a Vessel).
     *   **Evolution:** From a cautious Pre-Fry technician to the "Analog Specialist" leader of the White Forest. His look is one of high-tech antiquity—a rejection of digital "cleanliness" for the tangible truth of the waveform.
+*   **Ku:**
+    *   **Appearance:** Mid-20s Black woman from Ait-Aman; natural dark hair throughout; silver-weave fiber armor and Glass Locket after she joins the resistance. Human **Earth** carrier in the viewpoint map (Ajax remains the Earth Vessel).
+    *   **Evolution:** Village partner of Arlo → White Forest tactical commander who fights where his nonviolence cannot.
 
 ## The Evolution of Form
 The appearance of the Four Vessels is characterized by a violent transition from human-adjacent deception to raw elemental and mechanical manifestation. In the Before Time, they were designed to blend into human society or inspire divine awe, appearing as exceptionally tall, athletic, or serene individuals with subtle elemental glows. However, the Moon Cataclysm and the subsequent Year 15 AT transition stripped away these carefully maintained masks. Lem, once a quiet adolescent, evolved into a "Sovereign Reincarnator," eventually inhabiting the Synodic, multi-armed form of a Gorgon. Lynn suffered the most drastic transformation, her goddess-like "Maya" form shattering into the shaggy, fragmented "Maya" entity—a spectral "Witch" held together by unstable aetheric pulses. Even the obedient Vessels, Rahu and Ajax, lost their original "human" warmth: they were rebuilt by the Core into clinical, perfectly-maintained weapons of the Thousand-Year Fallacy, their once-vivid fire and earth natures now constrained by the cold discipline of Archivist hardware.

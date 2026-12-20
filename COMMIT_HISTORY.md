@@ -1,3 +1,4 @@
+e2a8d2d docs: Ku and Arlo partnership, dark hair, and updated character art
 9e8af0d docs: canonize Voidsmen tech as incomplete Elowen lab imprint
 08c19a0 docs: drop resolved PENDING_IDEAS once planted in chapters
 cc09bc2 docs: ground Ait-Aman on Cassia’s return and the crashed Ark moon path

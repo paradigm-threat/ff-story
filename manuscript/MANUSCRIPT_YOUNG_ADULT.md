@@ -1,5 +1,5 @@
 # Forgotten Future: Full Manuscript (YOUNG ADULT)
-> Draft Version: 0.14.29
+> Draft Version: 0.14.30
 > Updated: 2026-12-20
 
 # PART I: LUNAR MISSION

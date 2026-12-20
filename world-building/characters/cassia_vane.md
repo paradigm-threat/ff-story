@@ -4,6 +4,8 @@
 
 **Role:** The Harmonizer / Aetheric Resonance Specialist
 **Affiliation:** The Technocratic Core (Archivists)
+**Nature:** Human (not Synodic). Symbolic **Water** element—fluid mediation between systems and people; affinity with **Lynn** (the Water Vessel), not Vessel embodiment.
+**Affiliation element (viewpoint map):** Water — primary-book sequence Lem (Wood) → Rahu (Fire) → Cassia (Water) → Myrr (Metal) → Ku (Earth).
 **Status:** Active (Year 15 AT)
 **Birth:** 202X (Late), Pre-Fry
 
