@@ -1,5 +1,5 @@
 # Forgotten Future: Full Manuscript (YOUNG ADULT)
-> Draft Version: 0.14.31
+> Draft Version: 0.14.32
 > Updated: 2026-12-20
 
 # PART I: LUNAR MISSION
@@ -1127,7 +1127,7 @@ The Iron Pillar discharged. White void. My last frame was mud turning to light.
 
 ## Synopsis
 <!-- Rationale: Rahu stood down after Cassia (Ch 49); Maya’s revenge is the first time he fights again. First Maya sighting on the ground. -->
-After **Ait-Aman** is destroyed, **Rahu is still on the field but not fighting**—stunned since Cassia’s return—with much of the Core army held off to the side. Ku’s viewpoint continues from the blast. Lem reincarnates in a nearby tree and tells Ku and the crew that **Lynn and Khali have reformed into Maya**. As he is saying it, they see Maya appear for the first time—forming out of the technology the Core uses to build its machines. Multiple Mayas attack. One engages Rahu in an epic ground fight (**revenge**; he had stopped until now) and **destroys him there**. Maya looks around, then vanishes into particles. In the silence that follows, the Core army is defeated and running. **Ark Prime still floats** overhead. The protagonists have no idea what to do next and prepare to evacuate. (Anton never understood the Maya phenomenon; that confusion stays off-page.)
+After **Ait-Aman** is destroyed, **Rahu is still on the field but not fighting**—stunned since Cassia’s return—with much of the Core army held off to the side. Ku’s viewpoint continues from the blast. Lem reincarnates in a nearby tree and tells Ku and the crew that **Lynn and Khali have reformed into Maya**. As he is saying it, they see Maya appear for the first time—forming out of the technology the Core uses to build its machines. Multiple Mayas attack. One engages Rahu in an epic ground fight (**revenge**; he had stopped until now) and **destroys him there**. Maya looks around, then vanishes into particles. In the silence that follows, the Core army is defeated and running. **Ark Prime still floats** overhead. The protagonists have no idea what to do next and prepare to evacuate. (Anton never understood the Maya phenomenon; that confusion reaches the page later only when captured **Dr. Halden Voss** recounts Anton’s Ark rant to Ku—not from Anton’s mind.)
 
 ## Draft
 Subject consciousness transferred to the "White Forest Clearing." Current state: Data-flicker anchored to high-resonance timber. Status of "Physical-Lem": Decoupled.
@@ -1146,8 +1146,8 @@ Decision: Maya has entered the "Welcoming Path" leading directly to the Cradle Z
 ## Chapter 52: Breach
 
 ## Synopsis
-<!-- Rationale: Ground Maya–Rahu duel already happened in Ch 51. Ark crash is unexpected; protagonists infer Rahu reincarnated aboard and Maya got in and sabotaged. -->
-The protagonists are preparing to evacuate under a still-floating **Ark Prime** when the island unexpectedly begins to blow up. From the ground, Ku watches systems fail, fire, and loss of lift—the floating base falls into the forest as a battered tech-mountain. Anton Drexler and Core staff evacuate during the chaos. The crew puts together what they were not shown: **Rahu was reincarnated in the Ark**; somehow **Maya got in too**, took over the technology, sabotaged everything, and crashed the ship. Maya, Lynn, and Khali do not appear again after the ground vanishing (Ch 51) and this inferred sabotage. Later ruins will find Rahu and Maya gone.
+<!-- Rationale: Ground Maya–Rahu duel already happened in Ch 51. Ark crash is unexpected; protagonists infer Rahu reincarnated aboard and Maya got in and sabotaged. Halden Voss fails to evacuate—Anton yell stays off Ku’s eyes until capture testimony. -->
+The protagonists are preparing to evacuate under a still-floating **Ark Prime** when the island unexpectedly begins to blow up. From the ground, Ku watches systems fail, fire, and loss of lift—the floating base falls into the forest as a battered tech-mountain. Anton Drexler and most Core staff evacuate during the chaos. Mid-level systems scientist **Dr. Halden Voss** does not: during the freakout Anton berates him for models that never predicted Maya’s hold on Synodic tech; Maya-effect disruption and lift chaos strand Halden with the falling island into forest/village ground. The crew puts together what they were not shown: **Rahu was reincarnated in the Ark**; somehow **Maya got in too**, took over the technology, sabotaged everything, and crashed the ship. Maya, Lynn, and Khali do not appear again after the ground vanishing (Ch 51) and this inferred sabotage. Later ruins will find Rahu and Maya gone. Ku does not hear Anton’s yell in this chapter—only the crash and the deduction.
 
 ## Draft
 Subject re-instantiated in a Core containment chamber at Cradle Zero. Security status: High-latency frequency fields active.
@@ -1166,8 +1166,8 @@ Module Status: Terminal descent. Power-cores at 160% capacity. Consciousness-fli
 ## Chapter 53: Swarm
 
 ## Synopsis
-<!-- Rationale: Swarm follows Ark breach and crash, not a desert-lab leak. -->
-After Ark Prime falls, Ku holds the outpost picture of a global mechanical uprising. Maya’s ground strike, Rahu’s fall, and the inferred Ark sabotage have broken Core control. "Wild" Synodic life—Gorgon striders and monoliths—sieges Hive cities. The Sovereign Swarm topples command beacons, triggers the Hooting Call, and frees enslaved city drones (the Great Exit). The march’s heart is no longer “desert Cradle Zero alone”: the combined force drives toward the **fallen island**, remaining Core nodes, and whatever terrestrial authority still stands. Core gunships and AG craft may still appear; Wood still cannot fly.
+<!-- Rationale: Swarm follows Ark breach and crash, not a desert-lab leak. Halden capture gives Ku Anton’s Maya blame litany without a Core scientist viewpoint. -->
+After Ark Prime falls, Ku holds the outpost picture of a global mechanical uprising. Early in that aftermath the White Forest / resistance takes a stranded Core scientist—**Dr. Halden Voss**—out of the wreck/village zone. He dumps what Anton yelled on the island (failure list; Maya Effect unpredicted in their own Synodic tech) and his disillusionment that plans hinged on what they never controlled. He gives **no useful operational intel**. Maya’s ground strike, Rahu’s fall, and the inferred Ark sabotage have broken Core control. "Wild" Synodic life—Gorgon striders and monoliths—sieges Hive cities. The Sovereign Swarm topples command beacons, triggers the Hooting Call, and frees enslaved city drones (the Great Exit). The march’s heart is no longer “desert Cradle Zero alone”: the combined force drives toward the **fallen island**, remaining Core nodes, and whatever terrestrial authority still stands. Core gunships and AG craft may still appear; Wood still cannot fly.
 
 ## Draft
 Subject re-instantiated at a White Forest outpost. Global Hive-mesh status: Total breakdown.

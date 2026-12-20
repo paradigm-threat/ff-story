@@ -1,5 +1,10 @@
 [
     {
+        "hash": "7ca9841",
+        "date": "2026-12-20",
+        "message": "media: restore Lynn landscape Water Vessel sheet"
+    },
+    {
         "hash": "3b7e136",
         "date": "2026-12-20",
         "message": "docs: lock viewpoint Wuxing map with Ku as Earth"
@@ -93,10 +98,5 @@
         "hash": "59966a6",
         "date": "2026-12-11",
         "message": "todo: anchor Khali low-energy blackout to ch27 signal block (PENDING_IDEAS #43)"
-    },
-    {
-        "hash": "8b19d7a",
-        "date": "2026-12-11",
-        "message": "docs: anchor Khali low-energy (#43) to Ch 27 and Khali music (#44) to Ch 22 first-notice + Ch 40 full realization"
     }
 ]

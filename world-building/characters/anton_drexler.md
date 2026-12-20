@@ -37,8 +37,9 @@
 - **Strategic Sanctioning:** Expertise in remote-detonation protocols and information-sanitation strategies.
 
 ## Relationships
-- **Cassia Vane (Subordinate/Liability):** He respects her technical skill but views her attachment to Lem as a potential point of failure. He watches her interactions as much as he watches Lem's.
-- **Commander Novak (Peer):** They share a pragmatic view of the world, though Drexler views Novak’s focus on "science" as secondary to the need for absolute order.
+- **Cassia Vane (Subordinate/Liability):** He respects her technical skill but views her attachment to Lem as a potential point of failure. He watches her interactions as much as he watches Lem's. After he destroys her with the North, he still needs a throat to grab for later failures.
+- **Dr. Halden Voss (Scapegoat):** Mid-level systems / predictive-stability scientist—not a peer. On Ark Prime during the Maya sabotage freakout, Anton berates him for models that never predicted Maya’s hold on Synodic tech. Anton evacuates; Halden does not. What Anton yelled reaches the page only when Halden, captured after the crash, dumps the rant to Ku. See [`halden_voss.md`](halden_voss.md).
+- **Commander Novak (Peer):** They share a pragmatic view of the world, though Drexler views Novak’s focus on "science" as secondary to the need for absolute order. Novak is not the disposable yell-target; Halden is.
 - **Lem (Weapon Asset):** Drexler is the ultimate judge of Lem's utility. He is looking for any sign of the "Wood" nature becoming uncontrollable.
 
 ---

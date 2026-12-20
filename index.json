@@ -877,6 +877,9 @@
       "elowen.md": {
         "_title": "Character Profile: Dr. Elowen Vane (The Lead Scientist)"
       },
+      "halden_voss.md": {
+        "_title": "Character Profile: Dr. Halden Voss"
+      },
       "iris_novak.md": {
         "_title": "Character Profile: Commander Novak (Iris Novak)"
       },
@@ -901,7 +904,7 @@
       "vector.md": {
         "_title": "Vector"
       },
-      "_count": 14
+      "_count": 15
     },
     "entities": {
       "gorgons.md": {
@@ -997,7 +1000,7 @@
       },
       "_count": 1
     },
-    "_count": 41
+    "_count": 42
   },
-  "_count": 374
+  "_count": 375
 }

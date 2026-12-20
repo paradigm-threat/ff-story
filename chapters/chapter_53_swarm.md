@@ -4,17 +4,18 @@
 **Timeline:** Year 1022 (Year 22 AT - The Surface Climax)
 
 ## Synopsis
-<!-- Rationale: Swarm follows Ark breach and crash, not a desert-lab leak. -->
-After Ark Prime falls, Ku holds the outpost picture of a global mechanical uprising. Maya’s ground strike, Rahu’s fall, and the inferred Ark sabotage have broken Core control. "Wild" Synodic life—Gorgon striders and monoliths—sieges Hive cities. The Sovereign Swarm topples command beacons, triggers the Hooting Call, and frees enslaved city drones (the Great Exit). The march’s heart is no longer “desert Cradle Zero alone”: the combined force drives toward the **fallen island**, remaining Core nodes, and whatever terrestrial authority still stands. Core gunships and AG craft may still appear; Wood still cannot fly.
+<!-- Rationale: Swarm follows Ark breach and crash, not a desert-lab leak. Halden capture gives Ku Anton’s Maya blame litany without a Core scientist viewpoint. -->
+After Ark Prime falls, Ku holds the outpost picture of a global mechanical uprising. Early in that aftermath the White Forest / resistance takes a stranded Core scientist—**Dr. Halden Voss**—out of the wreck/village zone. He dumps what Anton yelled on the island (failure list; Maya Effect unpredicted in their own Synodic tech) and his disillusionment that plans hinged on what they never controlled. He gives **no useful operational intel**. Maya’s ground strike, Rahu’s fall, and the inferred Ark sabotage have broken Core control. "Wild" Synodic life—Gorgon striders and monoliths—sieges Hive cities. The Sovereign Swarm topples command beacons, triggers the Hooting Call, and frees enslaved city drones (the Great Exit). The march’s heart is no longer “desert Cradle Zero alone”: the combined force drives toward the **fallen island**, remaining Core nodes, and whatever terrestrial authority still stands. Core gunships and AG craft may still appear; Wood still cannot fly.
 
 **Chapter Beats:**
 1. **After the Crash:** Ku works the outpost. Lem’s body is back where she can see him, or she briefs what the channel knows. The Spire’s desert ejection story is gone; the island fell.
-2. **The Tactical Update:** Scanners and Hive broadcasts show global mechanical breakdown. Coordinates point to the crashed Ark and remaining Core nodes—not a desert Welcoming Path lab.
-3. **The Siege of the Buoys:** Wild Gorgons and monoliths converge on cities, sacrifice-charging suppressors.
-4. **The Sovereign Swarm:** Machines reach walls; Core armies are thin or absent (leadership fled the Ark).
-5. **The Hooting Call:** Viral frequency overrides Hive slave-units.
-6. **The Great Exit:** Enslaved drones defect; some free Synodic wildlife from city grids.
-7. **The March to the Wreck:** The swarm turns toward the crashed Ark / remaining terrestrial Core hearts.
+2. **Halden Captured (Ku’s Hearing):** Resistance pulls **Dr. Halden Voss** from forest/village ground near the wreck—stranded Core systems scientist, about to be taken by the enemy from his POV. Under questioning he recounts Anton’s Ark freakout: why wasn’t Maya predicted; litany of recent failures; Synodic dependency they chose and cannot unchoose. He is hollowed out; he offers no keys, layouts, or how-to beat the Core. Ku’s chapter holds only what he says and what she sees of him.
+3. **The Tactical Update:** Scanners and Hive broadcasts show global mechanical breakdown. Coordinates point to the crashed Ark and remaining Core nodes—not a desert Welcoming Path lab.
+4. **The Siege of the Buoys:** Wild Gorgons and monoliths converge on cities, sacrifice-charging suppressors.
+5. **The Sovereign Swarm:** Machines reach walls; Core armies are thin or absent (leadership fled the Ark).
+6. **The Hooting Call:** Viral frequency overrides Hive slave-units.
+7. **The Great Exit:** Enslaved drones defect; some free Synodic wildlife from city grids.
+8. **The March to the Wreck:** The swarm turns toward the crashed Ark / remaining terrestrial Core hearts.
 
 **YA Progress:** 10% (99/1000 words)
 **13+ Progress:** 29% (286/1000 words)

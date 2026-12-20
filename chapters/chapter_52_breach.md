@@ -4,14 +4,14 @@
 **Timeline:** Year 1022 (Year 22 AT - The Stabilization Era)
 
 ## Synopsis
-<!-- Rationale: Ground Maya–Rahu duel already happened in Ch 51. Ark crash is unexpected; protagonists infer Rahu reincarnated aboard and Maya got in and sabotaged. -->
-The protagonists are preparing to evacuate under a still-floating **Ark Prime** when the island unexpectedly begins to blow up. From the ground, Ku watches systems fail, fire, and loss of lift—the floating base falls into the forest as a battered tech-mountain. Anton Drexler and Core staff evacuate during the chaos. The crew puts together what they were not shown: **Rahu was reincarnated in the Ark**; somehow **Maya got in too**, took over the technology, sabotaged everything, and crashed the ship. Maya, Lynn, and Khali do not appear again after the ground vanishing (Ch 51) and this inferred sabotage. Later ruins will find Rahu and Maya gone.
+<!-- Rationale: Ground Maya–Rahu duel already happened in Ch 51. Ark crash is unexpected; protagonists infer Rahu reincarnated aboard and Maya got in and sabotaged. Halden Voss fails to evacuate—Anton yell stays off Ku’s eyes until capture testimony. -->
+The protagonists are preparing to evacuate under a still-floating **Ark Prime** when the island unexpectedly begins to blow up. From the ground, Ku watches systems fail, fire, and loss of lift—the floating base falls into the forest as a battered tech-mountain. Anton Drexler and most Core staff evacuate during the chaos. Mid-level systems scientist **Dr. Halden Voss** does not: during the freakout Anton berates him for models that never predicted Maya’s hold on Synodic tech; Maya-effect disruption and lift chaos strand Halden with the falling island into forest/village ground. The crew puts together what they were not shown: **Rahu was reincarnated in the Ark**; somehow **Maya got in too**, took over the technology, sabotaged everything, and crashed the ship. Maya, Lynn, and Khali do not appear again after the ground vanishing (Ch 51) and this inferred sabotage. Later ruins will find Rahu and Maya gone. Ku does not hear Anton’s yell in this chapter—only the crash and the deduction.
 
 **Chapter Beats:**
 1. **Evacuate Under the Island:** After Maya’s vanishing and the Core army’s rout, the crew has no plan for Ark Prime. They prepare to leave.
 2. **Unexpected Blow-Up:** Without a boarding scene on-page, the Ark starts to explode and lose lift.
 3. **The Crash (Ku’s Sight):** Island burns and falls into forest as a crooked tech-mountain.
-4. **Anton Evacuates:** Core employees flee for surviving craft / lunar tether during the chaos.
+4. **Anton Evacuates; Halden Does Not:** Core employees flee for surviving craft / lunar tether. Off-page on the island (Halden’s later memory): Anton yells at **Dr. Halden Voss**, listing recent failures and the unpredicted Maya Effect on their own Synodic systems. Anton clears. Halden is stranded in the wreck/forest-village zone.
 5. **The Deduction:** They reason it out: Rahu reincarnated aboard the Ark; Maya entered somehow after the ground fight; she took the systems, sabotaged the plant, crashed the ship.
 6. **Exit Locked:** No living Maya / Lynn / Khali on page again. Surface Rahu already destroyed on the ground; any Ark reincarnation ends with the crash. Later ruins empty of both.
 
@@ -57,6 +57,6 @@ We struck the desert floor, and the resulting detonation corrected the ledger wi
 
 ## World-Building Integration (13_PLUS)
 ✅ **Inferred Ark sabotage:** After ground Maya vanishing, Ark unexpectedly blows; crew deduces Rahu reincarnated aboard and Maya took the systems.
-✅ **Anton evacuates:** Core staff flee during the island’s fall; no desert Pillar Ejection / vaporized module.
+✅ **Anton evacuates:** Most Core staff flee during the island’s fall; **Halden Voss** does not (stranded for later capture). No desert Pillar Ejection / vaporized module.
 ✅ **Late Cradle command:** Ark Prime / Iron Pillar crash site—not desert Fire City labs.
 ✅ **Exit lock:** Maya / Lynn / Khali do not return after ground vanishing + inferred sabotage.
