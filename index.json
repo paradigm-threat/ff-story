@@ -248,6 +248,9 @@
     "PSIONIC_KNOWLEDGE_EXCHANGE.md": {
       "_title": "Psionic Knowledge Exchange \u2014 TODO"
     },
+    "RESEARCH_VACCINATION_STERILITY_RUMORS.md": {
+      "_title": "Research Note \u2014 Vaccination, Sterility Rumors, and the Enclave Wound"
+    },
     "SI_PLOT_FACTORS.md": {
       "_title": "SI as Survival Utility \u2014 Plot-Factor Notes"
     },
@@ -266,7 +269,7 @@
     "writing-strategies.md": {
       "_title": "Writing Strategies & Recommendations"
     },
-    "_count": 23
+    "_count": 24
   },
   "hooks": {
     "server": {
@@ -339,7 +342,7 @@
         },
         "arlo-high-enclave.prompt.md": {},
         "arlo-landscape.png": {
-          "_lqip": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAAAQAgCdASoQAAsABUB8JZACdAECmK/AXBMAAP033Edecxly4gEE3RrZ/DZFvUAp/RLT5hbs8ysazm8HWdZO8QAA"
+          "_lqip": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADQAQCdASoQAAsABUB8JZACdADJv+PAAAD127+dsJsCe2rViCN43VzoMqc73LcBR3tPpTlhoOT9Y9ZO8QAAAA=="
         },
         "arlo-landscape.prompt.md": {},
         "arlo-pillar.png": {
@@ -465,19 +468,19 @@
       },
       "ku": {
         "ku-landscape.png": {
-          "_lqip": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoQAAsABUB8JQBOgBjx+JliW0gAzgjlITbxrdJ8bBUV2Y/y65OpXsslRhaXMibz3Ddxp5JBxf4eELKAAAA="
+          "_lqip": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAACQAQCdASoQAAsABUB8JQBOgA1RC/AA3LWY28Q9g1CSw8PzVkR+9+Dk7zUP792qCL7V2f9bz7AFOafj46wAAA=="
         },
         "ku-landscape.prompt.md": {},
         "ku-outreach.png": {
-          "_lqip": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAADQAQCdASoQAAUABUB8JQBOgCPnuJO9AAD9mkPSFZXDJ+h0eJzJLQhgAAA="
+          "_lqip": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAABwAQCdASoQAAUABUB8JQBOgAmhgAD+HdEXLAGDhOzKZVWs+YYMd68AAAA="
         },
         "ku-outreach.prompt.md": {},
         "ku-pillar.png": {
-          "_lqip": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADwAQCdASoQAAsABUB8JYgCw7DpEOP41QAA3I+QdFpLI39gj/4NwtwwEk3v4YgYU+EzgAAA"
+          "_lqip": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAAAwAgCdASoQAAsABUB8JYwC7AEDstRYJC9rkAD+HsFdj/BZhmTLfb0T1P6h/JQwoSnfiA0H/8H7AAAA"
         },
         "ku-pillar.prompt.md": {},
         "ku-portrait.png": {
-          "_lqip": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoPABAABUB8JQBOgBdNnfvYygAAzgiFodglMrLb0N5hr/cN4w2y3+ijZZQjTChHeNs7/YV7gEliWF7UxQP9uNwmS3EyCMAA"
+          "_lqip": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAQAgCdASoMABAABUB8JQBOgB9x4FEoZ8AAAMsRUPnPl6uyIfoIkpi7tl8K5mDfzPABa08lzBMxlI/J63O2WRjgAAA="
         },
         "ku-portrait.prompt.md": {},
         "_count": 8
@@ -992,5 +995,5 @@
     },
     "_count": 41
   },
-  "_count": 371
+  "_count": 372
 }

@@ -13,22 +13,23 @@ The locket's significance is **never revealed to the reader before the reader ca
 ## Revised Arc
 
 ### 1. The Relic Phase (early story through village destruction)
-- The locket is an heirloom of no apparent value. Survivors of the village fight assume it is sentimental debris.
-- **Myrr** receives it during the village destruction. He carries it without understanding.
+- The locket is an heirloom of no apparent value to outsiders. Survivors of the village fight may still read it as sentimental debris.
+- Custody: Azar → **Arlo** → **Ku**. Arlo gives it to Ku, his partner from Ait-Aman, when she leaves for the White Forest Resistance. She has it because they are in a relationship—not as a Chapter 47 gift from Arlo to Myrr.
+- Ku already carries it among the Voidsmen by Chapter 47. Myrr may hold it later for logistics, but ownership and reason remain Ku/Arlo.
 
 ### 2. The Moon Handoff (Ch 58-era, Lunar Pyramid)
-- Myrr joins the moon mission and offers the locket to **Dr. Elowen Vane**.
+- **Ku** offers the locket to **Dr. Elowen Vane** (primary-book map; older drafted prose may still say Myrr).
 - Elowen's role is drastically reduced: she is isolated, denied outside information, has no control over the base or facility, and is subject to booby traps and restrictions even on discussing the past.
 - **Elowen does not leave the room** — she stays present for the entire encounter, which removes any need for a return appearance later.
-- The meeting is deliberately disappointing. Elowen is unwilling to reminisce, provides no helpful information. Myrr senses only that she was indirectly connected to someone he once heard about.
+- The meeting is deliberately disappointing. Elowen is unwilling to reminisce, provides no helpful information. Ku senses only that she was indirectly connected to someone she once heard about.
 - She shows at least some appreciation — for a moment she seems like a real person who genuinely wants to say thanks. Internally, she is **not** revealing that she understands the significance yet. She wants to see where things go with the battle.
 - She knew, more than anyone else in the world, that Lynn was capable of that kind of hidden secrecy. She was surprised such a thing would have survived, given how everything related to Lynn was hunted for so long.
 - Her response: she was really grateful, but she also had to make a warning — *"I might not be able to accept this because they might not let me keep it."* She says the item is forbidden, and she would not be allowed to touch it, then returns to her robotic manner of speaking.
-- **Myrr keeps it.** He understands she could be punished for receiving it, so he holds onto it instead of leaving it with her.
+- **Ku keeps it** (or briefly passes physical hold to Myrr for the fight). She understands Elowen could be punished for receiving it, so the locket is not left with her.
 - Elowen gives **no further response** — she is trying to give nothing away, is afraid somebody will be punished for further talking about something forbidden, and does not want to tell anyone else what she is up to. Her nature, after so long cautious and obedient, is to do nothing when she realizes something. It is not strategy; it is habit.
 
 ### 3. The Fall and the Extraction (mid-battle, Ch 61)
-- During the battle, in a desperate moment, **Myrr falls**. He dies, or he is severely injured. This note does not decide which. The locket he was holding falls to the ground.
+- During the battle, in a desperate moment, the current holder falls—**Myrr** if he was carrying it for Ku, or another ally; this note does not decide survival. The locket hits the ground.
 - Elowen does **not** move. She waits. She has been watching from the corner of the room the entire battle. She never leaves the room.
 - The current round ends. During the break — everyone scrambling, unsure what to do, seeing that the fight will keep cycling — she moves from her corner.
 - She grabs the locket and breaks it open. She pulls the raw signal stored in the crystal. She does not decode it.
@@ -75,10 +76,10 @@ These points are for the person writing the later pass. They are not lines to pu
 - The locket is not framed as dangerous to the reader until her body comes apart.
 - Lem's immunity is established through his arc (detaching threats), not granted. It stays off the page during the surrender.
 - Anton's crew remain the liars; Elowen remains blameless.
-- Myrr's offer is the inciting accident, not a strategic delivery. He keeps the locket after her warning.
+- **Ku's** offer is the inciting accident, not a strategic delivery. She keeps the locket after Elowen's warning (Myrr may hold it physically in the fight).
 - Elowen's silence and non-response are character-driven (fear, obedience, habit), not tactical calculation — though moving from the corner when the round breaks is the one moment she acts, and it is born of reading the battlefield, not of any plan.
 - Her warning line (*"they might not let me keep it"*) stays. This note adds no other quoted lines.
-- The extraction happens **after** Myrr's fall, from the locket on the floor. She does not hold it through the battle, and she does not decode it before the signal takes her.
+- The extraction happens **after** the holder's fall, from the locket on the floor. She does not hold it through the battle, and she does not decode it before the signal takes her.
 - **Lem's surrender is what the room sees.** He drops his weapon, stares, takes no defensive posture, and lets Rahu strike him. Other people say he has given up. His motive stays off the page.
 - The record crosses when Rahu picks up a piece of Lem. That is the same physical touch as Chapter 20, after he destroyed the Gorgon body. Destroying Lem does not pour the record in by itself.
 - Rahu's refusal is of Anton's order to freeze the pieces and stay away from them. He endures the booby-trapped shard, the remote detonation does not complete, and he slumps out of the fight. The battle ends only because he gives up. A stasis hold on him fails.

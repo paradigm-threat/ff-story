@@ -26,6 +26,7 @@ When the mass evacuations to the Archipelago began, Azar was offered a place amo
 - **Historian of the Great Fry:** Azar provides the perspective of someone who saw the world burn and knows that the Core's "rescue" came with a heavy price—the loss of cultural autonomy and the prioritization of certain lives over others.
 
 ## Connection to Others
-- **Arlo:** Mentored by Azar in the traditions and history of their people. Arlo's refusal of Core recruitment is deeply influenced by Azar's philosophy.
+- **Arlo:** Mentored by Azar in the traditions and history of their people. Arlo's refusal of Core recruitment is deeply influenced by Azar's philosophy. Azar passes the Glass Locket toward Arlo's keeping; Arlo later entrusts it to **Ku**.
+- **Ku:** Of Ait-Aman with Arlo. Azar's generation carries village memory of unspeakable Core "help"; keep any mention vague.
 - **Kiran:** Kiran views Azar as an outdated relic of a problematic past, representing the "inefficiencies" of the old world.
 - **Lem:** Lem hears of Azar through Kiran and begins to question the sanitized history presented by the High Archivists.

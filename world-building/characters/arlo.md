@@ -1,7 +1,7 @@
 # Character: Arlo
 
 **Full Name:** Arlo
-**Role:** Supporting Character / Protagonist's Ally
+**Role:** Supporting Character / Protagonist's Ally / Village prophet of Ait-Aman
 **Ethnicity:** Black (African descent)
 **Birth:** AT 1 (Year 1 After Time; mid-teens when Lem first meets him in Year 15 AT)
 **Status:** Human Survivor
@@ -9,15 +9,21 @@
 ## Background
 Arlo was born in the immediate shadow of the Cataclysm, a member of the "After Time" generation who has never known a world without the smog-choked sky or the distant silhouettes of Monoliths. His family roots trace back to the African continent, which was devastated during the "Great Fry"—a period of intense solar or atmospheric heat that forced a mass evacuation.
 
-While many survivors fled to the newly created Archipelago, Arlo's immediate ancestors were among those who eventually settled in the northern forests of the surface, maintaining a rugged, isolated existence. Raised in a small village, he grew up in a culture that treats technology with a mixture of religious dread and primitive superstition.
+While many survivors fled to the newly created Archipelago, Arlo's immediate ancestors were among those who eventually settled in the northern forests of the surface, maintaining a rugged, isolated existence in **Ait-Aman**. Raised in that village, he grew up in a culture that treats Core technology with spiritual dread—and with a secular wound that is more recent than the Cataclysm.
 
-Unlike his elders, who view the machines as divine punishment or inexplicable monsters, Arlo possesses an intuitive, almost uncanny understanding of Synodic technology. He is a "Tech-Welder"—not in the sense of a trained engineer, but as a fearless scavenger who sees the beauty and utility in the humming, alien components left behind by the Core.
+### Ku
+Ku is from the same village. They mostly grew up together. As they come of age they are partners. When she leaves for the White Forest Resistance, it is to help him. He gives her the **Glass Locket** (Invisible Grain) because they are in a relationship: he will not open the grain, and he will not take the forest's machines, but he trusts his partner with the village's sacred hold.
+
+Village memory also holds an **unspeakable Core evil** from a past "protection" campaign—something the Hive and its citizens deny outright. That denial is part of why the Pentad will never trust Core ideology. Keep it vague on the page. Author research only: [`docs/RESEARCH_VACCINATION_STERILITY_RUMORS.md`](../../docs/RESEARCH_VACCINATION_STERILITY_RUMORS.md).
+
+### Tech and trust
+Unlike many elders, Arlo once possessed an intuitive, almost uncanny curiosity about Synodic technology—a "Tech-Welder" instinct as scavenger and observer. Soft-power outreach (internships, Cassia's mentoring, Kiran's disappearance) and the village's memory of unspeakable Core "help" harden that curiosity into refusal. By the middle book he is the village's spiritual philosopher and prophet, rejecting both Hive propaganda and any machine alliance that would compromise the Pentad's purity—including the Voidsmen path Ku chose for his sake.
 
 ## Personality
-- **Tech-Curious:** Arlo is driven by a deep-seated curiosity about how things work. He spends his nights repairing scavenged Core beacons or tinkering with discarded shards, much to the dismay of his community.
-- **The Outcast:** Because of his affinity for technology, Arlo is viewed as "unclean" or "cursed" by his village. He is a social pariah, living on the fringes of the community that fears his gifts will bring the "Gorgon's Eye" upon them.
+- **Independent Thinker:** He possesses a sharp, critical mind that rejects both empty superstition and the Core's "False Hero" propaganda. Despite the history of racial tension during the initial evacuations, Arlo views people through the lens of their actions rather than their ancestry.
+- **Partnered, not solitary:** Early drafts framed him as a pure social pariah. Canon now: he is contested and sometimes isolated for his questions, but he is not alone. Ku is his partner.
 - **Fearless Realist:** While others cower at the sight of a Tripod, Arlo observes them with the same interest he would a strange animal. He is one of the few humans who realizes that the machines are not inherently aggressive unless provoked.
-- **Independent Thinker:** He possesses a sharp, critical mind that rejects both the village's superstition and the Core's "False Hero" propaganda. Despite the history of racial tension during the initial evacuations, Arlo views people through the lens of their actions rather than their ancestry.
+- **Prophet of Refusal:** After Azar's death and the years of Core pressure, he becomes the keeper of oral history and the voice that will not let the Enclave forget what "help" cost them.
 
 ## Connection to Lem
 Arlo first encounters Lem during his third mission (the Ground Wire). While the other villagers treat Lem with terrified reverence (seeing him as one of the Archivists' "Saviors"), Arlo is the first person to look past the Vessel's armor and see the boy underneath.
@@ -25,6 +31,6 @@ Arlo first encounters Lem during his third mission (the Ground Wire). While the 
 He recognizes the "remote control" flickers in Lem's movements and identifies with Lem's status as a being controlled by systems they didn't choose. Their bond is built on a shared language of tech and the mutual experience of being "lemons" within their respective societies.
 
 ## Narrative Role: The Refusal
-Following the manufactured conflict in his village, Arlo is offered a position within the Technocratic Core as a "Synodic Analyst" or trainee. After witnessing the Metal Vessel's unprovoked attack on a non-aggressive Tripod—and realizing the Core uses the machines as pawns to manufacture their own heroism—Arlo explicitly refuses recruitment. 
+Following the manufactured conflict in his village, Arlo is offered a position within the Technocratic Core as a "Synodic Analyst" or trainee. After witnessing the Metal Vessel's unprovoked attack on a non-aggressive Tripod—and realizing the Core uses the machines as pawns to manufacture their own heroism—Arlo explicitly refuses recruitment.
 
-His choice to remain in the "dirt" rather than join the "sky" serves as a pivotal moment of moral clarity for Lem, reinforcing Lem's secret desire to break free from his own mission constraints.
+His choice to remain in the "dirt" rather than join the "sky" serves as a pivotal moment of moral clarity for Lem, reinforcing Lem's secret desire to break free from his own mission constraints. Ku's later path into the forest is the inverse sacrifice: she takes the war into analog territory so he can hold the no-tech line at home.

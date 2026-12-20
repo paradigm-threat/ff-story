@@ -1,6 +1,6 @@
 # Agent instructions
 
-Single entry point for assistants working on **Forgotten Future** manuscript and lore.
+Single entry point for assistants working on **Forgotten Future** book and game prose and lore.
 
 ---
 
@@ -29,8 +29,8 @@ Do not add an `atlanta3` remote. That Linode name is retired (`relay-gateway/doc
 | 13+ edition plan | [`docs/PLAN_13_PLUS.md`](docs/PLAN_13_PLUS.md) |
 | Chapter index | [`chapters/INDEX.md`](chapters/INDEX.md) |
 | Master timeline (source of truth) | [`world-building/timeline/timeline.md`](world-building/timeline/timeline.md) |
-| Style | [`manuscript/STYLE_GUIDE.md`](manuscript/STYLE_GUIDE.md) |
+| Book and game prose | [Clarity in book and game prose](manuscript/STYLE_GUIDE.md#clarity-in-book-and-game-prose) · [Book viewpoint map](docs/NARRATIVE_STYLE_OPEN.md) |
 
 **Hard rules:** Never rewrite chapter **beats** except grammar/spelling/title when explicitly asked. Never invent calendar systems without updating **`world-building/facts.md`**.
 
-*Last updated: 2026-12-10*
+*Last updated: 2026-12-19*

@@ -13,7 +13,7 @@ Sheltered within the deep wilderness, the survivors of the **Voidsmen** resistan
 6. **The New Mission:** Myrr realizes the Core is setting the stage for a false-flag operation—an intentional "terrorist" strike against a Hive city that will "justify" the total destruction of Arlo's valley.
 7. **The Wooden Shield:** Despite the risks, the team decides to move all remaining Tree Army assets to the periphery of the **Wuxan Pentad**. They will build a "living shield"—a physical and aetheric barrier to protect the villages from the coming fire.
 9. TODO: Integrate a snippet of found media or Core propaganda playing nearby. TBD: the snippet hints that the witch edited Rahu's memory and cast herself as the hero against an evil cabal, and a defensive line from Rahu uses that cover. The exact sentences are not yet written. The brainwashing itself stays off screen.
-12. TODO: Arlo gives Myrr the glass locket (Invisible Grain) as a direct gift of thanks for the defensive effort.
+12. TODO (closed / superseded): Locket custody is Azar → Arlo → **Ku** (partner gift when she joined the resistance). Chapter 47 does not re-gift it to Myrr. See `world-building/relics.md` and `docs/LOCKET_RETCON.md`.
 
 **YA Progress:** 12% (123/1000 words)
 **13+ Progress:** 29% (292/1000 words)

@@ -30,13 +30,13 @@ A raid on Cradle Prime — the lunar base — with **no exit strategy**. Even in
 - **Rahu** — after the Chapter 61 slump, Chapter 62 has him abort a playback of Lynn's reset, send the Broadcast while fractured, recombine, and fall faint. He is not killed. Lem does not send the Broadcast.
 
 ### Location Unknown / Unaccounted
-- **Myrr joins the resistance for the final mission.** He is on that raid and in the pyramid when he gives Elowen the locket (map may move the offer to Ku). He is not required to have been with them through the crashed-Ark ruin sequence.
+- **Myrr joins the resistance for the final mission.** He is on that raid and in the pyramid. **Ku** offers Elowen the locket (primary-book map; she carries it from Arlo). Myrr is not required to have been with them through the crashed-Ark ruin sequence.
 - **Anton Drexler** — his voice orders the fight until Rahu stops, and in Chapter 62 he orders Rahu to fight again and then goes silent. He is not shown on the Moon for the reset. His hold on the pyramid is remote. The book does not say what becomes of him. Myrr's guess that he could be anywhere, even inside the Sun, is a TODO and is not confirmed. The shuttle exit stays retired.
 - **Dr. Elowen Vane** — hard-coded into the Core (Ch 58), unreachable. Dies decrypting the locket in Ch 61. She did not plan that death.
 
 ## Who's For the Mission
 
-- **Ku** — Core leadership is on the lunar tether; no surface path to the Broadcast infrastructure or remaining locket fragments.
+- **Ku** — Core leadership is on the lunar tether; no surface path to the Broadcast infrastructure. She already carries Ait-Aman's Glass Locket (from Arlo) and offers it in the pyramid.
 - **Myrr** — the Voidsman analog infrastructure and the Grain's lunar-side copies (if any) are only reachable from Cradle Prime.
 - **Refugee volunteers** — desperate to protect what little history remains after the Reset threat.
 

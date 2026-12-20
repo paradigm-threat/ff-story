@@ -24,6 +24,7 @@ This document tracks the chronological order of events to ensure narrative causa
 ## Era: The Thousand-Year Fallacy (0 - 15 AT)
 
 - **Year 1-5 AT:** **The Archivist Claim.** The Core (led by Elowen's digital archive) re-establishes power in Hive Cities. They create "The Thousand-Year Fallacy," teaching humans that Rahu and Ajax are holy **Vessels** who died a millennium ago and were reincarnated in Year 1000 to defend the world from the returning Witch Maya. This erases the memory of the 21st century and frames the current era as a holy restoration.
+- **Year ~5–12 AT:** **Unspeakable Core "protection" campaign** (author backstory). Village accusation; Hive denial. Prefer vague on-page mention. See `docs/RESEARCH_VACCINATION_STERILITY_RUMORS.md`.
 - **Year 10 AT:** **Mission 1 (The Fire Cities).** The first deployment of "Redundant" Vessels (Lem iterations) to reclaim power plants.
 - **Year 14 AT:** **Project Counter Fire-4.** Lem (Unit 01) is repeatedly deployed and destroyed to test the boundaries of the "Format." 
 - **Year 15 AT (Book Start):** **The Awakening.** Lem awakens at Cradle Zero (Ch 11). He meets the Northern Resistance and discovers the "Strayed Gardeners" (Gorgon units).
@@ -33,7 +34,7 @@ This document tracks the chronological order of events to ensure narrative causa
 
 ## Era: The Great Stalemate (15 - 25 AT)
 
-- **Year 15-24 AT:** **The Cultural Cold War.** The Hive Cities remain under the Fallacy. The North remains independent under Lem and Arlo (Water-Vessel proxy).
+- **Year 15-24 AT:** **The Cultural Cold War.** The Hive Cities remain under the Fallacy. The North remains independent under Lem and Arlo (Water-Vessel proxy). **Ku** leaves Ait-Aman for the White Forest Resistance to help Arlo; he gives her the Glass Locket.
 - **Year 24 AT:** **The Siege of Cradle Zero.** A failed attempt by the Resistance to take the Core's terrestrial heart.
 
 ---

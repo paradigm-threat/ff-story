@@ -1,10 +1,21 @@
 # Manuscript Style Guide: The Lem Records
 
-This guide defines the specific narrative voice for the finalized prose of **Forgotten Future**, located in this directory.
+The [clarity checks](#clarity-in-book-and-game-prose) apply to **Forgotten Future** book and game prose. The primary book also follows the chapter viewpoint map below.
 
 ## Draft status
 
 The primary book is the viewpoint map in [docs/NARRATIVE_STYLE_OPEN.md](../docs/NARRATIVE_STYLE_OPEN.md): limited third person, one named viewpoint per chapter. The Young Adult draft stays in the chapter files, and no further work is planned on it at this time. The 13+ draft is a frozen archive. It is not being matched to the locket note, the shard pickup, or the clinical voice. Do not treat either draft as the current story. Do not open either draft for new prose.
+
+## Clarity in book and game prose
+
+Use these checks as you draft and revise narration, dialogue, and scene descriptions. They draw on George Orwell’s “Politics and the English Language” (1946). Keep the events and each character’s way of speaking intact.
+
+1. Replace stock descriptions with a detail the character can sense. If the scene calls for a failing light, describe what the character sees: “The lamp dimmed twice and went out.”
+2. Choose short, familiar words when they fit the speaker and mean the same thing.
+3. Cut needless words. Keep dialogue brief. If an action makes the result clear, cut the line that explains it again.
+4. Use active verbs when the viewpoint character knows who acted. If all they hear is a bolt sliding shut, leave the person on the other side unnamed.
+5. Show how things work. On first use, make a necessary term clear through a plain description of what someone does and what changes.
+6. Put meaning first. Keep a longer line if shortening it changes what a character knows, how they sound, or what the player can do.
 
 ## 1. The Perspective
 The primary book follows the map above. One viewpoint character per chapter. The chapter contains only what that person perceives, thinks, feels, or remembers. Lem's viewpoint ends when he enters the Fire City as a Gorgon. After that, the chapter is Rahu, then Cassia, then Myrr, then Ku, as the map says.

@@ -1,5 +1,10 @@
 [
     {
+        "hash": "9e8af0d",
+        "date": "2026-12-15",
+        "message": "docs: canonize Voidsmen tech as incomplete Elowen lab imprint"
+    },
+    {
         "hash": "08c19a0",
         "date": "2026-12-15",
         "message": "docs: drop resolved PENDING_IDEAS once planted in chapters"
@@ -93,10 +98,5 @@
         "hash": "ba6f3b9",
         "date": "2026-12-10",
         "message": "docs: drop the retired atlanta3 remote from publish instructions"
-    },
-    {
-        "hash": "4d545c1",
-        "date": "2026-12-10",
-        "message": "docs: record the SI notes without merging the lab branches"
     }
 ]

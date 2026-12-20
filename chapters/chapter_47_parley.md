@@ -15,9 +15,9 @@ While the **Voidsmen** rapidly construct a massive ground and air defense system
 9. TODO: Describe the ship/delegation.
 10. **The Diplomatic Break:** Arlo pauses his speech. He descends from the platform and walks toward the landing zone as Cassia Vane and a group of "First Citizens" emerge from the ship.
 13. **Reunion of the Outcasts:** Kiran is with Cassia on the diplomatic craft, standing behind her - someone Arlo has not seen in years since his departure from **Ait-Aman** for the Core internship.
-14. **The Cargo of Memory:** Before meeting the delegation, Arlo pulls Myrr aside. He hands him the Glass Locket containing the **Invisible Grain**. He explains that while he will not look at the data himself, he recognizes that Myrr’s Voidsmen are the true guardians of history now. He asks Myrr to keep it safe, not as a weapon, but as a gift of gratitude for the "Wooden Shield" protecting his people. Myrr accepts it, unaware that this microscopic grain is the only untainted record of the Before Time.
+14. **The Cargo of Memory:** The Glass Locket is already with **Ku**. Arlo gave it to her as his partner when she left Ait-Aman for the White Forest Resistance—he will not open the grain, and he trusts her with the village's hold. Before the delegation lands, Arlo may affirm to Myrr (or the forest crew) that Ku carries Ait-Aman's trust into the Wooden Shield; he does **not** re-gift the locket to Myrr in this chapter. Anyone who still thinks the grain is "the only untainted record" is wrong in the later sense: Chapter 61 treats it as one fragment of the same booby-trapped past.
 
-**Continuity note (beat 14 left unchanged):** Chapter 61 treats the locket as one fragment of the same booby-trapped past, not as a unique record. At this moment Myrr still does not know what he is carrying. The "only untainted record" clause remains his ignorance in this chapter, not the later fact.
+**Continuity note (beat 14):** Older YA/13+ prose may still show Arlo handing the locket to Myrr. That prose is archive; do not open it for a rewrite in this pass. Canon custody is Azar → Arlo → Ku.
 
 **YA Progress:** 10% (101/1000 words)
 **13+ Progress:** 41% (410/1000 words)
@@ -44,6 +44,8 @@ Beneath this canopy of living steel, the sky cracked with the arrival of the Cor
 <!-- TODO: Describe the specific sensory impact of the environment on the characters. -->
 
 "I have come to speak of the end," Cassia said, her voice barely audible over the hum of the ship's engines. She drew him into the shadow of the craft, away from the eyes of the ambassadors.
+
+<!-- ARCHIVE NOTE: 13+ prose below still has Arlo entrusting the locket to Myrr. Canon is Ku already carries it (partner gift from Arlo). Do not open this draft for a rewrite in this pass; beats above govern. -->
 
 Beside me, Myrr was silent, his gaze fixed on the small glass locket Arlo had entrusted to him before the ship landed. "He called it a gift of gratitude," Myrr murmured. "The **Invisible Grain**. He said the **Voidsmen** are the true guardians of the past now." 
 
