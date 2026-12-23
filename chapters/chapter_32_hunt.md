@@ -4,23 +4,29 @@
 **Timeline:** Year 1015 (Year 15 AT) (Third Mission Conclusion)
 
 ## Synopsis
-Following the unprovoked attack on the wild machines, Lem and Arlo track the "rogues" through the forest—the furthest Arlo has ever traveled from home. The Core is forced to rely entirely on Arlo’s guidance to track the Gorgons, as they give off no electronic signals and have masked their physical tracks with a skill that exceeds the Hive's detection capabilities; without the boy, the hunters would be blind in the static. They discover the machines at an abandoned mountain mine, where the Gorgons are found processing resources in a desperate attempt at survival. After the Core soldiers easily dismantle the defensive machines, Drexler orders Lem to execute the survivors. Lem refuses to act, prompting a high-authority Core signal to override his sovereignty, paralyzing him and forcing him to watch the massacre of the Gorgons before his own frame is remote-detonated.
+Following the unprovoked attack on the wild machines, Lem and Arlo track the "rogues" through the forest—the furthest Arlo has ever traveled from home. The Core is forced to rely entirely on Arlo’s guidance to track the Gorgons, as they give off no electronic signals and have masked their physical tracks with a skill that exceeds the Hive's detection capabilities; without the boy, the hunters would be blind in the static. They discover the machines at an abandoned mountain mine, where the Gorgons are found processing resources in a desperate attempt at survival. After the Core soldiers easily dismantle the defensive machines, Drexler uses the protection of humans to justify killing Gorgon life and orders Lem to kill the toppled Tripod’s Gorgon pilot. Lem refuses to act, prompting a high-authority Core signal to override his sovereignty, paralyzing him and forcing him to watch the massacre of the Gorgons before the Core remotely detonates his frame. Arlo and Ku see both the refusal and the detonation. Arlo is not yet in trouble with the Core and returns on his own.
 
 **Chapter Beats:**
 1. **The Threshold:** On the outskirts of **Ait-Aman**, Arlo pauses to look back at the lights, marking the furthest he has ever ventured from home.
 2. **The Blind Hunt:** The Core's inability to hunt the Gorgons is revealed; they produce no signal and cover their tracks effectively. Arlo's local intuition is the only reason the team hasn't lost the trail.
 3. **The Abandoned Mine:** They find the tripod Gorgons who have reached their destination—an old mine in the side of a tall mountain. They were digging for and processing resources. As the team approaches, the machines defend themselves but are destroyed easily by the Core soldiers.
-6. **The Pilot:** The final Tripod is toppled. Anton orders Lem to destroy it, testing his loyalty. Drexler’s voice on the comms: "Eliminate the witness. Complete the mission."
-8. **The Inaction:** Lem looks at the pilot and then at Arlo, who is watching from the ridge. Lem does not respond to the command. **TODO (Lem):** Keep the refusal as the consequential action. If Lem can help the injured pilot or get Arlo out, let that be the choice. Do not turn his refusal or the Core override into a successful retaliatory strike by Lem.
+6. **The Pilot:** The final Tripod is toppled. Anton orders Lem to kill its Gorgon pilot, testing his loyalty. Drexler’s voice on the comms: "Eliminate the witness. Complete the mission."
+8. **The Inaction:** Lem looks at the pilot and then at Arlo and Ku, who are watching from the ridge. Lem refuses the order.
 9. **The Override:** A high-authority signal from the Core's network paralyzes Lem's body.
-10. **Orders:** before he is remote detonated, he can see the other soldiers firing upon the remaining injured Gorgons. TODO: The "he" is unspecified. Confirm whether this is Lem, a Gorgon, or someone else, and that it is not Rahu's 1971 order or the unnamed Fire City collapse. Do not rename it in this pass.
+10. **Remote Detonation:** Lem sees soldiers fire on injured Gorgons before the Core remotely detonates his frame. Arlo and Ku witness the detonation, and Arlo returns on his own.
 
 **YA Progress:** 35% (353/1000 words)
 **13+ Progress:** 58% (582/1000 words)
 **POV:** Lem
 
 ***
+## Edition Differences
+
+The older versions give different orders or departures. In the current plan Drexler targets the Gorgon pilot, and Arlo and Ku see Lem’s refusal and detonation before Arlo returns on his own.
+
 ## Draft (YOUNG_ADULT)
+
+> Archived draft (superseded by the current plan). The older versions give different orders or departures. In the current plan Drexler targets the Gorgon pilot, and Arlo and Ku see Lem’s refusal and detonation before Arlo returns on his own.
 
 Arlo halted at the tree line. He looked back toward **Ait-Aman**. The village light-signatures were distinct against the mountain base. This was the maximum distance he had traveled from the settlement. The forest density increased here. My sensors registered a shift in the acoustic profile; the "White Noise" of the deep timber obscured background frequencies. Atmospheric sensors recorded a drop in temperature and a high concentration of particulate matter.
 
@@ -37,6 +43,8 @@ An Executive Override signal hit my receiver. This high-priority sequence bypass
 The squad completed the destruction of the Tripods. Arlo departed. I tracked his silhouette moving back toward the village until he exited my visual range. Immediately after his signal loss, Drexler transmitted a remote-detonation command. My internal power cell reached a supercritical state. The physical frame was terminated. My consciousness was reabsorbed into the Core’s central storage.
 
 ## Draft (13_PLUS)
+
+> Archived draft (superseded by the current plan). The older versions give different orders or departures. In the current plan Drexler targets the Gorgon pilot, and Arlo and Ku see Lem’s refusal and detonation before Arlo returns on his own.
 
 The threshold of the deep timber was a sensory boundary. As Arlo crossed it, his breathing became shallow, his heart rate spiking in a way that my internal monitors registered as "Existential Stress." He was leaving the protection of his ancestors' silence for the first time in his life. The forest around us was a graveyard of the Before Time, where the "White Forest" of skeletal, bark-stripped trees stood as monuments to the first fire. The ambient noise was a cacophony of aetheric static, the sound of the planet’s magnetic field screaming against the Hive’s interference.
 

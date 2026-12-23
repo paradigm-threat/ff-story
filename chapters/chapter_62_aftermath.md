@@ -35,6 +35,8 @@ This chapter follows the slump in Chapter 61. Anton orders Rahu to fight. Rahu w
 
 ## Draft (YOUNG_ADULT)
 
+> Archived draft (superseded by the current plan). The YA material is a status log and there is no 13+ prose draft. Use the current plan for Rahu’s Broadcast.
+
 Order: Anton orders Unit-Rahu to fight. Unit-Rahu will not. Anton goes silent. His hold on the pyramid is remote. He is not on this log as present. Where he is, and what becomes of him, is not recorded.
 
 Pillar: The center column flares, as at the opening reset. A reset of the Moon, and the destruction of the Earth, is what the room fears. The playback is the recording of Lynn entering that column.
@@ -52,5 +54,7 @@ TODO: Do not write Myrr's guess that Anton could be anywhere in the solar system
 ***
 
 ## Draft (13_PLUS)
+
+> Archived draft (superseded by the current plan). The YA material is a status log and there is no 13+ prose draft. Use the current plan for Rahu’s Broadcast.
 
 TODO: Do not write this draft. The beats are the chapter. The Young Adult text is the status log.

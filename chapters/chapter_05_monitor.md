@@ -18,7 +18,7 @@ As Lem is transferred from a hover-transport to a massive orbital vessel, he is 
 9. **Recall of the Briefing:** Soldiers begin discussing the psychological briefing Lem never received on propaganda distribution, warning of the enemy's ability to manipulate belief and disrupt command structure.
 10. **Psy-Op Categories:** Lem eavesdrops on descriptions of the two expected psy-op categories—psychological attacks expected from the enemy. One is a deceptive fabrication (a falsehood designed to look like a revelation) and the other is a demoralizing revelation (a real secret revealed to destroy morale).
 12. **The Weight of the Briefing:** The various revelations mentioned in the briefing about the lunar surface dominates the soldiers' fear and sets an ominous tone.
-13. **The Obarchive Functions:** Lem listens to fragments of conversations while his civilian status causes soldiers to ignore him.
+13. **The Archive Functions:** Lem listens to fragments of conversations while his civilian status causes soldiers to ignore him.
 
 **YA Progress:** 29% (290/1000 words)
 **13+ Progress:** 57% (568/1000 words)

@@ -19,7 +19,14 @@ The assault on the lunar base reaches a desperate bottleneck as Rahu, entrenched
 **POV:** Lem
 
 ***
+## Edition Differences
+
+The draft calls Rahu the Wood Vessel. In the current plan Rahu is the Fire Vessel and Lem is the Wood Vessel.
+
 ## Draft (YOUNG_ADULT)
+
+> Archived draft (superseded by the current plan). The draft calls Rahu the Wood Vessel. In the current plan Rahu is the Fire Vessel and Lem is the Wood Vessel.
+
 Human ground units were confined behind a geological ridge due to high-persistence plasma fire. The Wood Vessel (Rahu) was positioned on a mountain peak, maintaining a continuous discharge of blue plasma spheres. These spheres effectively neutralized any unit attempting to cross the open plain. Communication channels recorded a high volume of overlapping tactical reports. The flagship *Hermes* and accompanying vessels were unable to achieve a clear target-lock on Rahu’s position due to atmospheric debris.
 
 Localized static-charge increased due to continuous plasma bombardment. Onboard sensors and personal equipment recorded high-frequency vibrations. I experienced significant bio-feedback from the external environmental ionization.
@@ -37,6 +44,8 @@ A high volume of plasma spheres redirected from ground targets to the *Hermes*. 
 Localized crystalline formations near the ridge suffered structural failure due to thermal shock. The debris was distributed across the sector. Mission objectives shifted from combat to post-impact extraction protocols.
 
 ## Draft (13_PLUS)
+
+> Archived draft (superseded by the current plan). The draft calls Rahu the Wood Vessel. In the current plan Rahu is the Fire Vessel and Lem is the Wood Vessel.
 
 Open dust stretched between us and the buried entrance under the far-side ring. On a spire of jagged rock above the target, a silhouette of molten light—the one the news had named 'Prometheus'—orchestrated the defense. He didn't just fire; he commanded the heavens themselves. Blue spheres of plasma arched downward in a continuous, graceful rain, each one seeking out the metal heart of a hovercraft. We were pinned, our vehicles groaning as the static charge from the Moon's ancient defenses filled the air with a hum that set my teeth on edge. This was the trial—the sky itself rejecting our presence.
 

@@ -1,7 +1,7 @@
 # Chapter 33: Mochikomi
 
 **Setting:** Cradle Zero; Briefing Chamber
-**Timeline:** Year 1016 (Year 16 AT) (Project Ground Wire - The Ground Wire)
+**Timeline:** Year 1015 (Year 15 AT) (Project Ground Wire - The Ground Wire)
 **POV:** Lem
 
 ## Synopsis

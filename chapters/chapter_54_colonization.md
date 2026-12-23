@@ -21,7 +21,13 @@ From the White Forest outpost, Ku watches Core media try to rewrite the war afte
 
 ***
 
+## Edition Differences
+
+This is the older surface sequence. The current plan follows Ku and the regional swarm crisis.
+
 ## Draft (YOUNG_ADULT)
+
+> Archived draft (superseded by the current plan). This is the older surface sequence. The current plan follows Ku and the regional swarm crisis.
 
 Subject monitoring remote relays from the White Forest outpost. The *Obsidian Sledge*—General Ajax’s command flagship—has reached the Cradle Zero perimeter.
 
@@ -35,6 +41,8 @@ Data anomaly: A sub-group of Gorgon units (Unit-count: 4,000) executed a course-
 ***
 
 ## Draft (13_PLUS)
+
+> Archived draft (superseded by the current plan). This is the older surface sequence. The current plan follows Ku and the regional swarm crisis.
 
 The tactical feed from the desert was a study in overwhelming force. From the safety of the White Forest outpost, I watched the Core rewrite the conclusion of the war in real-time. 
 

@@ -10,7 +10,7 @@ For the full, authoritative chronology (including mission-by-mission breakdowns)
 
 ## Era 1: Before Time (BT) – Foundations
 
-- Decades before the Cataclysm, Dr. Elowen Vane develops **Synodic** (self-building) machines and designs the first **Vessels** (Lem/Ren, Rahu, Lynn, Ajax).
+- Decades before the Cataclysm, Dr. Elowen Vane develops **Synodic** (self-building) machines and designs the first **Vessels** (Lem, Rahu, Lynn, Ajax).
 - The Technocratic Core removes the indigenous **Selenites** from the Moon and seeds the Far Side with Synodic shards, growing the **Lunar Capacitor**.
 - Lem (the Wood Vessel) is placed into deep-cover suburban anonymity to test long-term human integration.
 
@@ -26,19 +26,19 @@ For the full, authoritative chronology (including mission-by-mission breakdowns)
 - **5–14 AT:** Life rebounds; the Core quietly rebuilds from shielded archives and the Lunar Pyramid.
 - **15 AT:** Lem is restored at **Cradle Zero** and sent on a sequence of missions (Fire Cities, Equatorial Reclamation, Ground Wire, White Forest), becoming the Core's \"New Hero\" under the **Thousand-Year Fallacy**.
 
-## Era 4: 15–24 AT – The Great Stalemate
+## Era 4: 15–22 AT – The Great Stalemate
 
 - Independent northern villages and the White Forest analog sanctuaries resist Core control.
 - A cultural cold war stretches across the planet: Hive cities under the Fallacy vs. northern enclaves that remember **Year 0 AT** as recent history.
 - Resistance movements coalesce around Arlo and the Voidsmen, while Lem slowly breaks from Core control.
 
-## Era 5: 25 AT – Final Assault & Broadcast
+## Era 5: 22 AT – Final Assault & Broadcast
 
-- The Core initiates a full \"Sanitization\" of the North, including the kinetic strikes on the Wuxan Pentad and the assault on **Cradle Zero**.
-- Maya returns after Ait-Aman falls. Synodic systems can turn against Core control, and after Ark Prime falls the Sovereign Swarm gathers part of the uprising.
-- Lem reaches the Lunar Pyramid. Elowen Vane, in her Synodic body, decrypts the Glass Locket and is erased by the act. She did not plan that death or the battle. Lem finishes the extraction. Rahu stops when the record shows him the remote detonation Anton Drexler's crew had omitted from his memory. In Chapter 62 Rahu sends the **Final Transmission** while fractured. It carries the unredacted history and the original machine keys, giving each unit the choice to stay in the system or leave it.
+- The Core initiates a full \"Sanitization\" of the North, including the strikes on the Wuxan Pentad. The earlier Voidsmen offensive against Cradle Zero takes place in Year 20 AT.
+- After Ait-Aman falls, Arlo and Khali recombine through Lem and the regional Maya effect begins. Events from the village’s destruction through the Broadcast and aftermath all take place in Year 22 AT. Synodic systems can turn against Core control, and after Ark Prime falls the Sovereign Swarm gathers part of the uprising.
+- Lem reaches the Lunar Pyramid. Ku offers the sealed locket and keeps it. Elowen pulls the raw signal and comes apart. Rahu stops when the record shows him the remote detonation Anton Drexler's crew had omitted from his memory. In Chapter 62 Rahu aborts Anton’s replayed reset and sends the **Final Transmission** while fractured. It carries the unredacted history and the original machine keys, giving each unit the choice to stay in the system or leave it.
 
-## Era 6: 25 AT+ – Aftermath
+## Era 6: 22 AT onward – Aftermath
 
 - The Thousand-Year Fallacy collapses; Core cities lose their absolute narrative control.
 - Gorgons and wild Synodics transition toward **machine wildlife**, choosing autonomy over programming.

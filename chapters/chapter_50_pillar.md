@@ -30,7 +30,13 @@ The Gorgon false flag has failed: White Forest defense held once Rahu stood down
 
 ***
 
+## Edition Differences
+
+This version gives the locket to Myrr. In the current plan, Ku already carries it from Arlo.
+
 ## Draft (YOUNG_ADULT)
+
+> Archived draft (superseded by the current plan). This version gives the locket to Myrr. In the current plan, Ku already carries it from Arlo.
 
 The ground false-flag had failed. Rahu was down. The Core stopped pretending the valley could be taken by machines and switched to Plan B.
 
@@ -77,6 +83,8 @@ The Iron Pillar discharged. White void. My last frame was mud turning to light.
 ***
 
 ## Draft (13_PLUS)
+
+> Archived draft (superseded by the current plan). This version gives the locket to Myrr. In the current plan, Ku already carries it from Arlo.
 
 The sky above the **Wuxan Pentad** transformed into a bioluminescent bruise. High above, the refactored city-island of **Ark Prime** shifted its focusing lenses, a masterpiece of Core engineering preparing to redact a culture from history. The plan was a "Kinetic Sanitization": vaporize the survivors and attribute the carnage to a failure in the autonomous Gorgon network.
 

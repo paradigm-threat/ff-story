@@ -20,14 +20,21 @@ Rahu lies neutralized in a stasis field as the Lem-Lynn hybrid separates. Despit
 9. **The Vortex:** The pieces continue to gather toward the pillar of light as soldiers watch helplessly. The shards of metal fly into the air in a vortex and merge with the energy.
 10. **The Great Fry:** The pillar of light intensifies, the pyramid vibrates, and light pours through the ring feeds as the shell begins to strain. The global reset—the Great Fry—has begun.
 
-**TODO (beats 4, 6, and 10, the reset):** Give Lem enough to grasp the sequence while keeping the scene in his viewpoint. Let Lem recognize the paths in the Nexus as the two rings he saw on the approach. The Core grew those rings to threaten and control Earth. Lynn takes over the existing capacitor and uses the Moon’s unique angle as a loudspeaker to reach Synodic technology on Earth and at other seeded sites. Elowen’s machines recognize her standing. The sacred keys she stole are what let her give orders. At this point the Hollow Moon can take charge indefinitely by the quantum storage effect, although both worlds are already destabilizing. Phase two would transfer the charge to Earth and block it at the poles until Earth broke, setting off the planetary cascade. The Great Fry is the start of the failed attempt. See [the full sequence](../world-building/facts.md#maya-effect-and-the-original-reset).
+**TODO (beats 4, 6, and 10, the reset):** Give Lem enough to grasp the sequence while keeping the scene in his viewpoint. Let Lem recognize the paths in the Nexus as the two rings he saw on the approach. The Core grew those rings to threaten and control Earth. Lynn takes over the existing capacitor and uses the Moon’s unique angle as a loudspeaker to reach Synodic technology on Earth and at other seeded sites. Elowen’s machines recognize her standing. The sacred keys she stole are what let her give orders. At this point the Hollow Moon can take charge indefinitely by the quantum storage effect, although both worlds are already destabilizing. Phase two would transfer the charge to Earth and block it at the poles until Earth broke, setting off the planetary cascade. The Great Fry is the start of the failed attempt. See the full sequence (not published through MCP).
 
 **YA Progress:** 32% (318/1000 words)
 **13+ Progress:** 39% (389/1000 words)
 **POV: Lem**
 
 ***
+## Edition Differences
+
+The draft calls Rahu the Wood Vessel. In the current plan Rahu is the Fire Vessel and Lem is the Wood Vessel.
+
 ## Draft (YOUNG_ADULT)
+
+> Archived draft (superseded by the current plan). The draft calls Rahu the Wood Vessel. In the current plan Rahu is the Fire Vessel and Lem is the Wood Vessel.
+
 The Wood Vessel (Rahu) remained immobilized on the pyramid floor. The stasis field effectively neutralized his thermal output and kinetic capability. My consciousness was maintained in a partitioned observation state. Khali initiated a sequence of system-level commands within the shared aetheric link.
 
 Khali executed the "Recombine" protocol. Sensory data indicated a brief phase-shift in my localized signature. This was followed by the "Separation" protocol. My consciousness was restricted to the primary humanoid frame. Lynn reported a significant increase in her structural instability. She confirmed that her current resolution was sufficient for the objective.
@@ -41,6 +48,8 @@ Soldiers deployed stasis-beams. The arcs failed to achieve connection with the t
 The fragments did not settle. A powerful aetheric draw pulled the debris toward the central energy-column. The shards swarmed into the vortex and were integrated into the light. The pillar’s output increased by three orders of magnitude. Seismic sensors recorded building-level vibrations consistent with a global reset activation. External monitors recorded high-altitude plasma discharges. The Global Reset, designated as the "Great Fry," was fully operational.
 
 ## Draft (13_PLUS)
+
+> Archived draft (superseded by the current plan). The draft calls Rahu the Wood Vessel. In the current plan Rahu is the Fire Vessel and Lem is the Wood Vessel.
 
 Rahu lay in the center of the Nexus, his thermal signatures extinguished by the high-persistence stasis field. Within the dream-like silence of my mind, I remained a witness to the final sequence. Lynn’s voice broadcasted the next commands directly into my awareness.
 

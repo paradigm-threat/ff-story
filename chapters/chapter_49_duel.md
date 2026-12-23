@@ -26,7 +26,13 @@ The Core runs a **Gorgon false flag**: berserk striders meant to look unrelated 
 
 ***
 
+## Edition Differences
+
+The current plan has Cassia’s return stun Rahu. It uses grounded defenses and omits a Lem–Rahu duel.
+
 ## Draft (YOUNG_ADULT)
+
+> Archived draft (superseded by the current plan). The current plan has Cassia’s return stun Rahu. It uses grounded defenses and omits a Lem–Rahu duel.
 
 Direct combat between Unit-Rahu and Maya (Aether-Class).
 
@@ -38,6 +44,8 @@ Outcome: Maya did NOT disable Rahu. She "Unplugged" him from the Hive-mesh. Rahu
 ***
 
 ## Draft (13_PLUS)
+
+> Archived draft (superseded by the current plan). The current plan has Cassia’s return stun Rahu. It uses grounded defenses and omits a Lem–Rahu duel.
 
 The "Gorgon False Flag" was a masterpiece of narrative engineering. The Core had successfully hijacked a hundred local striders, driving them into a berserk assault that, on any surveillance feed, would look like a spontaneous religious uprising by the **Wuxan Pentad**. 
 

@@ -26,7 +26,13 @@ In the wake of the Hive's terrestrial collapse, the Voidsman outreach hub still 
 
 ***
 
+## Edition Differences
+
+This is the older mobilization sequence. In the current plan volunteers launch one rebuilt Ark toward the Lunar Pyramid.
+
 ## Draft (YOUNG_ADULT)
+
+> Archived draft (superseded by the current plan). This is the older mobilization sequence. In the current plan volunteers launch one rebuilt Ark toward the Lunar Pyramid.
 
 Shipyard status: "Operational Village." Voidsmen have shared "Triple Synthesis" water-resources with Hive refugees.
 
@@ -41,6 +47,8 @@ Subject profile: The fleet represents the "Last Memory" of the human species. As
 ***
 
 ## Draft (13_PLUS)
+
+> Archived draft (superseded by the current plan). This is the older mobilization sequence. In the current plan volunteers launch one rebuilt Ark toward the Lunar Pyramid.
 
 The shipyard had been re-purposed into a sanctuary of "Analog Outreach." I navigated the hangar floors, seeing Hive citizens—deprived of their AR-overlays and digital anchors—interacting with the physical world in a state of primitive wonder. They touched the raw grain of the "unburnable" hull plating as if it were a holy relic. Without the Core's mediated reality, the physical reliability of Voidsman engineering appeared miraculous. Myrr was engaging with them not as a soldier, but as a teacher of the Wuxan Pentad, explaining how the wood-water architecture functioned as a grounding element for the aetheric currents.
 

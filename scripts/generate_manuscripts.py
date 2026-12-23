@@ -63,17 +63,34 @@ def extract_synopsis(file_path):
     with open(file_path, 'r', encoding='utf-8') as f:
         content = f.read()
     
-    # Match ## Synopsis until the next ## or end of file.
-    pattern = r'## Synopsis\n(.*?)(?=\n## |$)'
-    match = re.search(pattern, content, re.DOTALL)
-    if match:
-        synopsis = match.group(1).strip()
-        # Clean up technical beats if they are included in the synopsis section
-        synopsis = re.split(r'\n\s*\*\*Chapter Beats:\*\*', synopsis, flags=re.IGNORECASE)[0]
-        synopsis = re.split(r'\n\s*\*\*YA Progress:\*\*', synopsis, flags=re.IGNORECASE)[0]
-        synopsis = re.split(r'\n\s*\*\*13\+ Progress:\*\*', synopsis, flags=re.IGNORECASE)[0]
-        return synopsis.strip()
+    for title in ("Current Plan Summary", "Synopsis"):
+        match = re.search(r"^## " + title + r"[ \t]*\n(.*?)(?=^#{1,2}[ \t]|\Z)", content, re.M | re.S)
+        if match:
+            synopsis = re.sub(r"<!--.*?-->", "", match[1], flags=re.S)
+            return re.split(
+                r"^\*\*(?:Chapter Beats|Scene Beats|YA Progress|13\+ Progress|POV|TODO)(?:[: (])|^\*\*\*[ \t]*$|^---[ \t]*$",
+                synopsis, maxsplit=1, flags=re.M | re.I,
+            )[0].strip()
     return ""
+
+
+def manuscript_links(text):
+    return re.sub(
+        r"(\]\()(chapter_\d+_[a-z0-9_-]+\.md)(?=[)#])",
+        r"\1../chapters/\2", text,
+    )
+
+
+def build_synopses(parts):
+    entries = ["# Forgotten Future: Chapter Synopses"]
+    for part in parts:
+        for filename in part["chapters"]:
+            path = os.path.join(chapters_dir, filename)
+            title = extract_title(path)
+            entries.append(f"#{title}\n{manuscript_links(extract_synopsis(path))}")
+    with open(os.path.join(manuscript_dir, "synopsis.md"), "w", encoding="utf-8") as output:
+        output.write("\n\n".join(entries) + "\n")
+
 
 def extract_title(file_path):
     if not os.path.exists(file_path):
@@ -112,8 +129,8 @@ def build_manuscript(draft_label, output_file, parts):
             if title.startswith('# '):
                 title = title.replace('# ', '## ')
             
-            synopsis = extract_synopsis(path)
-            draft = extract_draft(path, draft_label)
+            synopsis = manuscript_links(extract_synopsis(path))
+            draft = manuscript_links(extract_draft(path, draft_label))
             
             full_text += f"{title}\n\n"
             if synopsis:
@@ -138,5 +155,6 @@ if __name__ == "__main__":
         print("Error: Could not parse parts from INDEX.md")
         exit(1)
         
+    build_synopses(parts)
     build_manuscript("YOUNG_ADULT", "MANUSCRIPT_YOUNG_ADULT.md", parts)
     build_manuscript("13_PLUS", "MANUSCRIPT_13_PLUS.md", parts)

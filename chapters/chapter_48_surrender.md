@@ -23,7 +23,13 @@ As the Core delegation enters **Ait-Aman**, the only warmth to be found is the b
 
 ***
 
+## Edition Differences
+
+This is the older version of the surrender sequence. See the current chapter plan for the grounded defense.
+
 ## Draft (YOUNG_ADULT)
+
+> Archived draft (superseded by the current plan). This is the older version of the surrender sequence. See the current chapter plan for the grounded defense.
 
 Tactical failure at the negotiation point. High-latency monitoring confirms Rahu initiated "Aggressive Sanitization" within the village perimeter.
 
@@ -36,6 +42,8 @@ Subject observation of Rahu: The unit is stuck in a "Combat-Logic Loop." He is s
 ***
 
 ## Draft (13_PLUS)
+
+> Archived draft (superseded by the current plan). This is the older version of the surrender sequence. See the current chapter plan for the grounded defense.
 
 The descent of the Core delegation was a study in clinical precision, met with a reception in **Ait-Aman** that was as frigid as the permafrost. The villagers offered no formal recognition, their silence a tactical refusal to engage with the invaders. Only Arlo broke the line, his stride purposeful as he bypassed Cassia Vane to reach Kiran.
 
@@ -71,7 +79,7 @@ Arlo turned his back on the delegation and returned to his stone platform. As th
 - **The Analytical Dread:** Lem detects the remote signals Cassia mentioned. He confirms that the Gorgons approaching are being "driven" by human operators in the floating islands.
 
 ## World-Building Integration (13_PLUS)
-✅ **The Maya Effect:** In this scene Cassia uses the Core’s existing label for Arlo’s influence. The wider machine revolt follows Maya’s actual return. See the [two uses of the term](../world-building/entities/synodics.md#the-maya-effect-and-machine-revolt).
+✅ **The Maya Effect:** In this scene Cassia uses the Core’s existing label for Arlo’s influence. The wider machine revolt follows Maya’s actual return. See the two uses of the term (not published through MCP).
 ✅ **Remote Driving:** The ability of the Core High Enclave to override the automated brain-cores of Synodic machines and operate them manualy from a distance.
 ✅ **The Thousand-Year Fallacy:** The discovery that the "Stabilization Era" has used artificial time-dilation or record-editing to make 22 years feel like a millennium to those within the Hive.
 ✅ **Wuxan Reincarnation:** A belief system centered on communal cremation as a necessary transition for the soul, directly conflicting with Core "Reclamation" efficiency.

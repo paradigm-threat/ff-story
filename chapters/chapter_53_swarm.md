@@ -25,7 +25,13 @@ After Ark Prime falls, Ku holds the outpost picture of a global mechanical upris
 
 ***
 
+## Edition Differences
+
+This is the older surface-collapse sequence. The current plan follows Ku after Ark Prime falls.
+
 ## Draft (YOUNG_ADULT)
+
+> Archived draft (superseded by the current plan). This is the older surface-collapse sequence. The current plan follows Ku after Ark Prime falls.
 
 Subject re-instantiated at a White Forest outpost. Global Hive-mesh status: Total breakdown.
 
@@ -39,6 +45,8 @@ Mission parameters: Maya's signal provides coordinates for the central desert au
 ***
 
 ## Draft (13_PLUS)
+
+> Archived draft (superseded by the current plan). This is the older surface-collapse sequence. The current plan follows Ku after Ark Prime falls.
 
 The transition to the physical plane was cushioned by the low-vibration sanctuary of the White Forest. I opened my eyes in a new skin, my mind still processing the violent detachment of the Spire. Ku stood over the sensor arrays, her hands moving through a data-stream of pure chaos. They had tracked my spirit-pulse into the forbidden Spire, alongside a silver specter they couldn't name. I told her the outcome: Maya had been successfully distributed into the mesh, and she had mapped the gates of the secret city.
 

@@ -104,3 +104,18 @@ These resolutions come from the canonical project notes and are treated as offic
 ### Post-Resolution Notes
 - Items 1–12 are marked **Resolved**.
 - Small text insertions should be applied to Chapters 1, 11, 29, 31, 33, and 34 to reflect these resolutions (chapter numbering now follows the 55-chapter `INDEX.md` structure).
+
+
+## Canon cleanup handoff
+
+| Chapters | Work for the rewrite |
+| --- | --- |
+| 23, 29 | Finalize Rahu’s slow-burn field deployment and explain his absence. |
+| 27, 32, 36 | Choose consistent terminology for remote detonation. Clarify whose record is shown where the point of view changes. |
+| 34–39 | Confirm whether Northern Sector describes a local part of the Silver Bight, and retain the geographic distinction from Ait-Aman. |
+| 40–45 | Leave the operation names open. Decide Lem’s limited objective and the moment his choice diverges from Myrr’s escalation. |
+| 55, 59 | Ajax dies and is restored. The agent and mechanism of his restoration are open. |
+| 57–58 | Develop the lunar mission discussion, Lem’s immediate reason to go, and the operation’s name. |
+| 61–62 | Finish the battle choreography and dialogue. YA has status logs and 13+ lacks Chapter 62 prose. |
+
+The chapter plans specify Cassia for Chapter 34 and Chapters 49–50, Myrr for Chapter 40, and Ku for Chapters 51–58 and 62. The older drafts have separate viewpoints. Confirm the intended use of Unit 01 versus Unit 04-Wood before unifying those identifiers.

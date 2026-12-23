@@ -6,6 +6,8 @@
 **Birth:** AT 1 (Year 1 After Time; mid-teens when Lem first meets him in Year 15 AT)
 **Status:** Human Survivor
 
+**Reincarnation:** Within months of Lynn’s death, she reincarnates as Arlo. He wanders back to Ait-Aman, her connection to Earth, symbolized by the Glass Locket. Khali carries Lynn’s surviving SI and memory. After Arlo dies in Chapter 50, Arlo and Khali recombine through Lem in Chapter 51 and cause the brief regional Maya effect.
+
 ## Background
 Arlo was born in the immediate shadow of the Cataclysm, a member of the "After Time" generation who has never known a world without the smog-choked sky or the distant silhouettes of Monoliths. His family roots trace back to the African continent, which was devastated during the "Great Fry"—a period of intense solar or atmospheric heat that forced a mass evacuation.
 
