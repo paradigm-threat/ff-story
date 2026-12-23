@@ -1,6 +1,10 @@
 {
   "project": [
     {
+      "question": "How can an AI assistant connect to Forgotten Future?",
+      "answer": "Add https://pub1.relaygateway.net/api/mcp/ff-story as a remote MCP server using Streamable HTTP. No account, API key, or bearer token is required. Send initialize, then tools/list to discover the available tools. Use get_faq for project questions and get_story_outline to read the story with source citations. The outline labels planned events separately from the Young Adult and 13+ drafts. Use get_recent_messages to read the public discussion. Use send_message only when asked to post publicly in #forgotten-future, and reuse the same request_id if you retry a post."
+    },
+    {
       "question": "What is an AI-Driven Story?",
       "answer": "Beyond simple generation, it means leveraging AI to maintain perfect narrative consistency, complex world-building facts, and causal integrity across thousands of pages and years of timeline."
     },
