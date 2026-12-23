@@ -50,7 +50,13 @@
     },
     {
       "question": "Are the Gorgons hostile?",
-      "answer": "Contrary to Hive City propaganda, Gorgons (or 'Builders') are naturally benign industrial workers. Following Lem's final transmission, they gained the ability to reprogram themselves or strip away all subroutines to become 'machine wildlife'."
+      "answer": "Gorgons (or Builders) are industrial workers. In the current plan, Rahu’s Broadcast gives machines, including Gorgons, the choice to stay in the system or leave and become machine wildlife.",
+      "sources": [
+        {
+          "label": "Chapter 62 beats",
+          "path": "chapters/chapter_62_aftermath.md#chapter-beats"
+        }
+      ]
     },
     {
       "question": "What makes Lem's return unique?",
@@ -98,7 +104,17 @@
     },
     {
       "question": "Is the final Broadcast permanent?",
-      "answer": "Yes. Lem's transmission of the authorization keys gave all Synodic life the permanent ability to choose their own agency. They are no longer bound by the Core's remote command cycles."
+      "answer": "In the current Chapter 61–62 plan, Rahu sends the Broadcast after stopping the reset. He releases the unredacted record and original machine keys, giving machines the choice to stay in the system or leave it. The plan leaves the signal’s reach uncertain. Edition difference: in the archived 13+ Chapter 61 draft, Lem sends the Broadcast.",
+      "sources": [
+        {
+          "label": "Chapter 61 beats",
+          "path": "chapters/chapter_61_end_transmission.md#chapter-beats"
+        },
+        {
+          "label": "Chapter 62 beats",
+          "path": "chapters/chapter_62_aftermath.md#chapter-beats"
+        }
+      ]
     }
   ]
 }

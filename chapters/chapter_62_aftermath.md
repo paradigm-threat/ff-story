@@ -4,6 +4,14 @@
 **Setting:** Cradle Prime / The Lunar Pyramid Core
 **Timeline:** Year 1022 (Year 22 AT - After the Broadcast)
 
+## Current Plan Summary
+
+Anton plays back Lynn’s reset, and Rahu steps into the pillar to stop it. While still fractured, Rahu sends the Broadcast: the unredacted record and original keys give machines the choice to stay in the system or leave it. Ku witnesses the flare and its aftermath. How far the signal reached remains uncertain.
+
+## Edition Differences
+
+The archived 13+ ending in Chapter 61 has Lem send the Broadcast. There is no 13+ scene draft for Chapter 62. The Young Adult Chapter 62 status log has Rahu send it, in agreement with the current plan.
+
 ## Synopsis
 This chapter follows the slump in Chapter 61. Anton orders Rahu to fight. Rahu will not. Anton goes silent. The book does not say where Anton is, or what becomes of him. His hold on the pyramid is remote. He is not shown on the Moon. The pillar in the center of the chamber flares, as it did when Lynn entered it in Chapter 14 and Rahu aborted it in Chapter 15. The witness realizes, in horror, that the Moon is about to be reset and the Earth destroyed again. Anton is playing back the recording of Lynn causing that reset. Rahu knows the move. The energy fills him. He walks into the pillar and aborts it. Whether the reset happens is his decision. He refuses it because a reset would leave Anton alive to compromise whatever humanity came after. He sends the Broadcast while he is still in that aetheric, fractured form, before he recombines. Then he recombines and falls faint. Lem is already recombined and in the chamber. Lem does not send the Broadcast. The offer is the unredacted record and the keys. Every machine may remain in the system or leave it. The sending is revenge: sabotage Anton's ability to keep ruling Rahu or anyone else. Rahu is the celebrity the remaining Core citizens already know, which is why the sending is his. Those motives are writer context. The witness does not know them from the inside. The people still in the chamber, both sides, are trying to get out. They expect the force outside to rescue the remaining Core fighters and kill everyone else. Then they see the base go quiet. Almost no one is still fighting them. They can tell the Core has lost Rahu, and that he cannot be killed in that chamber. They do not know how far the rest of the loss goes. They connect it, uncertainly, to whatever Elowen did when she came apart. They guess the pyramid is the largest broadcast point and that the signal may not have reached everywhere. Hidden places, including the fire cities, might ignore it. That limit is their guess, not a confirmed map. The fight is over for now. They infer that whoever is still giving orders means to try again. The book does not show that attempt.
 
