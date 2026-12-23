@@ -1,6 +1,6 @@
 # Narrative Integration: Chapters, Teaser, and World-Building
 
-This document tracks how the manuscript chapters align with the teaser's visual narrative and the established world-building facts.
+This is the historical teaser integration plan. Its chapter ranges, dates, and plot summaries reflect the earlier outline. For current canon, see the [chapter index](../chapters/INDEX.md) and [master timeline](../world-building/timeline/timeline.md).
 
 ## Chapter Timeline vs. Teaser Timeline
 

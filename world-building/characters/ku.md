@@ -4,7 +4,7 @@
 
 **Role:** Resistance tactical commander / Operational specialist
 **Affiliation:** Ait-Aman, then the White Forest Resistance (Voidsmen channel by Chapter 50)
-**Status:** Active (Year 15 AT - Year 25 AT)
+**Status:** Active (Year 15–22 AT)
 **Location:** Left Ait-Aman for the resistance. By Chapter 47 she works from their tactical hub. She already carries the Glass Locket.
 
 ---

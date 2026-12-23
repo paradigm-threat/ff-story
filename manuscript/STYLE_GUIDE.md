@@ -16,6 +16,8 @@ Use these checks as you draft and revise narration, dialogue, and scene descript
 4. Use active verbs when the viewpoint character knows who acted. If all they hear is a bolt sliding shut, leave the person on the other side unnamed.
 5. Show how things work. On first use, make a necessary term clear through a plain description of what someone does and what changes.
 6. Put meaning first. Keep a longer line if shortening it changes what a character knows, how they sound, or what the player can do.
+7. Close scenes on an action, a sensory detail, or a concrete consequence the viewpoint character can perceive. Use a pointed final line when it carries a plot turn or preserves the speaker’s voice.
+8. Keep military orders and briefings direct. When authority matters, show what order or clearance a speaker invokes and how the other person responds.
 
 ## 1. The Perspective
 The primary book follows the map above. One viewpoint character per chapter. The chapter contains only what that person perceives, thinks, feels, or remembers. Lem's viewpoint ends when he enters the Fire City as a Gorgon. After that, the chapter is Rahu, then Cassia, then Myrr, then Ku, as the map says.

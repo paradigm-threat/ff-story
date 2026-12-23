@@ -35,7 +35,7 @@ Use it as a **playbook** whenever you modify chapters, lore, or structure.
   - Beats must be protected from arbitrary agent rewrites, which tend to lose detail, alter order of operations, and invent content the user did not ask for.
 
 - **Single shared structure**
-  - The project uses a **unified 55-chapter structure** defined in `chapters/INDEX.md`.
+  - The project uses a **unified 62-chapter structure** defined in `chapters/INDEX.md`.
   - Both the **YA** and **13+** versions share the *same* chapter files and order; differences live in tone and line edits, not in structure.
 
 - **When adding/removing/renaming chapters**
@@ -105,7 +105,7 @@ Use it as a **playbook** whenever you modify chapters, lore, or structure.
   3. If adopting the idea would contradict existing lore, log the conflict in `OUTSTANDING_QUESTIONS.md` (or keep it under Needs revision in `PENDING_IDEAS.md`) until resolved.
 
 - **Examples of good use**
-  - Documenting one-year offsets (e.g., Year 24 vs Year 25 AT for late siege events) as “fog of history” decisions.
+  - Recording a deliberate date discrepancy only when the author has approved it. The destruction of Ait-Aman through the aftermath stays in Year 22 AT.
   - Capturing ambiguous off-screen logistics for Ajax, Elowen, and Rahu as *intentional* mysteries once they’re settled in lore.
 
 ---
@@ -256,18 +256,15 @@ If any item fails, either fix it immediately or leave a **clear note** in `OUTST
     - Project Counter Fire: Aggressive Expansion (Year 15 AT).
     - Mission 3: Ground Wire (Year 15 AT).
     - Mission Emissary: The White Forest (Year 15 AT).
-    - Mission 5: The Red Tide and Lunar Assault (Year 25 AT).
+    - The lunar assault takes place in Year 22 AT. Its operation name is open for the rewrite.
 
 ---
 
 ## 12. POV & Narrative Voice
 
-- **Lem's exclusive perspective**
-  - The entire narrative is **Lem's POV only**. No other character serves as a POV narrator.
-  - If an event occurs where Lem is absent, it must be recounted through:
-    - Lem's later discovery (surveillance, reports, testimony).
-    - Aetheric resonance / remote viewing.
-    - Second-hand accounts Lem receives.
+- **One viewpoint per chapter**
+  - Follow the [primary viewpoint map](NARRATIVE_STYLE_OPEN.md). The book uses limited third person and moves from Lem to Rahu, Cassia, Myrr, and Ku.
+  - Keep each account within what that chapter’s viewpoint character can perceive, recall, think, or learn through testimony. Use the viewpoint map for the memory playback exception.
 
 - **Human consciousness, not software**
   - Lem thinks like a **human**, not a robot. Avoid:
@@ -276,7 +273,7 @@ If any item fails, either fix it immediately or leave a **clear note** in `OUTST
     - "I felt a weight settle in the back of my head", "something heavy pressing on my thoughts", "a memory surfaced".
 
 - **Retrospective disclosure**
-  - Lem tells the story **after it happened**. He can use "I did not know then..." to fill in details learned later, but must highlight the **moment of discovery** as the primary source of revelation.
+  - The archived Lem drafts use retrospective narration. In the primary book, let the reader learn a fact when the viewpoint character discovers it.
 
 - **Style adherence**
   - Follow `docs/writing-strategies.md` and `manuscript/STYLE_GUIDE.md`:
@@ -346,7 +343,7 @@ If any item fails, either fix it immediately or leave a **clear note** in `OUTST
     - "Second Mission" / "Aggressive Expansion" (Year 15 AT).
     - "Third Mission" / "Ground Wire" (Year 15 AT).
     - "Mission Emissary" / "White Forest" (Year 15 AT).
-    - "Fifth Mission" / "Lunar Assault" (Year 25 AT).
+    - The lunar assault (Year 22 AT).
 
 ---
 
