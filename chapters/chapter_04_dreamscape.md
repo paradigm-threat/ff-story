@@ -10,7 +10,7 @@ In the darkness following the destruction of his street, Lem enters a dream-like
 1. **The Dreamscape:** Lem drifts in a dark void. He imagines he is watching the Monoliths attack the city from high above, a detached and peaceful vision.
 2. **The Encounter:** Lynn appears in the dreamscape. She apologizes for the abruptness of his "drafting."
 3. **The Deep Cover Narrative:** Lynn explains that Lem was hidden as an ordinary citizen to protect him, and the invasion provided the only cover noisy enough to extract him without the enemy noticing.
-4. **The Agreement:** Lynn asks for his help to defeat the invaders. Free from his usual inhibitions in this state, Lem agrees readily.
+4. **The Agreement:** Lynn asks for his help to defeat the invaders. Free from his usual inhibitions in this state, Lem agrees readily. **TODO (Lem):** Define what Lem thinks he is agreeing to and what Lynn withholds. His willingness to help in this dream is not blanket consent to fight when he wakes.
 5. **The Stirring:** As he agrees, a strange, silent clarity settles over his thoughts—a presence he doesn't understand. 
 6. **The Awakening:** Lem snaps awake on a hovering transport. The vibration is unlike any vehicle he's ever known—smooth, powerful, and gravity-defying.
 7. **The View Below:** Through a viewport, Lem sees the smoking ruins of his residential street. The scale of the destruction is absolute.

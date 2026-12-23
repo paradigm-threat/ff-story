@@ -11,7 +11,7 @@ Following the unprovoked attack on the wild machines, Lem and Arlo track the "ro
 2. **The Blind Hunt:** The Core's inability to hunt the Gorgons is revealed; they produce no signal and cover their tracks effectively. Arlo's local intuition is the only reason the team hasn't lost the trail.
 3. **The Abandoned Mine:** They find the tripod Gorgons who have reached their destination—an old mine in the side of a tall mountain. They were digging for and processing resources. As the team approaches, the machines defend themselves but are destroyed easily by the Core soldiers.
 6. **The Pilot:** The final Tripod is toppled. Anton orders Lem to destroy it, testing his loyalty. Drexler’s voice on the comms: "Eliminate the witness. Complete the mission."
-8. **The Inaction:** Lem looks at the pilot and then at Arlo, who is watching from the ridge. Lem does not respond to the command.
+8. **The Inaction:** Lem looks at the pilot and then at Arlo, who is watching from the ridge. Lem does not respond to the command. **TODO (Lem):** Keep the refusal as the consequential action. If Lem can help the injured pilot or get Arlo out, let that be the choice. Do not turn his refusal or the Core override into a successful retaliatory strike by Lem.
 9. **The Override:** A high-authority signal from the Core's network paralyzes Lem's body.
 10. **Orders:** before he is remote detonated, he can see the other soldiers firing upon the remaining injured Gorgons. TODO: The "he" is unspecified. Confirm whether this is Lem, a Gorgon, or someone else, and that it is not Rahu's 1971 order or the unnamed Fire City collapse. Do not rename it in this pass.
 

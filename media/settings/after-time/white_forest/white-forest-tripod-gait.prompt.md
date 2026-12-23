@@ -1,0 +1,1 @@
+A three-pose study of one seed-grown White Forest utility tripod. Show the deck leaning onto two planted feet, the unloaded leg bowing forward, and the foot settling onto the next support. Three continuous braided Wood legs and a light basket establish its scale. No mechanical hinges, pins, telescoping hardware or weapons.

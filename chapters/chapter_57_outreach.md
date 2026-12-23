@@ -10,6 +10,8 @@ Following the empty ruin of the crashed Ark—Rahu and Maya gone—Ku’s path l
 ## TODO
 **MAJOR ADDITION — Lunar Mission Debate:** After the Archipelago tomb beat (beat 7), insert the scene where Ku and Myrr pitch a follow-up assault on Cradle Prime. The mission is a raid with no exit strategy — even if they take the base, they cannot hold it against the Core's remaining arsenals. Lem is completely disillusioned after finding Maya gone in the crashed Ark and does not want to help anyone with anything; he has no stake and sees no path back to her. Some allies are for the mission (Ku, refugee volunteers), some against (White Forest relief teams, freed Gorgons building Hearth Spires). Myrr joins the resistance for this final mission. He is on the raid and in the pyramid. **Ku** already carries the Glass Locket from Arlo and is the one who offers it to Elowen. Myrr is not required to have been with them through the crash-ruin sequence. Lem refuses. He says that if the Core captures him this time, he may not get free again. The others accept that, and they accept they cannot go without him, so the mission stops. What flips him is not a debt to Elowen. Her death is inside the mission, so it cannot be the reason he launches. Anton broadcasts through her, and the message carries two facts and nothing about the snare: she is still alive, and the rebuilt Lunar Capacitor is about to be started, which will destroy everything. Until that broadcast, nobody is supposed to know she survived. The allies find Lem already wandering and tell him the broadcast has come from the Moon, from her. Meeting her, under that warning, is why he goes. Cross-reference `docs/FINAL_MISSION_ROSTER.md`. Maya/Lynn/Khali do not return.
 
+**Technology and art continuity:** Water wagons, sheltered walkers, rooted braces, and distillers support outreach. The kinetic suppressors and material synthesizers in the old prose draft are superseded for the Voidsmen. See [Ku at outreach](../media/characters/ku/ku-outreach.png) and the [White Forest inventory](../world-building/machines/white-forest.md).
+
 ## Chapter Beats
 1. **Departure from the Grave:** Leave the crashed Ark’s melted decks. Any remaining staff scramble for lunar-capable craft.
 2. **The Awakening Earth:** On the return with Lem visible to Ku, Fire Cities reignite—Gorgon hearths, not slavery.
@@ -17,7 +19,7 @@ Following the empty ruin of the crashed Ark—Rahu and Maya gone—Ku’s path l
 4. **The Outreach Center:** Temporary medical camp; Hive citizens in dust. TODO: city SI dependence visible; exact incidents TBD. Do not write the lines yet.
 5. **The Sky Desire:** Refugees want the floating Archipelago back.
 6. **The Harsh Truth:** Blackout and Ark crash have compromised island lift. Sky life is a falling ruin—except what Myrr may later steal back from the wreck’s reactors.
-7. **The Commitment to the Soil:** Surface future over digital clouds; Lem’s stake is empty without Maya.
+7. **The Commitment to the Soil:** Surface future over digital clouds; Lem’s stake is empty without Maya. **TODO (Lem):** Explain what remains worth tending for Lem after Maya’s loss. Let him contribute to relief if a concrete person or need reaches him. Preserve his refusal of the lunar raid and the later warning through Elowen as the reason he goes.
 
 **YA Progress:** 8% (82/1000 words)
 **13+ Progress:** 44% (435/1000 words)

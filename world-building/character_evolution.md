@@ -43,7 +43,7 @@
     *   **Appearance:** Weathered and lean (early 40s), wearing "Analog Shunts"—copper-threaded garments that dissipate static. He is festooned with vacuum tubes, analog dials, and copper gear. Human **Metal** carrier in the primary-book viewpoint map (not a Vessel).
     *   **Evolution:** From a cautious Pre-Fry technician to the "Analog Specialist" leader of the White Forest. His look is one of high-tech antiquity—a rejection of digital "cleanliness" for the tangible truth of the waveform.
 *   **Ku:**
-    *   **Appearance:** Mid-20s Black woman from Ait-Aman; natural dark hair throughout; silver-weave fiber armor and Glass Locket after she joins the resistance. Human **Earth** carrier in the viewpoint map (Ajax remains the Earth Vessel).
+    *   **Appearance:** Mid-20s Black woman from Ait-Aman; natural dark hair throughout; patched village rags until she joins the resistance. She then wears a White Forest outfit grown to fit her and keeps Arlo’s Glass Locket. Human **Earth** carrier in the viewpoint map (Ajax remains the Earth Vessel).
     *   **Evolution:** Village partner of Arlo → White Forest tactical commander who fights where his nonviolence cannot.
 
 ## The Evolution of Form

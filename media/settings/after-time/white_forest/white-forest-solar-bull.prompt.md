@@ -1,0 +1,1 @@
+A hill-sized solar Monolith with the lowered head and broad shoulders of a sleeping bull, resting in sunlight in an open Silver Bight clearing. Show ivory living Wood and a sunlit back. Keep the creature distinct from the heat-seeking industrial Monolith near Cradle Zero. No rider, harness or weapon mounts.

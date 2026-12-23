@@ -12,7 +12,7 @@ Throughout the Before Time the Core kept Lem deeply hidden. Although created at 
 His truth was revealed during the Moon Cataclysm, when the Core could no longer maintain the masquerade. As the only Wood Vessel in existence, his activation was a matter of total necessity; without his specific elemental frequency, the mission to the Moon could not have proceeded.
 
 ## The Name "Lem"
-The name "Lem" was given to him by the lead researchers as a derogatory shorthand for **"Lemon."** In their assessment, he was a defective product. They viewed the Wood element as the most unpredictable and uncontrollable within the Wuxing cycle—lacking the direct offensive utility of Fire or the structural rigidity of Metal. To the Core, Lem was a useless asset, an evolutionary dead-end in their quest for a controllable technocratic army.
+The name "Lem" was given to him by the lead researchers as a derogatory shorthand for **"Lemon."** Elowen’s tests showed that Wood could heal, regenerate, and grow advanced structures, with almost no direct fighting potential. The Core researchers judged the Wood Vessel by his value to an army and called him a defective product. Lem is made from the same experimental Wood that the White Forest uses to grow its machines.
 
 ## Ashwood (Year 15 AT Call-Sign)
 During missions 2–4 in the After Time, Lem is deployed under the call-sign **Ashwood**. The other Vessels (Rahu, Ajax) and Core personnel do not remember him as Lem; to them he is Ashwood—the Wood unit, the one who came back from the burn. **Voidsmen** and **Dr. Elowen Vane** know his real name (Lem); everyone else in the future refers to him as Ashwood.
@@ -20,9 +20,15 @@ During missions 2–4 in the After Time, Lem is deployed under the call-sign **A
 ## Abilities & Elemental Nature
 - **Growth & Adaptation:** As the Wood Vessel, Lem has the innate ability to influence the "Wood" machines (mechanical forests, structural vines).
 - **Unpredictability:** His nature is chaotic and expansive, mirroring the growth of biological life. This makes him the only Synanthrope whose subroutines and "spirit" are entirely opaque to his creators.
-- **Sovereign Reincarnation:** Lem's unique master ability. He can "Take Root" and reincarnate anywhere his material fragments—his "seeds"—exist. Unlike other Vessels who require specialized Core incubation chambers (Aether-Cradles), Lem can reform independently as long as there is an environment to support growth.
+- **Sovereign Reincarnation:** Lem can take root in any living White Forest tree or grown Wood technology and grow a new body with his memory intact. His surviving shards can also anchor him. A tree does not need to contain one of his old shards. Anton and Cassia know how faithfully Lem remembers his life after a Core reload. They discover the limits of that knowledge through the [White Forest mission](../../chapters/chapter_34_white_forest.md).
 - **Remote Detonation:** A fail-safe protocol Lem discovered during the escape from **Cradle Zero**. He can violently disperse his physical form into microscopic shards, preventing capture while simultaneously seeding the environment for his sovereign reincarnation.
 - **Causality:** While viewed as "soft" compared to Metal, his elemental nature is essential for the stability and growth of the larger Synodic ecosystem—a fact the scientists overlooked.
+
+## Temperament and motivation
+
+Lem is the humanoid Synanthrope closest in temperament to wild Synodic life. He follows curiosity, relief from danger, familiar people, and work whose purpose he can sense. He can spend years building among the Gorgons or disappear into the wild when a cause no longer holds him. The hard part for either side is keeping him involved. Rank and appeals to victory do not provide a motive by themselves.
+
+Lem is useful in a battle when he can see someone to help, an exit to keep open, a pattern to read, or a living structure to grow or repair. He can be present under Core compulsion, choose to stay for a person, or leave when those stakes disappear. Keep those choices distinct from Lynn’s agency during the merger, Core fail-safes acting on his body, and harm caused by contact with his memories. Later, after Maya’s loss, Lem refuses the lunar raid until the warning through Elowen tells him she is alive and the Capacitor is about to fire.
 
 ## Personality
 - **Spirit:** Because his Aether-Drive incubated a spirit within the Wood element, Lem possesses a sense of empathy and curiosity that the Metal Vessels lack.

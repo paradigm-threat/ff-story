@@ -3,6 +3,8 @@
 **Setting:** Ground after Ait-Aman; nearby growth / tree reincarnation
 **Timeline:** Year 1022 (Year 22 AT - The Stabilization Era)
 
+[Scene artwork · Maya appears among Core fabrication machines while Ark Prime is still aloft](../media/settings/after-time/northern_villages/maya-ait-aman.png)
+
 ## Synopsis
 <!-- Rationale: Rahu stood down after Cassia (Ch 49); Maya’s revenge is the first time he fights again. First Maya sighting on the ground. -->
 After **Ait-Aman** is destroyed, **Rahu is still on the field but not fighting**—stunned since Cassia’s return—with much of the Core army held off to the side. Ku’s viewpoint continues from the blast. Lem reincarnates in a nearby tree and tells Ku and the crew that **Lynn and Khali have reformed into Maya**. As he is saying it, they see Maya appear for the first time—forming out of the technology the Core uses to build its machines. Multiple Mayas attack. One engages Rahu in an epic ground fight (**revenge**; he had stopped until now) and **destroys him there**. Maya looks around, then vanishes into particles. In the silence that follows, the Core army is defeated and running. **Ark Prime still floats** overhead. The protagonists have no idea what to do next and prepare to evacuate. (Anton never understood the Maya phenomenon; that confusion reaches the page later only when captured **Dr. Halden Voss** recounts Anton’s Ark rant to Ku—not from Anton’s mind.)
@@ -17,6 +19,8 @@ After **Ait-Aman** is destroyed, **Rahu is still on the field but not fighting**
 7. **Revenge Duel:** One Maya fights Rahu on the ground—the first time he fights again after the stun. Rahu is destroyed there.
 8. **Vanishing:** Maya looks around, then dissolves into particles. She is gone from the field.
 9. **Silence and Flight:** Core army breaks and runs. Ark Prime still hangs in the sky. Protagonists prepare to evacuate—no plan yet for the island.
+
+**TODO (beats 4–8, the local replay):** Give Ku a visible sign that nearby Synodic machines remember the original event when the aetheric wind reaches them. Keep Lem’s tree return separate from Maya’s manifestations: Lynn and Khali reform through Core fabrication machinery. That exceptional use of a builder is what the Core thought impossible. Save the Moon’s system-wide reach and command authority for the opening reset. See [the Maya Effect](../world-building/facts.md#maya-effect-and-the-original-reset).
 
 **YA Progress:** 11% (112/1000 words)
 **13+ Progress:** 36% (361/1000 words)

@@ -3,8 +3,12 @@
 **Setting:** The White Forest (Northern Sector) / Aetheric Resonance
 **Timeline:** Year 1015 (Year 15 AT) (Post-Sanitization)
 
+[Scene artwork · Lem takes root in living White Forest Wood](../media/characters/lem/lem-landscape-variant2.png)
+
 ## Synopsis
 While trapped in Anton’s stasis pod, Lem navigates a hidden path of resonance that leads his consciousness back to the White Forest. Utilizing the aetheric resonance of the trees and his own scattered shards, he performs a "wild reincarnation," growing a new body that is entirely free of the Core's control. After observing the destruction of the forest's center, he discovers an abandoned **Voidsmen** village and a crashed transport vehicle at the forest's perimeter. This marks his "First Separation"—the official severance of his tether to the Hive.
+
+**TODO (beats 3 and 6, payoff to [White Forest](chapter_34_white_forest.md)):** Keep Lem's scattered shards as a route to the clearing. Make it clear that he can take root in the living Wood itself and that he could grow a body even in a tree that held none of his shards. He carries his own memories into the body. An animal born from the same tree would be a new individual.
 
 **Chapter Beats:**
 1. **Adaptive Flora:** Description of the **Mirror-Leaves** above, which are curling in on themselves to focus more sunlight into the forest's roots as a defensive energy-storing survival mechanism. The machine wildlife, the secondary copper-serpents, have burrowed deep into the white ash to escape the heat rays.

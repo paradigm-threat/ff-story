@@ -18,7 +18,7 @@ The Core runs a **Gorgon false flag**: berserk striders meant to look unrelated 
 8. **Cassia Returns:** Mid-fight, Cassia comes back to the village. She knows that staying means the Core must destroy her with them.
 9. **Rahu Stunned:** Rahu sees Cassia. He stops fighting. He does not resume until Maya attacks him later (Ch 51).
 10. **False Flag Foiled:** Defense continues under the mitigated Rahu threat. The Core’s Gorgon-and-rescue plan fails.
-11. **Lem Not the Hinge:** Lem does not duel Rahu. No Water-Counter, Triple Synthesis, or stasis cannon victory.
+11. **Lem Not the Hinge:** Lem does not duel Rahu. No Water-Counter, Triple Synthesis, or stasis cannon victory. **TODO (Lem):** The old draft still gives Lem a Water-Counter victory. Keep Rahu standing down when Cassia returns. If Lem needs a decisive job, make it helping evacuees reach cover or recognizing the false flag, without taking Cassia’s turning point.
 
 **YA Progress:** 8% (77/1000 words)
 **13+ Progress:** 51% (506/1000 words)

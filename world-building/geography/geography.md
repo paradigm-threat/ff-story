@@ -7,7 +7,7 @@ In the After Time, the geography of the Earth is defined by environmental devast
 - **The Core's Grid:** The Core uses technical designations (e.g., "Sector 7", "Cradle Zero") which are gradually entering common parlance.
 
 ## Global Shifts (The Great Reconstruction)
-The Moon Cataclysm and the subsequent Great Fry caused catastrophic tectonic shifts and sea-level drops.
+The Great Fry and lunar fracture caused catastrophic tectonic shifts. The broadest initial damage covered northern Alkebulan (Before Time northern Africa) coast to coast and reached beyond it into adjacent continents. Some shelves rose and exposed former seabed, some subsided and flooded, and shallow basins lost water. The landscape continued changing after the event.
 - **The Continental Bridge:** The landmass of **Alkebulan** has merged with Eurasia. The former Mediterranean has vanished, replaced by a hyper-arid basin and high-resonance salt flats.
 - **The Obsidian Heights:** A vast region of jagged, volcanic mountains and radioactive dead zones that serves as a massive heat-sink for the planet. All ancient map names for this area have long been discarded.
 
@@ -64,5 +64,5 @@ Beyond the major sectors, other localized "hotspots" of interest remain:
 - **The Obsidian Peak:** A high-altitude analog listening post used by the resistance to bypass the low-altitude smog interference.
 - **The Red Archipelago:** An isolated island sector rumored to be a "Vault" for non-Synodic biological life.
 - **The Skeleton Coast:** A graveyard of Before Time ships and downed Cradle-Alpha shuttles along the western shore.
-- **Cradle Prime:** The primary data-hub on the remnants of the Shattered Moon.
+- **Cradle Prime:** The primary data hub in the pyramid rooted to a loose slab of the low Shattered Moon.
 - **The Western Wastes:** The ruins of the western continents, largely abandoned by the Core except for automated recycling operations.

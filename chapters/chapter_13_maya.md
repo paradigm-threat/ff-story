@@ -13,8 +13,8 @@ Following the revelation of Lynn's presence, Lem's consciousness merges with her
 4. **The Merger:** The scattered fragments of her form swarm around Lem, merging with him to create a massive, vine-covered figure.
 5. **The Cleave:** Rahu attacks the figure, slicing it in two. 
 6. **Rapid Regrowth:** The halves reform into two smaller, identical entities.
-7. **The Swarm Offensive:** The entities circle and relentlessly strike Rahu. He slices one down only to see it reform into two smaller figures. The two smaller figures continue to feign attacks, distracting Rahu who tries to slice through them but fails. This allows the one larger remaining entity to time its attack during Rahu's distraction.
-8. **Neutralization:** The larger figure lands a crushing blow, knocking Rahu to the ground. His internal fire and sword are extinguished.
+7. **The Swarm Offensive:** The entities circle and relentlessly strike Rahu. He slices one down only to see it reform into two smaller figures. The two smaller figures continue to feign attacks, distracting Rahu who tries to slice through them but fails. This allows the one larger remaining entity to time its attack during Rahu's distraction. **TODO (Lem):** Separate Lynn’s agency from Lem’s involuntary role as anchor. Give his Wood contribution a concrete function such as holding the shared form together or keeping an exit open. Decide what he can feel or refuse from the dreamstate instead of making him choose the attacks.
+8. **Neutralization:** The larger figure lands a crushing blow, knocking Rahu to the ground. His internal fire and sword are extinguished. **TODO (Lem):** Find a way to create the opening Iris needs for stasis without treating the crushing blow as Lem’s combat victory. Preserve the transition into Chapter 14 and decide whether Lynn or the Core squad causes Rahu’s physical defeat.
 9. **The Final Stasis:** Iris orders a final "Stasis" strike. The soldiers fire their electric weapons, leaving Rahu fully paralyzed and defeated.
 **YA Progress:** 27% (268/1000 words)
 **13+ Progress:** 53% (527/1000 words)

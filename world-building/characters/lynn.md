@@ -59,7 +59,7 @@ Lynn was the architect of a long-term information resistance. Knowing the Core w
 ### 5. The Witch Manifestation (Ait-Aman Ground, then Ark Sabotage)
 Near the story's end, after the Iron Pillar burns Ait-Aman, Lem reincarnates nearby and states that **Lynn and Khali have reformed into Maya**. Maya then appears for the first time on the ground—forming out of Core machine-building tech. Multiple Mayas attack; one destroys **Rahu** in an epic ground fight; Maya looks around and vanishes into particles.
 - **Ark Aftermath:** With the Core army routed and Ark Prime still floating, the protagonists prepare to evacuate. The island then unexpectedly blows and crashes. They deduce Rahu was reincarnated aboard, Maya got in somehow, took over the technology, sabotaged it, and crashed the ship. Anton and Core staff evacuate. Later ruins find Rahu and Maya gone.
-- **No Return:** After the ground vanishing and inferred Ark sabotage, **Maya, Lynn, and Khali never appear again** in the story.
+- **Withdrawal:** After the island crashes, Maya withdraws into the aether and has no local influence through the intervening story. The form of her involvement at the ending remains open. See [Maya Effect and the original reset](../facts.md#maya-effect-and-the-original-reset).
 - **The Silent Avenger:** In the Witch form, Maya is a non-verbal, instinctive force of destruction.
 - **Surface Pulse Shield:** The entity maintains a massive electromagnetic surface charge. Upon contact, metal bullets receive a focused pulse that causes them to instantly liquefy or ricochet.
 - **Atmospheric Distortion:** Her presence causes the air to hum with a violent, violet resonance—a "scream" in the Thinking-Link that replaces her voice.

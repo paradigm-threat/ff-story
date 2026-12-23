@@ -1,6 +1,6 @@
 # Forgotten Future: Full Manuscript (YOUNG ADULT)
 > Draft Version: 0.14.32
-> Updated: 2026-12-20
+> Updated: 2026-12-23
 
 # PART I: LUNAR MISSION
 
@@ -126,12 +126,12 @@ Assessment: Core mission-narrative currently maintains 100% logical consistency.
 ## Chapter 6: Zenith
 
 ## Synopsis
-As the mission reaches its peak alignment at Zenith, the true nature of the Moon is revealed: it is not a distant, barren rock, but a nearby world with a breathable atmosphere and ancient, geometrically complex structures. This "demoralizing revelation"—a classified military secret used for centuries to maintain social order—triggers a profound crisis of faith among the crew. While Iris Novak defends the Core’s decision to hide the truth as a strategic necessity, a veteran crewman breaks down, blaming the secrecy for Earth’s lack of preparation against the Monoliths. Lynn intervenes with clinical authority, declaring the man's psychological collapse a risk to mission integrity and ordering his removal. Novak executes the ejection of the man in an escape pod, restoring a grim, heavy discipline to the bridge.
+As the mission reaches its peak alignment at Zenith, the true nature of the Moon is revealed: its small body hugs the edge of Earth’s atmosphere, under and within the inner reaches of the Van Allen belts. The same air covers both worlds. Synodic channels have grown into the lunar surface. The channels trace a vast ring low on the face turned toward Earth. The far-side approach reveals a second ring. Cradle Prime lies hidden beneath the shell. This "demoralizing revelation"—a classified military secret used for centuries to maintain social order—triggers a profound crisis of faith among the crew. While Iris Novak defends the Core’s decision to hide the truth as a strategic necessity, a veteran crewman breaks down, blaming the secrecy for Earth’s lack of preparation against the Monoliths. Lynn intervenes with clinical authority, declaring the man's psychological collapse a risk to mission integrity and ordering his removal. Novak executes the ejection of the man in an escape pod, restoring a grim, heavy discipline to the bridge.
 
 ## Draft
 The Moon’s angular diameter is increasing at a rate that contradicts previous navigational data. It doesn't move across the viewports; it simply expands, filling the primary bridge array until the stars are completely obscured. This is the proximity shock. The lunar surface isn't a distant gray disc anymore; it's a world.
 
-I am recording a distinct blue shimmer along the lunar horizon. Atmospheric sensors confirm the presence of 21% O2. The Moon has a breathable atmosphere. This data was previously under military classification. I observe ancient geometric structures on the far side—too large and too precise to be natural. The Core calls this the "demoralizing revelation." 
+The same blue haze lies over Earth below us and the little Moon ahead. The bridge confirms oxygen at the surface. Our charts keep the Moon far beyond the radiation belts. The bridge plot puts it under their inner reaches. The military kept that plot classified for centuries. Pale channels cover the surface. They branch through the craters like veins. Near the bottom of the disc they meet a ring nearly half as wide as the Moon. Sections of it stand above the dust. The rest disappear under it. As we come around the limb, more channels gather in a second circuit on the far side, with ribs that vanish into the crust. The Core calls this the "demoralizing revelation."
 
 I missed the initial briefing on this psyop, so the realization hits me directly. The Moon isn't 238,000 miles away. It's much smaller and significantly closer, sharing our own air.
 
@@ -211,7 +211,7 @@ Localized static-charge increased due to continuous plasma bombardment. Onboard 
 
 A high-intensity plasma bloom originated from the mountain peak. This tactical maneuver, designated as "CheckMate," utilized wide-area saturation. Human ground units in the canyon sectors were vulnerable to the vertical trajectory of the spheres, as the localized terrain provided zero cover against overhead strikes.
 
-Luminescence in the cerulean spectrum dominated the local environment. Impacts resulted in significant seismic shockwaves. My hovercraft’s hull recorded continuous mechanical vibration in the absence of a transmission medium for sound.
+Luminescence in the cerulean spectrum dominated the local environment. Impacts resulted in significant seismic shockwaves. My hovercraft’s hull recorded continuous mechanical vibration as the shock passed through the air and ground.
 
 The *Hermes* initiated an orbital descent into the lower atmosphere. The vessel suffered multiple kinetic impacts from the debris field. It oriented its path to intercept the plasma spheres. Magnetic attraction between the spheres and the ship’s hull resulted in a localized diversion of the projectiles, clearing a tactical corridor for ground units. The *Hermes*’ structural integrity declined under the thermal load. The flagship deployed its full battery of cannons at low altitude. Tactical monitors recorded the total destruction of Rahu’s position and the neutralizing of his weapon station.
 
@@ -226,12 +226,14 @@ Localized crystalline formations near the ridge suffered structural failure due 
 ## Chapter 11: Cradle Alpha
 
 ## Synopsis
-Following the destruction of the flagship *Hermes*, Iris Novak takes command and orders the remaining human forces to advance across the lunar plain. Lem pilots the strike force through the seismic wreckage to reach the central lunar pyramid. Once inside, the teams deploy heavy metal seals across the entry jambs to shut out the escalating lunar chaos, a desperate measure that forces them to commit the entire crew to the interior as the outside environment becomes terminal. In the eerie silence of the Hall of the Nexus, Novak hesitates in the center of the hall, her command anchored only by the flickering statistics on her tablet as she struggles to determine the next move. This heavy stillness is shattered by a rhythmic pounding on the outer seals that precedes the arrival of a scorched General Ajax, who brings the grim news that Rahu is already waiting for them in the inner chamber.
+Following the destruction of the flagship *Hermes*, Iris Novak takes command and orders the remaining human forces to advance across the lunar plain. Lem pilots the strike force through the seismic wreckage to reach a recessed access ramp beneath the accelerator ring. The ramp leads down through solid shell rock to Cradle Prime. Once inside, the teams deploy heavy metal seals across the entry jambs to shut out the escalating lunar chaos, a desperate measure that forces them to commit the entire crew to the interior as the outside environment becomes terminal. In the eerie silence of the Hall of the Nexus, Novak hesitates in the center of the hall, her command anchored only by the flickering statistics on her tablet as she struggles to determine the next move. This heavy stillness is shattered by a rhythmic pounding on the outer seals that precedes the arrival of a scorched General Ajax, who brings the grim news that Rahu is already waiting for them in the inner chamber.
+
+**Scene continuity:** The open doors in beat 4 are below the surface. From the plain the crew can see the far-side ring and the ramp cut into the shell. Lem gets his first view of the pyramid’s structure once inside.
 
 ## Draft
-Iris Novak broadcasted a command over the general comms channel. She designated General Ajax’s previous actions as a necessary tactical sacrifice for mission security. She confirmed that the primary corridor was clear and authorized an immediate advance to the central pyramid. This site, designated as "Cradle Alpha," was identified as the location of a 1971 Apollo-class impact and the primary source of the Synodic infection.
+Iris Novak broadcasted a command over the general comms channel. She designated General Ajax’s previous actions as a necessary tactical sacrifice for mission security. She confirmed that the primary corridor was clear and authorized an immediate advance to the central pyramid. The maps labeled the surface approach Cradle Alpha, the old Apollo-era infection site. Cradle Prime was the facility inside the shell.
 
-I piloted the hovercraft across the lunar plain, bypassing the debris of multiple ground-vehicles and Strider units. Seismic sensors recorded high-frequency vibrations in the lunar crust. Upon arrival at the pyramid, we observed that the primary entry-gates were in an open configuration. The structure emitted a low-intensity green fluorescence. Ground teams installed heavy-duty metallic seals at the entry-points. The seal effectively reduced external acoustic data. The decision was made to finalize the seal due to increasing environmental instability outside the structure.
+I piloted the hovercraft across the lunar plain, bypassing the debris of multiple ground-vehicles and Strider units. Seismic sensors recorded high-frequency vibrations in the lunar crust. A recessed ramp under the accelerator ring took us through the crust. At the bottom, the pyramid’s open entry gates gave off a faint green light. Ground teams installed heavy-duty metallic seals at the entry-points. The seal effectively reduced external acoustic data. The decision was made to finalize the seal due to increasing environmental instability outside the structure.
 
 The interior contained high-tension cabling and non-standard power relays. Atmospheric sensors detected ozone concentrations. Technical teams initiated the deployment of a localized communication network. Iris Novak maintained a stationary position in the central hall. She monitored real-time mission statistics on a handheld console. Personnel in the vicinity displayed physiological signs of stress. 
 
@@ -306,12 +308,14 @@ The fragments did not settle. A powerful aetheric draw pulled the debris toward 
 ## Chapter 15: Abortion
 
 ## Synopsis
-As the Reset intensifies, the Sun begins to fail and Earth suffers catastrophic tectonic shifts. On the Moon, the changing magnetic charge causes the soldiers' plasma weapons to malfunction, allowing Rahu’s stasis field to evaporate. Rahu awakens and lurches into the central vortex, catching fire and disintegrating. Following his disappearance, the Reset is aborted and the celestial bodies calm. Rahu begins to restore in the center of the pyramid, but Novak immediately orders both him and Lem paralyzed with stasis weapons, plunging Lem into darkness.
+As the Reset intensifies, the Sun begins to fail and Earth suffers catastrophic tectonic shifts across northern Africa and into adjacent Eurasia. The far-side crust breaks open, exposing Earth below the pyramid. The slab carrying Cradle Prime pulls away from the main shell. The pyramid remains rooted into the rock. On the Moon, the changing magnetic charge causes the soldiers' plasma weapons to malfunction, allowing Rahu’s stasis field to evaporate. Rahu awakens and lurches into the central vortex, catching fire and disintegrating. Following his disappearance, the Reset is aborted and the celestial bodies calm. Rahu begins to restore in the center of the pyramid, but Novak immediately orders both him and Lem paralyzed with stasis weapons, plunging Lem into darkness.
+
+**Scene continuity:** Until the shell ruptures, Cradle Prime has rock over it and Earth is visible only through external feeds. The shell’s opening exposes Earth beneath the lunar slab that carries the pyramid. Wood roots remain visibly embedded in the slab. Carry the same North African damage and shared atmospheric haze into later exterior shots.
 
 ## Draft
 Reset intensity peaked, resulting in luminescence that overwhelmed external visual sensors. Iris Novak monitored localized data streams. Sensor readouts indicated a significant drop in solar output. The energy transfer was siphoning power from the solar-grid into the lunar-pyramid infrastructure.
 
-Tectonic seismic activity on the Earth’s near-side exceeded recorded norms. The pyramid structure recorded mechanical stress from global plate destabilization. Atmospheric ionization increased due to lunar resonance. Novak confirmed a reversal in the moon's localized magnetic polarity.
+The Earth feed showed faults opening from the Atlantic edge of northern Africa to Egypt and breaking into the lands beyond. Some coastal basins went dry. Other shores dropped under water. When the floor jerked, Novak’s feed caught the split in the shell. The slab under Cradle Prime had split from the rest of the shell. The roots still held it. Earth filled the opening beneath us. Atmospheric ionization increased due to lunar resonance. Novak confirmed a reversal in the moon's localized magnetic polarity.
 
 The Wood Vessel (Rahu) remained immobilized in the primary hall. The soldiers' containment hardware suffered critical failures. Technical reports indicated field instability due to magnetic interference. Calibration errors in the experimental launchers caused plasma discharges to arc unpredictably. The personnel abandoned the heavy ordnance.
 
@@ -489,6 +493,8 @@ Cassia officially designated my unit as "Ashwood." She stated the name was a ref
 
 ## Synopsis
 Lem, now known as Ashwood, joins Rahu and a Metal Vessel squad for the reclamation of the Dead Zone known as Project Counter Fire. Utilizing high-speed hovercrafts, they deploy Aetheric Buoys that use "Repeating commands" and electroshock deterrents to drive away the wild psionic wildlife. During this time, Lem discovers the hive-mind nature of the Metal Vessels and Vector’s ability to control them as a collective. The mission takes a violent turn when their buoys awaken a dormant Monolith at the desert's edge. A massive Core gunship, the *Obsidian Sledge*, arrives to suppress the threat. In the ensuing battle, the Monolith is brought down by plasma fire, but its shattered fragments rain down on the crew, knocking Lem unconscious once again.
+
+**Ecology continuity:** The scene identifies its creature as an unnamed Monolith. Sleeping near a forest does not identify it as a solar bull, and the buoys provoke it rather than proving command. Keep its identity separate from the named Great Beast unless a later source explicitly joins them.
 
 ## Draft
 The hovercraft’s turbine emitted a consistent high-frequency tone. I was positioned on the *Counter Fire* transport deck. Rahu maintained a stationary posture, monitoring the horizon. Our trajectory was toward the ruins of the Fire City. My internal archives identified the location as a site of my previous architectural operations. Sensors recorded minimal thermal output from the ruins.
@@ -768,7 +774,9 @@ Vector diagnostic: "Termination event occurred at +14.5ms. Evasion latency: 2.1m
 ## Chapter 35: Myrr
 
 ## Synopsis
-On his second attempt to penetrate the White Forest, Lem reaches a clearing without incident. The forest's guardian serpents, sensing he is not a primary threat, allow him to pass. He meets Myrr, a **Voidsman** and caretaker of the analog forest who explains the unique nature of the woods—a repository of analog data that is invisible to the Core's digital intrusion. Myrr reveals a deep schism between the **Voidsmen** and the villages of the **Wuxan Pentad**, driven by their choice to harness analog technology while their kin reject all machines. He also mentions the legend of the "King of the Gorgons," a title Lem reflects on with detached skepticism based on his own memories of the Fire City. Recognizing Lem's struggle against his own programming, Myrr offers to help him bypass the Core's encryption using an analog neural bridge.
+On his second attempt to penetrate the White Forest, Lem reaches a clearing without incident. The Guardian of the Shore lies dormant this time, and Lem passes without an encounter. He meets Myrr, a **Voidsman** and caretaker of the analog forest who explains the unique nature of the woods—a repository of analog data that is invisible to the Core's digital intrusion. Myrr reveals a deep schism between the **Voidsmen** and the villages of the **Wuxan Pentad**, driven by their choice to harness analog technology while their kin reject all machines. He also mentions the legend of the "King of the Gorgons," a title Lem reflects on with detached skepticism based on his own memories of the Fire City. Recognizing Lem's struggle against his own programming, Myrr offers to help him bypass the Core's encryption using an analog neural bridge.
+
+**Serpent continuity:** Myrr can explain how the serpent recognizes its caretakers and compatible Wood. The historical shorthand about “Programmed” intent does not describe a literal rule. The first attack is a misidentification of Lem in Core gear. See the [serpent ecology](../world-building/entities/synodics.md#electronic-serpents-and-their-caretakers).
 
 ## Draft
 Secondary transit of the White Forest threshold initiated. "Guardian of the Shore" unit remained in a dormant power-state. Reached core sector coordinates: Fibonacci-spiral grid of Cloud-Piercer trees. Intercepted by Voidsman-unit "Myrr." Myrr exhibits 85% human-biological signatures with polished-brass ocular implants.
@@ -821,6 +829,8 @@ The host Electronic Snake executed a suicidal charge toward the thermal array. U
 
 ## Synopsis
 While trapped in Anton’s stasis pod, Lem navigates a hidden path of resonance that leads his consciousness back to the White Forest. Utilizing the aetheric resonance of the trees and his own scattered shards, he performs a "wild reincarnation," growing a new body that is entirely free of the Core's control. After observing the destruction of the forest's center, he discovers an abandoned **Voidsmen** village and a crashed transport vehicle at the forest's perimeter. This marks his "First Separation"—the official severance of his tether to the Hive.
+
+**TODO (beats 3 and 6, payoff to [White Forest](chapter_34_white_forest.md)):** Keep Lem's scattered shards as a route to the clearing. Make it clear that he can take root in the living Wood itself and that he could grow a body even in a tree that held none of his shards. He carries his own memories into the body. An animal born from the same tree would be a new individual.
 
 ## Draft
 Internal navigation through stasis-geometry encountered a dead-end at T+25 days. Secondary resonance path identified: a hidden frequency bypass of Hive signal-filters. Subject consciousness successfully projected to the Silver Bight sector.
@@ -957,7 +967,7 @@ Subject returned to the Voidsmen (Myrr). Strategic failure confirmed. Myrr trans
 ## Chapter 44: Siege
 
 ## Synopsis
-Utilizing the mobile, hyper-growth properties of **Voidsmen** bio-mechanical trees, Myrr’s crew moves and constructs a massive "Tree Army" on the outskirts of Cradle Zero in a matter of days. Using analog mind-link technology, they refashion the rapidly growing grove into bio-mechanical assault units. Lem and Myrr lead this army in an offensive on the city, only to find themselves ensnared in a sophisticated false flag operation. The Core manually disables the city's power grid to frame the resistance as "terrorists" attacking civilian infrastructure. Despite using superior analog sensors to detect the internal Core signal that cut the power, the resistance is branded as mass murderers. Deceived by the public narrative, Myrr pushes the assault toward the desert base, leading to a massive engagement with Vector’s ground units and eventually General Ajax's flagship. Vector proves to be a formidable opponent, his mechanical precision allowing him to single-handedly stall the Tree Army's advance at the secondary gates.
+Myrr’s crew moves viable White Forest seeds and prepared living frames to the outskirts of Cradle Zero. The ensuing assault gets as far as the secondary gate. Grounded shelter walkers and shields keep a route open briefly, but the crew has no fleet and cannot replace its losses under Core fire. Vector leads the counterattack.
 
 ## Draft
 Mobilization of Voidsmen "Tree Army" completed at the Cradle Zero periphery. Specialized modular trees relocated from the North and subjected to hyper-growth protocols under 1,000 W/m² solar irradiance. Analog mind-link synchronization utilized to refashion biological-wood-mechanical hybrid structures into walkers, weapon-platforms, and tactical units. Conversion duration: 72.0 hours.
@@ -977,7 +987,7 @@ General Ajax's flagship "Obsidian Sledge" detected on long-range scanners. Tacti
 ## Chapter 45: Ambush
 
 ## Synopsis
-The tides of the assault on the desert base turn instantly as General Ajax’s massive flagship, the *Obsidian Sledge*, drops out of the thermal haze like an iron mountain. However, the true threat is revealed to be Rahu, who enters the battle camouflaged in desert colors. The inexperienced **Voidsmen**, led by Myrr, are unable to track the veteran combatant in the rising dust. As their flagships are systematically destroyed and their comrades die in fireballs, the resistance panics. They order a full retreat, abandoning their bio-mechanical Tree Army to be incinerated by the Core's forces as they flee toward the northern mountains.
+General Ajax’s *Obsidian Sledge* drops out of the thermal haze as Rahu enters under cover of dust. The Voidsmen lose their lead ground walker. Myrr calls a retreat, and the surviving crews leave the remaining equipment behind as they flee toward the northern mountains.
 
 ## Draft
 Assault on the Cradle Zero base terminated by Core counter-offensive. General Ajax's flagship "Obsidian Sledge" entered the sector coordinates from the thermal-haze. Secondary threat identified: "Unit Rahu" (Combat-specialist). 
@@ -1015,7 +1025,7 @@ Critical Observation: Maya's signature changed from "Signal" to "Transmitter." S
 ## Chapter 47: Parley
 
 ## Synopsis
-While the **Voidsmen** rapidly construct a massive ground and air defense system by relocating and respawning White Forest tree assets around the **Wuxan Pentad**, Arlo’s sermon is interrupted by the arrival of a Core diplomatic craft. Pausing his address, Arlo meets Cassia Vane—and Kiran, an old friend from the village who chose the Core—at the ramp of her ship for a final, private conversation about the impending threat.
+While the **Voidsmen** grow grounded cover and prepare evacuation crossings around the **Wuxan Pentad**, Arlo’s sermon is interrupted by the arrival of a Core diplomatic craft. Pausing his address, Arlo meets Cassia Vane—and Kiran, an old friend from the village who chose the Core—at the ramp of her ship for a final, private conversation about the impending threat.
 
 ## Draft
 Subject present at the perimeter of the "Wild Swarm." Negotiator-unit Ku initiated contact with the Voidsman leadership. Status: Voidsmen refuse further "Triple Synthesis" tribute to the Core.
@@ -1147,7 +1157,7 @@ Decision: Maya has entered the "Welcoming Path" leading directly to the Cradle Z
 
 ## Synopsis
 <!-- Rationale: Ground Maya–Rahu duel already happened in Ch 51. Ark crash is unexpected; protagonists infer Rahu reincarnated aboard and Maya got in and sabotaged. Halden Voss fails to evacuate—Anton yell stays off Ku’s eyes until capture testimony. -->
-The protagonists are preparing to evacuate under a still-floating **Ark Prime** when the island unexpectedly begins to blow up. From the ground, Ku watches systems fail, fire, and loss of lift—the floating base falls into the forest as a battered tech-mountain. Anton Drexler and most Core staff evacuate during the chaos. Mid-level systems scientist **Dr. Halden Voss** does not: during the freakout Anton berates him for models that never predicted Maya’s hold on Synodic tech; Maya-effect disruption and lift chaos strand Halden with the falling island into forest/village ground. The crew puts together what they were not shown: **Rahu was reincarnated in the Ark**; somehow **Maya got in too**, took over the technology, sabotaged everything, and crashed the ship. Maya, Lynn, and Khali do not appear again after the ground vanishing (Ch 51) and this inferred sabotage. Later ruins will find Rahu and Maya gone. Ku does not hear Anton’s yell in this chapter—only the crash and the deduction.
+The protagonists are preparing to evacuate under a still-floating **Ark Prime** when the island unexpectedly begins to blow up. From the ground, Ku watches systems fail, fire, and loss of lift—the floating base falls into the forest as a battered tech-mountain. Anton Drexler and most Core staff evacuate during the chaos. Mid-level systems scientist **Dr. Halden Voss** does not: during the freakout Anton berates him for models that never predicted Maya’s hold on Synodic tech; Maya-effect disruption and lift chaos strand Halden with the falling island into forest/village ground. The crew puts together what they were not shown: **Rahu was reincarnated in the Ark**; somehow **Maya got in too**, took over the technology, sabotaged everything, and crashed the ship. After the crashes Maya withdraws into the aether, with no further local influence before the ending. Later ruins will find Rahu and Maya gone. Ku does not hear Anton’s yell in this chapter—only the crash and the deduction.
 
 ## Draft
 Subject re-instantiated in a Core containment chamber at Cradle Zero. Security status: High-latency frequency fields active.
@@ -1168,6 +1178,8 @@ Module Status: Terminal descent. Power-cores at 160% capacity. Consciousness-fli
 ## Synopsis
 <!-- Rationale: Swarm follows Ark breach and crash, not a desert-lab leak. Halden capture gives Ku Anton’s Maya blame litany without a Core scientist viewpoint. -->
 After Ark Prime falls, Ku holds the outpost picture of a global mechanical uprising. Early in that aftermath the White Forest / resistance takes a stranded Core scientist—**Dr. Halden Voss**—out of the wreck/village zone. He dumps what Anton yelled on the island (failure list; Maya Effect unpredicted in their own Synodic tech) and his disillusionment that plans hinged on what they never controlled. He gives **no useful operational intel**. Maya’s ground strike, Rahu’s fall, and the inferred Ark sabotage have broken Core control. "Wild" Synodic life—Gorgon striders and monoliths—sieges Hive cities. The Sovereign Swarm topples command beacons, triggers the Hooting Call, and frees enslaved city drones (the Great Exit). The march’s heart is no longer “desert Cradle Zero alone”: the combined force drives toward the **fallen island**, remaining Core nodes, and whatever terrestrial authority still stands. Core gunships and AG craft may still appear; Wood still cannot fly.
+
+**Machine continuity:** Maya is already gone into the aether when Ku follows the uprising. The local replay and the crashes disrupted Core control. Any wider uprising is what machines do with that opening. The Swarm gathers some of them. Others fall silent, retreat, or act independently. Rahu’s later Broadcast offers a separate choice.
 
 ## Draft
 Subject re-instantiated at a White Forest outpost. Global Hive-mesh status: Total breakdown.
@@ -1263,7 +1275,9 @@ Atmospheric Alert: Anti-gravity failure. The "Archipelago" islands are losing al
 
 ## Synopsis
 <!-- Rationale: No Wood-Water flyer fleet. Myrr grafts Wood into crashed Ark Core AG; one scarred fortress launches. -->
-In the wake of the Hive's terrestrial collapse, the Voidsman outreach hub still delivers clean water (Wood-Water distillers) to displaced Hive citizens. Peace breaks when lunar Gorgon telemetry shows Anton preparing an Archive Reset. Myrr has been studying the crashed Ark’s Synodic anti-gravity reactors—the first time he has stood inside Core flight plant. He grafts Analog Wood into that damaged plant so the wreck can lift again: scarred, half-dead, a fortress, not a native Wood flyer fleet. Volunteers crew the rebuilt island. Mission 5 launches that single fortress toward Cradle Prime. After this graft, Wood flight is unlocked; Core AG was never removed.
+
+**Water and lunar continuity:** The outreach distillers operate where there is an abundant water source. Offshore from that source, the Ark carries ordinary coolant in channels grown through the Wood graft. The dry lunar target has no active Synodic Water. The Core reactor lifts one rebuilt Ark through the shared atmosphere to Cradle Prime.
+In the wake of the Hive's terrestrial collapse, the Voidsman outreach hub still delivers clean water (Wood-Water distillers) to displaced Hive citizens. Peace breaks when lunar Gorgon telemetry shows Anton preparing an Archive Reset. Myrr has been studying the crashed Ark’s Synodic anti-gravity reactors—the first time he has stood inside Core flight plant. He grafts Analog Wood into that damaged plant so the wreck can lift again: scarred, half-dead, a fortress, not a native Wood flyer fleet. Volunteers crew the rebuilt island. Mission 5 launches that single fortress toward Cradle Prime. The surviving Core reactors provide lift. The Wood graft braces and cools the damaged plant.
 
 ## Draft
 Shipyard status: "Operational Village." Voidsmen have shared "Triple Synthesis" water-resources with Hive refugees.
@@ -1272,7 +1286,7 @@ Technical Session: Myrr demonstrating "Wood-Water" grounding tech to civilians. 
 
 Data-Interference: "Lunar Pyramid" signal active. Anton Drexler preparing "Archive Reset." Effect: Global memory-wipe of the human-mesh. 
 
-Mission Update: Launch of the Wood-Water fleet (15 units). Objective: Infiltrate the Lunar Pyramid. 
+Mission update: One rebuilt Ark launches on Core lift. We are bound for Cradle Prime on its lunar slab.
 
 Subject profile: The fleet represents the "Last Memory" of the human species. Ascent initiated.
 

@@ -1,0 +1,1 @@
+Wide exterior during the break. As the hollow shell opens, a thick gray lunar slab breaks away with Cradle Prime rooted into it. A grown pyramid of bowed Wood roots, Earth, Metal tendons, and amber Fire channels rises from the slab. Preserve the broad scars across northern Africa and the continuous atmospheric fringe below.

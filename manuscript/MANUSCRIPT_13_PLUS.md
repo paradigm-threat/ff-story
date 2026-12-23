@@ -1,6 +1,6 @@
 # Forgotten Future: Full Manuscript (13 PLUS)
 > Draft Version: 0.14.32
-> Updated: 2026-12-20
+> Updated: 2026-12-23
 
 # PART I: LUNAR MISSION
 
@@ -157,12 +157,12 @@ By the time we hit high orbit, the ship was a silent tomb of preparation. The so
 ## Chapter 6: Zenith
 
 ## Synopsis
-As the mission reaches its peak alignment at Zenith, the true nature of the Moon is revealed: it is not a distant, barren rock, but a nearby world with a breathable atmosphere and ancient, geometrically complex structures. This "demoralizing revelation"—a classified military secret used for centuries to maintain social order—triggers a profound crisis of faith among the crew. While Iris Novak defends the Core’s decision to hide the truth as a strategic necessity, a veteran crewman breaks down, blaming the secrecy for Earth’s lack of preparation against the Monoliths. Lynn intervenes with clinical authority, declaring the man's psychological collapse a risk to mission integrity and ordering his removal. Novak executes the ejection of the man in an escape pod, restoring a grim, heavy discipline to the bridge.
+As the mission reaches its peak alignment at Zenith, the true nature of the Moon is revealed: its small body hugs the edge of Earth’s atmosphere, under and within the inner reaches of the Van Allen belts. The same air covers both worlds. Synodic channels have grown into the lunar surface. The channels trace a vast ring low on the face turned toward Earth. The far-side approach reveals a second ring. Cradle Prime lies hidden beneath the shell. This "demoralizing revelation"—a classified military secret used for centuries to maintain social order—triggers a profound crisis of faith among the crew. While Iris Novak defends the Core’s decision to hide the truth as a strategic necessity, a veteran crewman breaks down, blaming the secrecy for Earth’s lack of preparation against the Monoliths. Lynn intervenes with clinical authority, declaring the man's psychological collapse a risk to mission integrity and ordering his removal. Novak executes the ejection of the man in an escape pod, restoring a grim, heavy discipline to the bridge.
 
 ## Draft
 The Moon didn't just grow; it colonized the sky. It didn’t drift through the viewports like it belonged in a textbook; it simply lunged forward, expanding in a silent, silver explosion that swallowed the stars. One moment we were in transit, and the next, the lunar surface was a landscape of jagged peaks and shadowed craters that felt close enough to touch. Then I saw it—a thin, ethereal rim of sapphire light hugging the curve of the horizon. It was a shimmer of oxygen, a living breath where there should have been only the vacuum of space.
 
-Below us, the "craters" began to reveal their true shapes. They weren't just impacts; they were the foundations of colossal, ancient cities—white mineral spires and dark alloy monoliths that spanned the dust-choked plains in a geometric grid of impossible scale. I felt the shock hit the bridge like a physical wave. I hadn’t been in the briefing room when they explained the "demoralizing revelation." I was seeing it for the first time: the Moon wasn't a distant satellite. It was a neighbor. A twin. And someone had been lying to us for a very, very long time.
+I could still make out the craters from the classroom charts. Veins threaded their rims and forked across the grey plains. Near the bottom of the Moon they came together in a ring nearly half as wide as the whole disc. Its ribs rose out of the dust in one place and sank below it in another. As we rounded the limb, I saw a second circle. Its branches disappeared into stone. There was nothing above the ring but dust. I felt the shock hit the bridge like a physical wave. I hadn’t been in the briefing room when they explained the "demoralizing revelation." I was seeing it for the first time: the Moon fit inside the blue edge of Earth’s sky. The same air made both rims blur. And someone had been lying to us for a very, very long time.
 
 The bridge grew cold with a silence that felt heavier than the gravity pulling at the ship. I watched an older crewman at the auxiliary navigation console. His fingers weren't moving. He was staring at the viewport with eyes that were too wide, reflecting the silver glow of the world outside. "Two hundred thousand miles," he whispered, his voice cracking. "They told us it was a dead rock at the edge of the sky. They let us feel safe behind a wall of distance that never existed."
 
@@ -176,7 +176,7 @@ Novak flinched, but she didn't have to answer. The air sharpened as Lynn stepped
 
 She didn't wait for a rebuttal. She cited Article 92 and ordered his immediate ejection. Novak didn't say a word as she guided the trembling man toward the corridors. I watched the viewport until I saw the spark of the escape pod—a single, lonely star falling away from us, back toward the Earth he felt he had lost.
 
-"Stations," Lynn barked. The bridge snapped back to life, but the sound was different now. It was the sound of a crew that had been broken and then forced back together, hard and silent as the mineral cities waiting for us below. We were at Zenith, and the only way left was down.
+"Stations," Lynn barked. The bridge snapped back to life, but the sound was different now. It was the sound of a crew that had been broken and then forced back together, hard and silent as the second ring waiting for us below. We were at Zenith, and the only way left was down.
 
 ---
 
@@ -240,7 +240,7 @@ The formation ground to a halt. Below us, the plain stretched out—a vast, flat
 
 Rahu.
 
-He was wreathed in a fire so bright it seemed to burn the very vacuum around him. From his perch on the mountain, he operated a massive plasma array—a god-machine that rained an unlimited barrage of white-hot plasma down onto the plain. They weren't just attacks; they were erasures. Any unit that stepped out into the open was met with a hail of arcing fire that turned the regolith into glass. 
+He was wreathed in a fire so bright it bleached the haze around him. From his perch on the mountain, he operated a massive plasma array—a god-machine that rained an unlimited barrage of white-hot plasma down onto the plain. They weren't just attacks; they were erasures. Any unit that stepped out into the open was met with a hail of arcing fire that turned the regolith into glass.
 
 The ground forces were pinned, the comms suddenly a cacophony of overlapping reports and static-filled screams. We were trapped in a perfect kill zone.
 
@@ -256,11 +256,11 @@ The ground forces were pinned, the comms suddenly a cacophony of overlapping rep
 The assault on the lunar base reaches a desperate bottleneck as Rahu, entrenched atop a jagged mountain spire, unleashed a relentless bombardment of blue plasma spheres that pins the human fleet behind a protective ridge. The open plain leading to the objective becomes a killing floor, and as Rahu executes the wide-area "CheckMate" strike, the exposed ground forces find themselves caught in steep canyons with no overhead cover. In a final, decisive maneuver, the flagship *Hermes* breaks its orbital station and plunges into the lower atmosphere, utilizing its massive hull to magnetically divert thousands of converging plasma spheres away from the ground units. As the *Hermes* sustains critical damage, it unleashes a final, devastating volley from its cannons, disintegrating Rahu and his weapon station in a networked explosion of light. The chapter concludes with a massive thermal discharge as the flagship and the mountain peak are consumed in an incandescent bloom, clearing the path forward at a monumental cost.
 
 ## Draft
-The plain before the central pyramid was a killing floor of open dust. On a spire of jagged rock above the target, a silhouette of molten light—the one the news had named 'Prometheus'—orchestrated the defense. He didn't just fire; he commanded the heavens themselves. Blue spheres of plasma arched downward in a continuous, graceful rain, each one seeking out the metal heart of a hovercraft. We were pinned, our vehicles groaning as the static charge from the Moon's ancient defenses filled the air with a hum that set my teeth on edge. This was the trial—the sky itself rejecting our presence.
+Open dust stretched between us and the buried entrance under the far-side ring. On a spire of jagged rock above the target, a silhouette of molten light—the one the news had named 'Prometheus'—orchestrated the defense. He didn't just fire; he commanded the heavens themselves. Blue spheres of plasma arched downward in a continuous, graceful rain, each one seeking out the metal heart of a hovercraft. We were pinned, our vehicles groaning as the static charge from the Moon's ancient defenses filled the air with a hum that set my teeth on edge. This was the trial—the sky itself rejecting our presence.
 
 The second trial was the terror that threatened to consume the men. Over the comms, I heard the breaking of spirits—voices that had been disciplined for years fighting back waves of raw, jagged panic as they looked upon the impossible reality of the Moon. Suddenly, a blinding bloom of plasma erupted from the peak—a move the tactical monitors labeled "CheckMate." The sky became a ceiling of fire, trapping the fleet in the canyons with no path of retreat.
 
-The choice of the *Hermes* was not a calculation of numbers, but of souls. General Ajax brought the flagship down, a silver mountain descending into the lower atmosphere with a roar that transcended the vacuum. It was the physical manifestation of Earth’s resolve, a shield made of titanium and human courage. Thousands of plasma spheres, drawn by the ship’s massive presence, converged on the hull in a blue-white frenzy. The *Hermes* didn't just fall; it offered itself.
+The choice of the *Hermes* was not a calculation of numbers, but of souls. General Ajax brought the flagship down, a silver mountain descending into the lower atmosphere with a roar that carried through the shared air. It was the physical manifestation of Earth’s resolve, a shield made of titanium and human courage. Thousands of plasma spheres, drawn by the ship’s massive presence, converged on the hull in a blue-white frenzy. The *Hermes* didn't just fall; it offered itself.
 
 As the flagship cleared the sky, its final volley was a chorus of fire. I watched through the cockpit viewports as the mountain peak was consumed by the ship's cannons. Rahu—or the thing that looked like him—was lost in the incandescent bloom, the ancient weapon station disintegrating into the grey dust. The collision was a thermal discharge that bleached the world, leaving a silence that was more terrifying than the noise of the battle.
 
@@ -269,12 +269,14 @@ As the flagship cleared the sky, its final volley was a chorus of fire. I watche
 ## Chapter 11: Cradle Alpha
 
 ## Synopsis
-Following the destruction of the flagship *Hermes*, Iris Novak takes command and orders the remaining human forces to advance across the lunar plain. Lem pilots the strike force through the seismic wreckage to reach the central lunar pyramid. Once inside, the teams deploy heavy metal seals across the entry jambs to shut out the escalating lunar chaos, a desperate measure that forces them to commit the entire crew to the interior as the outside environment becomes terminal. In the eerie silence of the Hall of the Nexus, Novak hesitates in the center of the hall, her command anchored only by the flickering statistics on her tablet as she struggles to determine the next move. This heavy stillness is shattered by a rhythmic pounding on the outer seals that precedes the arrival of a scorched General Ajax, who brings the grim news that Rahu is already waiting for them in the inner chamber.
+Following the destruction of the flagship *Hermes*, Iris Novak takes command and orders the remaining human forces to advance across the lunar plain. Lem pilots the strike force through the seismic wreckage to reach a recessed access ramp beneath the accelerator ring. The ramp leads down through solid shell rock to Cradle Prime. Once inside, the teams deploy heavy metal seals across the entry jambs to shut out the escalating lunar chaos, a desperate measure that forces them to commit the entire crew to the interior as the outside environment becomes terminal. In the eerie silence of the Hall of the Nexus, Novak hesitates in the center of the hall, her command anchored only by the flickering statistics on her tablet as she struggles to determine the next move. This heavy stillness is shattered by a rhythmic pounding on the outer seals that precedes the arrival of a scorched General Ajax, who brings the grim news that Rahu is already waiting for them in the inner chamber.
+
+**Scene continuity:** The open doors in beat 4 are below the surface. From the plain the crew can see the far-side ring and the ramp cut into the shell. Lem gets his first view of the pyramid’s structure once inside.
 
 ## Draft
 "Advance," Iris Novak’s voice cut through the static, steady and absolute. "For the world we left behind. Do not stop."
 
-We drove across the vibrating lunar plain, the ground singing beneath our treads. We reached the pyramid—a windowless monolith of geometric precision. 
+We drove across the vibrating lunar plain, the ground singing beneath our treads. A ramp below the ring took us into the rock. We reached the pyramid’s open doors at the bottom.
 
 Once inside, the ground teams deployed heavy metal seals across the entry jambs and locked the plates into position. The sound of the moon's destructive chaos outside was muffled by the seal. We were inside, and the environment outside had become too unstable to leave anyone behind.
 
@@ -419,10 +421,12 @@ The pillar of light expanded, its luminosity blinding. The pyramid began to vibr
 ## Chapter 15: Abortion
 
 ## Synopsis
-As the Reset intensifies, the Sun begins to fail and Earth suffers catastrophic tectonic shifts. On the Moon, the changing magnetic charge causes the soldiers' plasma weapons to malfunction, allowing Rahu’s stasis field to evaporate. Rahu awakens and lurches into the central vortex, catching fire and disintegrating. Following his disappearance, the Reset is aborted and the celestial bodies calm. Rahu begins to restore in the center of the pyramid, but Novak immediately orders both him and Lem paralyzed with stasis weapons, plunging Lem into darkness.
+As the Reset intensifies, the Sun begins to fail and Earth suffers catastrophic tectonic shifts across northern Africa and into adjacent Eurasia. The far-side crust breaks open, exposing Earth below the pyramid. The slab carrying Cradle Prime pulls away from the main shell. The pyramid remains rooted into the rock. On the Moon, the changing magnetic charge causes the soldiers' plasma weapons to malfunction, allowing Rahu’s stasis field to evaporate. Rahu awakens and lurches into the central vortex, catching fire and disintegrating. Following his disappearance, the Reset is aborted and the celestial bodies calm. Rahu begins to restore in the center of the pyramid, but Novak immediately orders both him and Lem paralyzed with stasis weapons, plunging Lem into darkness.
+
+**Scene continuity:** Until the shell ruptures, Cradle Prime has rock over it and Earth is visible only through external feeds. The shell’s opening exposes Earth beneath the lunar slab that carries the pyramid. Wood roots remain visibly embedded in the slab. Carry the same North African damage and shared atmospheric haze into later exterior shots.
 
 ## Draft
-The light of the Restoration was a physical weight, a blinding whiteness that bleached the world of detail. Novak’s presence was a lone shadow against the brilliance, her sensors singing a warning—the Sun itself was fading, its ancient fire being siphoned into the foundations of the Moon like a candle in a gale. Through the cathedral-like ceiling of the pyramid, I saw the Earth shudder. The side facing us glowed with the friction of shifting continents, a slow-motion transformation on a planetary scale. It was the birth of a new world, paid for in the currency of the old.
+The light of the Restoration was a physical weight, a blinding whiteness that bleached the world of detail. Novak’s presence was a lone shadow against the brilliance, her sensors singing a warning—the Sun itself was fading, its ancient fire being siphoned into the foundations of the Moon like a candle in a gale. On Novak’s feed the ground opened. Beyond the edge of the broken shell I saw Earth directly below the pyramid. A band of dust stretched across northern Africa and into the lands beyond the Mediterranean. Cradle Prime lurched with the slab beneath it. I saw the roots flex where they disappeared into the rock. The ground kept moving on the screen after the chamber went quiet.
 
 Rahu lay broken in the center of the hall, held by the dying embers of Novak’s stasis field. The soldiers’ weapons began to fail, their plasma bolts arcing wildly toward the ground as the very magnetic poles of the Moon inverted. The field evaporated with a sound like tearing silk, the energy dissipating into the stone floor.
 
@@ -510,7 +514,7 @@ Within the base’s overgrown heart, I found the bio-mechanical cradle that had 
 
 The world I stepped into was unrecognizably magnificent. Giant monoliths stood as sentinels against the ash-choked horizon, their surfaces etched with the chaotic geometry of the new era. The Gorgons—no longer the mute weapons I remembered from the Lunar campaigns—moved with a terrifying, collective purpose. They were harvesting the remains of the old world’s energy infrastructure, dragging massive cables through the red sand to power their rising spires.
 
-The Moon Cataclysm had severed the Core’s direct control over the Synodic life on Earth. Left to their own devices, the Gorgons had evolved. They were power-starved and destitute, but they were sovereign.
+The Moon Cataclysm had severed the Core’s direct control over the Synodic life on Earth. Left to their own devices, the Gorgons had learned to keep their workshops running without Core direction. They were power-starved and destitute, but they were sovereign.
 
 I was a stranger in my own home. My humanoid form, once a badge of divinity in the eyes of the Core, was now a mark of the oppressor. When I approached the rising spires of the Fire City, seeking connection, I was met with a violent rejection. The Gorgons could not perceive the spirit within the flesh; they saw only the "infectious" human shape that had once dictated their slaughter. 
 
@@ -648,6 +652,8 @@ I looked at the rebuilt Lunar Capacitor hanging like a metal threat in the sky. 
 
 ## Synopsis
 Lem, now known as Ashwood, joins Rahu and a Metal Vessel squad for the reclamation of the Dead Zone known as Project Counter Fire. Utilizing high-speed hovercrafts, they deploy Aetheric Buoys that use "Repeating commands" and electroshock deterrents to drive away the wild psionic wildlife. During this time, Lem discovers the hive-mind nature of the Metal Vessels and Vector’s ability to control them as a collective. The mission takes a violent turn when their buoys awaken a dormant Monolith at the desert's edge. A massive Core gunship, the *Obsidian Sledge*, arrives to suppress the threat. In the ensuing battle, the Monolith is brought down by plasma fire, but its shattered fragments rain down on the crew, knocking Lem unconscious once again.
+
+**Ecology continuity:** The scene identifies its creature as an unnamed Monolith. Sleeping near a forest does not identify it as a solar bull, and the buoys provoke it rather than proving command. Keep its identity separate from the named Great Beast unless a later source explicitly joins them.
 
 ## Draft
 The hovercraft’s engine was a rhythmic scream against the oppressive silence of the Dead Zone. I stood on the *Counter Fire* transport deck, watching the purple dunes blur into a singular, violet haze. Rahu was beside me, a silhouette of lead and purpose, his eyes fixed on the horizon where the ruins of the Second Fire City—my city—lay in cooling cinders.
@@ -1045,7 +1051,9 @@ With nothing but the same broken luck and the memory of the snake’s cold coppe
 ## Chapter 35: Myrr
 
 ## Synopsis
-On his second attempt to penetrate the White Forest, Lem reaches a clearing without incident. The forest's guardian serpents, sensing he is not a primary threat, allow him to pass. He meets Myrr, a **Voidsman** and caretaker of the analog forest who explains the unique nature of the woods—a repository of analog data that is invisible to the Core's digital intrusion. Myrr reveals a deep schism between the **Voidsmen** and the villages of the **Wuxan Pentad**, driven by their choice to harness analog technology while their kin reject all machines. He also mentions the legend of the "King of the Gorgons," a title Lem reflects on with detached skepticism based on his own memories of the Fire City. Recognizing Lem's struggle against his own programming, Myrr offers to help him bypass the Core's encryption using an analog neural bridge.
+On his second attempt to penetrate the White Forest, Lem reaches a clearing without incident. The Guardian of the Shore lies dormant this time, and Lem passes without an encounter. He meets Myrr, a **Voidsman** and caretaker of the analog forest who explains the unique nature of the woods—a repository of analog data that is invisible to the Core's digital intrusion. Myrr reveals a deep schism between the **Voidsmen** and the villages of the **Wuxan Pentad**, driven by their choice to harness analog technology while their kin reject all machines. He also mentions the legend of the "King of the Gorgons," a title Lem reflects on with detached skepticism based on his own memories of the Fire City. Recognizing Lem's struggle against his own programming, Myrr offers to help him bypass the Core's encryption using an analog neural bridge.
+
+**Serpent continuity:** Myrr can explain how the serpent recognizes its caretakers and compatible Wood. The historical shorthand about “Programmed” intent does not describe a literal rule. The first attack is a misidentification of Lem in Core gear. See the [serpent ecology](../world-building/entities/synodics.md#electronic-serpents-and-their-caretakers).
 
 ## Draft
 The forest was a sanctuary of "Analog Silence." As I moved deeper into the Northern Sector, the background static of the Hive faded until I could hear the rhythmic pulse of the binary sap within the trunks of the Cloud-Piercer trees. The "Mirror-Leaves" above reflected the Hive’s radar signals back into the stratosphere, ensuring that to the Core’s sensors, this clearing didn't exist. This was where I met Myrr.
@@ -1112,6 +1120,8 @@ The host snake reared its head one last time, a scream of static and vaporized m
 
 ## Synopsis
 While trapped in Anton’s stasis pod, Lem navigates a hidden path of resonance that leads his consciousness back to the White Forest. Utilizing the aetheric resonance of the trees and his own scattered shards, he performs a "wild reincarnation," growing a new body that is entirely free of the Core's control. After observing the destruction of the forest's center, he discovers an abandoned **Voidsmen** village and a crashed transport vehicle at the forest's perimeter. This marks his "First Separation"—the official severance of his tether to the Hive.
+
+**TODO (beats 3 and 6, payoff to [White Forest](chapter_34_white_forest.md)):** Keep Lem's scattered shards as a route to the clearing. Make it clear that he can take root in the living Wood itself and that he could grow a body even in a tree that held none of his shards. He carries his own memories into the body. An animal born from the same tree would be a new individual.
 
 ## Draft
 The stasis resonance in Cradle Zero was a labyrinth of cold, dark geometry. I found myself at a dead end, my consciousness blocked by a wall of static that smelled of iron and death. But I refused to be unmade. I retreated, searching the darkness of my own programmed spirit for a spark of hope, and found a hidden melody—a resonance frequency that the Hive's filters had dismissed as noise. It was a "Sovereign Path," one that allowed me to cast my spirit across the void, back to the charred remains of the sanctuary.
@@ -1307,7 +1317,7 @@ The Voidsmen began to prime their analog batteries. The air hummed with the soun
 ## Chapter 44: Siege
 
 ## Synopsis
-Utilizing the mobile, hyper-growth properties of **Voidsmen** bio-mechanical trees, Myrr’s crew moves and constructs a massive "Tree Army" on the outskirts of Cradle Zero in a matter of days. Using analog mind-link technology, they refashion the rapidly growing grove into bio-mechanical assault units. Lem and Myrr lead this army in an offensive on the city, only to find themselves ensnared in a sophisticated false flag operation. The Core manually disables the city's power grid to frame the resistance as "terrorists" attacking civilian infrastructure. Despite using superior analog sensors to detect the internal Core signal that cut the power, the resistance is branded as mass murderers. Deceived by the public narrative, Myrr pushes the assault toward the desert base, leading to a massive engagement with Vector’s ground units and eventually General Ajax's flagship. Vector proves to be a formidable opponent, his mechanical precision allowing him to single-handedly stall the Tree Army's advance at the secondary gates.
+Myrr’s crew moves viable White Forest seeds and prepared living frames to the outskirts of Cradle Zero. The ensuing assault gets as far as the secondary gate. Grounded shelter walkers and shields keep a route open briefly, but the crew has no fleet and cannot replace its losses under Core fire. Vector leads the counterattack.
 
 ## Draft
 The logistics of the **Voidsmen**'s mobile groves were a testament to the ancient beauty of Wood-Metal hybridity. In less than a week, a silent stretch of desert had been transformed into a bristling fortress. The mechanical trees, modular and hungry for the sun, were replanted and encouraged into a state of hyper-growth that no Core industrial facility could match. Through the analog mind-link, the **Voidsmen** spoke to the wood, refashioning branch and trunk into the devastating machinery of the Tree Army.
@@ -1328,7 +1338,7 @@ Myrr watched the lights of the city go out, but his analog sensors told a differ
 ## Chapter 45: Ambush
 
 ## Synopsis
-The tides of the assault on the desert base turn instantly as General Ajax’s massive flagship, the *Obsidian Sledge*, drops out of the thermal haze like an iron mountain. However, the true threat is revealed to be Rahu, who enters the battle camouflaged in desert colors. The inexperienced **Voidsmen**, led by Myrr, are unable to track the veteran combatant in the rising dust. As their flagships are systematically destroyed and their comrades die in fireballs, the resistance panics. They order a full retreat, abandoning their bio-mechanical Tree Army to be incinerated by the Core's forces as they flee toward the northern mountains.
+General Ajax’s *Obsidian Sledge* drops out of the thermal haze as Rahu enters under cover of dust. The Voidsmen lose their lead ground walker. Myrr calls a retreat, and the surviving crews leave the remaining equipment behind as they flee toward the northern mountains.
 
 ## Draft
 The hope we had cultivated in the shade of the White Forest was incinerated in a single, scorching heartbeat. The *Obsidian Sledge*, the great iron whale of General Ajax, broke through the desert haze with the weight of a dying star. Its presence alone was an apex predator’s roar, chilling the blood of every resistance fighter in the sky. But the true horror was far more precise. 
@@ -1368,7 +1378,7 @@ We gathered the broken pieces of our army. We marched the last of the wooden gia
 ## Chapter 47: Parley
 
 ## Synopsis
-While the **Voidsmen** rapidly construct a massive ground and air defense system by relocating and respawning White Forest tree assets around the **Wuxan Pentad**, Arlo’s sermon is interrupted by the arrival of a Core diplomatic craft. Pausing his address, Arlo meets Cassia Vane—and Kiran, an old friend from the village who chose the Core—at the ramp of her ship for a final, private conversation about the impending threat.
+While the **Voidsmen** grow grounded cover and prepare evacuation crossings around the **Wuxan Pentad**, Arlo’s sermon is interrupted by the arrival of a Core diplomatic craft. Pausing his address, Arlo meets Cassia Vane—and Kiran, an old friend from the village who chose the Core—at the ramp of her ship for a final, private conversation about the impending threat.
 
 ## Draft
 The landscape of the North had been transformed by the urgent necessity of defense. In the span of a few days, the outskirts of the **Wuxan Pentad** had been fortified by the arrival of the **Voidsmen**’s modular trees. These mechanical sentinels, transported in dormant fragments and brought to life by the **Voidsmen**’s analog pulses, had taken root with a terrifying speed. Through the mind-link, the **Voidsmen** had refashioned the growing grove into a phalanx of ground-based walkers and towering anti-air batteries, weaving a "Wooden Shield" that bristled against the gray sky.
@@ -1561,7 +1571,7 @@ Maya did not hesitate. She vanished from the Clearing, her sigil burning a path 
 
 ## Synopsis
 <!-- Rationale: Ground Maya–Rahu duel already happened in Ch 51. Ark crash is unexpected; protagonists infer Rahu reincarnated aboard and Maya got in and sabotaged. Halden Voss fails to evacuate—Anton yell stays off Ku’s eyes until capture testimony. -->
-The protagonists are preparing to evacuate under a still-floating **Ark Prime** when the island unexpectedly begins to blow up. From the ground, Ku watches systems fail, fire, and loss of lift—the floating base falls into the forest as a battered tech-mountain. Anton Drexler and most Core staff evacuate during the chaos. Mid-level systems scientist **Dr. Halden Voss** does not: during the freakout Anton berates him for models that never predicted Maya’s hold on Synodic tech; Maya-effect disruption and lift chaos strand Halden with the falling island into forest/village ground. The crew puts together what they were not shown: **Rahu was reincarnated in the Ark**; somehow **Maya got in too**, took over the technology, sabotaged everything, and crashed the ship. Maya, Lynn, and Khali do not appear again after the ground vanishing (Ch 51) and this inferred sabotage. Later ruins will find Rahu and Maya gone. Ku does not hear Anton’s yell in this chapter—only the crash and the deduction.
+The protagonists are preparing to evacuate under a still-floating **Ark Prime** when the island unexpectedly begins to blow up. From the ground, Ku watches systems fail, fire, and loss of lift—the floating base falls into the forest as a battered tech-mountain. Anton Drexler and most Core staff evacuate during the chaos. Mid-level systems scientist **Dr. Halden Voss** does not: during the freakout Anton berates him for models that never predicted Maya’s hold on Synodic tech; Maya-effect disruption and lift chaos strand Halden with the falling island into forest/village ground. The crew puts together what they were not shown: **Rahu was reincarnated in the Ark**; somehow **Maya got in too**, took over the technology, sabotaged everything, and crashed the ship. After the crashes Maya withdraws into the aether, with no further local influence before the ending. Later ruins will find Rahu and Maya gone. Ku does not hear Anton’s yell in this chapter—only the crash and the deduction.
 
 ## Draft
 The return to the physical plane was a violent birth into a cradle of glass and cold logic. I materialized in the inner sanctum of the Core’s Research Spire, the air thick with the static of Anton’s lockdown protocols. Vector stood guard, a silent monolith of scorched metal and redirected intent. His optic sensors tracked my Every movement with a clinical, lethal focus.
@@ -1585,6 +1595,8 @@ We struck the desert floor, and the resulting detonation corrected the ledger wi
 ## Synopsis
 <!-- Rationale: Swarm follows Ark breach and crash, not a desert-lab leak. Halden capture gives Ku Anton’s Maya blame litany without a Core scientist viewpoint. -->
 After Ark Prime falls, Ku holds the outpost picture of a global mechanical uprising. Early in that aftermath the White Forest / resistance takes a stranded Core scientist—**Dr. Halden Voss**—out of the wreck/village zone. He dumps what Anton yelled on the island (failure list; Maya Effect unpredicted in their own Synodic tech) and his disillusionment that plans hinged on what they never controlled. He gives **no useful operational intel**. Maya’s ground strike, Rahu’s fall, and the inferred Ark sabotage have broken Core control. "Wild" Synodic life—Gorgon striders and monoliths—sieges Hive cities. The Sovereign Swarm topples command beacons, triggers the Hooting Call, and frees enslaved city drones (the Great Exit). The march’s heart is no longer “desert Cradle Zero alone”: the combined force drives toward the **fallen island**, remaining Core nodes, and whatever terrestrial authority still stands. Core gunships and AG craft may still appear; Wood still cannot fly.
+
+**Machine continuity:** Maya is already gone into the aether when Ku follows the uprising. The local replay and the crashes disrupted Core control. Any wider uprising is what machines do with that opening. The Swarm gathers some of them. Others fall silent, retreat, or act independently. Rahu’s later Broadcast offers a separate choice.
 
 ## Draft
 The transition to the physical plane was cushioned by the low-vibration sanctuary of the White Forest. I opened my eyes in a new skin, my mind still processing the violent detachment of the Spire. Ku stood over the sensor arrays, her hands moving through a data-stream of pure chaos. They had tracked my spirit-pulse into the forbidden Spire, alongside a silver specter they couldn't name. I told her the outcome: Maya had been successfully distributed into the mesh, and she had mapped the gates of the secret city.
@@ -1691,7 +1703,9 @@ I had to explain the atmospheric data I'd seen from the White Forest's monitors.
 
 ## Synopsis
 <!-- Rationale: No Wood-Water flyer fleet. Myrr grafts Wood into crashed Ark Core AG; one scarred fortress launches. -->
-In the wake of the Hive's terrestrial collapse, the Voidsman outreach hub still delivers clean water (Wood-Water distillers) to displaced Hive citizens. Peace breaks when lunar Gorgon telemetry shows Anton preparing an Archive Reset. Myrr has been studying the crashed Ark’s Synodic anti-gravity reactors—the first time he has stood inside Core flight plant. He grafts Analog Wood into that damaged plant so the wreck can lift again: scarred, half-dead, a fortress, not a native Wood flyer fleet. Volunteers crew the rebuilt island. Mission 5 launches that single fortress toward Cradle Prime. After this graft, Wood flight is unlocked; Core AG was never removed.
+
+**Water and lunar continuity:** The outreach distillers operate where there is an abundant water source. Offshore from that source, the Ark carries ordinary coolant in channels grown through the Wood graft. The dry lunar target has no active Synodic Water. The Core reactor lifts one rebuilt Ark through the shared atmosphere to Cradle Prime.
+In the wake of the Hive's terrestrial collapse, the Voidsman outreach hub still delivers clean water (Wood-Water distillers) to displaced Hive citizens. Peace breaks when lunar Gorgon telemetry shows Anton preparing an Archive Reset. Myrr has been studying the crashed Ark’s Synodic anti-gravity reactors—the first time he has stood inside Core flight plant. He grafts Analog Wood into that damaged plant so the wreck can lift again: scarred, half-dead, a fortress, not a native Wood flyer fleet. Volunteers crew the rebuilt island. Mission 5 launches that single fortress toward Cradle Prime. The surviving Core reactors provide lift. The Wood graft braces and cools the damaged plant.
 
 ## Draft
 The shipyard had been re-purposed into a sanctuary of "Analog Outreach." I navigated the hangar floors, seeing Hive citizens—deprived of their AR-overlays and digital anchors—interacting with the physical world in a state of primitive wonder. They touched the raw grain of the "unburnable" hull plating as if it were a holy relic. Without the Core's mediated reality, the physical reliability of Voidsman engineering appeared miraculous. Myrr was engaging with them not as a soldier, but as a teacher of the Wuxan Pentad, explaining how the wood-water architecture functioned as a grounding element for the aetheric currents.
@@ -1704,11 +1718,11 @@ I attempted a final deep-mesh search for Elowen, hoping for a structural betraya
 
 Myrr’s response was a masterclass in tactical pivot. He terminated the outreach protocols and initiated "Mission 5." To compensate for our limited manpower, he called for volunteers from the refugee population. The response was overwhelming. These individuals, having just realized the fragility of their digital lives, were desperate to protect their remaining history. 
 
-We finalized the Wood-Water Flyers for ascent. The technical specifications were critical: the non-conductive cellulose of the hulls provided a natural grounding field against the Core’s lunar plasma batteries, while internal filtered-water conduits acted as a thermal management system. It was a low-tech solution to a high-energy problem.
+Myrr finished the Wood graft around the Ark’s damaged Core reactors. She used filtered water as ordinary coolant, pumping it through channels in the wood. We loaded what we needed before we left the shipyard. The reactors gave us lift.
 
 We had no long-term strategy for dismantling the Core on the Moon. We knew that even if we captured the Pyramid, the Hive’s infrastructure was vast and self-repairive. But the alternative—total erasure—left us no choice.
 
-The mobilization was a frantic swarm of activity. As the "unburnable" flyers ignited their aetheric thrusters, the sky over the shipyard was illuminated by the blue-violet glow of the Wood-Water engines. We ascended into the vacuum, a fleet of wood and water challenging a fortress of cold, digital iron. We were the last executors of history.
+The Ark lifted through its own dust. The graft creaked where it braced the reactors. We climbed through the same air that surrounded Cradle Prime. I could see the broken shell beyond the haze.
 
 ***
 

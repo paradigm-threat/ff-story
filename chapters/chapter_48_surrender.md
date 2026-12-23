@@ -71,7 +71,7 @@ Arlo turned his back on the delegation and returned to his stone platform. As th
 - **The Analytical Dread:** Lem detects the remote signals Cassia mentioned. He confirms that the Gorgons approaching are being "driven" by human operators in the floating islands.
 
 ## World-Building Integration (13_PLUS)
-✅ **The Maya Effect:** The Core's technical term for the psychological "infection" of spiritual or non-logical belief systems that resist stabilization.
+✅ **The Maya Effect:** In this scene Cassia uses the Core’s existing label for Arlo’s influence. The wider machine revolt follows Maya’s actual return. See the [two uses of the term](../world-building/entities/synodics.md#the-maya-effect-and-machine-revolt).
 ✅ **Remote Driving:** The ability of the Core High Enclave to override the automated brain-cores of Synodic machines and operate them manualy from a distance.
 ✅ **The Thousand-Year Fallacy:** The discovery that the "Stabilization Era" has used artificial time-dilation or record-editing to make 22 years feel like a millennium to those within the Hive.
 ✅ **Wuxan Reincarnation:** A belief system centered on communal cremation as a necessary transition for the soul, directly conflicting with Core "Reclamation" efficiency.

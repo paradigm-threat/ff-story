@@ -11,7 +11,9 @@
 
 ## Physical Description
 - **Age:** Mid-20s by the late book (born roughly Year 0–2 AT; same generation as Arlo).
-- **Appearance:** Wiry and athletic, wearing high-density fiber armor woven with conductive silver after she joins the resistance. **Hair stays natural dark black** in the village and in the forest—short practical locs or tight natural style. She never bleaches to the Voidsmen forest-blonde. She is often seen wearing a specialized headset for long-range communication.
+- **Appearance:** Wiry and athletic. Her short natural black twists, deep brown skin, and cheek scars carry through both periods.
+- **Ait-Aman clothes:** Until she joins the resistance, Ku wears the worn, repeatedly patched rags of her village. The cloth hangs in loose layers with frayed edges. She has no White Forest clothing or helmet in this period.
+- **White Forest outfit:** After joining, Ku receives a new outfit grown to fit her from living Wood fibers. It has a close flexible layer and thicker growth over the shoulders and forearms, with continuous grain and soft folds. The Glass Locket stays separate on its cord. She wears Elowen’s analog helmet when she needs the connected grove. Beyond it she relies on route markers, runners, or a local wired line.
 - **Key Features:** Her movements are characterized by a singular, focused efficiency. Her spiritual mark is **Earth**—grounded, stable, oriented to what is actually happening. She wears the **Glass Locket** (Invisible Grain) Arlo entrusted to her—village heirloom and partnership token at once.
 
 ## Background & Origin
@@ -28,13 +30,13 @@
 - **Protective:** Intensely dedicated to Arlo, to the northern villages, and to the survival of the northern groves and her fellow crew. The resistance is not abstraction for her; it is the only way left to stand beside him.
 
 ## Narrative Role
-- **Field Commander:** Whenever Myrr is focused on engineering or leadership, Ku is the one in the field directing the Striders and Monoliths.
+- **Field Commander:** Ku coordinates the people operating the Forest’s ground vehicles, rooted cover, and evacuation routes while Myrr works on engineering. She can account for nearby wildlife when planning, but she cannot deploy it.
 - **Tactical Liaison:** She works closely with Lem during his fifth mission (the Lunar Assault), serving as his primary comms-link and tactical advisor.
 - **The Voice of Warning:** Ku is the first to identify the kinetic shields' failure against orbital-intensity energy, forcing the move to "Plan B."
 - **Locket Bearer:** She carries Ait-Aman's Glass Locket into the endgame and offers it to Elowen in the pyramid (primary-book map).
 
 ## Skills & Abilities
-- **Fleet Coordination:** Master of synchronized unit movement; she can handle the logistics of a hundred-unit march with zero acoustic emission.
+- **Field Coordination:** Times transfers between wagons, walkers, and foot crews. She can reroute an evacuation when a walker fails or wildlife takes a crossing.
 - **Aetheric Telemetry:** Expert at reading the "glow" of the world and predicting where the next strike will land.
 - **Strategic Deception:** Specialist in "Narrative Traps," using dummy signals to lure Core interceptors away from the primary mission.
 

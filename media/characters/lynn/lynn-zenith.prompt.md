@@ -1,3 +1,1 @@
-Source prompt was not kept.
-Current file: lynn-zenith.png
-Replace this text before regenerating.
+From the existing bridge view, retain the crew and show a completely spherical Moon within the same atmosphere as Earth. The near-side ring faces straight down toward Earth’s core and sits inside the spherical crust.

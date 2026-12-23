@@ -1,0 +1,1 @@
+From the Earthward side, show a completely spherical small Moon suspended in the same blue air as the clouds below. Show branching Synodic veins and a recessed near-side accelerator ring whose axis points directly through Earth’s core. The ring follows the spherical curvature.
