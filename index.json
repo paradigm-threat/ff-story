@@ -300,7 +300,7 @@
     "characters": {
       "ajax": {
         "ajax-cradle-alpha.png": {
-          "_lqip": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADwAQCdASoQAAsABUB8JYwCdAD0l0qVSAAA/quu85NRsvvRYnJg3dzlARNiR3uo/28rj62Pu++qU/rYAAA="
+          "_lqip": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAAAQAgCdASoQAAsABUB8JYwCdAD0l0qVVxQAAP6/xSc76T2WfnhJeiNBegY0///lT91wfpk5if1sAA=="
         },
         "ajax-cradle-alpha.prompt.md": {},
         "ajax-descent.png": {
@@ -534,7 +534,7 @@
         },
         "lynn-reset.prompt.md": {},
         "lynn-zenith.png": {
-          "_lqip": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADwAQCdASoQAAsABUB8JZQCdAD8HpahzAAA/uxDTNCXmnQE35L7H4qfgrM4ZB1WHea/HHqJ3NuZAAAA"
+          "_lqip": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAACwAQCdASoQAAsABUB8JYgCdADy8HEAAP7sRCH1InuOAq183XxQXGvGortM/GDSMKe4mPYiukT5lChDQToAAA=="
         },
         "lynn-zenith.prompt.md": {},
         "lynn-zero.png": {
@@ -725,15 +725,15 @@
       "after-time": {
         "archipelago": {
           "archipelago-desktop.png": {
-            "_lqip": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADQAQCdASoQAAsABUB8JZwAAvh7rPmaAAD+qgMt/YCuLjp/CsSfrFAXBXiNM8Icf+CAAA=="
+            "_lqip": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADwAQCdASoQAAsABUB8JYwC7AEVEoz0lUAA/qElEYiEPDfJVvyP5BgjaYTten5mO5So6kN0KAA="
           },
           "archipelago-desktop.prompt.md": {},
           "archipelago-portrait.png": {
-            "_lqip": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADQAQCdASoLABAABUB8JQAAXutHkZE+WAD+hAyjMA+g2PnCzsGjhVesSQCgUOAmCyd6A0oH08rl0uveomad5A4A"
+            "_lqip": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAACwAQCdASoLABAABUB8JYwCdAEQCEEAAPzdyV5FHOq15h8tavxMDs+ZsvvzSIHiJUHxwgtmkkAAAA=="
           },
           "archipelago-portrait.prompt.md": {},
           "archipelago_storyboard.png": {
-            "_lqip": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADQAQCdASoQAAcABUB8JQBOgCPx3+7kGAD+6QNf+4m+/Walel28+ucDmjjhc+NBQAA="
+            "_lqip": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADQAQCdASoQAAcABUB8JQBOgB50ruh0gAD+vEstw6XG6/qp1ygRkIusDG14w6v5pMAAAA=="
           },
           "archipelago_storyboard.prompt.md": {},
           "ark-prime-fall.png": {
@@ -797,27 +797,47 @@
           "_count": 14
         },
         "moon": {
+          "great-fry-northern-africa.png": {
+            "_lqip": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADwAQCdASoQAAkABUB8JQBOgB7H5Rp76AAA/sAGK7MX1lZTySNom4E50rYCCMxDhvwAAA=="
+          },
+          "great-fry-northern-africa.prompt.md": {
+            "_title": "Northern Africa during the Great Fry"
+          },
           "hollow-moon-fracture.png": {
-            "_lqip": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAACwAQCdASoQAAkABUB8JZQAAlqU2sgAAP6pzX8P8hs33cKHgc7vLztl5t8txCrEBGeI1nc/x6OAAA=="
+            "_lqip": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAACwAQCdASoQAAkABUB8JZQAAvl0gH/QAP7AaChVq12IYy3/+JHqInveDhlNWeaUgAA="
           },
           "hollow-moon-fracture.prompt.md": {},
-          "moon.png": {
-            "_lqip": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAQCdASoQAAsABUB8JaQAAvdQBXDaAAD+6QZv/VzzucPYj+PK4noF3vammuY8CytaQAAA"
+          "lunar-approach-far-side.png": {
+            "_lqip": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAACwAQCdASoQAAkABUB8JQBOgCFv586oAP54YOpR2kZHRIuXQRt5mJbL2KqdN62T/U71JRjAAAA="
           },
-          "moon.prompt.md": {},
+          "lunar-approach-far-side.prompt.md": {},
+          "lunar-approach-near-side.png": {
+            "_lqip": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAACQAQCdASoQAAkABUB8JagCdABUjAAA/qI9Z0j1CQ4lKG/luUtwULLZg97J3pekW6roAAAA"
+          },
+          "lunar-approach-near-side.prompt.md": {},
+          "moon.png": {
+            "_lqip": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAACQAQCdASoQAAkABUB8JYwAApWSsAAA/jNLSH8DMBpPjBnoP6R09hpeVzIgaTA+AAA="
+          },
+          "moon.prompt.md": {
+            "_title": "Low lunar debris after the Great Fry"
+          },
           "moon1.png": {
-            "_lqip": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAABwAQCdASoQAAkABUB8JQBOgApQAAD+2sQQiPvbpQxVpxpMnaZYAISRZGwfceQDNZZ4sFMGmloAAA=="
+            "_lqip": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACQAQCdASoQAAkABUB8JbACdABV8gAA/sBquwodA1reo8LirDJmIzNwhY+sI6HEyAQfpQONBM6WSCc9YFdUhpTA+BEAAA=="
           },
           "moon1.prompt.md": {},
           "moon2.png": {
-            "_lqip": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADQAQCdASoQAAkABUB8JQBOgCfOlBI2AAD+0MEooRYBowsCVKVkq+vtoEvQbUOwC39EXUV7/BFsYAAA"
+            "_lqip": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAADQAQCdASoQAAkABUB8JZQAAvdPivNPAAD+eMBHY4mwXHf63tJSK82303ny1GgA"
           },
-          "moon2.prompt.md": {},
+          "moon2.prompt.md": {
+            "_title": "Shell fragments overhead"
+          },
           "moon4.png": {
-            "_lqip": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADQAQCdASoQAAkABUB8JZQCdADjWpUxAAD+8rSNBRL3OoVX1llh7XjNG3rhd2wWJ9ETcFMhIZ7JnAAA"
+            "_lqip": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAAAwAgCdASoQAAkABUB8JYwCdAEPCBh8ydhmAAD+eNVkcbLFqQlRssdJXzUS1Q27uo2FLExgAAA="
           },
-          "moon4.prompt.md": {},
-          "_count": 10
+          "moon4.prompt.md": {
+            "_title": "The inner surface of a lunar slab"
+          },
+          "_count": 16
         },
         "northern_villages": {
           "maya-ait-aman.png": {
@@ -876,11 +896,11 @@
           "white_forest3.prompt.md": {},
           "_count": 15
         },
-        "_count": 67
+        "_count": 73
       },
-      "_count": 67
+      "_count": 73
     },
-    "_count": 250
+    "_count": 256
   },
   "world-building": {
     "appendix_vessel_history.md": {
@@ -1045,5 +1065,5 @@
     },
     "_count": 45
   },
-  "_count": 393
+  "_count": 399
 }

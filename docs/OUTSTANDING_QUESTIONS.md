@@ -51,6 +51,8 @@ Older plot questions are in the Resolved section. New open items from the Chapte
 ---
 
 ## ✅ Resolved (Authoritative) Answers
+
+- **Moon and Cradle Prime geography.** The military’s public lunar charts hid the small, low Moon for centuries. The Moon shares Earth’s upper atmosphere at the inner reaches of the Van Allen belts. The near-side ring always faces Earth’s core. The separate far-side ring conceals Cradle Prime until the Great Fry opens the shell and exposes Earth below. One slab breaks away with the pyramid still rooted into it. Northern Africa takes the broadest damage, and the Core later captures lunar slabs as floating islands. See [the Moon](../world-building/settings/after-time/moon.md) and [Abortion](../chapters/chapter_15_abortion.md).
 These resolutions come from the canonical project notes and are treated as official for the Forgotten Future universe.
 
 ### 1. Gorgon Autonomy

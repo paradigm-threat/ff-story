@@ -47,7 +47,7 @@ The formation ground to a halt. Below us, the plain stretched out—a vast, flat
 
 Rahu.
 
-He was wreathed in a fire so bright it seemed to burn the very vacuum around him. From his perch on the mountain, he operated a massive plasma array—a god-machine that rained an unlimited barrage of white-hot plasma down onto the plain. They weren't just attacks; they were erasures. Any unit that stepped out into the open was met with a hail of arcing fire that turned the regolith into glass. 
+He was wreathed in a fire so bright it bleached the haze around him. From his perch on the mountain, he operated a massive plasma array—a god-machine that rained an unlimited barrage of white-hot plasma down onto the plain. They weren't just attacks; they were erasures. Any unit that stepped out into the open was met with a hail of arcing fire that turned the regolith into glass.
 
 The ground forces were pinned, the comms suddenly a cacophony of overlapping reports and static-filled screams. We were trapped in a perfect kill zone.
 

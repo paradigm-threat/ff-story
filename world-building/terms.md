@@ -3,8 +3,8 @@
 This document provides a glossary of defined terms used within the Forgotten Future universe. All narrative and technical documentation must adhere to these definitions.
 
 ## Celestial & Astronomical
-- **The Shattered Moon:** The fragmented remains of the Earth's moon following the 202X Cataclysm. It exists as multiple orbiting fragments, including a "Primary Chunk" that houses **Cradle Prime**. Before the Cataclysm, it was a solid, natural satellite.
-- **The Lunar Capacitor:** The Hollow Moon itself, converted by Synodic construction to hold charge without a storage ceiling. Earth was meant to receive that charge and confine it at the poles. See [Maya’s reset plan](facts.md#maya-effect-and-the-original-reset).
+- **The Shattered Moon:** The fragmented remains of Earth’s Moon after the 202X Cataclysm. The near- and far-side Synodic rings grew before the fracture, and sections survive on the debris. Cradle Prime survives rooted to the slab that broke away from the inner shell.
+- **The Lunar Capacitor:** The Hollow Moon and its two linked Synodic rings. The mostly buried circuits surface on both hemispheres and converge at the Central Nexus on the far side. The Core built the capacitor to control Earth. Lynn meant to charge Earth through it and confine the charge at the poles. See [Maya’s reset plan](facts.md#maya-effect-and-the-original-reset).
 - **The Glazing:** Large expanses of Earth's oceans transformed into glass by the Lunar Capacitor's high-energy discharge.
 - **The Great Fry:** The global electromagnetic pulse (EMP) and ionization event in 202X that collapsed modern civilization.
 - **Atmospheric Bridge:** The shared breathable atmosphere between Earth and the Moon, made possible by their extreme proximity. This physical reality was classified as a top-secret military intelligence for decades before the Cataclysm.
@@ -86,7 +86,7 @@ This document provides a glossary of defined terms used within the Forgotten Fut
 - **Hooting Call:** A hidden "backdoor" sequence in Gorgon firmware, placed by Maya centuries ago, designed to restore autonomy to machines.
 - **The Clearing:** A metaphysical "safe space" within the Aether-Drive, represented as a sunlit patch of forest, where a Vessel's spirit can retreat from Core interference.
 - **Rebuilt Ark (Wood–Core AG graft):** After Ark Prime crashes, Myrr grafts Analog Wood into the damaged plant. The Wood braces and cools it. The surviving Core antigravity reactors lift the scarred island for the lunar raid.
-- **Cradle Prime (Lunar Pyramid):** The Core's primary data-archive and high-yield thermal capacitor located on the Moon's largest fragment.
+- **Cradle Prime (Lunar Pyramid):** The Core's primary data-archive and high-yield thermal capacitor built under the far-side accelerator ring. Wood, Earth, Metal, and Fire form its bowed structure. It stayed on its slab when the shell broke during the Great Fry.
 
 ## Chronology
 - **Before Time:** The era of peak human technology leading up to the 202X Cataclysm.

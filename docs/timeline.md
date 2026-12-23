@@ -17,8 +17,8 @@ For the full, authoritative chronology (including mission-by-mission breakdowns)
 ## Era 2: Year 0 AT – The Cataclysm
 
 - A staged \"lunar outpost\" narrative hides the activation of the **Lunar Capacitor**.
-- Monoliths land, Tripods march, and the Moon fractures, triggering the **Great Fry**—a global EMP event that erases digital infrastructure.
-- Lem is recruited to the lunar strike, the pyramid confrontation unfolds, and his body is shattered into fragments as the Reset aborts.
+- Monoliths land, Tripods march, and the **Great Fry** erases digital infrastructure as the low, atmosphere-sharing Moon fractures. Northern Africa and neighboring parts of Eurasia suffer extensive tectonic damage, with exposed shelves and drying basins.
+- Lem is recruited to the lunar strike, the confrontation unfolds inside the buried pyramid, the slab carrying Cradle Prime breaks free of the shell, and his body is shattered into fragments as the Reset aborts.
 
 ## Era 3: 1–15 AT – Recovery & The Thousand-Year Fallacy
 

@@ -20,6 +20,8 @@ Massive physical conduits that stretch across continents.
 - **Energy Diversion:** By distributing power through the Trail, the Core keeps the high-heat generation of the Fire Cities in isolated deserts (like the Ember Basin), protecting human outposts from thermal supercriticality.
 
 ## Wood-Water (Analog Tech)
+
+Active Synodic Water technology exists only at sites with abundant water, such as a river-fed installation or a coastal works. Wood forms can grow with ordinary moisture and carry or route water without containing Synodic Water. A Vessel’s elemental alignment is distinct from a site’s available technology.
 ### Elowen Vane’s Wood program
 
 Elowen Vane invented Synodic technology and led extensive tests on its Wood branch. The tests found exceptional potential for healing, regeneration, and construction through controlled growth, with almost no direct military potential. The Core researchers who judged the Wood Vessel by his combat value called him **Lemon**, shortened to **Lem**. His body comes from the same Wood program as the Forest's technology. The Voidsmen recovered its growth patterns and interface research in the incomplete [Elowen Lab Signal](settings/after-time/white_forest.md#elowens-incomplete-lab-signal).

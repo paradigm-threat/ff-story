@@ -15,15 +15,15 @@ This document tracks the chronological order of events to ensure narrative causa
 - **-54 AT (1968):** **The Birth of the Vessels.** The four Original Vessels (Lem, Rahu, Lynn, and Ajax) are "born" in the lab. Vane refuses Core demands to create a fifth "Metal" Vessel, fearing that the element of Metal—associated with absolute rigidity and lack of empathy—would create a weapon she could not control.
 - **-51 AT (1971):** **The Selenite Removal.** The Technocratic Core launches a secret campaign to forcibly remove the indigenous Selenites from the Moon. Under the cover of the Apollo 14 mission, they "infect" the Moon with the first Synodic shards.
 - **-50 to -16 AT:** **The Great Silence.** The Selenites are gone. The Moon is a terrestrial test-bed. 
-- **-15 AT:** **The Moon Growth.** Core scientists monitor machine growth on the Moon's Far Side via remote subroutines.
+- **-15 AT:** **The Moon Growth.** Core scientists monitor Synodic growth from the far side. By the first mission, branching channels reach across the tidally locked Moon and feed linked accelerator rings on both hemispheres. The buried Nexus at Cradle Prime gives the Core control of the Hollow Moon capacitor. From outside, the far side shows its ring and feeder channels.
 - **-5 AT:** **The Vessel Deception.** Lem is placed into suburban anonymity to test long-term "human" integration.
-- **Year 0:** **The Cataclysm.** From the Moon’s unique aetheric angle, Maya uses the stolen sacred keys to direct Synodics on Earth and at other seeded sites. The Hollow Moon charges. The Great Fry and lunar fracture interrupt the [solar reset](../facts.md#maya-effect-and-the-original-reset) before Earth breaks apart. The Long Night follows.
+- **Year 0:** **The Cataclysm.** From the Moon’s unique aetheric angle, Maya uses the stolen sacred keys to direct Synodics on Earth and at other seeded sites. The Hollow Moon charges. The Great Fry and lunar fracture interrupt the [solar reset](../facts.md#maya-effect-and-the-original-reset) before Earth breaks apart. The small Moon splits within Earth’s extended atmosphere, exposing Earth beneath the slab that breaks away with Cradle Prime still rooted to it. Northern Africa takes the broadest devastation, with damage spilling into adjacent continents and displacing coastal shelves. The Long Night follows.
 
 ---
 
 ## Era: The Thousand-Year Fallacy (0 - 15 AT)
 
-- **Year 1-5 AT:** **The Archivist Claim.** The Core (led by Elowen's digital archive) re-establishes power in Hive Cities. They create "The Thousand-Year Fallacy," teaching humans that Rahu and Ajax are holy **Vessels** who died a millennium ago and were reincarnated in Year 1000 to defend the world from the returning Witch Maya. This erases the memory of the 21st century and frames the current era as a holy restoration.
+- **Year 1-5 AT:** **The Archivist Claim.** The Core harnesses lunar slabs as floating islands. Under Elowen’s digital archive it re-establishes power in Hive Cities. They create "The Thousand-Year Fallacy," teaching humans that Rahu and Ajax are holy **Vessels** who died a millennium ago and were reincarnated in Year 1000 to defend the world from the returning Witch Maya. This erases the memory of the 21st century and frames the current era as a holy restoration.
 - **Year ~5–12 AT:** **Unspeakable Core "protection" campaign** (author backstory). Village accusation; Hive denial. Prefer vague on-page mention. See `docs/RESEARCH_VACCINATION_STERILITY_RUMORS.md`.
 - **Year 10 AT:** **Mission 1 (The Fire Cities).** The first deployment of "Redundant" Vessels (Lem iterations) to reclaim power plants.
 - **Year 14 AT:** **Project Counter Fire-4.** Lem (Unit 01) is repeatedly deployed and destroyed to test the boundaries of the "Format." 
