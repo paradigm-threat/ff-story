@@ -6,17 +6,9 @@ Single entry point for assistants working on **Forgotten Future** book and game 
 
 ## Git and go-live
 
-Catalog repo **`ff-story`** · branch **`main`** · publish origin **`pub1`**.
+Open a GitLab merge request from a working branch into the story catalog’s default branch, **main**. GitLab Pages exports the default branch. The public MCP and website can still be pinned to a reviewed story revision, so verify which revision each serves when publishing story changes.
 
-| Step | Action |
-|------|--------|
-| 1 | Checkout **`main`**. |
-| 2 | **`git push pub1 HEAD:main`** first — server waits for mesh; **push failure = publish failed**. |
-| 3 | **`git push gitlab HEAD:main`** after pub1 succeeds. |
-
-Do not add an `atlanta3` remote. That Linode name is retired (`relay-gateway/docs/RELAY_INFRA_OPS.md`). Publish with **`pub1`** and **`gitlab`** only.
-
----
+See the [legacy branch archive](docs/LEGACY_BRANCH_ARCHIVE.md) for superseded drafts and the edits recovered from them.
 
 ## What to read for each task
 

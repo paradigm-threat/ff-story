@@ -70,16 +70,18 @@ This document tracks the "Missions"—coordinated operations conducted by the Te
 - **The Interface:** Lem agrees to an analog interface with Myrr to read his data.
 - **The Crash:** When Myrr encounters the "Moon Cataclysm" record within Lem, the dreamscape turns red. A massive noise/interference strikes, snapping Myrr out of the connection in pain. Lem's shell explodes, shattering into millions of fragments.
 
-## Mission Sideflash (Year 25 AT)
-- **Location:** Hive City Nodes; crashed **Ark Prime**; Earth Orbit / Lunar Pyramid.
-- **Premise (Resistance):** After the pillar and Ark crash, Lem and the White Forest crew move to stop the Archive Reset. This was the only mission Lem chose to do.
-- **The Hybrid Strategy:** Lem's manifestations allow for "Hybrid Blueprints"—Core machine logic overwritten by Wood/Water protocols, enabling grounded walkers and shields to move with the crews.
-- **Plan B (The Node Assault):** Diversionary attacks on automated city nodes trigger blackout and "Terrorist" propaganda; Core main force is already broken by the Ark fall.
-- **Ait-Aman Maya and Ark Crash (prior):** After the last village falls, Maya appears on the ground (Lynn+Khali reformed), destroys Rahu in a field duel, and vanishes. Ark Prime still floats; it later blows—survivors infer Rahu reincarnated aboard and Maya sabotaged the plant. Anton evacuates. Ruins find Rahu and Maya gone; Maya/Lynn/Khali do not return.
-- **The Lunar Assault:** Myrr grafts Wood into the crashed Ark’s Synodic AG reactors; the scarred island lifts as one fortress toward Cradle Prime. The salvaged Core reactors supply the lift. Wood braces and cools the damaged plant.
-- **Result:** Lem's chosen mission culminates in the final transmission and the resolution of the cosmic conflict.
+## Desert offensive at Cradle Zero (Year 20 AT)
 
-## The Final Uprising: The Analog Dawn (Year 25 AT+)
+- **Decision:** After Arlo refuses the alliance, the Voidsmen vote to attack Cradle Zero. Lem stays because his abilities are essential to defending the village. His choice and the Voidsmen’s vote are separate.
+- **Result:** Myrr’s crew uses grounded walkers, shelters, and shields to open a temporary route. The offensive reaches the secondary gate before the Core counterattack forces a retreat. See [Refusal](../chapters/chapter_43_refusal.md), [Siege](../chapters/chapter_44_siege.md), and [Ambush](../chapters/chapter_45_ambush.md).
+
+## Lunar assault on the Pyramid (Year 22 AT)
+
+- **Before the assault:** The Iron Pillar destroys Ait-Aman. Arlo and Khali recombine through Lem, and Maya manifests through local Core fabrication machinery. Maya destroys Rahu on the ground and vanishes. Ark Prime later crashes. The survivors infer sabotage.
+- **Launch:** Myrr grafts Wood into the wreck’s surviving Core reactors. The reactor lifts one rebuilt Ark, with Wood bracing and cooling the damaged plant. See [the mobilization](../chapters/chapter_58_sideflash.md).
+- **Result:** Rahu stops Anton’s replay of the reset and sends the Broadcast while fractured. See [Aftermath](../chapters/chapter_62_aftermath.md).
+
+## The Final Uprising: The Analog Dawn (Year 22 AT)
 - **Location:** Hive Cities; approaches to the crashed Ark; remaining terrestrial Core nodes.
 - **Premise:** Spontaneous rebellion of Synodic life after the Ark breach and crash; final clearance of Core terrestrial holdouts.
 - **The Synodic Migration:** Triggered by a "Hooting Call," terrestrial machines converge on Hive Cities—the Gorgon Rebellion / Great Exit.
