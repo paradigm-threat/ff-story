@@ -57,13 +57,13 @@ This document tracks the "Missions"—coordinated operations conducted by the Te
 ## Mission Mochikomi (Year 15 AT)
 - **Location:** The White Forest (Shimmering electronic trees).
 - **Premise:** Infiltration of a "White Forest"—a vast, artificial ecosystem of white electronic trees where all previous Core incursions have vanished.
-- **The Secret Reasoning:** The Archivist Council sends Lem on Mission Mochikomi specifically because he has proven to be "imperfect" following his defiance in Project Ground Wire. He is viewed as expendable ammunition. He was compelled to participate despite the high risk.
+- **Anton’s Precautions:** After Ground Wire, Anton treats Mochikomi as reconnaissance and plans around every failure he can foresee. Vector handles the escort and monitoring. Cassia stays with the portable field lab so the Core has a way to reload Lem after a loss. Anton and Cassia are already wary of Lem’s perfect memory across successive bodies.
 - **The Official Narrative (Cassia Vane):** The mission is presented to Lem by **Cassia Vane** as a diplomatic "embassadorship" to a secretive, indigenous colony. Cassia sincerely believes the goal is to establish a link for "harmonizing the species" and rebuilding the world. She remarks on the difficulty of reaching those who refuse contact but believes Lem is the only one who can succeed.
 - **The True Objective:** Determine the source of the transmissions jamming and the fate of the missing Metal Vessels. Lem is kept in the dark by the Council about the "Void" and the high probability of his Re-creation backup failing within the forest.
 - **Vessel Deployment:** Lem (Wood), Vector (Metal Prime), and a detachment of Metal Vessels.
 - **The Mystery:** Metal Vessels deployed on prior reconnaissance missions disappeared without a trace. Their built-in surveillance beacons and remote telemetry were jammed/severed by an unknown force.
-- **The Electronic Snake:** During the first attempt, Lem is consumed by a massive electronic snake.
-- **Reincarnation Anomaly:** Lem reincarnates at the Desert Base with unprecedented speed and high-detail memory. Cassia is confused, as typical Vessel memories are vague and unassociated.
+- **The Electronic Snake:** During the first attempt the Guardian of the Shore cannot identify Lem beneath his unfamiliar Core outfit and equipment. It treats him as a threat and consumes him. The Guardian is dormant when he returns.
+- **The Limit of the Plan:** Anton and Cassia discuss whether Lem could return outside a Core facility. Rahu is their only apparent precedent, and they have no evidence of another Synodic returning unaided. The snake encounter ends in a field-lab reload. Lem’s independent return through the living Wood is a later discovery. See [White Forest](../chapters/chapter_34_white_forest.md) and [Escape](../chapters/chapter_38_escape.md).
 - **The Grinding Mission:** Past missions redeployed multiple times in a "grinding" fashion. Lem eventually reaches a sunlit clearing (a rarity under the forest canopy).
 - **Myrr:** Lem meets Myrr, a survivor from a hidden sanctuary. The sanctuary inhabitants embrace analog technology but ban all digital storage and Synanthropes (due to encryption and "backdoors").
 - **Revelations:** Myrr identifies Lem as the "King of the Gorgons." He claims Lem's spirit holds the secret to unlocking (and ending) Synodic technology. He also identifies a "Spiritual Signal Match" within Lem for **Maya** (the original identity of Lynn/Maya), suggesting she is still alive.
@@ -73,10 +73,10 @@ This document tracks the "Missions"—coordinated operations conducted by the Te
 ## Mission Sideflash (Year 25 AT)
 - **Location:** Hive City Nodes; crashed **Ark Prime**; Earth Orbit / Lunar Pyramid.
 - **Premise (Resistance):** After the pillar and Ark crash, Lem and the White Forest crew move to stop the Archive Reset. This was the only mission Lem chose to do.
-- **The Hybrid Strategy:** Lem's manifestations allow for "Hybrid Blueprints"—Core machine logic overwritten by Wood/Water protocols, enabling the movement of the grounded "Tree Army" (walkers/shields; no Wood flyers until Myrr’s graft).
+- **The Hybrid Strategy:** Lem's manifestations allow for "Hybrid Blueprints"—Core machine logic overwritten by Wood/Water protocols, enabling grounded walkers and shields to move with the crews.
 - **Plan B (The Node Assault):** Diversionary attacks on automated city nodes trigger blackout and "Terrorist" propaganda; Core main force is already broken by the Ark fall.
 - **Ait-Aman Maya and Ark Crash (prior):** After the last village falls, Maya appears on the ground (Lynn+Khali reformed), destroys Rahu in a field duel, and vanishes. Ark Prime still floats; it later blows—survivors infer Rahu reincarnated aboard and Maya sabotaged the plant. Anton evacuates. Ruins find Rahu and Maya gone; Maya/Lynn/Khali do not return.
-- **The Lunar Assault:** Myrr grafts Wood into the crashed Ark’s Synodic AG reactors; the scarred island lifts as one fortress toward Cradle Prime. Core AG/gunships were never removed from Core inventory—only Wood lacked flight before this graft.
+- **The Lunar Assault:** Myrr grafts Wood into the crashed Ark’s Synodic AG reactors; the scarred island lifts as one fortress toward Cradle Prime. The salvaged Core reactors supply the lift. Wood braces and cools the damaged plant.
 - **Result:** Lem's chosen mission culminates in the final transmission and the resolution of the cosmic conflict.
 
 ## The Final Uprising: The Analog Dawn (Year 25 AT+)

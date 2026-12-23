@@ -37,6 +37,8 @@ Older plot questions are in the Resolved section. New open items from the Chapte
 
 ## Newly Logged Contradictions / Watchpoints
 
+- **Lem’s role in battle:** See the new `TODO (Lem)` notes in Chapters 4, 8–9, 11, 13, 19–21, 29, 31–32, 40, 43–45, 49, 57–58, and 60–61. Start with the Lynn merger in Chapter 13, the desert offensive in Chapter 44, and the weapon-drop beat in Chapter 61. For each replacement, decide whose action it is, what makes Lem stay, and what he can do through growth, observation, rescue, or refusal. Keep the planned outcomes and later shard pickup unless the author changes them. See [Lem’s temperament and motivation](../world-building/characters/lem.md#temperament-and-motivation).
+
 - **Anton Drexler's finale (untold):** The book does not say what becomes of him. Chapter 62: after Rahu refuses to fight, Anton goes silent. His hold on the pyramid is remote. He is not shown on the Moon. A TODO gives Myrr the guess that Anton could be anywhere in the solar system, even inside the Sun. That guess is not confirmed. The shuttle exit stays retired. Item 7 stays withdrawn.
 - **Rahu after the stun:** He survives the protocol. The shard is still booby-trapped. He breaks down the way he did at the Fire City, endures it, and the remote detonation does not complete. He hobbles to a corner, slumps, and is out of the fight. The battle ends only because he gives up: he can reconstruct only in that chamber, and a stasis hold on him fails. Chapter 62: he aborts a playback of Lynn's reset, sends the Broadcast while fractured, recombines, and falls faint. He cannot be killed in that chamber. He is not erased. Elowen did not order the 1971 detonation and did not lie.
 - **"Psionotic" / "psionic" vs Synodic:** Chapter 61 beats say "psionotic." `docs/LOCKET_RETCON.md` now says "psionic" for the same machines and for the slaves the Broadcast frees. The rest of the lore says **Synodic**. None of the three has been collapsed into one term. The 13+ draft avoids the word "slave"; the retcon uses it. Keep that split when the ending is written into prose.
@@ -69,7 +71,7 @@ These resolutions come from the canonical project notes and are treated as offic
 
 ### 5. Machine Mycelium & Lem's Growth
 - **Question:** Are there other "aetheric anchors" for reincarnation that Lem or others could exploit?
-- **Resolution:** Lem's body only grew through the original lab in the Desert base. Attempts to rebuild him caused the lab to overgrow, but his shards were too resilient. The Core deemed the Wood Vessel unreliable.
+- **Resolution:** Early Core records cover Lem’s returns through its own lab, where attempts to rebuild him caused overgrowth. Those records reflect what the Core had observed. Lem later discovers he can return through any living White Forest tree or grown Wood technology, even without a local shard. See [fabrication, birth, and return](../world-building/facts.md#synodic-fabrication-birth-and-return).
 
 ### 6. Maya's Fate & Ontological Status
 - **Question:** What is the status of Maya after the battle at the Desert base?

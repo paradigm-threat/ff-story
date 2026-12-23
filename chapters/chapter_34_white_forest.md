@@ -5,6 +5,8 @@
 **Setting:** The Silver Bight (Equatorial Coast); The White Forest (**Voidsmen** Territory)
 **Timeline:** Year 1015 (Year 15 AT) (Third Mission Continuation)
 
+**Serpent continuity:** The Guardian knows the villagers who raised it and spares them and compatible Wood. It regularly hunts for energy outside the grove. On Lem’s first approach it encounters an unfamiliar body in recognizable Core gear and attacks. See the [serpent ecology](../world-building/entities/synodics.md#electronic-serpents-and-their-caretakers).
+
 ## Synopsis
 Lem travels to the **Silver Bight** along the equatorial coast, accompanied by a small detachment of Metal Vessels under the command of Vector. Following his previous disobedience in **Ait-Aman**, the soldiers perform their preparatory duties in stony silence, while Vector maintains a constant, cold tactical oversight. Lem enters the **White Forest**, a luminescent sanctuary of biomechanical "Cloud-Piercer" trees that provide networked heat and energy even when the Hive's smog blankets the sky. The forest is home to the **Voidsmen**, who use the signal-deadening "Void" of the trees to shield themselves from the Core. Once inside, he encounters an Electronic Snake, which consumes him, leading to his remote termination.
 
@@ -19,6 +21,8 @@ Following the termination, Lem re-awakens in a portable field lab at the forest 
 6. **The Voidsman Vows:** In the deep silence of the retry, Lem reflects on the philosophical schism between the Voidsmen and the Core—the rejection of the "Programmed" for the "Programmer."
 7. **The Sensory Void:** Detailed description of how the forest feels to a Vessel—the lack of signal, the heavy air, the scent of ozone and ancient loam.
 8. **The Adaptive Predator:** Technical exposition on the snake's mechanics—how it uses heat-seeking copper tendrils to find unauthorized energy signatures.
+
+**TODO (beats 1 and 4, Anton’s contingency plan):** From Cassia’s point of view at the field lab, establish that Anton sends Lem to find out what happened to the earlier patrols and what is cutting their signals. He wants the reconnaissance without another surprise. Give the precautions a purpose: Vector supervises the deployment and Cassia stays at the perimeter lab to oversee any reload. Cassia and Anton discuss whether Lem might return outside a Core facility at all. Rahu is the only apparent precedent either can point to. They know Metal bodies still have to be built, even in Fire Cities, and know of no wildlife bringing back its dead. What worries them now is Lem’s perfect recall between bodies. He comes back through the lab after the snake, which fits their model. Save the real surprise for [Escape](chapter_38_escape.md), when a living White Forest tree or grown Wood can give Lem a new body without a chamber or one of his old shards. See [the underlying lore](../world-building/facts.md#synodic-fabrication-birth-and-return).
 
 **YA Progress:** 19% (191/1000 words)
 **13+ Progress:** 46% (463/1000 words)

@@ -1,3 +1,1 @@
-Source prompt was not kept.
-Current file: kiran-parley.png
-Replace this text before regenerating.
+Arlo, a young Black man with deep brown skin and short black twists, meets Cassia and Kiran at a Core diplomatic ramp. Behind them, seed-grown ground shelters and rooted cover protect the approach to Wuxan. Distant Ark Prime and the landed diplomatic craft are Core technology. No White Forest gun mounts, flying machines, or assembled machinery.

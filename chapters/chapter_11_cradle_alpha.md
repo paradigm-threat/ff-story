@@ -8,7 +8,7 @@ Following the destruction of the flagship *Hermes*, Iris Novak takes command and
 
 **Chapter Beats:**
 1. **Command Shift:** Iris Novak’s voice comes over the general channel. She suggests Ajax's sacrifice was necessary to defend the mission and the Earth. She states that the corridor is clear and orders all units to advance toward the central pyramid.
-3. **The Advance:** Lem drives his hovercraft across the plain. He passes the wreckage of the bikes and the remains of several Striders. The ground vibrates as if the rock itself is fracturing.
+3. **The Advance:** Lem drives his hovercraft across the plain. He passes the wreckage of the bikes and the remains of several Striders. The ground vibrates as if the rock itself is fracturing. **TODO (Lem):** The synopsis promotes Lem from piloting his own hovercraft to piloting the strike force. Decide how he gets himself or a small group through the damaged terrain. Keep mission command with Novak and show why Lem keeps going.
 4. **Entry:** The strike force reaches the pyramid. The massive doors are open. The entire structure is humming with a faint fluorescence.
 6. **Securing the Perimeter:** Ground teams deploy heavy metal seals across the entry jambs. They lock the plates into position. The sound of the moon's destructive chaos outside is muffled by the seal. They couldn't leave part of the crew outside the seal because the environment outside the pyramid was too unstable.
 8. **The Hall of the Nexus:** Inside the pyramid, Iris Novak stands in the center of the hall. She does not give the order to advance. She repeatedly checks a sequence of statistics on her tablet trying to decide what to do next.

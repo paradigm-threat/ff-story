@@ -1,3 +1,1 @@
-Source prompt was not kept.
-Current file: lem-landscape-variant.png
-Replace this text before regenerating.
+Lem in school clothes, issued lunar gear, and his worn traveler’s scarf. His hands carry a book or tend a living Wood repair.

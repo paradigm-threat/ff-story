@@ -3,6 +3,8 @@
 **Setting:** Pyramid interior (Central Nexus)
 **Timeline:** Year Before Time (202X, Late); Day 0 AT (Cataclysm Day)
 
+[Scene artwork · The Hollow Moon breaks open while Earth remains intact](../media/settings/after-time/moon/hollow-moon-fracture.png)
+
 ## Synopsis
 Rahu lies neutralized in a stasis field as the Lem-Lynn hybrid separates. Despite the military's desperate attempts to stop her, the unstable form that was once Lynn reaches the pyramid's central pillar of light. As she enters the energy column, the global reset is triggered, marking the start of the Great Fry.
 
@@ -17,6 +19,8 @@ Rahu lies neutralized in a stasis field as the Lem-Lynn hybrid separates. Despit
 8. **Shells:** Iris yells "Shells!" and the soldiers switch to explosive rounds. The impacts shatter the apparition into a swirl of metallic shards.
 9. **The Vortex:** The pieces continue to gather toward the pillar of light as soldiers watch helplessly. The shards of metal fly into the air in a vortex and merge with the energy.
 10. **The Great Fry:** The pillar of light intensifies, the pyramid vibrates, and the sky outside ignites with energy. The global reset—the Great Fry—has begun.
+
+**TODO (beats 4, 6, and 10, the reset):** Give Lem enough to grasp the sequence while keeping the scene in his viewpoint. Lynn uses the Moon’s unique angle as a loudspeaker to reach Synodic technology on Earth and at other seeded sites. Elowen’s machines recognize her standing. The sacred keys she stole are what let her give orders. At this point the Hollow Moon can take charge indefinitely by the quantum storage effect, although both worlds are already destabilizing. Phase two would transfer the charge to Earth and block it at the poles until Earth broke, setting off the planetary cascade. The Great Fry is the start of the failed attempt. See [the full sequence](../world-building/facts.md#maya-effect-and-the-original-reset).
 
 **YA Progress:** 32% (318/1000 words)
 **13+ Progress:** 39% (389/1000 words)

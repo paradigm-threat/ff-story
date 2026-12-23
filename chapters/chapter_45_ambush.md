@@ -3,15 +3,19 @@
 **Setting:** The Desert Plain; *Obsidian Sledge* (Flagship)
 **Timeline:** Year 1020 (Year 20 AT)
 
+## Technology and art continuity
+
+The loss of the White Forest lead carrier is shown as a disabled seed-grown ground walker. The remaining crew withdraws. The airborne *Obsidian Sledge* is the Core’s flagship and remains active after Ambush. The older flagship language below describes a superseded vehicle design. See the [Ambush artwork](../media/characters/rahu/rahu-ambush.png) and [Core inventory](../world-building/machines/core.md#vehicles-and-platforms).
+
 ## Synopsis
-The tides of the assault on the desert base turn instantly as General Ajax’s massive flagship, the *Obsidian Sledge*, drops out of the thermal haze like an iron mountain. However, the true threat is revealed to be Rahu, who enters the battle camouflaged in desert colors. The inexperienced **Voidsmen**, led by Myrr, are unable to track the veteran combatant in the rising dust. As their flagships are systematically destroyed and their comrades die in fireballs, the resistance panics. They order a full retreat, abandoning their bio-mechanical Tree Army to be incinerated by the Core's forces as they flee toward the northern mountains.
+General Ajax’s *Obsidian Sledge* drops out of the thermal haze as Rahu enters under cover of dust. The Voidsmen lose their lead ground walker. Myrr calls a retreat, and the surviving crews leave the remaining equipment behind as they flee toward the northern mountains.
 
 **Chapter Beats:**
 2. **Rahu's Ambush:** However, the flagship of the Tree Army crewed by a **Voidsman** crashes to the ground unexpectedly. Its engines explode leaving the hull of the ship stranded. Other ships suddenly explode as well. The crew identifies Rahu who has deceptively entered the battle camouflaged with desert colors.
 5. **Rahu:** The Tree Army focuses on Rahu but to no avail. He is hard to see in the rising dust and his entire vehicle is camouflaged. He is too battle hardened for the **Voidsmen** who themselves have never experienced a battle.
 7. **Retreat:** Rahu destroys another flagship with a human **Voidsman** in the cockpit and the ship crashes, except this time it explodes completely in a bright fireball. This is too much for the **Voidsmen** and they evacuate the remaining personnel from the battle while leaving their tree army behind to continue fighting.
 10. **Defeat:** The battle turns in the Core's favor as the **Voidsmen** are no longer in the battle to direct it. Rahu and Vector waste no time, coordinating a pincer movement that burns the remaining tree army to ashes. Vector's detachment provides the tactical precision to identify and target the primary mind-link hubs, ensuring the bio-mechanical giants cannot regenerate.
-11. **The Long Retreat:** Following the slaughter at Cradle Zero, Lem and the surviving **Voidsmen** retreat into the "Deep Wilderness"—a region of unmapped gray-growth where the Core’s sensors are thin.
+11. **The Long Retreat:** Following the slaughter at Cradle Zero, Lem and the surviving **Voidsmen** retreat into the "Deep Wilderness"—a region of unmapped gray-growth where the Core’s sensors are thin. **TODO (Lem):** Give Lem a reason to stay through the failed operation, such as finding an injured crew or keeping the retreat route usable. The evacuation can succeed for some people even though Lem never defeats Rahu or saves the operation.
 12. **The Final Realization:** Myrr notes that the **Iron Pillar** hung back in view during the entire battle but never engaged. He realizes with finality that the enemy has vastly outmatched them in war tactic and experience; the Core knew its ground forces were enough and kept the massive weapon as a psychological anchor.
 
 **YA Progress:** 18% (175/1000 words)

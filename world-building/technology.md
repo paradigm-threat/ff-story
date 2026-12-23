@@ -2,6 +2,14 @@
 
 Technology in the AT is a battleground between the Core's digital optimization and the resistance's analog preservation.
 
+## Machine inventories
+
+- [Core machine inventory](machines/core.md)
+- [Synodic machine inventory](machines/synodic.md)
+- [White Forest machine inventory](machines/white-forest.md)
+
+[Synodic fabrication, birth, and return](facts.md#synodic-fabrication-birth-and-return) defines the difference between building a Metal body, growing new Wood life, and Lem returning in a new body.
+
 ## The Cable Trail
 Massive physical conduits that stretch across continents.
 - **Wireless Failure:** The shattering of the Moon and the subsequent magnetic shifts made reliable long-range wireless communication impossible. 
@@ -12,26 +20,49 @@ Massive physical conduits that stretch across continents.
 - **Energy Diversion:** By distributing power through the Trail, the Core keeps the high-heat generation of the Fire Cities in isolated deserts (like the Ember Basin), protecting human outposts from thermal supercriticality.
 
 ## Wood-Water (Analog Tech)
-Used primarily by the **Voidsmen** of the White Forest.
-- **Wave-Based:** Operates on frequencies and resonance rather than digital bits.
-- **Energy-Conduits:** Unlike the Core's data-driven networks, Voidsman technology is focused on the movement of **Energy**. Signals are used to transfer heat and power between trees and dwellings. Prolonged exposure to these high-output resonant conduits has a distinct biological effect, bleaching the hair of the inhabitants to a brilliant **blonde**—a trait that has become synonymous with the Voidsmen identity. They purposefully lack the "encryption" and "metadata" required for communication or surveillance.
-- **Luminescent Trees:** Bio-mechanical organisms that provide heat and light.
-- **Cloud-Piercers:** The largest White Forest trees reach into the clouds, gathering aetheric energy and networking it to the rest of the forest via root-signals. They provide sustinence and warmth even when the "Fire City Smog" blankets the sky.
-- **The Analog Guard:** Voidsmen respect energy as a sacred force, tapping into it sparingly to avoid the "Thermal Corruption" that defines the Fire Cities. 
-- **Rapid Growth:** White Forest "trees" can be programmed for mobile growth, allowing the forest to shift or reclaim land in response to Core incursions. Living metal-wood can be grown and refashioned into structures, walkers, and armor.
-- **Wooden Shields:** Defensive mass grown from Analog Wood—rooted barriers and armor, not projectile war. Voidsman weapons stay sparse; defense and mass over guns.
-- **Grounded Machines:** Once foreign (Core) machines are on the ground, Wood can repair and root into them. That is how Wood eventually gains lift—not by inventing flight.
-- **Elowen Lab Imprint:** All Wood-Water know-how rebuilds from an incomplete analog copy of **Elowen Vane**’s Core lab record (inventions and use cases stored in Analog Wood / the local crystal). No Core laboratory required—but nothing beyond the imprint. Redacted Core secrets were never in the signal; AG, gunships, and political/military Core capacity sit outside it until Myrr steals crashed Ark plant.
-- **Limits (before Myrr’s Core-AG graft):** Wood-Water cannot fly, invent antigravity, field a gun-heavy army, or explain Core flight from first principles. There are no native Wood-Water flyers. The Core keeps Synodic anti-gravity engines, Archipelago islands, gunships, hovercrafts, and sync-metal speeder forms. After **Ark Prime** crashes, Myrr reverse-engineers those Core flight reactors and grafts Wood into the damaged plant; only then does Wood flight become possible (scarred rebuilt island, not a clean invented fleet).
-- **The Analog Mind Link:** A pinnacle of Voidsmen technology. It allows two or more people to synchronize their neural patterns through aetheric resonance. It is used to establish absolute, undeniable honesty—one user can explore the entire "thought-landscape" of another, leaving no secret unchecked. 
-    - **Addiction:** The experience of total connection is highly addictive, offering a level of intimacy and truth impossible in the physical world.
-    - **Reality Drift:** Chronic users may lose their connection to physical reality, drifting into a permanent shared state of idealized thought.
+### Elowen Vane’s Wood program
+
+Elowen Vane invented Synodic technology and led extensive tests on its Wood branch. The tests found exceptional potential for healing, regeneration, and construction through controlled growth, with almost no direct military potential. The Core researchers who judged the Wood Vessel by his combat value called him **Lemon**, shortened to **Lem**. His body comes from the same Wood program as the Forest's technology. The Voidsmen recovered its growth patterns and interface research in the incomplete [Elowen Lab Signal](settings/after-time/white_forest.md#elowens-incomplete-lab-signal).
+
+### Seed-grown machines
+
+A seed carries a growth pattern for the whole form. A wagon grows its body, wheels, axles, and bearing surfaces together. Clearances open as it matures so the wheels can turn. A walker grows continuous load-bearing limbs whose fibers flex along their length. No knee or hip contains a mechanical hinge, pin, or rotating joint. A wagon wheel may still turn freely on its grown axle. Steering and kneeling use flexible Wood rather than hinged steering or lift hardware. Repairs use a graft or regrowth from intact living tissue. Replacement takes a viable seed or cutting, water, power, and nursery time.
+
+Most behavior is embedded in the grown tissue. A farm machine can tend a bed and a fire-suppression vine can open when the heat rises, following taught responses like a Venus flytrap closing on touch. A separated machine can continue a viable local routine. When people need to design a form, teach a new behavior, or direct a machine through an unfamiliar situation, they need a helmet. Embedded digital routines can survive as patterns inside analog material. A few are used in exceptional growth work. Normal growth, signaling, and operation are analog.
+
+### Analog Interface Helmet
+
+Elowen invented the human-worn helmet in the original lab. It lets the wearer interact telepathically with compatible living Wood through analog signals. The helmet is a standard Voidsman tool. Designing forms, teaching new routines, and directly guiding a responsive machine through unfamiliar work require it. The helmet lets its wearer speak to autonomous Wood creatures. It cannot compel them to obey. Myrr adapts the lab design. Lem can influence Wood through his own resonance. The person-to-person **Analog Mind Link** is a use of the bridge, with the existing risks of addiction and reality drift. The indexed lab crystal remains a separate archive consulted in person.
+
+### Autonomous creatures and offensive force
+
+The Voidsmen learned to grow creatures as well as work machines. The Electronic Serpent is their clearest offensive capability. It can pursue and strike a target on its own, including far beyond the grove. It spares the White Forest villagers who raised it and the Wood it recognizes as harmonious. A helmet wearer can speak to it, warn it, or ask it to move. The wearer cannot choose its target or call it back. [Electronic Serpents and their caretakers](entities/synodics.md#electronic-serpents-and-their-caretakers)
+
+Independence varies by form. A routine pump usually keeps doing what it was taught. A brace can keep holding a position after a crew asks it to release, and a shelter walker may keep its occupants covered when an operator wants it to move. Those behaviors might matter in a later fight. Their usefulness depends on what the Wood independently does and what happens to the people nearby.
+
+The Voidsmen judge an intervention by the harm it prevents and the harm it may cause. If an unfamiliar crew or an evacuation route lies beside the energy a creature is pursuing, the Voidsmen move the people first. Familiar villagers are safe from the serpent’s predation, but other people can still be misidentified or endangered by damage around them. Talking through the helmet does not count as having a way to halt the creature.
+
+### Root network and private signals
+
+Connected White Forest growth carries water, power, and communication. A wearer in contact with the network can reach another connected site, often hundreds of miles away. The path follows living infrastructure. A break can cut off that route. Crews beyond the network use runners or wired lines.
+
+Core digital encryption hides instructions in a form that neither a person nor a machine can read without authorized access. This lets the Core conceal controls from the Synodics subject to them. A single analog transmission remains readable to a compatible listener. The highest grade of protection in this setting comes from the White Forest’s composite analog key. Several readable analog signals have to join to open the protected exchange. Hearing one leaves the listener with a readable signal and no access to what the assembled key opens.
+
+### Field limits
+
+White Forest structures can heal, brace, shelter, and carry weight. Wooden Shields slow an attack while crews evacuate. The Forest cannot grow a fleet, replace its losses in battle, or generate lift. When Myrr grafts Wood into **Ark Prime**, it braces and cools the damaged plant. Surviving Core reactors supply the lift. Long exposure to the grove's high-output conduits can bleach human hair.
+
+### White Forest ground vehicles
+
+A White Forest tripod moves like a three-legged stool being tipped sideways. It leans its body over the feet that stay planted. The unloaded leg sweeps forward as the Wood bows, then settles and takes weight. The deck rocks from one set of supporting feet to the next. Four-legged walkers use the same lean-and-settle gait with a wider base. Their limbs flex in broad curves instead of folding at knees.
+
+[White Forest machine inventory](machines/white-forest.md#ground-vehicles)
 
 ## Synodic Technology
 - **Gorgons & Tripods:** Autonomous machines that originally served humanity but are now largely "wild" or repurposed by the Core.
 - **Digital Mind Link (The Overseer Link):** The Core’s functional version of the mind link. It is a strictly controlled tool used by Core technicians to send direct programming and behavioral updates to Synodic life (Gorgons and Tripods). It lack the aetheric depth of the Voidsmen's version, instead functioning like a one-way command visor. It is common to see Core technicians wearing these visors while overseeing "Asset Recovery" or heavy construction.
 - **Pillars of Fire:** Massive energy hubs that generate the global smog cloud.
-- **Instant Reincarnation:** A Core protocol that pulls a Vessel's consciousness through a data-snare (The Welcoming Path) to a repository like Cradle Zero for reconstruction.
+- **Core Vessel Reconstitution:** The Welcoming Path draws a Vessel’s consciousness back to a Core facility such as Cradle Zero, where machinery fabricates a replacement body.
 - **Lead-Lined Safety Suits:** Specialized protective gear worn by Vessels during operations near high-intensity signal sources (like Transmission Buoys). These suits block all external aetheric and digital signals. 
     - **Sensory Deprivation:** Wearing the suit results in total sensory isolation, blocking out all external inputs. For Vessels like Lem, this experience is intensely claustrophobic and suffocating.
 

@@ -1,3 +1,1 @@
-Source prompt was not kept.
-Current file: white_forest.png
-Replace this text before regenerating.
+Wide establishing shot of the Silver Bight. Living pale-barked Cloud-Piercers rise above coastal fog, with exposed roots and restrained sap light. Real understory and moving water. A small seed-grown utility cart and its keeper give a sense of scale.

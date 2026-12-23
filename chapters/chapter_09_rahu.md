@@ -11,7 +11,7 @@ Thrust into the cockpit of a Core hovercraft, Lem transitions from a witness to 
 2. **Joining the Unit:** Lem moves out from the wreckage and rendezvouses with other pilots—military hovercraft in formation. He operates within mission protocol; they treat him as part of the line.
 3. **Logistics:** Lem observes the movements of the human fleet, their coordination precise and cold. The strike team advances as a coordinated unit.
 4. **The Advance:** The ground forces move across the lunar dust toward the objective. Waypoints on the cockpit displays guide the formation; communication is sparse, professional.
-5. TODO: great monoliths to the battle. The fleet destroys several and manages to avoid damage from them.
+5. TODO: great monoliths to the battle. The fleet destroys several and manages to avoid damage from them. **TODO (Lem):** Assign the fleet’s attacks to the other crews. Decide what keeps Lem in the formation and what useful task he can perform from his hovercraft, such as reading a way through the wreckage. Flight beside armed units does not make him a gunner.
 6. TODO: describe gorgons on striders and without - dragging themselves on the ground to get away from the Pyramid which was once their power source and is now an unstable human battle field. 
 7. **Approach to the Ridge:** The formation reaches the ridge that overlooks the plain leading to the moon base. The terrain funnels them; the open ground ahead offers no cover.
 8. **The Base Revealed:** On the horizon, the moon base becomes visible—artificial geometry, power signatures. The scale of the objective is incomprehensible. No enemy response yet.

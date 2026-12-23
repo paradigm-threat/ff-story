@@ -1,3 +1,1 @@
-Source prompt was not kept.
-Current file: rahu-duel.png
-Replace this text before regenerating.
+Cassia arrives and Rahu stops. Villagers slip behind a rooted White Forest shield near a slumped seed-grown shelter walker. A disabled Synodic Strider remains distant in mist. No fight between Lem and Rahu. No White Forest weapons or aircraft.

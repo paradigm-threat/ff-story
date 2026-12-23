@@ -6,6 +6,8 @@
 ## Synopsis
 Lem, now known as Ashwood, joins Rahu and a Metal Vessel squad for the reclamation of the Dead Zone known as Project Counter Fire. Utilizing high-speed hovercrafts, they deploy Aetheric Buoys that use "Repeating commands" and electroshock deterrents to drive away the wild psionic wildlife. During this time, Lem discovers the hive-mind nature of the Metal Vessels and Vector’s ability to control them as a collective. The mission takes a violent turn when their buoys awaken a dormant Monolith at the desert's edge. A massive Core gunship, the *Obsidian Sledge*, arrives to suppress the threat. In the ensuing battle, the Monolith is brought down by plasma fire, but its shattered fragments rain down on the crew, knocking Lem unconscious once again.
 
+**Ecology continuity:** The scene identifies its creature as an unnamed Monolith. Sleeping near a forest does not identify it as a solar bull, and the buoys provoke it rather than proving command. Keep its identity separate from the named Great Beast unless a later source explicitly joins them.
+
 **Chapter Beats:**
 1. **The Dead Zone Mission:** Lem joins Rahu and a team of Metal Vessels to reclaim the territory surrounding the fallen Fire City - a mission code named Counter Fire. TODO: Rahu is still fielded on this mission. After the Fire City collapse he is in the slow-burn and barred from it (`world-building/characters/rahu.md`). This page was left that way on purpose. Do not remove him until that contradiction is decided.
 2. **The Hovercraft Pursuit:** The team operates high-speed hovercrafts to outpace the psionic monoliths and other wild technologies that attempt to reclaim the zone.

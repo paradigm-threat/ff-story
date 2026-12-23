@@ -3,7 +3,7 @@
 This file tracks the various locations where Lem's physical form was destroyed (discarnated) and the status of his remaining connection to those sites. 
 
 ## The Mechanics of Connection
-Lem's unique **Sovereign Reincarnation** ability allows his consciousness to maintain a "thread" to any location where material fragments—shards, seeds, or unburnt remains—of his previous bodies persist. These fragments act as aetheric anchors. However, if a body is completely **incinerated**, the aetheric thread is severed, leaving no connection to that location.
+Lem's **Sovereign Reincarnation** lets him take root in any living [White Forest tree or grown Wood technology](../facts.md#synodic-fabrication-birth-and-return). His own surviving shards, seeds, or remains can also hold a thread to a location. Incineration severs a thread that depends on those remains. Living Wood at the location can still offer a separate route.
 
 | Location | Event | Status | Connection Type |
 | :--- | :--- | :--- | :--- |
@@ -27,10 +27,10 @@ During the discarnation/dream state, several "lights" or paths manifest to guide
     *   **Guidance:** Vessels are programmed to seek this light to maintain their link to the Core's mission and status.
 3.  **The Distant Fire (Sovereign Threading):**
     *   **Description:** A flickering, distant flame at the end of a long passage indicates there is a real blaze occuring at the destination in real-time.
-    *   **Destination:** Distributed fragments from previous discarnations (e.g., **Cradle Zero**).
-    *   **Guidance:** Unique to Lem. This path allows him to manifest through surviving physical fragments (shards, wood remains) at locations where he has previously discarnated, bypassing the need for Core machinery.
+    *   **Destination:** Living White Forest Wood or distributed fragments from a previous discarnation.
+    *   **Guidance:** Lem can use either kind of anchor to grow a body without Core machinery.
 
 ## Strategic Implications
 - **Real-Time Awareness:** Lem can "sense" through these anchors, providing him with a fragmented but real-time overview of the planet.
 - **Warp Points:** These locations serve as potential sites for his sovereign reincarnation, allowing him to materialize without the aid of Core incubation.
-- **The Dead Zones:** Locations where he has been incinerated represent "dead ends" in his aetheric network, where he can no longer manifest or observe events remotely.
+- **The Dead Zones:** Where incineration severs a fragment anchor, Lem loses the ability to observe or manifest through that anchor.

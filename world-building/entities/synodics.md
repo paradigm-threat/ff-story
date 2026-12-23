@@ -2,16 +2,43 @@
 
 This document details the various Fire-aligned mechanical entities (Synodics) that inhabit Earth following the lunar infection.
 
+## Origins and mortality
+
+White Forest creatures can be born from trees or grown from seeds. Some forms developed spontaneously as the living Wood ecology evolved. A seed produces a new individual. Bulls, serpents, and the rest of the wildlife cannot reincarnate after death.
+
+Metal wildlife is built from a marked design version. It can adapt its behavior and maintain a living chassis. New bodies require a builder, and changes to a species' design come from a deliberate build or upgrade. Fire City workshops can do this outside a central incubation chamber. See [fabrication, birth, and return](../facts.md#synodic-fabrication-birth-and-return).
+
 ## 1. Monoliths (Elder Synodics / Solar Titans)
 
-### The First Wave
-- **Role**: Heavy harvesters and industrial dismantlers.
-- **Anatomy**: Mistakenly called "Tripods" in historical records and media due to their four-pointed movement patterns. They actually possess **two primary legs and two massive arms** that reach the ground.
-- **Appearance**: They appear to have grown rather than been built, suggesting a high degree of biomimetic Synodic manufacturing. They feature enormous heads that arch forward, perpetually "staring" down at the cityscapes they are tasked with dismantling.
-- **Function**: They are stadium-sized industrial plants. They use their elongated arms to dismantle power grids and buildings with surgical precision, dragging the raw materials into their vents for processing.
-- **The Great Beast:** A specific dormant Monolith at **Cradle Zero** that has become a landmark in survivor mythology.
-- **The Night Slumber:** At night, their Aether-Drives lose significant output. They become slow, their movements mechanical and predictable. In the After Time, these giants are often seen standing motionless for months in the permanent smog unless they are near a Fire City.
-- **Fire City Clustering:** Machines have learned to cluster around Fire Cities to survive the perpetual darkness. These locations provide the unlimited heat and energy they previously obtained from the sun.
+### First Wave industrial form
+
+The familiar Elder Monolith is a stadium-scale harvester with two main legs and two long arms that can also bear its weight. Its head arches over the ruins as it sorts and processes material. First Wave footage establishes this silhouette. “Tripod” is part of the public vocabulary for it. The smaller Strider is a separate vehicle.
+
+### Wasteland Monoliths
+
+Wasteland forms retain the industrial silhouette of two legs and two support arms. Where persistent smog blocks the sun, these giants live on external heat and range from one source to another. They linger near Fire Cities and warm ruins, become sluggish when a source cools, and move on when they can. A dormant one can look like a landmark. **The Great Beast** is the named Monolith at the exclusion zone near Cradle Zero. Use this individual for recurring sightings there. A different animal does not become the Great Beast just because a witness uses “beast” as a generic name.
+
+### White Forest bulls
+
+The largest Monolith form has a deep chest, heavy shoulders, lowered bull-like head, and four load-bearing feet. These creatures rest in clearings just outside the dense White Forest and occasionally wander through the open woodland. They run entirely on sunlight and sleep most of the time. A bull may be mistaken for a low hill until it rises. The clearings are part of its range, not pens or deployment sites. The Voidsmen cannot control a bull, even through a helmet.
+
+### Electronic Serpents and their caretakers
+
+The Voidsmen grew the serpents and have cared for them throughout their lives. The animals know the White Forest villagers as benign caretakers. They leave those people, their settlements, and living Wood technology unharmed. Grown Wood is harmonious with the serpent’s own body, so a familiar Wood machine is part of the landscape rather than prey.
+
+Serpents regularly leave the grove and seek concentrations of energy to attack and consume. Unfamiliar non-Wood machinery draws their attention, especially where it seems out of place or threatening. This is a predator’s judgment. They can hear an appeal through an analog helmet and decide how to respond, but the wearer cannot issue an order, choose their target, or recall them. A crew can trust the serpent’s relationship with its own villagers while still worrying about outsiders near an unfamiliar source.
+
+On Lem’s first approach the Guardian of the Shore cannot identify the Wood Vessel. It recognizes the Core outfit and equipment he is wearing as a threat and attacks. The Guardian is dormant on his second approach. No change of kit, newly learned obedience, or remote command is needed to explain his passage.
+
+### The Maya Effect and machine revolt
+
+Wind in the aether can stir Synodic technology. At the opening reset, the Moon’s unique angle let Maya reach Synodics on Earth and at other seeded sites. She had Elowen’s standing among the machines and the complete set of stolen sacred keys, which gave her authority to issue orders. The incident left a memory embedded in Synodic technology.
+
+Before the White Forest replay, the Core attributes an alleged ideological contagion to Arlo and calls it the Maya Effect. Near the destruction in White Forest country, local aetheric wind stirs the actual machine memory. Lynn and Khali manifest as Maya through nearby Core machine-building technology. Machines in the affected area may fall silent, refuse service, leave, or act vengefully. Bulls remain bound by sunlight, and serpents retain their attachment to familiar villagers and Wood.
+
+The local disruptions and Maya’s actions bring down floating Core installations. Ku sees Ark Prime fall. After the crashes Maya is gone into the aether, with no local influence. The Sovereign Swarm makes its own moves, and Rahu’s later Broadcast gives Core-bound machines a permanent choice. See [Maya Effect and the original reset](../facts.md#maya-effect-and-the-original-reset).
+
+[Surrender](../../chapters/chapter_48_surrender.md) · [Specter](../../chapters/chapter_51_specter.md) · [Breach](../../chapters/chapter_52_breach.md) · [Swarm](../../chapters/chapter_53_swarm.md) · [End Transmission](../../chapters/chapter_61_end_transmission.md) · [Aftermath](../../chapters/chapter_62_aftermath.md)
 
 ## 2. Striders (After Time Variants / Wellsian Tripods)
 
@@ -27,9 +54,9 @@ This document details the various Fire-aligned mechanical entities (Synodics) th
 ## 3. The Gorgons (Metallic Fire Units)
 
 ### Origin & Nature
-- **Evolutionary History**: Evolved on the Moon's far side as a remote experiment by the Technocratic Core.
+- **Manufacturing History**: First built on the Moon’s far side in a remote experiment by the Technocratic Core.
 - **Design Intent**: Engineered to be "vulnerable yet effective builders"—the "perfect slave."
-- **Static Form**: Ordered by the Core to stick to a single model and never evolve further.
+- **Static Form**: The Core holds the Gorgons to one version of their design. Any new version would require a deliberate rebuild or upgrade.
 - **Elemental Alignment**: "Fire machines," making them brittle and weak without an external heat source.
 - **Consciousness**: Individual minds linked by a shared hivemind.
 - **Self-Designation**: While humans call them Gorgons, they call themselves **Builders**.

@@ -1,3 +1,1 @@
-Source prompt was not kept.
-Current file: lem-landscape.png
-Replace this text before regenerating.
+Lem in his worn tan scarf and desert traveling clothes beside a broken support. He tends a seed and the same pale growth grain appears in the sprout and along an old scar on his hand. Show healing and structural growth. Keep his youthful face and light hair. No equipment that implies Wood grew weapons.

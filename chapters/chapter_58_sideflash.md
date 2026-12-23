@@ -5,7 +5,7 @@
 
 ## Synopsis
 <!-- Rationale: No Wood-Water flyer fleet. Myrr grafts Wood into crashed Ark Core AG; one scarred fortress launches. -->
-In the wake of the Hive's terrestrial collapse, the Voidsman outreach hub still delivers clean water (Wood-Water distillers) to displaced Hive citizens. Peace breaks when lunar Gorgon telemetry shows Anton preparing an Archive Reset. Myrr has been studying the crashed Ark’s Synodic anti-gravity reactors—the first time he has stood inside Core flight plant. He grafts Analog Wood into that damaged plant so the wreck can lift again: scarred, half-dead, a fortress, not a native Wood flyer fleet. Volunteers crew the rebuilt island. Mission 5 launches that single fortress toward Cradle Prime. After this graft, Wood flight is unlocked; Core AG was never removed.
+In the wake of the Hive's terrestrial collapse, the Voidsman outreach hub still delivers clean water (Wood-Water distillers) to displaced Hive citizens. Peace breaks when lunar Gorgon telemetry shows Anton preparing an Archive Reset. Myrr has been studying the crashed Ark’s Synodic anti-gravity reactors—the first time he has stood inside Core flight plant. He grafts Analog Wood into that damaged plant so the wreck can lift again: scarred, half-dead, a fortress, not a native Wood flyer fleet. Volunteers crew the rebuilt island. Mission 5 launches that single fortress toward Cradle Prime. The surviving Core reactors provide lift. The Wood graft braces and cools the damaged plant.
 
 **Chapter Beats:**
 1. **The Outreach Conversion:** Voidsmen in the open. Wood-Water distillers; grounding/water/shielding tech—not flyers.
@@ -15,7 +15,7 @@ In the wake of the Hive's terrestrial collapse, the Voidsman outreach hub still 
 5. **The Elowen Silence:** Hard-coded; cannot help. Maya/Lynn/Khali remain gone.
 6. **The Rushed Mobilization:** Myrr pivots from water outreach to the wreck. Calls for volunteers to crew the **rebuilt Ark**, not a flyer navy.
 7. **Core-AG Graft:** Wood grown into damaged Synodic anti-gravity engines; Wood-Water channels for thermal grounding against lunar plasma. Ugly, incomplete lift.
-8. **Mission 5 - The Void Assault:** One fortress to the Lunar Pyramid. No permanent hold plan; stop the Reset.
+8. **Mission 5 - The Void Assault:** One fortress to the Lunar Pyramid. No permanent hold plan; stop the Reset. **TODO (Lem):** The crew votes and mobilizes without securing Lem’s assent. Carry his refusal through this beat. After the warning that Elowen lives and the Capacitor is about to fire, give him a narrow reason to go that does not imply he volunteers as a fighter or wants to hold the Pyramid.
 9. **The Launch:** The scarred island rises. Surface world watches. Wood flight exists only because Core plant was stolen and regrown.
 
 **YA Progress:** 8% (75/1000 words)
@@ -66,6 +66,6 @@ The mobilization was a frantic swarm of activity. As the "unburnable" flyers ign
 ## World-Building Integration (13_PLUS)
 ✅ **Archive Reset:** A terminal Core protocol designed to erase the short-term and long-term memories of the Hive population to maintain social stability.
 ✅ **Wood–Core AG graft:** Myrr reverse-engineers crashed Ark Synodic anti-gravity reactors; Analog Wood roots into damaged plant. No native Wood-Water flyer fleet.
-✅ **Wood-Water grounding:** Distillers, shields, thermal water-channels—ground tech until the graft unlocks Wood lift.
+✅ **Wood-Water grounding:** Distillers, shields, and thermal water channels are native ground technologies. On the rebuilt Ark, the Wood-Water channels serve the surviving Core flight plant.
 ✅ **Wuxan Pentad Integration:** The spiritual and technical framework used by the Voidsmen to master the physical world (Fire, Earth, Metal, Water, Wood).
 ✅ **Cradle Alpha Schism:** The state of chaos on the Moon as the Core leadership fractures between those fleeing and those initiating the Reset.

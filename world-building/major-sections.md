@@ -17,7 +17,7 @@ This outline serves as the structural skeleton for **Forgotten Future**. We are 
 ## Act III: The Monolith (The Conflict)
 *Focus: The peak of the war and the Nixon Revelation.*
 - **Setting:** Cradle Zero and the "Blinding Skies" above the front lines.
-- **Key Event:** Retrieval of the unredacted Nixon transmission and the confrontation with **The Great Beast** (an Elder Monolith).
+- **Key Event:** Retrieval of the unredacted Nixon transmission and the confrontation with **The Great Beast** (the named wasteland Monolith near Cradle Zero).
 - **Theme:** Truth retrieval, resistance, and the scale of the cosmic threat.
 
 ## Act IV: Hyper Sleep (The Conclusion)

@@ -69,6 +69,7 @@ Use it as a **playbook** whenever you modify chapters, lore, or structure.
   - `world-building/timeline/timeline.md` – chronological causal order.
   - `world-building/characters/*.md` – character arcs, personality anchors, fates.
   - `world-building/entities/*.md` and `world-building/settings/**/*.md` – specific species and locations.
+  - [Machine inventories](../world-building/technology.md#machine-inventories) – check a machine’s origin, who can operate it, and the difference between White Forest animal behavior, Maya’s revolt, and Rahu’s Broadcast.
 
 - **Change order for lore**
   - When you want to change how something *works* (Vessel mechanics, Gorgon behavior, calendars, etc.):

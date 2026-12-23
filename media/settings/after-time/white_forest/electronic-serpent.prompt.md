@@ -1,0 +1,1 @@
+Wide view of a territorial Electronic Serpent coiled at rest among Silver Bight roots. Overlapping grown mineral and bark scales, root-fiber ligaments, muted sap light and wet soil. Show its weight and connection to the grove without visible manufactured fasteners.

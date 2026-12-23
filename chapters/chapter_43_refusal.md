@@ -13,7 +13,7 @@ Lem enters **Ait-Aman** as an unarmed envoy but finds Arlo transformed into a re
 4. **The Third Man:** Arlo addresses the "Scrubbing" or "Harmonization"—the process where the Core deleted Lem's original human identity from history.
 5. **The Gorgon Realization:** Arlo reveals that the mountain mine incident was a "False Flag." The Gorgons were just scavenging to reach the Moon; the Core funneled them into the village to justify "Rescue."
 6. **The Final Refusal:** Lem offers the Analog Mind Link to restore Arlo's memories of Lynn. Arlo rejects it, claiming "forgetting" is the only sovereign act left.
-7. **The Terminal Vote:** Lem returns to Myrr. Seeing that Arlo has abandoned the physical war for a spiritual one, the Voidsmen vote to launch Mission Sideflash.
+7. **The Terminal Vote:** Lem returns to Myrr. Seeing that Arlo has abandoned the physical war for a spiritual one, the Voidsmen vote to launch Mission Sideflash. **TODO (Lem):** Resolve this with Chapter 40’s desert vote. Lem brings back what Arlo said. Give him a reason to remain with the crew, while leaving the decision to attack and the name of the desert operation open for the rewrite.
 
 **YA Progress:** 20% (205/1000 words)
 **13+ Progress:** 82% (817/1000 words)

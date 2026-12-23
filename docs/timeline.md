@@ -35,8 +35,8 @@ For the full, authoritative chronology (including mission-by-mission breakdowns)
 ## Era 5: 25 AT – Final Assault & Broadcast
 
 - The Core initiates a full \"Sanitization\" of the North, including the kinetic strikes on the Wuxan Pentad and the assault on **Cradle Zero**.
-- Maya manifests as a distributed \"Witch\" entity, the Gorgons revolt, and the Sovereign Swarm rises against the Core.
-- Lem reaches the Lunar Pyramid. Elowen Vane, in her Synodic body, decrypts the Glass Locket and is erased by the act. She did not plan that death or the battle. Lem finishes the extraction. Rahu stops when the record shows him the remote detonation Anton Drexler's crew had omitted from his memory. Lem executes the **Final Transmission**—broadcasting unredacted history and the original machine keys to all Synodic life.
+- Maya returns after Ait-Aman falls. Synodic systems can turn against Core control, and after Ark Prime falls the Sovereign Swarm gathers part of the uprising.
+- Lem reaches the Lunar Pyramid. Elowen Vane, in her Synodic body, decrypts the Glass Locket and is erased by the act. She did not plan that death or the battle. Lem finishes the extraction. Rahu stops when the record shows him the remote detonation Anton Drexler's crew had omitted from his memory. In Chapter 62 Rahu sends the **Final Transmission** while fractured. It carries the unredacted history and the original machine keys, giving each unit the choice to stay in the system or leave it.
 
 ## Era 6: 25 AT+ – Aftermath
 

@@ -4,7 +4,7 @@
 **Timeline:** Year 1022 (Year 22 AT)
 
 ## Synopsis
-While the **Voidsmen** rapidly construct a massive ground and air defense system by relocating and respawning White Forest tree assets around the **Wuxan Pentad**, Arlo’s sermon is interrupted by the arrival of a Core diplomatic craft. Pausing his address, Arlo meets Cassia Vane—and Kiran, an old friend from the village who chose the Core—at the ramp of her ship for a final, private conversation about the impending threat.
+While the **Voidsmen** grow grounded cover and prepare evacuation crossings around the **Wuxan Pentad**, Arlo’s sermon is interrupted by the arrival of a Core diplomatic craft. Pausing his address, Arlo meets Cassia Vane—and Kiran, an old friend from the village who chose the Core—at the ramp of her ship for a final, private conversation about the impending threat.
 
 **Chapter Beats:**
 1. **The Tactical Relocation:** Following their conviction to protect the North, the **Voidsmen** relocate specialized modular mechanical trees from the White Forest to the outskirts of the **Wuxan Pentad**. These trees are moved and replanted to form a massive defensive perimeter around the valley.
@@ -16,6 +16,8 @@ While the **Voidsmen** rapidly construct a massive ground and air defense system
 10. **The Diplomatic Break:** Arlo pauses his speech. He descends from the platform and walks toward the landing zone as Cassia Vane and a group of "First Citizens" emerge from the ship.
 13. **Reunion of the Outcasts:** Kiran is with Cassia on the diplomatic craft, standing behind her - someone Arlo has not seen in years since his departure from **Ait-Aman** for the Core internship.
 14. **The Cargo of Memory:** The Glass Locket is already with **Ku**. Arlo gave it to her as his partner when she left Ait-Aman for the White Forest Resistance—he will not open the grain, and he trusts her with the village's hold. Before the delegation lands, Arlo may affirm to Myrr (or the forest crew) that Ku carries Ait-Aman's trust into the Wooden Shield; he does **not** re-gift the locket to Myrr in this chapter. Anyone who still thinks the grain is "the only untainted record" is wrong in the later sense: Chapter 61 treats it as one fragment of the same booby-trapped past.
+
+**Technology and art continuity:** The Voidsmen grow shelters and rooted cover from seeds and operate ground walkers. Only the Core has aircraft here. The old air-phalanx and turret language remains in the chapter plan and archival drafts. Use the [grounded machine inventory](../world-building/machines/white-forest.md) and [Parley artwork](../media/characters/kiran/kiran-parley.png) for current depictions.
 
 **Continuity note (beat 14):** Older YA/13+ prose may still show Arlo handing the locket to Myrr. That prose is archive; do not open it for a rewrite in this pass. Canon custody is Azar → Arlo → Ku.
 
