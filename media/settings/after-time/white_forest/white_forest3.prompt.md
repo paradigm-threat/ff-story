@@ -1,3 +1,1 @@
-Source prompt was not kept.
-Current file: white_forest3.png
-Replace this text before regenerating.
+A low four-legged shelter walker bears its load on broad grown feet at a rocky flood crossing. Its deck and curved bark cover flow from one sprouted form. Each leg is a continuous growth of live fibers. Show the deck leaning over the feet that still carry it while the unloaded leg bows into its next step. No knees defined by hinges, pins, sockets, or plates. Rooted growth braces the damaged crossing. No bolts, cut planks, or metal straps.

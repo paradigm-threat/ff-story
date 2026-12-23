@@ -1,3 +1,1 @@
-Source prompt was not kept.
-Current file: moon1.png
-Replace this text before regenerating.
+Close view through the broken shell, with Earth and its devastated northern African coastline below. The released slab carries Cradle Prime in one piece, with a visible space around the slab and roots visibly binding the bent pyramid to its own rock. Wood, Earth, Metal, and Fire form the pyramid. Dry lunar sites contain no Synodic Water.

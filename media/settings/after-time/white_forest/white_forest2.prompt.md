@@ -1,3 +1,1 @@
-Source prompt was not kept.
-Current file: white_forest2.png
-Replace this text before regenerating.
+Under living white trees, show three stages of a wagon sprouting from one seed. A helmet wearer tends the middle stage. In the mature wagon, curved growth opens a clean gap around the axle, while mineral-rich growth hardens the wheel surfaces. No workshop assembly, loose fittings, rivets, or nails.

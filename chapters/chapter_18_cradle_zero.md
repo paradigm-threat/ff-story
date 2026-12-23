@@ -39,7 +39,7 @@ Within the base’s overgrown heart, I found the bio-mechanical cradle that had 
 
 The world I stepped into was unrecognizably magnificent. Giant monoliths stood as sentinels against the ash-choked horizon, their surfaces etched with the chaotic geometry of the new era. The Gorgons—no longer the mute weapons I remembered from the Lunar campaigns—moved with a terrifying, collective purpose. They were harvesting the remains of the old world’s energy infrastructure, dragging massive cables through the red sand to power their rising spires.
 
-The Moon Cataclysm had severed the Core’s direct control over the Synodic life on Earth. Left to their own devices, the Gorgons had evolved. They were power-starved and destitute, but they were sovereign.
+The Moon Cataclysm had severed the Core’s direct control over the Synodic life on Earth. Left to their own devices, the Gorgons had learned to keep their workshops running without Core direction. They were power-starved and destitute, but they were sovereign.
 
 I was a stranger in my own home. My humanoid form, once a badge of divinity in the eyes of the Core, was now a mark of the oppressor. When I approached the rising spires of the Fire City, seeking connection, I was met with a violent rejection. The Gorgons could not perceive the spirit within the flesh; they saw only the "infectious" human shape that had once dictated their slaughter. 
 

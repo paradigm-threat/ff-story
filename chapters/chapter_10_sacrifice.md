@@ -26,7 +26,7 @@ Localized static-charge increased due to continuous plasma bombardment. Onboard 
 
 A high-intensity plasma bloom originated from the mountain peak. This tactical maneuver, designated as "CheckMate," utilized wide-area saturation. Human ground units in the canyon sectors were vulnerable to the vertical trajectory of the spheres, as the localized terrain provided zero cover against overhead strikes.
 
-Luminescence in the cerulean spectrum dominated the local environment. Impacts resulted in significant seismic shockwaves. My hovercraft’s hull recorded continuous mechanical vibration in the absence of a transmission medium for sound.
+Luminescence in the cerulean spectrum dominated the local environment. Impacts resulted in significant seismic shockwaves. My hovercraft’s hull recorded continuous mechanical vibration as the shock passed through the air and ground.
 
 The *Hermes* initiated an orbital descent into the lower atmosphere. The vessel suffered multiple kinetic impacts from the debris field. It oriented its path to intercept the plasma spheres. Magnetic attraction between the spheres and the ship’s hull resulted in a localized diversion of the projectiles, clearing a tactical corridor for ground units. The *Hermes*’ structural integrity declined under the thermal load. The flagship deployed its full battery of cannons at low altitude. Tactical monitors recorded the total destruction of Rahu’s position and the neutralizing of his weapon station.
 
@@ -38,13 +38,13 @@ Localized crystalline formations near the ridge suffered structural failure due 
 
 ## Draft (13_PLUS)
 
-The plain before the central pyramid was a killing floor of open dust. On a spire of jagged rock above the target, a silhouette of molten light—the one the news had named 'Prometheus'—orchestrated the defense. He didn't just fire; he commanded the heavens themselves. Blue spheres of plasma arched downward in a continuous, graceful rain, each one seeking out the metal heart of a hovercraft. We were pinned, our vehicles groaning as the static charge from the Moon's ancient defenses filled the air with a hum that set my teeth on edge. This was the trial—the sky itself rejecting our presence.
+Open dust stretched between us and the buried entrance under the far-side ring. On a spire of jagged rock above the target, a silhouette of molten light—the one the news had named 'Prometheus'—orchestrated the defense. He didn't just fire; he commanded the heavens themselves. Blue spheres of plasma arched downward in a continuous, graceful rain, each one seeking out the metal heart of a hovercraft. We were pinned, our vehicles groaning as the static charge from the Moon's ancient defenses filled the air with a hum that set my teeth on edge. This was the trial—the sky itself rejecting our presence.
 
 <!-- TODO: Expand on the internal psychological state of the POV character here. -->
 
 The second trial was the terror that threatened to consume the men. Over the comms, I heard the breaking of spirits—voices that had been disciplined for years fighting back waves of raw, jagged panic as they looked upon the impossible reality of the Moon. Suddenly, a blinding bloom of plasma erupted from the peak—a move the tactical monitors labeled "CheckMate." The sky became a ceiling of fire, trapping the fleet in the canyons with no path of retreat.
 
-The choice of the *Hermes* was not a calculation of numbers, but of souls. General Ajax brought the flagship down, a silver mountain descending into the lower atmosphere with a roar that transcended the vacuum. It was the physical manifestation of Earth’s resolve, a shield made of titanium and human courage. Thousands of plasma spheres, drawn by the ship’s massive presence, converged on the hull in a blue-white frenzy. The *Hermes* didn't just fall; it offered itself.
+The choice of the *Hermes* was not a calculation of numbers, but of souls. General Ajax brought the flagship down, a silver mountain descending into the lower atmosphere with a roar that carried through the shared air. It was the physical manifestation of Earth’s resolve, a shield made of titanium and human courage. Thousands of plasma spheres, drawn by the ship’s massive presence, converged on the hull in a blue-white frenzy. The *Hermes* didn't just fall; it offered itself.
 
 As the flagship cleared the sky, its final volley was a chorus of fire. I watched through the cockpit viewports as the mountain peak was consumed by the ship's cannons. Rahu—or the thing that looked like him—was lost in the incandescent bloom, the ancient weapon station disintegrating into the grey dust. The collision was a thermal discharge that bleached the world, leaving a silence that was more terrifying than the noise of the battle.
 

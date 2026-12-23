@@ -2,7 +2,7 @@
 
 **Role:** Leader of the White Forest Sanctuary / Analog Specialist
 **Affiliation:** White Forest Inhabitants (Analog Sanctuary)
-**Nature:** Human. Symbolic **Metal** element—networking, building, refashioning, and culling (analog engineering, grove weapons, reactor graft).
+**Nature:** Human. Symbolic **Metal** element—networking, building, refashioning, and culling (analog engineering, grove fabrication, reactor graft).
 **Affiliation element (viewpoint map):** Metal — primary-book sequence Lem (Wood) → Rahu (Fire) → Cassia (Water) → Myrr (Metal) → Ku (Earth).
 **Status:** Active (Year 15 AT)
 **Location:** The White Forest
@@ -15,13 +15,13 @@
 
 ## Background & Origin
 - **The Schism:** Myrr was a technician before the Cataclysm who witnessed the inherent "backdoors" in the Core's digital systems early on. When the Great Fry hit, he led a small group of like-minded individuals into the White Forest, utilizing its natural signal-jamming properties to build a hidden sanctuary.
-- **Analog Preservation:** He is the primary architect of the sanctuary's technology, ensuring that every relay, screen, and transmitter follows pure analog patterns, free from the encryption of the Archivists.
+- **Analog Preservation:** He is the primary architect of the sanctuary's technology, adapting Elowen’s analog designs for the grove, its seed nurseries, and its root communications.
 
 ## Personality & Psychology
 - **Digital Distrust:** Myrr views digital technology as a "soul-trap"—unreadable, secretive, and inherently slave-bound. He believes analog waves are the only way for humans to truly remain in control of their tools.
 - **Direct & Analytical:** He doesn't care for the "Standard Narrative" or mission parameters. He focuses on what he can observe and measure through his analog sensors.
 - **Curious Observer:** He is fascinated by things that shouldn't exist—like Lem. His interest in Lem isn't just scientific; he sees Lem as a potential tool to "put an end to all this" by unlocking the Synodic technology the Core has hoarded.
-- **Flight Speculation:** Science-minded about Core lift. He watches the Archipelago and **Ark Prime** and names what he still does not understand—how Synodic anti-gravity engines keep moon-fragments aloft. He wants that secret. Until Ark Prime crashes, he has never stood inside a working flight reactor. After the crash he studies those reactors, grafts Wood into the damaged Core plant, and reverse-engineers workable lift **for Wood**. Core already had AG; Wood gains it only through that graft.
+- **Flight Speculation:** Science-minded about Core lift. He watches the Archipelago and **Ark Prime** and names what he still does not understand—how Synodic anti-gravity engines keep moon-fragments aloft. He wants that secret. Until Ark Prime crashes, he has never stood inside a working flight reactor. After the crash he studies those reactors, grafts Wood into the damaged Core plant, to brace and cool it. Surviving Core reactors provide lift.
 - **Trust in the Imprint:** Like other Voidsmen, he treats the **Elowen Lab Signal** in Analog Wood / the crystal as a complete record of usable tech. It is not. Redacted Core material was never in it. His curiosity about Core lift is him reaching past what the signal ever held—toward capacity the White Forest burn already proved they had misread.
 
 ## Narrative Role
@@ -42,4 +42,4 @@
 ---
 
 ## Technical Note: The Analog Helmet
-Myrr uses an **Analog Interface Helmet** of his own design. It utilizes high-fidelity radio waves to create a psychic bridge. While it is immune to digital encryption, it provides no protection against the raw, "red-level" psychological impact of unedited Aetheric memories.
+Myrr uses his adaptation of **Elowen Vane’s Analog Interface Helmet**. It lets him direct growing Wood, teach it behavior, and communicate through the living grove. The analog bridge still exposes him to the psychological impact of unedited aetheric memories.

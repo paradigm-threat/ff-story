@@ -4,11 +4,13 @@
 **Timeline:** Year Before Time (202X, Late); Day 0 AT (Cataclysm Day)
 
 ## Synopsis
-Following the destruction of the flagship *Hermes*, Iris Novak takes command and orders the remaining human forces to advance across the lunar plain. Lem pilots the strike force through the seismic wreckage to reach the central lunar pyramid. Once inside, the teams deploy heavy metal seals across the entry jambs to shut out the escalating lunar chaos, a desperate measure that forces them to commit the entire crew to the interior as the outside environment becomes terminal. In the eerie silence of the Hall of the Nexus, Novak hesitates in the center of the hall, her command anchored only by the flickering statistics on her tablet as she struggles to determine the next move. This heavy stillness is shattered by a rhythmic pounding on the outer seals that precedes the arrival of a scorched General Ajax, who brings the grim news that Rahu is already waiting for them in the inner chamber.
+Following the destruction of the flagship *Hermes*, Iris Novak takes command and orders the remaining human forces to advance across the lunar plain. Lem pilots the strike force through the seismic wreckage to reach a recessed access ramp beneath the accelerator ring. The ramp leads down through solid shell rock to Cradle Prime. Once inside, the teams deploy heavy metal seals across the entry jambs to shut out the escalating lunar chaos, a desperate measure that forces them to commit the entire crew to the interior as the outside environment becomes terminal. In the eerie silence of the Hall of the Nexus, Novak hesitates in the center of the hall, her command anchored only by the flickering statistics on her tablet as she struggles to determine the next move. This heavy stillness is shattered by a rhythmic pounding on the outer seals that precedes the arrival of a scorched General Ajax, who brings the grim news that Rahu is already waiting for them in the inner chamber.
+
+**Scene continuity:** The open doors in beat 4 are below the surface. From the plain the crew can see the far-side ring and the ramp cut into the shell. Lem gets his first view of the pyramid’s structure once inside.
 
 **Chapter Beats:**
 1. **Command Shift:** Iris Novak’s voice comes over the general channel. She suggests Ajax's sacrifice was necessary to defend the mission and the Earth. She states that the corridor is clear and orders all units to advance toward the central pyramid.
-3. **The Advance:** Lem drives his hovercraft across the plain. He passes the wreckage of the bikes and the remains of several Striders. The ground vibrates as if the rock itself is fracturing.
+3. **The Advance:** Lem drives his hovercraft across the plain. He passes the wreckage of the bikes and the remains of several Striders. The ground vibrates as if the rock itself is fracturing. **TODO (Lem):** The synopsis promotes Lem from piloting his own hovercraft to piloting the strike force. Decide how he gets himself or a small group through the damaged terrain. Keep mission command with Novak and show why Lem keeps going.
 4. **Entry:** The strike force reaches the pyramid. The massive doors are open. The entire structure is humming with a faint fluorescence.
 6. **Securing the Perimeter:** Ground teams deploy heavy metal seals across the entry jambs. They lock the plates into position. The sound of the moon's destructive chaos outside is muffled by the seal. They couldn't leave part of the crew outside the seal because the environment outside the pyramid was too unstable.
 8. **The Hall of the Nexus:** Inside the pyramid, Iris Novak stands in the center of the hall. She does not give the order to advance. She repeatedly checks a sequence of statistics on her tablet trying to decide what to do next.
@@ -27,9 +29,9 @@ Following the destruction of the flagship *Hermes*, Iris Novak takes command and
 
 ***
 ## Draft (YOUNG_ADULT)
-Iris Novak broadcasted a command over the general comms channel. She designated General Ajax’s previous actions as a necessary tactical sacrifice for mission security. She confirmed that the primary corridor was clear and authorized an immediate advance to the central pyramid. This site, designated as "Cradle Alpha," was identified as the location of a 1971 Apollo-class impact and the primary source of the Synodic infection.
+Iris Novak broadcasted a command over the general comms channel. She designated General Ajax’s previous actions as a necessary tactical sacrifice for mission security. She confirmed that the primary corridor was clear and authorized an immediate advance to the central pyramid. The maps labeled the surface approach Cradle Alpha, the old Apollo-era infection site. Cradle Prime was the facility inside the shell.
 
-I piloted the hovercraft across the lunar plain, bypassing the debris of multiple ground-vehicles and Strider units. Seismic sensors recorded high-frequency vibrations in the lunar crust. Upon arrival at the pyramid, we observed that the primary entry-gates were in an open configuration. The structure emitted a low-intensity green fluorescence. Ground teams installed heavy-duty metallic seals at the entry-points. The seal effectively reduced external acoustic data. The decision was made to finalize the seal due to increasing environmental instability outside the structure.
+I piloted the hovercraft across the lunar plain, bypassing the debris of multiple ground-vehicles and Strider units. Seismic sensors recorded high-frequency vibrations in the lunar crust. A recessed ramp under the accelerator ring took us through the crust. At the bottom, the pyramid’s open entry gates gave off a faint green light. Ground teams installed heavy-duty metallic seals at the entry-points. The seal effectively reduced external acoustic data. The decision was made to finalize the seal due to increasing environmental instability outside the structure.
 
 The interior contained high-tension cabling and non-standard power relays. Atmospheric sensors detected ozone concentrations. Technical teams initiated the deployment of a localized communication network. Iris Novak maintained a stationary position in the central hall. She monitored real-time mission statistics on a handheld console. Personnel in the vicinity displayed physiological signs of stress. 
 
@@ -41,7 +43,7 @@ External sensors recorded a series of high-impact strikes against the sealed doo
 
 <!-- TODO: Reflect on the historical or religious significance of this specific location/event. -->
 
-We drove across the vibrating lunar plain, the ground singing beneath our treads. We reached the pyramid—a windowless monolith of geometric precision. 
+We drove across the vibrating lunar plain, the ground singing beneath our treads. A ramp below the ring took us into the rock. We reached the pyramid’s open doors at the bottom.
 
 <!-- TODO: Explicitly state how much time is passing during this description. -->
 

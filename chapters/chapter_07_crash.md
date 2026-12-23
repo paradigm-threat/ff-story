@@ -15,6 +15,8 @@ General Ajax broadcasts a mission address to the fleet, framing the assault as a
 10. **Loss of Control:** The internal ship gravity fluctuates. Loose equipment and personnel are thrown against the bulkheads. The ship enters a spin.
 12. **The Descent:** The bridge viewport fills with the grey surface of the Moon. The engines produce a rhythmic revving as it tries to restart but gives out and shuts down. The chapter ends as the ship crashes onto the lunar surface.
 
+**Continuity for beats 3 and 12:** The polar plasma starts after the [approach view](chapter_06_zenith.md). During the spin, the far-side ring’s exposed ribs or a branching feeder channel can pass briefly across the glass, giving Lem one landmark from the approach. The Moon is still whole. The ring is the only major exposed structure, with Cradle Prime still buried under the shell. The descent stays within Earth’s extended atmosphere.
+
 **YA Progress:** 17% (168/1000 words)
 **13+ Progress:** 30% (301/1000 words)
 **POV:** Lem
@@ -53,7 +55,7 @@ The grey craters of the Moon rushed up to meet us, jagged and hungry. The engine
 ## World-Building Integration (13_PLUS)
 ✅ **Lunar Awakening:**
 - The Moon is described as a powerful, ancient force reacting to the intrusion.
-- **Atmospheric Friction:** The visceral experience of entering the lunar atmosphere.
+- **Atmospheric Friction:** The visceral experience of descending through the shared air toward the Moon.
 
 <!-- TODO: Expand on the internal psychological state of the POV character here. -->
 

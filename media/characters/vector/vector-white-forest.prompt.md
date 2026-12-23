@@ -1,3 +1,1 @@
-Source prompt was not kept.
-Current file: vector-white-forest.png
-Replace this text before regenerating.
+Vector and the Core detachment at their portable lab on a coastal cliff outside the grove. Lem alone approaches the white-barked Cloud-Piercers across the inlet. Clinical Core armour in the foreground, living pale wood in the distance. The Electronic Serpent stays within the grove.

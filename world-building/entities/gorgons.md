@@ -10,7 +10,7 @@ This document details the Gorgon civilization—the metallic fire-aligned mechan
 - **Birthplace**: The Technocratic Core engineered Gorgons in secret research facilities on the far side of the Moon, beyond human observation.
 - **Design Intent**: To create the "perfect slave"—entities that were simultaneously intelligent enough to solve complex engineering problems yet vulnerable enough to remain dependent on Core control.
 - **Design Paradox**: Engineered to be "vulnerable yet effective builders." Their Fire elemental alignment makes them brittle and weak without external heat sources, preventing independent expansion.
-- **Static Form Decree**: The Core ordered Gorgons to never evolve beyond their baseline model. Genetic/mechanical innovation is forbidden. All Gorgons must maintain identical physical form.
+- **Static Form Decree**: The Core requires the Gorgons to keep the same marked build version. They can construct and repair machines, but a Gorgon body follows its assigned design unless a builder deliberately upgrades it. See [fabrication, birth, and return](../facts.md#synodic-fabrication-birth-and-return).
 - **Self-Awareness Limitation**: While engineered for contemplation and wisdom, Gorgons lack the philosophical framework to question their constraints until external pressure forces a confrontation.
 
 ### Control Mechanisms
@@ -159,7 +159,7 @@ The far side of the Moon hosts the original Gorgon settlements and serves as the
   - **Isolationists**: Gorgons who have withdrawn entirely from the conflict between humans and machines
 
 **Activity & Purpose**
-- **Scientific Research**: The far side hosts advanced laboratories where Gorgons continue engineering work despite being forbidden from evolutionary advancement.
+- **Scientific Research**: The far side hosts advanced laboratories where Gorgons continue engineering work under the Core’s ban on upgrading their own model.
 - **Ship Building**: Some settlements secretly construct spacecraft, defying Core prohibitions on flight technology.
 - **Sanctuary**: The far side serves as a refuge for Gorgons fleeing persecution or Archivist control on Earth.
 

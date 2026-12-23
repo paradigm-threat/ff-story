@@ -15,15 +15,15 @@ This document tracks the chronological order of events to ensure narrative causa
 - **-54 AT (1968):** **The Birth of the Vessels.** The four Original Vessels (Lem, Rahu, Lynn, and Ajax) are "born" in the lab. Vane refuses Core demands to create a fifth "Metal" Vessel, fearing that the element of Metal—associated with absolute rigidity and lack of empathy—would create a weapon she could not control.
 - **-51 AT (1971):** **The Selenite Removal.** The Technocratic Core launches a secret campaign to forcibly remove the indigenous Selenites from the Moon. Under the cover of the Apollo 14 mission, they "infect" the Moon with the first Synodic shards.
 - **-50 to -16 AT:** **The Great Silence.** The Selenites are gone. The Moon is a terrestrial test-bed. 
-- **-15 AT:** **The Moon Growth.** Core scientists monitor machine growth on the Moon's Far Side via remote subroutines.
+- **-15 AT:** **The Moon Growth.** Core scientists monitor Synodic growth from the far side. By the first mission, branching channels reach across the tidally locked Moon and feed linked accelerator rings on both hemispheres. The buried Nexus at Cradle Prime gives the Core control of the Hollow Moon capacitor. From outside, the far side shows its ring and feeder channels.
 - **-5 AT:** **The Vessel Deception.** Lem is placed into suburban anonymity to test long-term "human" integration.
-- **Year 0:** **The Cataclysm.** The Moon Base is activated. The "Great Fry" (EMP pulse) resets Earth's digital infrastructure. Rahu and Ajax perish while destroying the **Lunar Capacitor**, sacrificing themselves to save Earth. 15 years of "The Long Night" begin.
+- **Year 0:** **The Cataclysm.** From the Moon’s unique aetheric angle, Maya uses the stolen sacred keys to direct Synodics on Earth and at other seeded sites. The Hollow Moon charges. The Great Fry and lunar fracture interrupt the [solar reset](../facts.md#maya-effect-and-the-original-reset) before Earth breaks apart. The small Moon splits within Earth’s extended atmosphere, exposing Earth beneath the slab that breaks away with Cradle Prime still rooted to it. Northern Africa takes the broadest devastation, with damage spilling into adjacent continents and displacing coastal shelves. The Long Night follows.
 
 ---
 
 ## Era: The Thousand-Year Fallacy (0 - 15 AT)
 
-- **Year 1-5 AT:** **The Archivist Claim.** The Core (led by Elowen's digital archive) re-establishes power in Hive Cities. They create "The Thousand-Year Fallacy," teaching humans that Rahu and Ajax are holy **Vessels** who died a millennium ago and were reincarnated in Year 1000 to defend the world from the returning Witch Maya. This erases the memory of the 21st century and frames the current era as a holy restoration.
+- **Year 1-5 AT:** **The Archivist Claim.** The Core harnesses lunar slabs as floating islands. Under Elowen’s digital archive it re-establishes power in Hive Cities. They create "The Thousand-Year Fallacy," teaching humans that Rahu and Ajax are holy **Vessels** who died a millennium ago and were reincarnated in Year 1000 to defend the world from the returning Witch Maya. This erases the memory of the 21st century and frames the current era as a holy restoration.
 - **Year ~5–12 AT:** **Unspeakable Core "protection" campaign** (author backstory). Village accusation; Hive denial. Prefer vague on-page mention. See `docs/RESEARCH_VACCINATION_STERILITY_RUMORS.md`.
 - **Year 10 AT:** **Mission 1 (The Fire Cities).** The first deployment of "Redundant" Vessels (Lem iterations) to reclaim power plants.
 - **Year 14 AT:** **Project Counter Fire-4.** Lem (Unit 01) is repeatedly deployed and destroyed to test the boundaries of the "Format." 
@@ -43,11 +43,11 @@ This document tracks the chronological order of events to ensure narrative causa
 
 - **Month 1:** **The Invisible Front.** The Core initiates the "Sanitization" of the North.
 - **Month 2:** **The Death of Arlo.** The Core strikes the Resistance with orbital beams. Arlo dies, releasing the "Maya Match" (Ch 30).
-- **Month 3:** **The Rebirth of Maya.** Maya manifests in the Cradle Zero labs as the "Witch Maya" (Ch 31).
-- **Month 4:** **The Breakthrough.** The Fall of the General (Ajax). The Resistance reaches the Mission 3 launch site (Ch 32).
-- **Month 5:** **Mission 5 (Lunar).** Lem and Maya launch for the Moon (Ch 33).
+- **Month 3:** **The Rebirth of Maya.** In the destruction around Ait-Aman and the White Forest, aetheric wind stirs local machines’ memory of the original reset. Lynn and Khali reform through Core fabrication. The Core’s floating installations come down, including Ark Prime. Maya withdraws into the aether. Machines continue acting on their own (Chapters 51–53).
+- **Month 4:** **The Breakthrough.** The Sovereign Swarm brings down Ajax and the Core cuts the global feed (Chapter 55).
+- **Month 5:** **Mission 5 (Lunar).** The volunteers launch in the rebuilt Ark, whose surviving Core reactors lift Myrr’s Wood graft (Chapter 58). Maya does not return for the launch.
 - **Month 6:** **The Loom of Memory.** The confrontation with the Director (Elowen). Lem sacrifices his physical form to "ground" the Core's capacitor (Ch 34).
-- **Month 6 (End):** **The Final Transmission.** Inside Cradle Prime, Elowen Vane decrypts the Glass Locket and is erased. She stored that administrative record; she did not design its lethality or order Rahu's detonation. Lem recovers it. Rahu picks up a shard of the defeated Lem, and that pickup shows him the remote-detonation order Anton Drexler's crew had cut out of his restored memories. Rahu cannot continue. Lem broadcasts the record and the original machine keys. The Fallacy ends. The book is that transmission (Chapter 61). The chapter header dates this scene Year 22 AT / Year 1022; this master timeline still places the final assault in Year 25 AT. That label gap is pre-existing and unresolved.
+- **Month 6 (End):** **The Final Transmission.** Inside Cradle Prime, Elowen Vane decrypts the Glass Locket and is erased. She stored that administrative record; she did not design its lethality or order Rahu's detonation. Lem recovers it. Rahu picks up a shard of the defeated Lem, and that pickup shows him the remote-detonation order Anton Drexler's crew had cut out of his restored memories. Rahu refuses to continue fighting at the end of Chapter 61. In Chapter 62 he sends the record and original machine keys while still fractured. Machines can remain in the system or leave it. The Fallacy ends. The chapter header dates this scene Year 22 AT / Year 1022; this master timeline still places the final assault in Year 25 AT. That label gap is pre-existing and unresolved.
 
 ---
 

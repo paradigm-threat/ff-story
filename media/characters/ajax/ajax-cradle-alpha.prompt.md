@@ -1,3 +1,1 @@
-Source prompt was not kept.
-Current file: ajax-cradle-alpha.png
-Replace this text before regenerating.
+Chapter 11 storyboard. Show the crew crossing toward a recessed ramp below the far-side ring and entering the buried Cradle Prime. Keep the visible lunar horizon free of a surface pyramid.

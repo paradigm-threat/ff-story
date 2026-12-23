@@ -1,5 +1,1 @@
-Source prompt was not kept.
-Current file: myrr-portrait.png
-Replace this text before regenerating.
-
-This render shows brown hair. myrr.md says the hair is an unnatural blonde from the White Forest. myrr-landscape-blonde.png matches that file.
+Portrait of Myrr with pale blond hair in the White Forest period. Elowen’s pale grown crown leaves his face open. He tends a seed by touch. Show amber temple contacts and fine roots, without goggles or a cluster of assembled electronics.

@@ -2,7 +2,7 @@
 
 **Archetype:** Lead Metal Vessel Mission Soldier
 **Affiliation:** The Core
-**Status:** Active (Continuously Reincarnated)
+**Status:** Active across a small squad of rebuildable bodies
 
 ## Overview
 Vector is the lead Metal Vessel Mission soldier of the Metal Vessel tactical units. Unlike the standard rank-and-file Metal Vessels who retain minimal personality for maximum efficiency, Vector has been granted a slightly higher cognitive threshold to facilitate leadership and independent tactical decision-making on high-stakes missions. 
@@ -12,10 +12,10 @@ He serves as the primary point of contact for Core leadership (General Ajax, Cas
 ## Appearance & Attributes
 - **Physicality:** A lean, optimized frame of brushed tungsten-polycarbonate alloy. His movements are terrifyingly devoid of wasted energy—every step and strike is a calculated vector of force.
 - **Combat Style:** Master of multiple disciplinary combat forms. He is capable of challenging high-tier combatants like General Ajax through pure algorithmic precision, though he lacks the creative "spark" or raw elemental power to overcome Rahu.
-- **Personality:** Rigid, clinical, and absolutely loyal. He possesses a dry, mission-focused demeanor that borders on a personality, but he fundamentally lacks an internal life or capacity for doubt.
+- **Personality:** Rigid, clinical, and absolutely loyal. He has a dry, mission-focused demeanor and shuts out information that conflicts with his orders.
 
 ## Narrative Role: The Loop of Loyalty
-Vector represents the absolute mastery the Core has over the reincarnation process. Throughout the story (Missions 2 through 5), Vector may be destroyed multiple times. However, he always returns for the next operation, his consciousness "reset" and his memories meticulously curated by the Core's data-scrubbers.
+Vector is the Core’s principal humanoid Metal Vessel. One soul can pilot several matching bodies at once. If a body falls, another can take over with the same underlying identity. Core fabricators replace destroyed bodies, and the Core can curate the memories those rebuilds carry. Anton has tried to turn Vector into a standing army. One soul can concentrate on a small squad, and increasing the number of bodies beyond that makes the formation ineffective.
 
 He acts as a foil to Lem and Ajax, both of whom undergo profound internal changes. Vector is the "constant"—a man-machine who denies all contradictory information and remains a perfect slave to his programming until the very end.
 

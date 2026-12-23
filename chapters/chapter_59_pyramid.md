@@ -1,6 +1,6 @@
 # Chapter 59: Pyramid
 
-**Setting:** Cradle Prime / The Lunar Pyramid (Interior)
+**Setting:** Cradle Prime / The Lunar Pyramid (interior of the grown pyramid on its low lunar slab)
 **Timeline:** Year 1022 (Year 22 AT - The Absolute Protocol)
 
 ## Synopsis

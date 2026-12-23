@@ -3,8 +3,8 @@
 The Core Archipelago is a series of floating island bases established by the Core in the After Time (AT), representing their transition from a secretive cabal into a dominant world order.
 
 ## Origins and Construction
-Following the Moon Cataclysm (0 AT), the Core utilized small fragments of the moon as the foundation for these bases. By leveraging their remote control of Synodic life from **Cradle Alpha**, they rapidly developed and deployed massive **Synodic Anti-Gravity Engines**. 
-- **The Zero-G Layer:** The islands naturally hang in the zero-gravity layer of the Earth's outer atmosphere.
+After the slab carrying Cradle Prime broke free, the Core directed Synodic crews from the surviving pyramid to capture slabs of the lunar shell. They used those slabs as foundations for the islands and fitted them with **Synodic Anti-Gravity Engines**. Cradle Prime stayed on its original slab.
+- **High-altitude dwell:** The engines hold the slabs in the upper atmosphere.
 - **Mobility:** The anti-gravity engines allow the Core to move the islands to-fro, up and down, across any global coordinate.
 
 ## The Sky Paradise (0 AT - 15 AT)

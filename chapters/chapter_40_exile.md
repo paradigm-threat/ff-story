@@ -20,7 +20,7 @@ In the south, Arlo accepts the mantle of the village prophet, performing the cre
 7. **The Refusal of Strategy:** Arlo refuses immediately. He explains that his people have already sacrificed two of their five villages to the Core's "Sanitization" strikes and an alliance with any technology would compromise their religious purity.
 8. **The False Flag Insight:** Arlo reveals his conclusion about the mountain mine incident: the Core didn't control the Gorgons; they simply blocked the other passes, forcing the machines past the village. The Gorgons weren't invading; they were scavenging for materials to build a hovercraft to reach the Moon.
 9. **The Wuxan Law:** Arlo rejects Lem's offer of a mindlink to restore his memories of Lynn. He argues that "forgetting" is a mercy and that nature intended for us to be new every time.
-10. **Mission Sideflash:** Lem returns to the **Voidsmen** with the news. They realize they are at a dead-end and vote to launch a final offensive against Cradle Zero.
+10. **Mission Sideflash:** Lem returns to the **Voidsmen** with the news. They realize they are at a dead-end and vote to launch a final offensive against Cradle Zero. **TODO (Lem):** Separate the Voidsmen’s decision to attack from Lem’s decision to return from exile. Identify what changes for him after Arlo’s refusal and what could make him leave again. Reconcile this desert vote with Chapter 43 and the later, separate lunar decision.
 
 **YA Progress:** 24% (239/1000 words)
 **13+ Progress:** 61% (609/1000 words)

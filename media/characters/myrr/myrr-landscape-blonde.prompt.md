@@ -1,5 +1,1 @@
-Source prompt was not kept.
-Current file: myrr-landscape-blonde.png
-Replace this text before regenerating.
-
-This render matches myrr.md: unnatural blonde from the White Forest.
+After Time portrait reference for Myrr. Keep his lean, weathered face, pale blond hair and dark fabric. He wears Elowen’s open-faced branching crown with amber temple contacts and a living filament joined to rooted Wood. No built-in goggles, displays or editorial captions.

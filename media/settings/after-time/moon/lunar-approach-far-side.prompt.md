@@ -1,0 +1,1 @@
+Show the small, spherical Moon just above the immense curve of intact Earth. A distinct far-side ring lies recessed at its outward pole and faces away from Earth. The Earth-facing ring stays out of view in this profile. Keep the curved underside and the shared haze. Cradle Prime remains hidden inside the crust.

@@ -3,8 +3,12 @@
 **Setting:** Pyramid interior (Central Nexus)
 **Timeline:** 202X (Late), Day 0 AT (Cataclysm Day)
 
+[Scene artwork · Cradle Prime breaks free above Earth](../media/settings/after-time/moon/moon1.png)
+
 ## Synopsis
-As the Reset intensifies, the Sun begins to fail and Earth suffers catastrophic tectonic shifts. On the Moon, the changing magnetic charge causes the soldiers' plasma weapons to malfunction, allowing Rahu’s stasis field to evaporate. Rahu awakens and lurches into the central vortex, catching fire and disintegrating. Following his disappearance, the Reset is aborted and the celestial bodies calm. Rahu begins to restore in the center of the pyramid, but Novak immediately orders both him and Lem paralyzed with stasis weapons, plunging Lem into darkness.
+As the Reset intensifies, the Sun begins to fail and Earth suffers catastrophic tectonic shifts across northern Africa and into adjacent Eurasia. The far-side crust breaks open, exposing Earth below the pyramid. The slab carrying Cradle Prime pulls away from the main shell. The pyramid remains rooted into the rock. On the Moon, the changing magnetic charge causes the soldiers' plasma weapons to malfunction, allowing Rahu’s stasis field to evaporate. Rahu awakens and lurches into the central vortex, catching fire and disintegrating. Following his disappearance, the Reset is aborted and the celestial bodies calm. Rahu begins to restore in the center of the pyramid, but Novak immediately orders both him and Lem paralyzed with stasis weapons, plunging Lem into darkness.
+
+**Scene continuity:** Until the shell ruptures, Cradle Prime has rock over it and Earth is visible only through external feeds. The shell’s opening exposes Earth beneath the lunar slab that carries the pyramid. Wood roots remain visibly embedded in the slab. Carry the same North African damage and shared atmospheric haze into later exterior shots.
 
 **Chapter Beats:**
 1. **The reset intensifies.** Novak notes the Sun appears to be going out. It's losing strength rapidly.
@@ -32,7 +36,7 @@ As the Reset intensifies, the Sun begins to fail and Earth suffers catastrophic 
 Reset intensity peaked, resulting in luminescence that overwhelmed external visual sensors. Iris Novak monitored localized data streams. Sensor readouts indicated a significant drop in solar output. The energy transfer was siphoning power from the solar-grid into the lunar-pyramid infrastructure.
 
 
-Tectonic seismic activity on the Earth’s near-side exceeded recorded norms. The pyramid structure recorded mechanical stress from global plate destabilization. Atmospheric ionization increased due to lunar resonance. Novak confirmed a reversal in the moon's localized magnetic polarity.
+The Earth feed showed faults opening from the Atlantic edge of northern Africa to Egypt and breaking into the lands beyond. Some coastal basins went dry. Other shores dropped under water. When the floor jerked, Novak’s feed caught the split in the shell. The slab under Cradle Prime had split from the rest of the shell. The roots still held it. Earth filled the opening beneath us. Atmospheric ionization increased due to lunar resonance. Novak confirmed a reversal in the moon's localized magnetic polarity.
 
 
 The Wood Vessel (Rahu) remained immobilized in the primary hall. The soldiers' containment hardware suffered critical failures. Technical reports indicated field instability due to magnetic interference. Calibration errors in the experimental launchers caused plasma discharges to arc unpredictably. The personnel abandoned the heavy ordnance.
@@ -51,7 +55,7 @@ Iris Novak authorized an immediate re-containment strike. The secondary stasis l
 
 ## Draft (13_PLUS)
 
-The light of the Restoration was a physical weight, a blinding whiteness that bleached the world of detail. Novak’s presence was a lone shadow against the brilliance, her sensors singing a warning—the Sun itself was fading, its ancient fire being siphoned into the foundations of the Moon like a candle in a gale. Through the cathedral-like ceiling of the pyramid, I saw the Earth shudder. The side facing us glowed with the friction of shifting continents, a slow-motion transformation on a planetary scale. It was the birth of a new world, paid for in the currency of the old.
+The light of the Restoration was a physical weight, a blinding whiteness that bleached the world of detail. Novak’s presence was a lone shadow against the brilliance, her sensors singing a warning—the Sun itself was fading, its ancient fire being siphoned into the foundations of the Moon like a candle in a gale. On Novak’s feed the ground opened. Beyond the edge of the broken shell I saw Earth directly below the pyramid. A band of dust stretched across northern Africa and into the lands beyond the Mediterranean. Cradle Prime lurched with the slab beneath it. I saw the roots flex where they disappeared into the rock. The ground kept moving on the screen after the chamber went quiet.
 
 <!-- TODO: Expand on the internal psychological state of the POV character here. -->
 

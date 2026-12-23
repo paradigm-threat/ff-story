@@ -1,3 +1,1 @@
-Source prompt was not kept.
-Current file: vector-wide.png
-Replace this text before regenerating.
+A few active Vector bodies in the same Core fabrication room tend identical unfinished bodies. The active squad shares one soul.
