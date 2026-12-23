@@ -20,7 +20,13 @@ Sheltered within the deep wilderness, the survivors of the **Voidsmen** resistan
 **POV:** Lem
 
 ***
+## Edition Differences
+
+This is the older version of the approach to Ait-Aman. See the current plan for the grounded defense and locket custody.
+
 ## Draft (YOUNG_ADULT)
+
+> Archived draft (superseded by the current plan). This is the older version of the approach to Ait-Aman. See the current plan for the grounded defense and locket custody.
 
 Subject monitoring the "Wuxan Cult" gathering. Visual analysis: Thousands of Synodic units (Gorgons, Tripods) have gathered around Maya's local coordinate. Tech-status: Maya is emitting a high-intensity "Aetheric Signature" that resonates with the Synodic wildlife.
 
@@ -30,6 +36,8 @@ Conflict report: The machines did NOT engage in combat. Instead, they performed 
 
 Critical Observation: Maya's signature changed from "Signal" to "Transmitter." She is now serving as the local hub for the autonomous swarm. Subject recording a 90% probability of total Hive-control collapse in this sector.
 ## Draft (13_PLUS)
+
+> Archived draft (superseded by the current plan). This is the older version of the approach to Ait-Aman. See the current plan for the grounded defense and locket custody.
 
 Being a ghost was no longer enough. The Core had stopped hunting us with fire and started hunting us with stories. In the damp twilight of the deep wilderness, we listened to the voices from the iron cities. They had given us a name: the "**Wuxan Cult**." They spoke of us as if we were a fever in the brain of the world, a band of madmen who worshiped a shadow-god. They were weaving a web of lies so thick that the truth could no longer breathe.
 

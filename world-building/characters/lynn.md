@@ -8,6 +8,8 @@
 - **Maya** — The original spiritual signature name discovered in redacted Core pre-Cataclysm records.
 **Role:** The False Ambassador / The Scapegoated Witch
 
+Within months of Lynn’s death, she reincarnates as Arlo, who wanders back to Ait-Aman. Khali is Lynn’s surviving SI and memory. The Glass Locket symbolizes Lynn’s connection to Earth at Ait-Aman.
+
 ## Background
 The Water Vessel is the unique humanoid Synanthrope for the Water element. Like Lem, the **Technocratic Core** deemed her unsuitable for direct military operations due to her fluidity and lack of destructive output. However, her presence was vital for the elemental stability of the Aether-Drive.
 
@@ -57,7 +59,7 @@ Lynn was the architect of a long-term information resistance. Knowing the Core w
 - **Protecting the Witness:** By framing the locket as a vessel for "spiritual memories," she ensured the villagers would be safe from the Core's automated Sanitization protocols, as the Core viewed the relic as technologically worthless.
 
 ### 5. The Witch Manifestation (Ait-Aman Ground, then Ark Sabotage)
-Near the story's end, after the Iron Pillar burns Ait-Aman, Lem reincarnates nearby and states that **Lynn and Khali have reformed into Maya**. Maya then appears for the first time on the ground—forming out of Core machine-building tech. Multiple Mayas attack; one destroys **Rahu** in an epic ground fight; Maya looks around and vanishes into particles.
+Near the story's end, after the Iron Pillar burns Ait-Aman, Lem reincarnates nearby and states that **Arlo and Khali have recombined through Lem as Maya**. Maya then appears for the first time on the ground—forming out of Core machine-building tech. Multiple Mayas attack; one destroys **Rahu** in an epic ground fight; Maya looks around and vanishes into particles.
 - **Ark Aftermath:** With the Core army routed and Ark Prime still floating, the protagonists prepare to evacuate. The island then unexpectedly blows and crashes. They deduce Rahu was reincarnated aboard, Maya got in somehow, took over the technology, sabotaged it, and crashed the ship. Anton and Core staff evacuate. Later ruins find Rahu and Maya gone.
 - **Withdrawal:** After the island crashes, Maya withdraws into the aether and has no local influence through the intervening story. The form of her involvement at the ending remains open. See [Maya Effect and the original reset](../facts.md#maya-effect-and-the-original-reset).
 - **The Silent Avenger:** In the Witch form, Maya is a non-verbal, instinctive force of destruction.

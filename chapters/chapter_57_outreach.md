@@ -10,7 +10,7 @@ Following the empty ruin of the crashed Ark—Rahu and Maya gone—Ku’s path l
 ## TODO
 **MAJOR ADDITION — Lunar Mission Debate:** After the Archipelago tomb beat (beat 7), insert the scene where Ku and Myrr pitch a follow-up assault on Cradle Prime. The mission is a raid with no exit strategy — even if they take the base, they cannot hold it against the Core's remaining arsenals. Lem is completely disillusioned after finding Maya gone in the crashed Ark and does not want to help anyone with anything; he has no stake and sees no path back to her. Some allies are for the mission (Ku, refugee volunteers), some against (White Forest relief teams, freed Gorgons building Hearth Spires). Myrr joins the resistance for this final mission. He is on the raid and in the pyramid. **Ku** already carries the Glass Locket from Arlo and is the one who offers it to Elowen. Myrr is not required to have been with them through the crash-ruin sequence. Lem refuses. He says that if the Core captures him this time, he may not get free again. The others accept that, and they accept they cannot go without him, so the mission stops. What flips him is not a debt to Elowen. Her death is inside the mission, so it cannot be the reason he launches. Anton broadcasts through her, and the message carries two facts and nothing about the snare: she is still alive, and the rebuilt Lunar Capacitor is about to be started, which will destroy everything. Until that broadcast, nobody is supposed to know she survived. The allies find Lem already wandering and tell him the broadcast has come from the Moon, from her. Meeting her, under that warning, is why he goes. Cross-reference `docs/FINAL_MISSION_ROSTER.md`. Maya/Lynn/Khali do not return.
 
-**Technology and art continuity:** Water wagons, sheltered walkers, rooted braces, and distillers support outreach. The kinetic suppressors and material synthesizers in the old prose draft are superseded for the Voidsmen. See [Ku at outreach](../media/characters/ku/ku-outreach.png) and the [White Forest inventory](../world-building/machines/white-forest.md).
+**Technology and art continuity:** Water wagons, sheltered walkers, rooted braces, and distillers support outreach. The kinetic suppressors and material synthesizers in the old prose draft are superseded for the Voidsmen. See [Ku at outreach](../media/characters/ku/ku-outreach.png) and the White Forest inventory (not published through MCP).
 
 ## Chapter Beats
 1. **Departure from the Grave:** Leave the crashed Ark’s melted decks. Any remaining staff scramble for lunar-capable craft.
@@ -27,7 +27,13 @@ Following the empty ruin of the crashed Ark—Rahu and Maya gone—Ku’s path l
 
 ***
 
+## Edition Differences
+
+This is the older outreach sequence. The current plan follows Ku after the surface climax.
+
 ## Draft (YOUNG_ADULT)
+
+> Archived draft (superseded by the current plan). This is the older outreach sequence. The current plan follows Ku after the surface climax.
 
 Exfiltrating Cradle Zero. Civilian dispersion: High. Lunar shuttles detected on "Terminal Ascent"—Core leadership is vacating the surface.
 
@@ -40,6 +46,8 @@ Atmospheric Alert: Anti-gravity failure. The "Archipelago" islands are losing al
 ***
 
 ## Draft (13_PLUS)
+
+> Archived draft (superseded by the current plan). This is the older outreach sequence. The current plan follows Ku after the surface climax.
 
 The exodus from Cradle Zero was a silent, frantic affair. I navigated the cooling corridors of the reactor level, passing the remaining functional staff as they initiated terminal evacuation protocols. There was no aggression left in them—only a primal need to escape the physical ruin. They boarded the last lunar-capable craft, choosing a life in the cold fragments over a future on the scorched surface.
 

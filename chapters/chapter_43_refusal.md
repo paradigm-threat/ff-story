@@ -4,7 +4,7 @@
 **Timeline:** Year 1020 (Year 20 AT - The Stabilization Era)
 
 ## Synopsis
-Lem enters **Ait-Aman** as an unarmed envoy but finds Arlo transformed into a resolute **Wuxan** Prophet. Arlo delivers a sermon on the purity of oral tradition and the necessity of rejecting all technology, even the "clean" analog gear of the **Voidsmen**. He identifies the "Apex Autocracy" as a recurring technocratic trap that hides behind masks of divinity or extraterrestrial mystery to enforce a mundane system of power and extraction. Arlo concludes that the Core’s history is a "Sanitized" fiction, specifically noting the scrubbing of the "Third Man" from the world's records. He identifies Lem as a walking manifestation of that missing history but refuses his offer of an alliance. Lem returns to the ridge with the news of the failed diplomacy, prompting the Voidsmen to abandon their defensive posture and launch **Mission Sideflash**—a final, terminal assault on Cradle Zero.
+Lem enters **Ait-Aman** as an unarmed envoy but finds Arlo transformed into a resolute **Wuxan** Prophet. Arlo delivers a sermon on the purity of oral tradition and the necessity of rejecting all technology, even the "clean" analog gear of the **Voidsmen**. He identifies the "Apex Autocracy" as a recurring technocratic trap that hides behind masks of divinity or extraterrestrial mystery to enforce a mundane system of power and extraction. Arlo concludes that the Core’s history is a "Sanitized" fiction, specifically noting the scrubbing of the "Third Man" from the world's records. He identifies Lem as a walking manifestation of that missing history but refuses his offer of an alliance. Lem returns to the ridge with the news of the failed diplomacy, where he stays because his abilities are essential to the village’s defense. The Voidsmen separately vote to attack Cradle Zero.
 
 **Chapter Beats:**
 1. **The Entry of the Spirit:** Lem walks into the village. The "Monitoring Pillars" hum loudly on the periphery, but the village center is a pocket of unsettling silence.
@@ -13,7 +13,7 @@ Lem enters **Ait-Aman** as an unarmed envoy but finds Arlo transformed into a re
 4. **The Third Man:** Arlo addresses the "Scrubbing" or "Harmonization"—the process where the Core deleted Lem's original human identity from history.
 5. **The Gorgon Realization:** Arlo reveals that the mountain mine incident was a "False Flag." The Gorgons were just scavenging to reach the Moon; the Core funneled them into the village to justify "Rescue."
 6. **The Final Refusal:** Lem offers the Analog Mind Link to restore Arlo's memories of Lynn. Arlo rejects it, claiming "forgetting" is the only sovereign act left.
-7. **The Terminal Vote:** Lem returns to Myrr. Seeing that Arlo has abandoned the physical war for a spiritual one, the Voidsmen vote to launch Mission Sideflash. **TODO (Lem):** Resolve this with Chapter 40’s desert vote. Lem brings back what Arlo said. Give him a reason to remain with the crew, while leaving the decision to attack and the name of the desert operation open for the rewrite.
+7. **The Terminal Vote:** Lem returns to Myrr. Seeing that Arlo has abandoned the physical war for a spiritual one, the Voidsmen vote to attack Cradle Zero. Lem brings back what Arlo said and remains with the crew to help defend the village.
 
 **YA Progress:** 20% (205/1000 words)
 **13+ Progress:** 82% (817/1000 words)
@@ -21,7 +21,13 @@ Lem enters **Ait-Aman** as an unarmed envoy but finds Arlo transformed into a re
 
 ***
 
+## Edition Differences
+
+The older version names the desert operation. The name is open for the rewrite.
+
 ## Draft (YOUNG_ADULT)
+
+> Archived draft (superseded by the current plan). The older version names the desert operation. The name is open for the rewrite.
 
 Subject entered Ait-Aman central plaza and attempted diplomatic engagement with Citizen Arlo. Subject noted the hum of monitoring pillars at the perimeter.
 
@@ -36,6 +42,8 @@ Arlo rejected the "Analog Mind Link" interface for memory-restoration of "Maya/L
 Subject returned to the Voidsmen (Myrr). Strategic failure confirmed. Myrr transitioned the squad from a defensive to a kinetic posture. The Voidsmen command voted to initiate "Mission Sideflash": a terminal assault on the Cradle Zero manufacturing hub. Objective: Direct strike against the heart of the Apex Autocracy.
 
 ## Draft (13_PLUS)
+
+> Archived draft (superseded by the current plan). The older version names the desert operation. The name is open for the rewrite.
 
 The atmosphere of **Ait-Aman** was a Masterclass in "Sovereign Stagnation."
 

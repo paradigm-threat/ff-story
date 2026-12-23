@@ -1,7 +1,7 @@
 # Chapter 56: Zero
 
 **Setting:** Crashed Ark Prime (forest tech-mountain)
-**Timeline:** Year 1024 (Year 24 AT - The Surface Climax)
+**Timeline:** Year 1022 (Year 22 AT - The Surface Climax)
 
 ## Synopsis
 <!-- Rationale: Same empty-ruins beat; site is crashed Ark. Duel already caused the crash in Ch 52. -->
@@ -20,7 +20,13 @@ Following the blackout, Ku and Lem travel to the **crashed Ark** to find the tru
 **POV:** Ku
 
 ***
+## Edition Differences
+
+The current plan follows Ku and Lem into the crashed Ark after the blackout in Year 22 AT.
+
 ## Draft (YOUNG_ADULT)
+
+> Archived draft (superseded by the current plan). The current plan follows Ku and Lem into the crashed Ark after the blackout in Year 22 AT.
 
 Subject arrived at "Physical Zero." Facility status: 80% structural failure. Radioactive core-leakage detected in the sub-levels.
 
@@ -31,6 +37,8 @@ Unit-Vector status: Electrical-arcing, 70% plating loss. Vector and Rahu vanishe
 Maya status: "Re-Integration." Maya's physical form transition: Humanoid -> Crystalline -> Data-Dust. Maya has vacated the physical sector to enter the "Lunar Stream."
 
 ## Draft (13_PLUS)
+
+> Archived draft (superseded by the current plan). The current plan follows Ku and Lem into the crashed Ark after the blackout in Year 22 AT.
 
 I did not wait. I headed for the desert with Ku. By the time we reached the gates, the walls had already been breached. The massive iron doors had been ripped from their hinges, and the entrance was nothing but scorched metal and melted glass. I followed the sound of crashing metal deep into the earth, down to the very heart of the base. That's where I found the last duel. Maya was a flickering blur, her form shifting as she struck with silver hands. General Rahu was the last guardian left. He fought with a cold, steady hand, but he was one man trying to stop a flood. He was swallowed by the swarm, his final defense breaking in a roar of fire.
 

@@ -24,7 +24,13 @@ The false victory dissolves as battlefield wreckage liquefies into silver swarm 
 
 ***
 
+## Edition Differences
+
+This is the older blackout sequence. The sovereign swarm kills Ajax in the current plan.
+
 ## Draft (YOUNG_ADULT)
+
+> Archived draft (superseded by the current plan). This is the older blackout sequence. The sovereign swarm kills Ajax in the current plan.
 
 Tactical Pivot: "Liquid Silver Reconstruction." The scrap-metal graveyard at Cradle Zero has initiated a "Mass-Liquefaction" event. Units are re-forming into high-speed hover variants.
 
@@ -38,6 +44,8 @@ Outcome: General Ajax neutralized by a phantom-unit utilizing Rahu’s recovered
 ***
 
 ## Draft (13_PLUS)
+
+> Archived draft (superseded by the current plan). This is the older blackout sequence. The sovereign swarm kills Ajax in the current plan.
 
 The "Kinetic Success" declared by the Core news anchors dissolved into a tactical nightmare. From the White Forest outpost, I witnessed the rapid re-materialization of the "Sovereign Swarm." The wreckage of the monoliths and Gorgons did not remain as inert scrap; it initiated a molecular-liquefaction protocol, reforming into a fleet of autonomous high-speed interceptors.
 

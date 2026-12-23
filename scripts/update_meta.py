@@ -3,6 +3,8 @@ import re
 import json
 import subprocess
 
+from generate_manuscripts import extract_synopsis
+
 # Get the script's directory and then the repo root (one level up)
 script_dir = os.path.dirname(os.path.abspath(__file__))
 repo_root = os.path.dirname(script_dir)
@@ -27,28 +29,8 @@ def get_chapter_data():
         title = re.sub(r'^Chapter\s*', '', title, flags=re.IGNORECASE) # Remove "Chapter"
         title = re.sub(r'^\d+:\s*', '', title) # Remove ID like "12:"
         
-        summary = ""
-        found_synopsis = False
-        synopsis_lines = []
-        for line in lines:
-            if "## Synopsis" in line:
-                found_synopsis = True
-                continue
-            if found_synopsis:
-                if line.startswith("## ") or line.startswith("---") or line.startswith("**Chapter Beats:**"):
-                    break
-                if line.strip():
-                    synopsis_lines.append(line.strip())
-        
-        if synopsis_lines:
-            summary = " ".join(synopsis_lines)
-        else:
-            # Fallback: look for character arc or outline first bit
-            for line in lines:
-                if line.strip() and not line.startswith("#") and not line.startswith("**") and not line.startswith("---"):
-                    summary = line.strip()
-                    break
-        
+        summary = " ".join(extract_synopsis(filepath).split())
+
         # Clean up summary
         summary = summary[:250] + "..." if len(summary) > 250 else summary
         

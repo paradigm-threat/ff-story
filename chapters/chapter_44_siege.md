@@ -3,7 +3,7 @@
 **Setting:** Northern Hive Periphery; The Desert Plain
 **Timeline:** Year 1020 (Year 20 AT)
 
-**Technology and art continuity:** The older Tree Army descriptions below include capabilities superseded by the [grounded White Forest inventory](../world-building/machines/white-forest.md). Keep the assault, temporary passage, and counterattack as story events.
+**Technology and art continuity:** The older Tree Army descriptions below include capabilities superseded by the grounded White Forest inventory (not published through MCP). Keep the assault, temporary passage, and counterattack as story events.
 
 ## Synopsis
 Myrr’s crew moves viable White Forest seeds and prepared living frames to the outskirts of Cradle Zero. The ensuing assault gets as far as the secondary gate. Grounded shelter walkers and shields keep a route open briefly, but the crew has no fleet and cannot replace its losses under Core fire. Vector leads the counterattack.

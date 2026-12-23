@@ -5,7 +5,7 @@
 
 ## Technology and art continuity
 
-The loss of the White Forest lead carrier is shown as a disabled seed-grown ground walker. The remaining crew withdraws. The airborne *Obsidian Sledge* is the Core’s flagship and remains active after Ambush. The older flagship language below describes a superseded vehicle design. See the [Ambush artwork](../media/characters/rahu/rahu-ambush.png) and [Core inventory](../world-building/machines/core.md#vehicles-and-platforms).
+The loss of the White Forest lead carrier is shown as a disabled seed-grown ground walker. The remaining crew withdraws. The airborne *Obsidian Sledge* is the Core’s flagship and remains active after Ambush. The older flagship language below describes a superseded vehicle design. See the [Ambush artwork](../media/characters/rahu/rahu-ambush.png) and Core inventory (not published through MCP).
 
 ## Synopsis
 General Ajax’s *Obsidian Sledge* drops out of the thermal haze as Rahu enters under cover of dust. The Voidsmen lose their lead ground walker. Myrr calls a retreat, and the surviving crews leave the remaining equipment behind as they flee toward the northern mountains.

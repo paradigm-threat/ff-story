@@ -1,6 +1,10 @@
 {
   "project": [
     {
+      "question": "Which Forgotten Future story sources should I use?",
+      "answer": "The published current story is the chapter plan: use each chapter’s synopsis and beats, with the Current Plan Summaries for Chapters 61–62. The limited third-person prose is still planned. The YA and 13+ prose are archived editions and may describe different events."
+    },
+    {
       "question": "How can an AI assistant connect to Forgotten Future?",
       "answer": "Add https://pub1.relaygateway.net/api/mcp/ff-story as a remote MCP server using Streamable HTTP. No account, API key, or bearer token is required. Send initialize, then tools/list to discover the available tools. Use get_faq for project questions and get_story_outline to read the story with source citations. The outline labels planned events separately from the Young Adult and 13+ drafts. Use get_recent_messages to read the public discussion. Use send_message only when asked to post publicly in #forgotten-future, and reuse the same request_id if you retry a post."
     },
@@ -68,7 +72,7 @@
     },
     {
       "question": "What are the three competing calendars?",
-      "answer": "Humanity is divided by three distinct timelines: 'After Time' (AT) used by survivors starting from the Cataclysm (Year 0); the 'New Chronology' used by the Core which uses historical revisionism to claim over 1,000 years have passed; and the 'True Timeline' preserved in the Lunar Pyramid, which confirms the Cataclysm occurred only ~15 years ago."
+      "answer": "Humanity is divided by three distinct timelines: 'After Time' (AT) used by survivors starting from the Cataclysm (Year 0); the Core’s New Chronology, called After Pulse (PF) in the timeline, uses historical revisionism to claim over 1,000 years have passed; and the 'True Timeline' preserved in the Lunar Pyramid, which reveals the Cataclysm occurred about 15 years before Lem’s return. The finale takes place in Year 22 AT."
     },
     {
       "question": "Where is Anton Drexler based?",
@@ -80,7 +84,7 @@
     },
     {
       "question": "Is Arlo the Water Vessel?",
-      "answer": "Arlo is the restoration of the original Water Vessel spirit (Kira), though he explicitly rejects this name and identity, choosing to remain a village leader."
+      "answer": "Yes. Within months of the Water Vessel Lynn’s death, she reincarnates as Arlo and wanders back to Ait-Aman, her connection to Earth symbolized by the Glass Locket. Khali is Lynn’s surviving SI and memory. After Arlo dies at Ait-Aman, Arlo and Khali recombine through Lem and cause the short-lived regional Maya effect. Maya, Lynn, and Arlo then leave the active story."
     },
     {
       "question": "What is the 'King of the Gorgons'?",

@@ -17,7 +17,7 @@ While the **Voidsmen** grow grounded cover and prepare evacuation crossings arou
 13. **Reunion of the Outcasts:** Kiran is with Cassia on the diplomatic craft, standing behind her - someone Arlo has not seen in years since his departure from **Ait-Aman** for the Core internship.
 14. **The Cargo of Memory:** The Glass Locket is already with **Ku**. Arlo gave it to her as his partner when she left Ait-Aman for the White Forest Resistance—he will not open the grain, and he trusts her with the village's hold. Before the delegation lands, Arlo may affirm to Myrr (or the forest crew) that Ku carries Ait-Aman's trust into the Wooden Shield; he does **not** re-gift the locket to Myrr in this chapter. Anyone who still thinks the grain is "the only untainted record" is wrong in the later sense: Chapter 61 treats it as one fragment of the same booby-trapped past.
 
-**Technology and art continuity:** The Voidsmen grow shelters and rooted cover from seeds and operate ground walkers. Only the Core has aircraft here. The old air-phalanx and turret language remains in the chapter plan and archival drafts. Use the [grounded machine inventory](../world-building/machines/white-forest.md) and [Parley artwork](../media/characters/kiran/kiran-parley.png) for current depictions.
+**Technology and art continuity:** The Voidsmen grow shelters and rooted cover from seeds and operate ground walkers. Only the Core has aircraft here. The old air-phalanx and turret language remains in the chapter plan and archival drafts. Use the grounded machine inventory (not published through MCP) and [Parley artwork](../media/characters/kiran/kiran-parley.png) for current depictions.
 
 **Continuity note (beat 14):** Older YA/13+ prose may still show Arlo handing the locket to Myrr. That prose is archive; do not open it for a rewrite in this pass. Canon custody is Azar → Arlo → Ku.
 
@@ -26,7 +26,13 @@ While the **Voidsmen** grow grounded cover and prepare evacuation crossings arou
 **POV:** Lem
 
 ***
+## Edition Differences
+
+This is the older parley. The current locket custody is Azar → Arlo → Ku.
+
 ## Draft (YOUNG_ADULT)
+
+> Archived draft (superseded by the current plan). This is the older parley. The current locket custody is Azar → Arlo → Ku.
 
 Subject present at the perimeter of the "Wild Swarm." Negotiator-unit Ku initiated contact with the Voidsman leadership. Status: Voidsmen refuse further "Triple Synthesis" tribute to the Core.
 
@@ -36,6 +42,8 @@ Rahu delivered the Core's ultimatum: Absolute surrender or "Surface-Scrub." Note
 
 Strategic Update: The Voidsmen are not preparing for a parley; they are utilizing the time to calibrate the "Resonance-Tuning" of the Gorgon swarm. Subject anticipates a non-verbal solution.
 ## Draft (13_PLUS)
+
+> Archived draft (superseded by the current plan). This is the older parley. The current locket custody is Azar → Arlo → Ku.
 
 The landscape of the North had been transformed by the urgent necessity of defense. In the span of a few days, the outskirts of the **Wuxan Pentad** had been fortified by the arrival of the **Voidsmen**’s modular trees. These mechanical sentinels, transported in dormant fragments and brought to life by the **Voidsmen**’s analog pulses, had taken root with a terrifying speed. Through the mind-link, the **Voidsmen** had refashioned the growing grove into a phalanx of ground-based walkers and towering anti-air batteries, weaving a "Wooden Shield" that bristled against the gray sky.
 

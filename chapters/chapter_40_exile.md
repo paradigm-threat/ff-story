@@ -2,32 +2,31 @@
 
 **Rationale:** The primary-book viewpoint is Myrr. Arlo does not narrate, and Lem is not the viewpoint. The drafts below are left as they are.
 
-**Setting:** Global Landscapes; **Ait-Aman** (Southern Sector)
+**Setting:** Global Landscapes; **Ait-Aman** (Northern High Enclave)
 **Timeline:** Year 1015–1020 (Year 15–20 AT)
 
 ## Synopsis
 Lem spends five years in a wandering exile, detached from the conflicts of the Core and the **Voidsmen** resistance. He finds peace in a hidden valley where the analog technology of the White Forest has begun to sprout on its own. He eventually uses his abilities to optimize the forest's growth, creating a vibrant, self-sustaining sanctuary. 
 
-In the south, Arlo accepts the mantle of the village prophet, performing the cremation rite for **Old Man Azar** and verifying the shift to a 360-day **Tun**. Years later, Lem emerges from his isolation to enter **Ait-Aman** as an unarmed envoy. He finds Arlo transformed into a resolute **Wuxan** Prophet who delivers a sermon on the "Apex Autocracy" of the Core. Arlo rejects an alliance with the **Voidsmen**, revealing his insight that the Core uses "False Flag" operations to scare humanity into submission. He refuses to link minds with Lem, claiming that forgetting is nature's law. Lem returns to the Voidsmen with the news of the failed diplomacy, and they decide to launch a final assault on Cradle Zero.
+In the northern village of Ait-Aman, Arlo accepts the mantle of village prophet. He performs the cremation rite for Old Man Azar and verifies the shift to a 360-day Tun. Lem and Arlo remain apart during the exile.
 
 **Chapter Beats:**
 1. **The Great Wandering:** Lem spends years traversing the planet's diverse landscapes—dense forests, scorched deserts, and frozen mountain ranges. He is a solitary shadow moving across the world, disconnected from the civilizations rising and falling in his wake.
 2. **The Rites of Azar:** Arlo performs the first solo cremation rite for **Old Man Azar**. During the ritual, he verifies the shift to a 360-day **Tun**, confirming the "False Harmony" of the modern age. He rejects a direct invitation to join the Core, burning the offer in Azar's funeral pyre.
 3. **The Hidden Sanctuary:** Lem finds a unique hidden forest not far from where the White Forest once stood. Analog technology is growing on its own. He creates analog vines that pump water and glowing crystal orbs to provide sun energy, becoming the "Silent Gardener." TODO: Do not write the lines yet. Full realization: during these Silent Gardener years, the whole of Khali's pattern is observable, confirming she is not a dormant agentic bot but an independent operator with a 24-hour routine. The first notice is the Chapter 22 TODO. The backlog item is closed.
-4. **The Unarmed Entry:** After five years, Lem enters the village perimeter of **Ait-Aman** alone and unarmed. The villagers watch him with intense suspicion, but Arlo grants him safe passage.
-5. **The Sermon of the Pentad:** Arlo delivers a sermon about the **Wuxan** "Circle of Life" and the **Long Count** (Year 4,213). He argues that history is a recurring technocratic trap—the "Apex Autocracy"—which has disguised itself as God, Aliens, or the Wizard of Oz.
-6. **The Meeting of Generations:** Arlo greets Lem. Physically, he has aged, but his presence is that of a man who has lived several lifetimes. Lem proposes an alliance with the **Voidsmen**.
-7. **The Refusal of Strategy:** Arlo refuses immediately. He explains that his people have already sacrificed two of their five villages to the Core's "Sanitization" strikes and an alliance with any technology would compromise their religious purity.
-8. **The False Flag Insight:** Arlo reveals his conclusion about the mountain mine incident: the Core didn't control the Gorgons; they simply blocked the other passes, forcing the machines past the village. The Gorgons weren't invading; they were scavenging for materials to build a hovercraft to reach the Moon.
-9. **The Wuxan Law:** Arlo rejects Lem's offer of a mindlink to restore his memories of Lynn. He argues that "forgetting" is a mercy and that nature intended for us to be new every time.
-10. **Mission Sideflash:** Lem returns to the **Voidsmen** with the news. They realize they are at a dead-end and vote to launch a final offensive against Cradle Zero. **TODO (Lem):** Separate the Voidsmen’s decision to attack from Lem’s decision to return from exile. Identify what changes for him after Arlo’s refusal and what could make him leave again. Reconcile this desert vote with Chapter 43 and the later, separate lunar decision.
 
 **YA Progress:** 24% (239/1000 words)
 **13+ Progress:** 61% (609/1000 words)
 **POV:** Myrr. Arlo does not narrate, and Lem is not the viewpoint. The drafts below stay as they are.
 
 ***
+## Edition Differences
+
+The older sequence includes the refusal and desert vote. Both occur in Chapter 43 of the current plan.
+
 ## Draft (YOUNG_ADULT)
+
+> Archived draft (superseded by the current plan). The older sequence includes the refusal and desert vote. Both occur in Chapter 43 of the current plan.
 
 Subject spent five solar cycles in autonomous exile. Navigation covers high-mountain and desert biomes. Chassis (crystal-wood and fiber-optic) maintained 100% functionality via solar-recharge protocols. 
 
@@ -48,6 +47,8 @@ Arlo rejected the restoration of "Lynn" memory-archives via neural bridge. Arlo 
 Subject returned to the Voidsmen (Myrr). Strategic evaluation: Wuxan alliance probability is 0%. Voidsmen command voted to initiate Mission Sideflash: a final kinetic offensive against Cradle Zero.
 
 ## Draft (13_PLUS)
+
+> Archived draft (superseded by the current plan). The older sequence includes the refusal and desert vote. Both occur in Chapter 43 of the current plan.
 
 The years of my exile were a long, silent pilgrimage. I traversed the high, serrated peaks of the central ranges and the shimmering heat of the equatorial salt-flats. My analog frame, woven of crystal and song, was a testament to the **Voidsmen**'s wisdom; I was a child of the Sun, drawing my life from its golden rays. Every night, in the cathedrals of my own memory, I would view the paths to my previous lives with a cold detachment. The agony of rebirth was a bridge I was no longer willing to cross.
 

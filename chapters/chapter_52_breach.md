@@ -25,7 +25,13 @@ The protagonists are preparing to evacuate under a still-floating **Ark Prime** 
 
 ***
 
+## Edition Differences
+
+The current plan follows Ku watching Ark Prime crash. The survivors infer sabotage.
+
 ## Draft (YOUNG_ADULT)
+
+> Archived draft (superseded by the current plan). The current plan follows Ku watching Ark Prime crash. The survivors infer sabotage.
 
 Subject re-instantiated in a Core containment chamber at Cradle Zero. Security status: High-latency frequency fields active.
 
@@ -39,6 +45,8 @@ Module Status: Terminal descent. Power-cores at 160% capacity. Consciousness-fli
 ***
 
 ## Draft (13_PLUS)
+
+> Archived draft (superseded by the current plan). The current plan follows Ku watching Ark Prime crash. The survivors infer sabotage.
 
 The return to the physical plane was a violent birth into a cradle of glass and cold logic. I materialized in the inner sanctum of the Core’s Research Spire, the air thick with the static of Anton’s lockdown protocols. Vector stood guard, a silent monolith of scorched metal and redirected intent. His optic sensors tracked my Every movement with a clinical, lethal focus.
 

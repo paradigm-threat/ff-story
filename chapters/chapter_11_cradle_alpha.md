@@ -28,7 +28,14 @@ Following the destruction of the flagship *Hermes*, Iris Novak takes command and
 **POV:** Lem
 
 ***
+## Edition Differences
+
+The draft calls Rahu the Wood Vessel. In the current plan Rahu is the Fire Vessel and Lem is the Wood Vessel.
+
 ## Draft (YOUNG_ADULT)
+
+> Archived draft (superseded by the current plan). The draft calls Rahu the Wood Vessel. In the current plan Rahu is the Fire Vessel and Lem is the Wood Vessel.
+
 Iris Novak broadcasted a command over the general comms channel. She designated General Ajax’s previous actions as a necessary tactical sacrifice for mission security. She confirmed that the primary corridor was clear and authorized an immediate advance to the central pyramid. The maps labeled the surface approach Cradle Alpha, the old Apollo-era infection site. Cradle Prime was the facility inside the shell.
 
 I piloted the hovercraft across the lunar plain, bypassing the debris of multiple ground-vehicles and Strider units. Seismic sensors recorded high-frequency vibrations in the lunar crust. A recessed ramp under the accelerator ring took us through the crust. At the bottom, the pyramid’s open entry gates gave off a faint green light. Ground teams installed heavy-duty metallic seals at the entry-points. The seal effectively reduced external acoustic data. The decision was made to finalize the seal due to increasing environmental instability outside the structure.
@@ -38,6 +45,8 @@ The interior contained high-tension cabling and non-standard power relays. Atmos
 External sensors recorded a series of high-impact strikes against the sealed door. The metallic structure suffered mechanical deformation. General Ajax entered the facility through the compromised entry-point. His armor displayed significant thermal scarring and fused plating. Ajax reported that the Wood Vessel (Rahu) was positioned in the inner chamber. He initiated an advance toward the inner nexus. The mission parameters shifted from defensive positioning to a direct encounter within the historical facility.
 
 ## Draft (13_PLUS)
+
+> Archived draft (superseded by the current plan). The draft calls Rahu the Wood Vessel. In the current plan Rahu is the Fire Vessel and Lem is the Wood Vessel.
 
 "Advance," Iris Novak’s voice cut through the static, steady and absolute. "For the world we left behind. Do not stop."
 

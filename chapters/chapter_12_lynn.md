@@ -30,7 +30,14 @@ The mission team reaches the heart of the lunar pyramid, where General Ajax conf
 **POV:** Lem
 
 ***
+## Edition Differences
+
+The draft calls Rahu the Wood Vessel. In the current plan Rahu is the Fire Vessel and Lem is the Wood Vessel.
+
 ## Draft (YOUNG_ADULT)
+
+> Archived draft (superseded by the current plan). The draft calls Rahu the Wood Vessel. In the current plan Rahu is the Fire Vessel and Lem is the Wood Vessel.
+
 The interior of the lunar pyramid consisted of high-precision geometric chambers. General Ajax led the mission unit into the primary nexus. I maintained distance, utilizing a standard military jumpsuit for concealment. The Wood Vessel (Rahu) was positioned within the central energy-column.
 
 General Ajax initiated formal communication. He demanded that Rahu relinquish control of the facility and deactivate all localized signatures. Rahu responded by challenging the Core Technocracy’s jurisdictional authority over "Cradle Alpha." Ajax stated that his mandate was derived from a unified terrestrial government attempting to neutralize an extraterrestrial invasion through military occupation of the site.
@@ -48,6 +55,8 @@ Iris Novak confirmed prior knowledge of Ajax’s synthetic nature. She stated th
 Rahu initiated an offensive against a nearby soldier. The strike resulted in the destruction of the soldier’s frame. The body disintegrated into silverized debris. Rahu identified the destroyed unit as "Lynn," another Vessel. The debris pattern matched the signature of a high-potentiality Vessel.
 
 ## Draft (13_PLUS)
+
+> Archived draft (superseded by the current plan). The draft calls Rahu the Wood Vessel. In the current plan Rahu is the Fire Vessel and Lem is the Wood Vessel.
 
 The inner nexus of the lunar pyramid was a cathedral of geometric light, the air vibrating with the hum of the Moon’s buried machinery. General Ajax led our unit into the central chamber, his movements rigid and heavy. I followed in the wake of the squad, the standard-issue mission jumpsuit feeling tight across my chest, the anonymity of the uniform a strange comfort. In the center of the hall, bathed in a shimmering column of brilliance that seemed to descend from the very apex of the structure, stood Rahu.
 

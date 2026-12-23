@@ -32,7 +32,14 @@ As the Reset intensifies, the Sun begins to fail and Earth suffers catastrophic 
 **POV:** Lem
 
 ***
+## Edition Differences
+
+The draft calls Rahu the Wood Vessel. In the current plan Rahu is the Fire Vessel and Lem is the Wood Vessel.
+
 ## Draft (YOUNG_ADULT)
+
+> Archived draft (superseded by the current plan). The draft calls Rahu the Wood Vessel. In the current plan Rahu is the Fire Vessel and Lem is the Wood Vessel.
+
 Reset intensity peaked, resulting in luminescence that overwhelmed external visual sensors. Iris Novak monitored localized data streams. Sensor readouts indicated a significant drop in solar output. The energy transfer was siphoning power from the solar-grid into the lunar-pyramid infrastructure.
 
 
@@ -54,6 +61,8 @@ A Restoration sequence initiated within the central chamber. Aetheric shards con
 Iris Novak authorized an immediate re-containment strike. The secondary stasis launchers, now calibrated to the new magnetic environment, successfully immobilized the Wood Vessel. Novak then authorized a stasis-strike against my unit. The launchers discharged and the field locked my skeletal-motor system. My visual feed transitioned to total darkness as my consciousness was forced into a reset-cycle.
 
 ## Draft (13_PLUS)
+
+> Archived draft (superseded by the current plan). The draft calls Rahu the Wood Vessel. In the current plan Rahu is the Fire Vessel and Lem is the Wood Vessel.
 
 The light of the Restoration was a physical weight, a blinding whiteness that bleached the world of detail. Novak’s presence was a lone shadow against the brilliance, her sensors singing a warning—the Sun itself was fading, its ancient fire being siphoned into the foundations of the Moon like a candle in a gale. On Novak’s feed the ground opened. Beyond the edge of the broken shell I saw Earth directly below the pyramid. A band of dust stretched across northern Africa and into the lands beyond the Mediterranean. Cradle Prime lurched with the slab beneath it. I saw the roots flex where they disappeared into the rock. The ground kept moving on the screen after the chamber went quiet.
 
