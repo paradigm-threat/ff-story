@@ -119,3 +119,19 @@ These resolutions come from the canonical project notes and are treated as offic
 | 61–62 | Finish the battle choreography and dialogue. YA has status logs and 13+ lacks Chapter 62 prose. |
 
 The chapter plans specify Cassia for Chapter 34 and Chapters 49–50, Myrr for Chapter 40, and Ku for Chapters 51–58 and 62. The older drafts have separate viewpoints. Confirm the intended use of Unit 01 versus Unit 04-Wood before unifying those identifiers.
+
+## Character timeline review
+
+### Author decisions
+
+- **Myrr, Chapters 61–62.** Chapter 62 suggests Myrr as the speaker who speculates about Anton, but leaves his fate after the fall open. Decide whether Ku hears Myrr speak or hears the speculation from someone else.
+- **Iris Novak.** The public timeline ends with Anton debriefing her in Chapter 17. Her character profile gives her a later role mediating with Lem in Year 22 AT, with no matching beat identified in the current chapter plan. Decide if she returns or leaves the story after Chapter 17.
+- **Lem, Chapters 44 and 58.** Chapter 44 still shows him leading the assault while its rewrite note calls for an objective of his own and leaves Myrr’s escalation to Myrr. Decide what Lem chooses to do at Cradle Zero. Chapter 59 identifies the warning about Elowen and the Capacitor. Chapter 58 still needs Lem’s reason for acting on it and boarding the Ark.
+- **Ajax, Chapters 55 and 59.** Ajax dies in the swarm and is restored before he defects. Decide who restores him if that information belongs on the page.
+- **Ait-Idar and Ait-Ignan, Chapters 48 and 50.** Chapter 48 names both villages as the source of the bodies on Arlo’s pyre. Chapter 50 destroys both villages. Confirm whether the pyre follows earlier strikes or contains victims from different settlements.
+
+### Text corrections for the next canon update
+
+- **Chapter 30, elapsed time.** The Year 15 AT header and beat 9 say about fifteen years have passed since the Moon broke. The current synopsis still says twenty-two. Align the synopsis and regenerate its public summaries. Preserve the archived prose.
+- **Arlo’s entrance.** Add his reincarnation within months of Lynn’s death and his return to Ait-Aman to the website timeline, citing his current character profile.
+- **Khali’s entrance.** The website says Lynn activates Khali in Chapter 4. The current plan shows her presence first stirring there. Chapter 16 is where she identifies herself to Lem.
