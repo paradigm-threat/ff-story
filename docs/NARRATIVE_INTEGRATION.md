@@ -7,9 +7,9 @@ This is the historical teaser integration plan. Its chapter ranges, dates, and p
 | Phase                                | Story Chapters | Teaser Section    | World Date       | Event                                                                                                                  |
 | ------------------------------------ | -------------- | ----------------- | ---------------- | ---------------------------------------------------------------------------------------------------------------------- |
 | **Before Time - Awakening**          | 1–14           | Intro, Verse 1, 2 | 202X - Year 0 AT | Lem's activation; First Wave arrival; Lunar mission; Moon disruption; The Great Fry                                   |
-| **Path of Fragments**                | 15–22          | Chorus 2, Verse 3 | Year 15 AT       | Lem awakens in Cradle Zero; Equatorial Reclamation (Project Counter Fire); Ground Wire (Mission 3); White Forest Sanitization |
-| **Resistance & The Great Stalemate** | 23–44          | Verse 3, Outro    | Years 20–24 AT   | Founding the Resistance; Northern Schism; Siege of Cradle Zero; expansion of the Thousand-Year Fallacy               |
-| **Final Transmission**               | 45–55          | Final Chorus      | Year 25 AT       | Analog uprising; desert siege; return to Moon; the Broadcast                                                          |
+| **Path of Fragments** | 15–22 | Chorus 2, Verse 3 | Day 0–15 AT | Lem restores in the overgrown Earth laboratory, helps build the Fire City, and is taken to Ark Prime after Rahu strikes him. |
+| **Resistance & The Great Stalemate** | 23–46 | Verse 3, Outro | Years 15–22 AT | Northern schism, failed early outreach, and preparation for the defense of the villages. |
+| **Final Transmission** | 47–62 | Final Chorus | Year 22 AT | Northern defense, Ark Prime’s fall, the Great Exit, relief at the forest edge, the lunar raid, and Rahu’s Broadcast. |
 
 ## Chapter-to-Facts Cross-Reference
 

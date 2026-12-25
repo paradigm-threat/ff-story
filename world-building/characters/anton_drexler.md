@@ -14,8 +14,9 @@
 
 ## Background & Origin
 - **Old World Architect:** Born well before the Moon Cataclysm, Anton was a high-ranking intelligence officer within the original Technocratic Core. He was one of the primary architects of the "Vessel Deception" and helped oversee the initial deployment of the Synodics in the late 202X era.
+- **The Novak Debrief (Year 0 AT):** He oversees the Core takeover of the lunar base and receives Iris Novak’s operational debrief. He and other senior leaders keep their long-running plan to establish the Core’s order outside her clearance. They later designate her written report as a forbidden record and make the Core’s receiving systems punish exposure to it.
 - **The Long Watch:** During the fifteen years after the Great Fry, Anton retreated into the most secure "Observation Suites" of the Lunar Pyramid (Cradle Prime). 
-- **Headquarters Transition:** By the end of Project Counter Fire, Anton and the majority of Core leadership relocated from the Moon to the desert base (**Cradle Zero**). The Moon had become increasingly difficult to inhabit following the Cataclysm, and the terrestrial base offered a more stable environment for overseeing the global expansion. He remains in a state of hyper-vigilance, monitoring the Global Beacon Network from his new command center.
+- **Headquarters transition:** Anton consolidates the surviving Lunar Pyramid after the first Moon mission. The Core later operates its surface campaigns from Ark Prime. He directs the cities and their slave labor remotely. The desert Fire Cities and Core settlements do not house the command staff.
 - **Militaristic Perspective:** Anton views the reclamation of Earth not as a humanitarian mission, but as a systematic pacification program. To him, the vessels are hardware, the survivors are variables, and any deviation from the Archivist plan is a "sanitation requirement."
 
 ## Personality & Psychology
@@ -38,8 +39,8 @@
 
 ## Relationships
 - **Cassia Vane (Subordinate/Liability):** He respects her technical skill but views her attachment to Lem as a potential point of failure. He watches her interactions as much as he watches Lem's. After he destroys her with the North, he still needs a throat to grab for later failures.
-- **Dr. Halden Voss (Scapegoat):** Mid-level systems / predictive-stability scientist—not a peer. On Ark Prime during the Maya sabotage freakout, Anton berates him for models that never predicted Maya’s hold on Synodic tech. Anton evacuates; Halden does not. What Anton yelled reaches the page only when Halden, captured after the crash, dumps the rant to Ku. See [`halden_voss.md`](halden_voss.md).
-- **Commander Novak (Peer):** They share a pragmatic view of the world, though Drexler views Novak’s focus on "science" as secondary to the need for absolute order. Novak is not the disposable yell-target; Halden is.
+- **Dr. Halden Voss:** Anton blames the systems scientist when Maya enters Ark Prime, aborts the capsule restoring Rahu, and directs sabotage of the lift. Anton escapes. Halden later recounts the breakdown and Anton’s accusations to Ku.
+- **Commander Novak:** A senior scientist with real operational authority. Drexler receives her account through official channels while leadership controls what she can learn about its objectives. Halden remains his later scapegoat aboard Ark Prime.
 - **Lem (Weapon Asset):** Drexler is the ultimate judge of Lem's utility. He is looking for any sign of the "Wood" nature becoming uncontrollable.
 
 ---

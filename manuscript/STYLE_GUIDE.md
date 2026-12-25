@@ -4,7 +4,7 @@ The [clarity checks](#clarity-in-book-and-game-prose) apply to **Forgotten Futur
 
 ## Draft status
 
-The primary book is the viewpoint map in [docs/NARRATIVE_STYLE_OPEN.md](../docs/NARRATIVE_STYLE_OPEN.md): limited third person, one named viewpoint per chapter. The Young Adult draft stays in the chapter files, and no further work is planned on it at this time. The 13+ draft is a frozen archive. It is not being matched to the locket note, the shard pickup, or the clinical voice. Do not treat either draft as the current story. Do not open either draft for new prose.
+The primary book follows the [narrative style guide](../docs/NARRATIVE_STYLE.md) and the [chapter viewpoint map](../docs/NARRATIVE_STYLE_OPEN.md). It uses limited third person with one named viewpoint per chapter. The Young Adult draft stays in the chapter files, and no further work is planned on it at this time. The 13+ draft is a frozen archive. It is not being matched to the locket note, the shard pickup, or the clinical voice. Do not treat either draft as the current story. Do not open either draft for new prose.
 
 ## Clarity in book and game prose
 
@@ -21,7 +21,7 @@ Use these checks as you draft and revise narration, dialogue, and scene descript
 
 ## 1. The Perspective
 The primary book follows the map above. One viewpoint character per chapter. The chapter contains only what that person perceives, thinks, feels, or remembers. Lem's viewpoint ends when he enters the Fire City as a Gorgon. After that, the chapter is Rahu, then Cassia, then Myrr, then Ku, as the map says.
-- **Closed minds:** Another character's thoughts stay closed. If the viewpoint is not present, the event stays off that page, or it arrives later as something the viewpoint is told. Cassia can play back Lem's or Rahu's memory, and during that playback her chapter includes that person's viewpoint.
+- **Closed minds:** Keep access with the active viewpoint. Rahu reads Lem directly, Cassia uses stored playback, Myrr enters through the analog bridge, and Ku monitors signals and hears testimony. The [evidence map](../docs/NARRATIVE_STYLE.md#overlap-and-evidence) defines what each can know.
 - **The Vessel Lem:** While his physical form is a vessel for digital-aetheric record-keeping, his consciousness remains **entirely human**. Lem does not think like a robot or a computer. There are no "subroutines" or "processors" in his mind—there are only human thoughts, memories, and emotions. He is an enhanced being, but his intent and reflection are that of a living person.
 - **Accuracy:** Descriptions must be precise and unyielding. Lem does not "think" it happened; he records that it happened.
 - **Objective Detachment:** Even when describing his own physical trauma or the destruction of millions, the tone remains clinical and observational. This is not because he is a machine, but because he acts as a witness to his own past self.

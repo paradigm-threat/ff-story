@@ -6,14 +6,14 @@
 **Timeline:** Year 1015–1020 (Year 15–20 AT)
 
 ## Synopsis
-Lem spends five years in a wandering exile, detached from the conflicts of the Core and the **Voidsmen** resistance. He finds peace in a hidden valley where the analog technology of the White Forest has begun to sprout on its own. He eventually uses his abilities to optimize the forest's growth, creating a vibrant, self-sustaining sanctuary. 
+Over five years Myrr keeps the remaining Voidsmen near the North. They gather reports about Ait-Aman and make limited attempts to help, while the wider sanctuary community remains hidden. Lem goes into exile. Myrr learns only what survivors or Lem later tell him about those years.
 
-In the northern village of Ait-Aman, Arlo accepts the mantle of village prophet. He performs the cremation rite for Old Man Azar and verifies the shift to a 360-day Tun. Lem and Arlo remain apart during the exile.
+Arlo becomes a village leader. Later reports give Myrr the consequences of Azar’s death and the arguments over the village calendar.
 
 **Chapter Beats:**
-1. **The Great Wandering:** Lem spends years traversing the planet's diverse landscapes—dense forests, scorched deserts, and frozen mountain ranges. He is a solitary shadow moving across the world, disconnected from the civilizations rising and falling in his wake.
-2. **The Rites of Azar:** Arlo performs the first solo cremation rite for **Old Man Azar**. During the ritual, he verifies the shift to a 360-day **Tun**, confirming the "False Harmony" of the modern age. He rejects a direct invitation to join the Core, burning the offer in Azar's funeral pyre.
-3. **The Hidden Sanctuary:** Lem finds a unique hidden forest not far from where the White Forest once stood. Analog technology is growing on its own. He creates analog vines that pump water and glowing crystal orbs to provide sun energy, becoming the "Silent Gardener." TODO: Do not write the lines yet. Full realization: during these Silent Gardener years, the whole of Khali's pattern is observable, confirming she is not a dormant agentic bot but an independent operator with a 24-hour routine. The first notice is the Chapter 22 TODO. The backlog item is closed.
+1. **The Years after the Fire:** Follow Myrr’s camp, what it can provide, and what it learns from the villages and the feeds. Lem’s movement during exile is off page in Myrr’s viewpoint.
+2. **The Oral Count:** Myrr hears how Arlo used the rites after Azar’s death to preserve the village count. Azar’s death was already reported in Chapter 35. The rites reach this chapter as a recollection or report.
+3. **The Silent Years:** Lem’s self-grown refuge is distinct from the hidden refuge of the survivors. Myrr does not know its location. Save Lem’s account of his years tending living Wood and observing Khali’s pattern for the reunion or another sourced account.
 
 **YA Progress:** 24% (239/1000 words)
 **13+ Progress:** 61% (609/1000 words)
@@ -22,9 +22,15 @@ In the northern village of Ait-Aman, Arlo accepts the mantle of village prophet.
 ***
 ## Edition Differences
 
-The older sequence includes the refusal and desert vote. Both occur in Chapter 43 of the current plan.
+The older desert vote is retired. Arlo’s refusal is in Chapter 43; Lem’s exile is available only through what Myrr later learns.
 
 ## Draft (YOUNG_ADULT)
+
+TODO (Chapter 40, YA, continuity): Keep Myrr with the band that stayed after the sanctuary fell. Use the years of exile to contrast what he can protect with what he has no means of attacking. Bring in Arlo’s rites and Lem’s private years through testimony or evidence Myrr later receives.
+
+TODO (Chapter 40, YA, continuity): During exile Lem’s living-Wood body is free of the Core’s trackers, remote subroutines, and traps. His absence from the network begins with the tree restoration in Chapter 38.
+
+TODO (Chapter 40, YA, continuity): The later desert attack and vote in the archived account are retired. Keep the northern reports that reach Myrr and the early divisions that undermine outreach.
 
 > Archived draft (superseded by the current plan). The older sequence includes the refusal and desert vote. Both occur in Chapter 43 of the current plan.
 
@@ -47,6 +53,12 @@ Arlo rejected the restoration of "Lynn" memory-archives via neural bridge. Arlo 
 Subject returned to the Voidsmen (Myrr). Strategic evaluation: Wuxan alliance probability is 0%. Voidsmen command voted to initiate Mission Sideflash: a final kinetic offensive against Cradle Zero.
 
 ## Draft (13_PLUS)
+
+TODO (Chapter 40, 13+, continuity): Keep Myrr with the band that stayed after the sanctuary fell. Use the years of exile to contrast what he can protect with what he has no means of attacking. Bring in Arlo’s rites and Lem’s private years through testimony or evidence Myrr later receives.
+
+TODO (Chapter 40, 13+, continuity): During exile Lem’s living-Wood body is free of the Core’s trackers, remote subroutines, and traps. His absence from the network begins with the tree restoration in Chapter 38.
+
+TODO (Chapter 40, 13+, continuity): The later desert attack and vote in the archived account are retired. Keep the northern reports that reach Myrr and the early divisions that undermine outreach.
 
 > Archived draft (superseded by the current plan). The older sequence includes the refusal and desert vote. Both occur in Chapter 43 of the current plan.
 

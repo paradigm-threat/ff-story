@@ -1,36 +1,26 @@
-# Chapter 44: Siege
+# Chapter 44: The First Outreach
 
-**Setting:** Northern Hive Periphery; The Desert Plain
+**Setting:** Northern Villages / White Forest approaches
 **Timeline:** Year 1020 (Year 20 AT)
 
 **Technology and art continuity:** The older Tree Army descriptions below include capabilities superseded by the grounded White Forest inventory (not published through MCP). Keep the assault, temporary passage, and counterattack as story events.
 
 ## Synopsis
-Myrr’s crew moves viable White Forest seeds and prepared living frames to the outskirts of Cradle Zero. The ensuing assault gets as far as the secondary gate. Grounded shelter walkers and shields keep a route open briefly, but the crew has no fleet and cannot replace its losses under Core fire. Vector leads the counterattack.
+After Arlo rejects the alliance, Myrr and the Voidsmen stay near the Northern Villages and attempt practical outreach. They offer aid and ways to grow supplies using living Wood. Their account of the Core’s rise meets resistance from villagers who dispute both the Core’s history and what the Voidsmen claim to know.
 
 **Chapter Beats:**
-1. **The Mobile Grove:** Myrr’s crew relocates specialized modular mechanical trees—the foundation of **Voidsmen** technology—from the White Forest to the desert outskirts of Cradle Zero. These trees are engineered for portability, capable of being moved and replanted in any environment with sufficient solar energy.
-2. **Bio-Mechanical Germination:** Under the intense desert sun, the mechanical flora undergoes hyper-growth. Within days, the scattered trees expand into a dense, tactical grove on the edge of the Core's territory.
-5. **The Mind-Link Refashioning:** Using analog mind-link technology, the **Voidsmen** refashion the living trees into heavy walkers, vehicles, and weaponry. The conversion from a silent grove to a military "Tree Army" is completed in a matter of days.
-7. **The First Strike:** Lem and Myrr lead the "Tree Army"—bio-mechanical assault units reinforced with **Voidsmen** machinery—in a massive offensive against Cradle Zero. **TODO (Lem):** Replace Lem leading a mass offensive. Give him a limited objective he chooses, such as reading the node that holds people or machines under Core control, or growing cover over a route the crew can use. Decide who commands the assault and what happens when their objective diverges from his.
-10. **The Node Theory:** Myrr's team identifies the city nodes as purely control nodes. Their high-fidelity analog sensors confirm there are no significant power-generation signatures, despite the massive decoy cables the Core has installed to deceive digital scanners. They conclude that taking them out will sever the command link without harming civilian infrastructure.
-11. **The Propaganda War:** As they breach the walls, the Core's media channels begin broadcasting a "Terrorist" narrative, portraying the resistance as mindless Gorgon monsters attacking vital civilian infrastructure.
-12. **The Iron Pillar Detection:** During the siege planning, Voidsman sensors detect the **Iron Pillar** (the weaponized remnant of **Ark Prime**) lurking in the upper atmosphere. The resistance is rattled by the sight of the massive floating island, but they conclude it cannot fire into the melee without destroying the Core's own ground units. They believe their vehicles are fast enough to escape if the Pillar's scalar cannon were to fire.
-13. **The False Flag Power-Cut:** As the first node is dismantled, the entire city’s power grid is suddenly disabled. The media immediately blames the "terrorists" for taking out the power stations.
-15. TODO: Integrate a snippet of found media or Core propaganda playing nearby. TBD: the snippet hints that the witch edited Rahu's memory and cast herself as the hero against an evil cabal, and a defensive line from Rahu uses that cover. The exact sentences are not yet written. The brainwashing itself stays off screen.
-16. **The Analog Revelation:** While the Hive citizens believe the lie, Myrr's team uses their analog sensors—which can process high-fidelity wave data beyond the Core's digital encryption—to detect the truth. They record the exact signal from the Core's central spire that manually tripped the power grid. They realize the nodes were never power plants; the Core disabled the grid on purpose to frame the resistance.
-17. **The Public Accusation:** Despite the truth, the media footage of a "city planner" pleading for mercy convinces the public that the resistance knew they were taking out the power. Myrr's team realizes they have been branded as specialists in civilian suffering and that the people of the Hive will never see them as liberators, but only as "Terrorists."
-18. **The Rising Resistance:** Myrr takes command of the chaos, arguing that if they are already labeled terrorists, they must achieve their objective by any means necessary. He orders a full assault directly on the Cradle Zero desert base. **TODO (Lem):** Keep Myrr’s escalation as Myrr’s choice. Decide whether Lem withdraws or stays for someone in immediate danger. Make that choice visible before the counterattack instead of assuming he accepts an attack by any means.
-19. **The General’s Entrance:** General Ajax’s flagship, the *Obsidian Sledge*, emerges from the thermal haze. Ajax broadcasts a single message: "To all Terrorists - surrender or be destroyed."
-20. **The Tree Army Engagement:** The Tree Army engages in a large scale battle with the Core defences. It appears to have the upperhand as the **Voidsmen** crew are able to order it to rebuild itself when it's destroyed. The Core technology takes much longer to build.
-21. **The Lead Interceptor:** As the Tree Army breaches the secondary gate, Vector appears in a sleek, reinforced Metal Vessel frame. He leads a counter-strike that is terrifyingly precise, targeting the exact harmonic junctions of the Tree Army's mind-link relay. His combat skill is so refined that he holds back an entire platoon of resistance walkers alone, demonstrating the Core's refusal to concede even a single yard of ground.
+1. **Where the Voidsmen Can Help:** Myrr keeps his people and grounded equipment near the Northern Villages. They prepare a limited relief effort and offer seed-grown shelter and resources.
+2. **A History They Do Not Share:** The Voidsmen still believe the millennium and the alien invasion. Myrr has private evidence of a discrepancy and no proof he can use to settle the argument publicly. The villagers’ own chronology and war memories make them distrust the forest’s certainty.
+3. **The First Failure:** Arguments about what happened and whether the tools repeat the Core’s mistakes make the outreach hard to sustain. Few people accept the offer.
 
 **YA Progress:** 23% (228/1000 words)
 **13+ Progress:** 32% (320/1000 words)
-**POV:** Lem
+**POV:** Myrr
 
 ***
 ## Draft (YOUNG_ADULT)
+
+TODO (Chapter 44, YA, continuity): Replace the archived desert siege with the first northern outreach attempt. Work out a concrete example of the historical disagreement and its cost. Keep the Voidsmen’s equipment on the ground.
 
 Mobilization of Voidsmen "Tree Army" completed at the Cradle Zero periphery. Specialized modular trees relocated from the North and subjected to hyper-growth protocols under 1,000 W/m² solar irradiance. Analog mind-link synchronization utilized to refashion biological-wood-mechanical hybrid structures into walkers, weapon-platforms, and tactical units. Conversion duration: 72.0 hours.
 
@@ -45,6 +35,8 @@ Tactical engagement at the secondary gate: Subject encountered "Unit Vector" (Me
 General Ajax's flagship "Obsidian Sledge" detected on long-range scanners. Tactical state: Full offensive engagement between Voidsmen Tree Army and Core defense units. Regenerative biological protocols provide the Tree Army with a 3:1 replenishment-rate advantage over standard Core manufacturing.
 
 ## Draft (13_PLUS)
+
+TODO (Chapter 44, 13+, continuity): Replace the archived desert siege with the first northern outreach attempt. Work out a concrete example of the historical disagreement and its cost. Keep the Voidsmen’s equipment on the ground.
 
 The logistics of the **Voidsmen**'s mobile groves were a testament to the ancient beauty of Wood-Metal hybridity. In less than a week, a silent stretch of desert had been transformed into a bristling fortress. The mechanical trees, modular and hungry for the sun, were replanted and encouraged into a state of hyper-growth that no Core industrial facility could match. Through the analog mind-link, the **Voidsmen** spoke to the wood, refashioning branch and trunk into the devastating machinery of the Tree Army.
 

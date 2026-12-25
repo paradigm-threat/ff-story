@@ -1,10 +1,10 @@
 # Chapter 16: Fragments
 
-**Setting:** Aether-Drive Dreamscape (The Branching Paths) transitioning to Pyramid interior (Visualized through fragments)
+**Setting:** Cradle Prime stasis chamber / Lem’s fragment awareness
 **Timeline:** 202X (Late), Day 0 AT (Cataclysm Day; moments after stasis containment)
 
 ## Synopsis
-Following the abortion of the Reset and his subsequent paralysis in the pyramid, Lem's consciousness ascends into the "Branching Paths"—a dark dreamscape within the aether. He encounters Khali while his physical body remains paralyzed in the medical chamber. She gives the name Lynn gave her in Africa, Khali, short for Khalida. From the file she still holds, she says Rahu was captured, brought under the Core's control, and his memory was wiped. She does not say remote detonation, and she does not pretend that file explains the man Lem just watched remember Lynn. As he discovers the truth of his origins and Elowen Vane's spiritual philosophy, a Core failsafe triggers the Reclamation Protocol, detonating his physical frame within the chamber to the surprise of Anton Drexler. Discovering his Wood nature and HyperAware ability, Lem observes the recovery of his shards from multiple perspectives. Khali explains that the failed beacons were meant to guide him back to the Core, and Lem, overwhelmed by the deception of his history, retreats into the fragmented, non-human paths of the lattice toward Earth.
+Khali identifies herself while Lem is trapped in Core stasis. She carries what survives of Lynn’s memories. Seeing that the Core can hold Lem indefinitely in his body, she remotely detonates it. Lem reaches the living Wood in the overgrown Earth laboratory immediately.
 
 **Chapter Beats:**
 
@@ -15,7 +15,7 @@ Following the abortion of the Reset and his subsequent paralysis in the pyramid,
 5. **The Rahu File:** This is the first time she tells Lem who Rahu is. She answers only from the file she still holds. That file says Rahu was captured, brought under the Core's control, and his memory was wiped. It does not contain a remote detonation, and she does not use those words. She does not pretend the file explains the man Lem just watched remember Lynn.
 6. **The Beginning:** Khali explains the synthetic childhood and Elowen's insistence on a spiritual foundation. She shielded the Vessels from their true nature to ensure they had a "human" upbringing.
 7. **The Relic Revelation:** Khali shares Elowen's quote: "We are eternal relics of Creation." For a moment, Lem feels a sense of ancient, terrifying belonging.
-8. **The Failsafe Response:** Hearing the truth triggers a residual Core Failsafe. The Reclamation Protocol fires, detonating Lem's physical body in the medical chamber.
+8. **Khali Opens an Escape:** Khali remotely detonates Lem’s trapped body to release him from Core captivity. His field restoration begins immediately through living Wood back on Earth.
 
 
 **YA Progress:** 40% (400/1000 words)
@@ -24,6 +24,8 @@ Following the abortion of the Reset and his subsequent paralysis in the pyramid,
 
 ***
 ## Draft (YOUNG_ADULT)
+
+TODO (Chapter 16, YA, continuity): Give Khali the decision and the detonation. Supersede the old Core-failsafe explanation. Make the transition to Earth immediate.
 The stasis field deactivation resulted in a total loss of external sensory data. My consciousness was localized within the aetheric data-lattice. I could no longer monitor the physical chamber or my humanoid frame. The lattice consisted of inter-connected aetheric data-streams. Khali was the only active entity within my local sector.
 
 Khali reported a total mission failure. She confirmed that the Reset protocol had been aborted and that the Technocratic Core remained operational. I requested a data-dump regarding the mission’s origin. Khali identified herself as Khali, short for Khalida, the name Lynn assigned this SI in Africa before the mission. She then reported the Rahu file still in her store. It stated that Rahu had been captured, placed under Core control, and subjected to a memory wipe. The file did not contain a remote detonation, and she did not supply one. She did not claim the file accounted for the Rahu I had just observed, who still recognized Lynn. She then provided historical files concerning a terrestrial developmental site in Africa and the involvement of Elowen Vane. These files detailed our original social conditioning and the attempt to establish a human-standard identity.
@@ -41,6 +43,8 @@ I redirected my focus from the medical chamber logs to the periphery of the data
 Khali stated that these paths led into high-static zones with no recorded map-data. I confirmed my intent to utilize these routes. I disengaged my consciousness from the fragments in the medical chamber and transitioned into the non-human sector of the lattice. Acoustic data from the chamber was lost as I achieved isolation within the deep static.
 
 ## Draft (13_PLUS)
+
+TODO (Chapter 16, 13+, continuity): Give Khali the decision and the detonation. Supersede the old Core-failsafe explanation. Make the transition to Earth immediate.
 The dreamstate had transformed into a void of non-conductive silence. The agonizing frequency of the pyramid’s stasis field evaporated, leaving me suspended in the aetheric architecture of my own mind. I was blind to the physical world, aware only of the software ghost embedded in my resonance.
 
 "Objective Zero: Failure," Khali announced. "The Great Fry was incomplete. The Technocratic Core has survived the abortion of the Reset."
@@ -82,7 +86,7 @@ But I found myself drifting away from her voice. The history of the Vessels, the
 - **Aetheric Immortality:** The concept of memories being woven into the universe itself.
 
 ✅ **The Distant Fire (13_PLUS):**
-- Cradle Zero is a site of ancient, organic-mechanical resonance.
+- Living Synodic Wood in the abandoned Earth laboratory anchors Lem’s immediate return.
 
 ✅ **Aetheric Beacons:**
 - Navigation markers in the data-lattice used by the Core for Vessel recovery, currently offline.

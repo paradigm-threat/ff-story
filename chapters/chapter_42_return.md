@@ -6,27 +6,31 @@
 ## Synopsis
 Following their physical reunion at the mission site, Myrr explains the dire situation in the North. He reveals that his band of **Voidsmen** has been exiled from their own people to pursue a mission of revenge, while the rest of the **Voidsmen** have fled to a secret sanctuary—a location Myrr's team cannot know for security reasons. Myrr catches Lem up on the fate of the North, revealing that all other villages have been converted into Core megacities through a dual propaganda strategy of "voluntary" conversion (Strategy A) or "Gorgon-prompted" rescue (Strategy B). He notes the suspicious absence of destruction footage and the unreported presence of **Archipelago** floating islands during these attacks.
 
-From a high ridge, Lem observes the five villages of the **Wuxan Pentad** currently encircled by Core monitoring pillars. Myrr catches Lem up on the fate of the North, revealing that all other villages have been converted into Core megacities through a propaganda strategy of "voluntary" conversion (Strategy A) or "Gorgon-prompted" rescue (Strategy B). Myrr further explains the ideological deadlock: Arlo has become a Prophet, uniting the villages under a strict rejection of all technology. This conflict is exemplified by the Voidsmen's use of the **Analog Mind Link**—a process of total neural synchronization that villagers fear as a manipulative "industrial witchcraft." Myrr also details their insistence on **Tribal Currency** as a defense against the Core's centralized **Allocation** system, which he warns can be revoked at the "flip of a switch." After seeing what the Core is doing to the villages, Lem decides to help. Unarmed, he resolves to enter the valley alone to investigate the connection between Arlo and the spirit of Maya.
+From a high ridge, Myrr shows Lem the villages surrounded by Core monitoring pillars. He explains what his band learned during Lem’s exile and why the Voidsmen’s outreach failed to win over the Wuxan villages. The competing histories are now a practical obstacle to working together. Lem chooses to enter the valley and Myrr assigns his people to what they can protect.
 
 **Chapter Beats:**
-2. **The Reunion:** Myrr reveals that his team have been exiled from their own people—the **Voidsmen**—in order to engage in a mission of revenge to take down the Core while the rest of the **Voidsmen** have fled to a secret sanctuary.
-5. The reason for the exile is that they can never know where the secret sanctuary is located, in case they ever get captured.
+2. **The Reunion:** Myrr reunites with Lem in the North. He explains the pressure on the villages and why his people are offering help despite the mistrust between them.
+5. **The Hidden Refuge:** Most survivors withdrew and established a hidden refuge. Myrr leads the smaller band that stayed to resist. They keep the refuge route out of their own operational knowledge so a capture cannot expose it.
 6. **The Northern Capitulation:** Myrr catches Lem up on the fate of the surrounding region. He reveals that all other northern villages have been converted into Core megacities, leaving only the five villages of the **Wuxan Pentad** as holdouts. He explains the Core's dual propaganda strategy: either villages "embrace" the Core's vision after being protected by buoys (Strategy A), or they resist, are devastated by Gorgon incursions, and are "rescued" by the Core to be rebuilt as megacities anyway (Strategy B). Myrr notes that while Gorgon Striders are seen on footage, the actual moment of destruction is always hidden, and the **Voidsmen** detected unreported **Archipelago** floating islands during the attacks.
-7. **The Truth of the Link:** Myrr explains the **Analog Mind Link**, the Voidsmen's method of absolute truth verification. He warns Lem of its addictive nature and its tendency to cause "Reality Drift." He laments that the non-forest villagers reject the link as a device of mistruth, deepening the schism.
+7. **The Limits of the Link:** The Analog Mind Link conveys what a person remembers or believes. It cannot supply missing records or certify an inherited story. Myrr has seen the limit in his own archive, and he warns that an immersive link can cause Reality Drift.
 8. **Economic Sovereignty:** Myrr describes the Voidsmen's trade ethics—knowledge over technology, rare resources over credits. He highlights their rejection of the Core's **Allocation** system, preferring physical tribal currency to the "flip of a switch" dependency of the megacities.
-9. **The Wuxan Schism:** Myrr explains the ideological deadlock between the **Voidsmen** and the villagers of the **Wuxan Pentad** regarding the total rejection of external technology.
-10. **The Shadow of the Buoys:** From a scouting ridge, Lem observes the monitoring pillars trapping the villages in a deceptive cage of protection.
+9. **The Wuxan Schism:** The Voidsmen reject Core control and still carry parts of its history. The villages bring their own record and disagree with the forest about the supposed invasion and the elapsed years. Myrr cannot settle all of those disputes from what Lem showed him.
+10. **The Shadow of the Buoys:** Myrr shows Lem the monitoring pillars hemming in the villages. He distinguishes what the scouts saw from what the Core claims happened.
 11. **The Voice of the Prophet:** Lem and Myrr listen to Arlo's sermons, discovering he has united the villages through the **Wuxan** oral traditions and ancestral protocols.
 13. **The Spiritual Deadlock:** Myrr laments that the villagers view the **Voidsmen**'s analog tools as a spiritual corruption, preventing any form of cooperation.
 15. **The Tactical Stymie:** Myrr's warriors cannot approach the village perimeter without triggering a violent response from the villagers who now reject outside interference.
-16. **The Wuxan Investigation:** Lem, possessing no visible weapons or technology, resolves to enter the valley alone to investigate the suspected link between Arlo and the spirit of Maya.
+16. **The Wuxan Investigation:** Myrr sees Lem choose to enter the valley alone. His band remains outside and keeps watch.
 
 **YA Progress:** 24% (239/1000 words)
 **13+ Progress:** 97% (970/1000 words)
-**POV:** Lem
+**POV:** Myrr
 
 ***
 ## Draft (YOUNG_ADULT)
+
+TODO (Chapter 42, YA, continuity): Make the reunion about Myrr assessing what he knows and what his group can protect. Keep the hidden refuge out of the resistance band’s accessible routes.
+
+TODO (Chapter 42, YA, continuity): Keep Myrr’s group in the North. Give the historical disagreement enough weight to explain why the early outreach struggles.
 
 Reunion with Voidsmen tactical squad (Unit Myrr). Myrr reported that his team is in permanent exile from the primary Voidsmen sanctuary to pursue kinetic vengeance-operations against the Core. Sanctuary coordinates are withheld from the tactical squad to prevent disclosure during interrogation.
 
@@ -46,6 +50,10 @@ Audio-intercept of Citizen Arlo's sermons: Arlo has unified the villages via ora
 Subject (Unit 04-Wood) evaluated for infiltration. Subject chassis lacks metal and Hive-signals. Probability of peaceful entry identified as high. User-intent: Infiltration of the Wuxan valley to investigate "Maya" signal-origins.
 
 ## Draft (13_PLUS)
+
+TODO (Chapter 42, 13+, continuity): Make the reunion about Myrr assessing what he knows and what his group can protect. Keep the hidden refuge out of the resistance band’s accessible routes.
+
+TODO (Chapter 42, 13+, continuity): Keep Myrr’s group in the North. Give the historical disagreement enough weight to explain why the early outreach struggles.
 
 Myrr’s warriors emerged from the brush—**Voidsmen** who had traded their lives for a chance at vengeance. He told me of the Great Migration, how the rest of their kind had fled to a secret sanctuary behind the veil of the world. But they had stayed. They were the sentinels of the North, bound by a vow to find the truth of the girl in my memories and the boy who walked the paths of **Ait-Aman**.
 

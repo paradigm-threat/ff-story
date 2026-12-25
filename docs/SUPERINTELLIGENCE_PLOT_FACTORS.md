@@ -35,7 +35,7 @@ The repository already has the reactions, split across different minds and uneve
 
 **Worship.** A military faction worships Lynn as a saint and a deterrent against the apocalypse. She discourages it. The Selene campaign sold her to the High Enclave as a reincarnated goddess; most tribes rejected her when she denied it; Ait-Aman kept her as a mortal teacher (`world-building/society.md`). After the Fry the same name is the witch. The Maya-Leaf Hunt teaches children to burn her symbol. Lamenters worship Rahu and Ajax, not Lem.
 
-**Fear.** After Khali answers out of Lem and Rahu burns, Vector's squad is afraid of him and ships him in a container (Chapter 21). The Core does not trust him after Cradle Zero and flies him as a loyalty test (`world-building/missions.md`). Gorgons who honored the Architect expel him once he is carrying Core traps (Chapter 27).
+**Fear.** Rahu reads Lem’s account at the first Fire City and detonates. Vector’s squad captures Lem. Cassia restores Rahu and explains the encounter as a Gorgon deception. Lem keeps his intact memory hidden.
 
 **Resentment.** Lem's own refusal is the clearest case: he is done being a pawn for the Core and for the resistance (Chapter 39). Arlo refuses the mindlink that would restore Lynn's memories and calls an alliance with Lem's side a more comfortable cage (Chapter 40, and again in Chapter 43). Citizens do not resent Lem's mind. They do not know they are using it. They resent villages that refuse the Core, and they hate Maya.
 
@@ -150,7 +150,7 @@ Manuscripts repeat the chapter drafts. Citations point at the chapter or lore fi
 
 ### 11. Khali answers because he cannot
 
-- **Reference:** `chapters/chapter_21_recalibrated.md` (Chapter 21, "Recalibrated"), synopsis and beats 5–10. YA draft, the paragraph beginning "Khali answered." Character summary: `world-building/characters/rahu.md`, "The Fire City Collapse."
+- **Reference:** [Chapter 21](../chapters/chapter_21_recalibrated.md), especially the first Fire City memory and detonation. [Chapter 22](../chapters/chapter_22_ashwood.md) establishes what Cassia and Vector tell Rahu afterward.
 - **Intelligence:** Khali. Lem can confirm Maya and the two clocks. He has no answer to why the Earth was to be destroyed. The compulsion still requires a reply, so she speaks.
 - **Who relies on it:** Rahu, who is interrogating a man in stasis and gets an answer from inside him. Lem hears her because the link is already in him. Vector's squad did not ask for her and treats the result as a threat.
 - **What it provides:** Lynn's plan, in the third person: destroy the solar system so it can begin again within a few decades; Rahu's older belief that the Core could be beaten by force; her belief that the Core would seize any resistance, that truth would be boobytrapped, and that only destroying every planet would take Synodic technology out of their hands. The Fry was the first strike. Rahu reached the column and aborted the rest. She starts to widen the debrief. He comes apart, falls, and burns. The chapter does not call that a remote detonation.
@@ -208,7 +208,7 @@ Manuscripts repeat the chapter drafts. Citations point at the chapter or lore fi
 - **Intelligence:** Lem refuses both Myrr's ask and "the stirrings of the Khali." The 13+ draft calls those stirrings navigation prompts urging him to play the savior again.
 - **Who relies on it:** Myrr, before the refusal. He wants Lem to reach Arlo ahead of a sanitization. A fellow Voidsman says Ait-Aman is probably already a tomb.
 - **What it provides:** Nothing, after the choice. He declines to promise, does not take a seat on their craft, and walks into the forest for five years (Years 1015–1020 in the chapter header). He builds a hidden analog sanctuary and does not offer it to anyone. Khali's prompt is ignored. That is the one clear case of him refusing her utility.
-- **When it is absent:** During the same years, Arlo's Pentad loses two of five villages to sanitization strikes. The text gives the cause as the Core and as Arlo's refusal of any technological alliance, including a mindlink to Lynn's memories. When Lem brings that refusal back, the Voidsmen decide they are at a dead end and vote for Mission Sideflash against Cradle Zero. They do not say they were lost without him. On his return, Myrr's band is stunned, and they are themselves exiles from their sanctuary (`chapters/chapter_42_return.md`). Myrr's later line that Lem is the only one who can walk through the Ait-Aman gate is about the absence of metal in his frame, not about his intellect.
+- **When it is absent:** During Lem’s exile, Core pressure and disagreements over technology drive the Northern Villages and the Voidsmen apart. Arlo refuses an alliance when Lem returns. Myrr keeps the Voidsmen in the North, where they prepare defenses and attempt outreach.
 - **Canon status:** Plan plus drafts. The "lost without him" half of this walk-away is not in the text. Discussed in the dedicated section. Chapter 40's header lists a dual Lem/Arlo POV; the composition rule is Lem only, with other events reaching him afterward. The timeline's "Great Refusal" points at Chapter 24, not here (entry 13). No conflict with the locket or roster notes; those govern the end of the book.
 
 ### 18. Cassia’s return stops Rahu (not Lem’s script)
@@ -225,9 +225,9 @@ Manuscripts repeat the chapter drafts. Citations point at the chapter or lore fi
 - **Reference:** `chapters/chapter_51_specter.md` (Chapter 51, "Specter"), current synopsis/beats; `world-building/characters/lynn.md` §5.
 - **Intelligence:** Lem states Arlo and Khali have recombined through Lem as Maya; Maya forms from Core machine-building tech (first sighting). Not a Clearing Inception-to-desert path.
 - **Who relies on it:** Ku and crew as witnesses; Maya then kills Rahu in revenge (he had stood down since Cassia).
-- **What it provides:** Rahu destroyed on the ground; Maya vanishes; later inferred Ark sabotage (Ch 52). Maya/Lynn/Khali do not return.
-- **When it is absent:** Without Maya, Rahu remains standing down after Cassia; no revenge duel; Ark crash deduction changes.
-- **Canon status:** Live beats. Archived drafts still show Welcoming Path / Cradle Zero inception—ignore for primary book.
+- **What it provides:** Ku detects the recombination and intercepts the Novak Debrief when Maya triggers the Core-enforced ground detonation. Maya aborts Rahu’s restoration aboard the Ark and captures its city feed. The sub-band starts the Great Exit. The freed Gorgons extend it through their Hooting Call.
+- **When it is absent:** Rahu remains standing down after Cassia. The ground detonation, Ark pursuit, and lift sabotage do not follow.
+- **Canon status:** Current beats. Conflicting draft passages in both editions are replaced with beat-specific TODOs.
 
 ### 20. The city voice is gone
 
@@ -253,7 +253,7 @@ Manuscripts repeat the chapter drafts. Citations point at the chapter or lore fi
 - **Intelligence:** Lem's, made portable. Khali's, defined by a gap. The administrative record is Elowen's last act and Lynn's hidden archive. Three sources, and the plot turns on which one a character is holding.
 - **Who relies on it:** Rahu, who picks up a piece because he has to know. Anton, who after Chapter 20 knows a touch can pass knowledge and, in the retcon, orders the pieces frozen and forbids the touch. The broadcast's later hearers, unnamed in these notes.
 - **What it provides:** At Chapter 20, unexpected knowledge. Contents unset. Not the ending's betrayal. At Chapter 61, the 1971 remote-detonation order, cross-referenced too densely to deny, which Drexler's crew had cut out of every memory they restored to Rahu. The shard is still booby-trapped. He breaks down, endures it, and the remote detonation does not complete. He slumps out of the fight. The battle ends only because he gives up. Chapter 62: he aborts a playback of Lynn's reset and sends the Broadcast while fractured, then recombines and falls faint. Lem does not send it. He survives the protocol.
-- **When it is absent:** Destruction does not pour the knowledge out. Khali's purged store cannot produce this order; Chapter 21's collapse came from Lem's lived memory and from her account of Lynn's plan, and the chapter does not name it a detonation. Myrr's earlier reach into the same lived memory broke the interface and injured him (Chapter 36). The past is trapped on purpose.
+- **When it is absent:** Destruction alone transfers no knowledge. The first Fire City detonation followed access to Lem’s lived memory. The second followed the Gorgon’s confrontation with the forbidden truth. Khali’s copy cannot supply the 1971 order, which is only exposed by the locket in the Pyramid.
 - **Canon status:** The beats and the two planning docs agree. The Young Adult draft is the short status log. The frozen 13+ draft still uses a contact transfer and a spoken religious-war sentence, and the beats supersede it. `docs/OUTSTANDING_QUESTIONS.md` records the same split. Do not treat that 13+ draft and `docs/LOCKET_RETCON.md` as current together. The Chapter 20 pickup is a TODO, not prose.
 
 ---
@@ -266,13 +266,13 @@ The repository has **two** withdrawals in which Lem leaves other people's plans.
 
 Myrr has just told him the Core used his senses to find Arlo, and that he is the only one who can cross the storms and get there first. A soldier beside Myrr undercuts the urgency: the village was probably hit before Lem ever reached the forest. Lem gives no promise. The Voidsmen leave. Khali's navigation prompts continue. He suppresses them and walks into the trees "seeking isolation from humanity."
 
-Chapter 40 spends five years on that choice. He builds a forest that pumps its own water and lights itself. He does not bring the Pentad into it. He does not bring the Voidsmen into it. When he finally goes to Ait-Aman, Arlo refuses the alliance and refuses the mindlink. Lem returns to people who then attack Cradle Zero anyway.
+Chapter 40 spends five years on Lem’s choice. He builds a hidden forest refuge for himself. When he finally goes to Ait-Aman, Arlo refuses the alliance and the mind link. Lem returns to a group that stays near the Northern Villages even though early outreach is faltering.
 
 What the pages show is a man refusing to be infrastructure. What they do not show is the other half of the beat: a council, a village, or a squad discovering that the work stops because he is gone. The villages that die during the exile die under Core strikes, and Arlo explains those deaths as the price of refusing technology, not as the price of Lem's absence. Myrr's band, when he comes back, has already accepted a permanent exile of its own so the sanctuary can stay hidden. They are glad, and they are not a community that collapsed.
 
 The name "the Great Refusal" on this choice collides with the timeline, which uses the same name for Chapter 24 and describes a scene Chapter 24 does not contain. A revision that wants this walk-away to be legible should pick one event for the name.
 
-### Second: Chapter 57 TODO and the final-mission roster, after Cradle Zero
+### Second: Chapter 57 TODO and the final-mission roster, after the Fire City capture
 
 This is the sentence the first walk-away lacks. Ku and Myrr pitch a raid on Cradle Prime with no exit. Lem has no stake after Maya's dissolution. He refuses. He says a capture this time may be permanent. The others accept the risk and accept that they cannot go without him. The mission stops.
 
@@ -310,7 +310,7 @@ Checked against `docs/LOCKET_RETCON.md`, `docs/FINAL_MISSION_ROSTER.md`, and `do
 
 5. **Independence.** `world-building/facts.md` says she lacks the original spirit's independence. Chapter 36 has her ask Lem's permission, which fits. Chapter 51 has her detect, decide, weave, and produce a new person, which does not.
 
-6. **Witch Maya's origin.** Lynn's file: spirit-signature, silent, no acknowledgment of the living. Chapter 51: Khali's inception, using Lem's memories, and he follows her. The lost-detail outline this replaced was "AI Lynn" re-embodying the original architect. The roster is consistent only about the exit: after Cradle Zero she is not in the final fight.
+6. **Witch Maya’s origin.** At Ait-Aman Arlo and Khali recombine through Lem. The competing desert-spire version is historical source material.
 
 7. **The city SI is a separate utility.** Chapters 22 and 57. Unnamed, unwritten, and already doing the "essential as water or electricity" job. It contradicts a premise that nobody else has an SI. The chapter files do not say whether that voice is Khali distributed through the Hive, a Core product, or the mesh personified. [`SI_PLOT_FACTORS.md`](SI_PLOT_FACTORS.md) section 1 treats it as one Core SI, separate from Khali, and records the refusals and the bias. "The same dependence" in Chapter 57 has no drafted antecedent.
 
@@ -346,7 +346,7 @@ These are gaps and setup problems. They are not decisions.
 
 - **Decide who speaks in the pyramid.** YA Chapters 13–14 and the beats cannot both be the join and reset. If Khali runs those protocols, she is a combat system from Day 0, and the roster's "not a combatant" applies only later, which should be said. If Lynn runs them, the YA draft is the wrong speaker and should be the line a prose pass corrects. This catalog does not correct it.
 
-- **Witch Maya.** Chapter 51 and section 5 of Lynn's file describe different entities. One is silent spirit. One is Khali's synthesis, and she recognizes Arlo. The final-mission disillusionment ("Maya is gone") depends on which one dissolved at Cradle Zero. `docs/FINAL_MISSION_ROSTER.md` uses the dissolution as the reason he has no stake. If that Maya was Khali's weaving, say whether Khali is spent, split, or still in the drive when he refuses the raid.
+- **Witch Maya.** The current chain is the ground duel at Ait-Aman, the interrupted restoration aboard Ark Prime, and the Gorgons’ breakaway. Earlier desert versions remain archival.
 
 - **Show or drop the directive.** Either Khali urges the lunar raid and he refuses her, which rhymes with Chapter 39, or the sentence in `world-building/characters/lem.md` about an artificial directive under the final choice should be narrowed to the missions he did not choose. Missions 1–4 are already compelled by the Core, which is a different compulsion.
 

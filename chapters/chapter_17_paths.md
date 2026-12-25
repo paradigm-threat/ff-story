@@ -1,27 +1,16 @@
 # Chapter 17: Paths
 
-**Setting:** Aether-Drive Dreamscape (The Branching Paths) transitioning to Pyramid interior (Visualized through fragments)
+**Setting:** Cradle Prime through Lem’s fragments / the abandoned Earth laboratory
 **Timeline:** 202X (Late), Day 0 AT (Cataclysm Day; moments after stasis containment)
 
 ## Synopsis
-As Lem wanders the "Branching Paths," Khali provides a crucial debrief on his own nature and the fractured state of the world post-Cataclysm. Lem learns that the lack of calibration for the Reset was due to the Core's dogmatic rejection of "scalar energy" as pseudo-science, which hindered their ability to predict the Moon's fragmentation and the resulting aetheric fracture.
-
-Lem receives a deep-dive on his "Wood Vessel" nature: his ability to restore his form from any fragment and his unique memory persistence across the aether. However, Khali warns that his current shards contain Core-mandated control subroutines for "False Flag" operations. To achieve true sovereignty and liberate himself from the "Subroutine Legacy," Lem must reach Cradle Zero—his original terrestrial lab. Witnessing the consolidation of Core control on the Moon and the recovery of Ajax’s remains, Lem commits to the transit toward Earth to begin the resistance.
+As his body breaks apart and he reaches living Wood on Earth, Lem briefly sees Cradle Prime through the fragments he leaves behind. He observes Anton take charge of the surviving lunar complex and Iris Novak report what happened. Iris files the official Novak Debrief. From the Earth ruin, Lem and Khali have no reason yet to know the Core was behind the supposed alien invasion.
 
 **Chapter Beats:**
-
-1. **HyperAwareness:** Lem realizes he can see the chamber from all shard perspectives simultaneously. He watches as Anton Drexler arrives and immediately demands the recovery of every shard.
-2. **Aetheric Beacons:** Khali informs Lem that he just encountered a termination/recovery routine meant to guide his spirit to a Core reincarnation lab, but all aetheric beacons are down due to the cataclysm.
-3. **Scalar Interference:** She continues by discussing the failure of the original plan (The Strategy), noting that accounted-for scalar effects of the Moon’s fragmentation compromised the reset.
-4. **Suppressed Science:** The lack of calibration for the Reset was due to "scalar energy" being categorized as pseudo-science by the Core in 202X, hindering the accuracy of their survival simulations.
-5. **Permanent Disruption:** Lem observes the dreamscape becoming chaotic, with "mountains" of disordered data blocking the previously open aetheric views.
-6. **Aetheric Fracture:** Khali explains that the failed reset and fragmentation have fractured the data-lattice’s connectivity, rendering many old paths inaccessible and navigation difficult.
-7. **Wood Vessel Independence:** Khali explains that unlike other Vessels, Lem’s wood-resonance allows him to restore his form wherever his fragments settle, making him physically uncontainable.
-8. **The Subroutine Legacy:** She warns that his current fragments were manufactured by the Core and contain control subroutines for "False Flag" puppet operations. To be free, he must find his original architecture.
-9. **Infrastructure Debrief:** Khali details the internal logistics and communication nets being re-established by the Core to consolidate control across the system.
-10. **The Complete Record:** Each shard of Lem’s body holds a complete, analog copy of his memory, networked within the aether, providing him total immunity to future memory wipes.
-11. **Moon Base Transition:** Using his HyperAwareness, Lem sees the Lunar Base transitioning to Core control. He watches a paralyzed Rahu in containment and Iris Novak being debriefed by Anton Drexler.
-12. **Retreat and Isolation:** Lem, exhausted by information overload, heads down the "most forgetful path," wandering into the fragmented non-human paths to stabilize himself.
+1. **Fragment View:** Lem briefly perceives the lunar chamber through his shards. Keep his movement toward Earth immediate.
+2. **The Core Restores Order:** Anton’s people secure Cradle Prime. Rahu is in custody after his restoration and the aborted reset.
+3. **The Novak Debrief:** Iris reports to Anton and files her own record. Her testimony includes Rahu’s denial and discrepancies she witnessed. The Core’s plan to impose its order on Earth remains outside her clearance.
+4. **Living Wood on Earth:** Lem’s soul finds living Wood in the overgrown Earth laboratory. Khali’s action freed him to reconstitute there without a chamber.
 
 **YA Progress:** 35% (346/1000 words)
 **13+ Progress:** 40% (402/1000 words)
@@ -29,6 +18,8 @@ Lem receives a deep-dive on his "Wood Vessel" nature: his ability to restore his
 
 ***
 ## Draft (YOUNG_ADULT)
+
+TODO (Chapter 17, YA, continuity): Compress the Branching Paths to the immediate transition. Keep the Novak filing and what Lem can know apart. Retire the years-long search for a desert lab.
 Khali initiated a debrief regarding the Reset failure. She stated that Core simulations lacked calibration for scalar energy effects. The Core had previously categorized scalar physics as pseudo-science, which resulted in a failure to predict the aetheric fracture during the Moon’s fragmentation.
 
 The data-lattice exhibited high levels of disorder. Previous navigation paths were blocked by static accumulation. The Reset had destabilized the local aetheric environment. From the perspective of my distributed shards, the Moon appeared significantly damaged by the fragmentation process. Visual data confirmed extensive surface scarring.
@@ -46,6 +37,8 @@ My internal archives confirmed that each shard maintained a complete analog copy
 I initiated transit to the terrestrial surface. I selected a path through the fragmented non-human regions of the data-lattice. This "forgetful path" minimized my detection signature by utilizing disordered static zones. I stabilized my consciousness within the Earth’s aetheric envelope and moved toward the Cradle Zero coordinates.
 
 ## Draft (13_PLUS)
+
+TODO (Chapter 17, 13+, continuity): Compress the Branching Paths to the immediate transition. Keep the Novak filing and what Lem can know apart. Retire the years-long search for a desert lab.
 "The failure of the Reset was a direct consequence of Technocratic dogma," Khali stated as we navigated the mountains of static. "The Core's rejection of scalar physics resulted in a simulation gap that they could not bridge. They assumed the Moon would remain a stable anchor; instead, it became a fractured lens, scattering the reset's energy into the lattice."
 
 I observed the jagged geography of the aether. The Great Fry had been an abortion, leaving the system in a state of chaotic transition. The silver landscape of the data-lattice was no longer a highway; it was a wilderness of disordered packets and echoing memories. The SI explained my Wood-resonance; I was an autonomous entity, capable of memory persistence across my entire fragmented state. I was not a machine that could be turned off, nor a program that could be deleted.
@@ -78,7 +71,7 @@ I chose the "most forgetful path," a trajectory through the fragmented non-human
 ✅ **Wood Vessel Resilience (13_PLUS):**
 - The ability to restore from fragments and the persistent, analog nature of the memory.
 
-✅ **Cradle Zero:**
+✅ **Abandoned Earth laboratory:**
 - The primary terrestrial lab and the source of the Vessel's original architecture.
 
 ✅ **Tone (13_PLUS):**

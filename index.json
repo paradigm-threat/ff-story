@@ -43,7 +43,7 @@
       "_title": "Chapter 10: Sacrifice"
     },
     "chapter_11_cradle_alpha.md": {
-      "_title": "Chapter 11: Cradle Alpha"
+      "_title": "Chapter 11: Cradle Prime"
     },
     "chapter_12_lynn.md": {
       "_title": "Chapter 12: Lynn"
@@ -63,8 +63,8 @@
     "chapter_17_paths.md": {
       "_title": "Chapter 17: Paths"
     },
-    "chapter_18_cradle_zero.md": {
-      "_title": "Chapter 18: Cradle Zero"
+    "chapter_18_earth_ruin.md": {
+      "_title": "Chapter 18: The Earth Ruin"
     },
     "chapter_19_fire_city.md": {
       "_title": "Chapter 19: Fire City"
@@ -142,10 +142,10 @@
       "_title": "Chapter 43: Refusal"
     },
     "chapter_44_siege.md": {
-      "_title": "Chapter 44: Siege"
+      "_title": "Chapter 44: The First Outreach"
     },
     "chapter_45_ambush.md": {
-      "_title": "Chapter 45: Ambush"
+      "_title": "Chapter 45: Fragmented Accounts"
     },
     "chapter_46_cult.md": {
       "_title": "Chapter 46: Cult"
@@ -215,6 +215,9 @@
     "INGRAMSPARK_PUBLISHING_GUIDE.md": {
       "_title": "How to"
     },
+    "LEGACY_BRANCH_ARCHIVE.md": {
+      "_title": "Legacy story branch archive"
+    },
     "LOCKET_RETCON.md": {
       "_title": "Locket Retcon \u2014 Revised Significance Arc"
     },
@@ -226,6 +229,9 @@
     },
     "NARRATIVE_INTEGRATION.md": {
       "_title": "Narrative Integration: Chapters, Teaser, and World-Building"
+    },
+    "NARRATIVE_STYLE.md": {
+      "_title": "Narrative style for Forgotten Future"
     },
     "NARRATIVE_STYLE_OPEN.md": {
       "_title": "Narrative Style \u2014 Primary Book"
@@ -239,8 +245,17 @@
     "PLAN_13_PLUS.md": {
       "_title": "Plan: Forgotten Future (13+ Track)"
     },
+    "PLAN_CRADLE_ARK_AND_CORE_CITIES.md": {
+      "_title": "Cradle Prime, Ark Prime, and the Core cities"
+    },
+    "PLAN_FIVE_VIEWPOINT_NARRATIVE_STYLE.md": {
+      "_title": "Five viewpoints and the narrative handoffs"
+    },
     "PLAN_GOOGLE_TTS.md": {
       "_title": "Plan: Google Cloud Text-to-Speech Integration"
+    },
+    "PLAN_NOVAK_DEBRIEF_ARK_PRIME.md": {
+      "_title": "Novak Debrief and the fall of Ark Prime"
     },
     "PLAN_YOUNG_ADULT.md": {
       "_title": "Plan: Forgotten Future (Young Adult Version)"
@@ -269,7 +284,7 @@
     "writing-strategies.md": {
       "_title": "Writing Strategies & Recommendations"
     },
-    "_count": 24
+    "_count": 29
   },
   "hooks": {
     "server": {
@@ -902,6 +917,10 @@
     },
     "_count": 256
   },
+  "public-reference": {
+    "faq.json": {},
+    "_count": 1
+  },
   "world-building": {
     "appendix_vessel_history.md": {
       "_title": "Appendix: Vessel History"
@@ -1015,7 +1034,7 @@
           "_title": "Setting: The Core Archipelago"
         },
         "fire_city.md": {
-          "_title": "Location: The Fire City (Cradle Zero)"
+          "_title": "Location: The Ember Basin Fire City"
         },
         "megacities.md": {
           "_title": "Location: Megacities"
@@ -1065,5 +1084,5 @@
     },
     "_count": 45
   },
-  "_count": 399
+  "_count": 405
 }

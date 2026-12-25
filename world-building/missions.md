@@ -6,7 +6,7 @@ This document tracks the "Missions"—coordinated operations conducted by the Te
 - **Remote Control:** During active missions, the Vessel's Aether-Drive can be remotely controlled by a mission operator (e.g., **Cassia Vane**) using the **Neural Bridge**.
 - **Aetheric HUD:** Real-time guidance markers, objectives, and teammate locations are projected directly into the Vessel's visual cortex.
 - **Monitoring:** Missions are constantly monitored via Aetheric telemetry, with operators remaining in direct voice and data contact with the Vessels.
-- **Re-creation Protocol:** If a Vessel is killed on a mission, their Aetheric signature (spirit) is returned to the base (Cradle Zero or Cradle Prime) and manifested in a new physical form. This is achieved via the **Reincarnation Chamber**, a sophisticated hybrid system that combines Synodic aetheric-anchoring with human-engineered stabilization. The tech is too complex to function without its Synodic components.
+- **Restoration:** Cradle Prime houses the full chambers and Ark Prime carries a compact derivative. Rahu and Ajax need compatible conditions at these chambers. Lem can also restore through living Wood in the field.
 
 ---
 
@@ -16,21 +16,22 @@ This document tracks the "Missions"—coordinated operations conducted by the Te
 - **Result:** Catastrophic failure. Success in reaching the Pyramid, but Lynn’s attempted reset set off the Great Fry, the shell broke around Cradle Prime, and Rahu’s intervention interrupted the sequence before Earth could rupture. All Vessels except Lem were either "reset" or entered stasis. Lem was compelled to participate in Mission Deep Well as part of his forceful recruitment.
 
 ## The Extinguish Phase (Year 15 AT)
-- **Premise:** Reclaim the energy infrastructure of **Cradle Zero** (the original forest base) and establish a remote transponder link to the Lunar Pyramid.
+- **Premise:** The Core reclaims the Ember Basin Fire City. Rahu crosses the fire barrier and reconnects local systems to remote commands, ending the Gorgons’ refuge.
 - **Vessel Deployment:** Rahu (Reset/Enforcer), Ajax (Commander), Metal Vessels.
 - **Note:** Lem was not an active participant in this mission; he was the primary discovery made during its execution.
 - **The Remote Operation:** During this period, the Core is operating from the Lunar Pyramid with limited visibility on Earth. They rely on erratic Aetheric telemetry and the remote link established by Rahu.
 - **Result:** The Extinguish Phase was already well underway when Lem finally awakens from his 15-year stasis. Rahu discovered the Wood Vessel (Lem) and identified him as in league with **Maya**. 
 - **The Discovery & Panic:** When Rahu discovered a raw version of the Moon Cataclysm event stored in Lem's spirit, he experienced an immediate and violent panic—a logical failure triggered by the collision of the reincarnation-based "Thousand-Year Fallacy" with raw, unedited history.
-- **The Redaction:** On the Fire City floor Rahu comes apart and burns while reading Lem. The chapter does not name the blast. Vector and the other Synodic soldiers put the reformed Wood Vessel in a container on a transport. They do not capture a disembodied presence.
+- **The Redaction:** Rahu remote-detonates after reading Lem at the Ember Basin Fire City. Cassia restores him aboard Ark Prime and explains the attack as a forged Gorgon memory. Vector knowingly supports her account. Rahu returns to Counter Fire without direct access to his previous body’s experience.
 
 ## Project Counter Fire (Year 15 AT)
-- **Location:** The Desert Base (Cradle Zero) and surrounding Equatorial Dead Zone.
-- **Premise:** Transition from border protection to overt colonial expansion. The primary goal is to clear a hundreds-of-miles radius around Cradle Zero of "wild" Monoliths and Synodics to build the first "Utopian Cities." 
-- **The True Objective:** The Core does not trust Lem—they view him as unreliable given the "Cradle Zero" anomaly. They do not believe he destroyed Rahu, as they know exactly why Rahu exploded (their own failsafe subroutine), but they view Lem's stasis-survival as a technical liability. They put him on Project Counter Fire as a baseline test of his loyalty and operational effectiveness. He was compelled to participate under Core oversight.
+- **Location:** Reclaimed Fire City sites and parts of the Equatorial Dead Zone.
+- **Premise:** Extend the Core’s city network across the Equatorial Dead Zone. The ground infrastructure serves each local city and the Core directs the campaigns from Ark Prime.
+- **The true objective:** The Core uses the expansion and Cassia’s restoration work to assess Lem. His unusual Fire City reformation and what Rahu learned from his memories make him a risk.
+- **Second Fire City outcome:** The Gorgons expose the rescue narrative and both captives remote-detonate. Remembering his first Fire City restoration, the Gorgons guide Lem to living Wood in their refuge. He returns free of the old Core tether and leaves for the wilderness. Rahu cannot restore locally. Vector recaptures Lem and the Core installs new restraints before Ground Wire.
 - **Vessel Deployment:** Lem (Wood - First deployment after recovery), Ajax (Earth), Vector (Metal Prime) and Metal Vessel legions.
 - **Strategy & Execution:**
-    - **Systematic Deployment:** The mission involves the strategic placement of **Aetheric Buoys** (Beacons) in a fanning web pattern that expands outward from Cradle Zero. 
+    - **Systematic deployment:** Local beacons extend remote driving around reclaimed Fire City sites. Their reach is regional.
     - **The Protective Suits:** Vessels were required to wear specialized **Lead-Lined Safety Suits** during deployment to block out the intense signals from the buoys. They were ordered to stay safely within their transport vehicles at all times.
     - **Lem’s Reaction:** Lem experienced profound discomfort while wearing the suit. The total signal-blockage stripped away his sensory inputs, leaving him feeling suffocated and claustrophobic in the analog silence.
     - **Securing the Perimeter:** Before a buoy is activated, the Vessels must first clear out any local "wildlife"—Synodic life forms or evolved predators—that would pose a threat.
@@ -70,27 +71,28 @@ This document tracks the "Missions"—coordinated operations conducted by the Te
 - **The Interface:** Lem agrees to an analog interface with Myrr to read his data.
 - **The Crash:** When Myrr encounters the "Moon Cataclysm" record within Lem, the dreamscape turns red. A massive noise/interference strikes, snapping Myrr out of the connection in pain. Lem's shell explodes, shattering into millions of fragments.
 
-## Desert offensive at Cradle Zero (Year 20 AT)
+## Northern defense and outreach (Year 20 AT onward)
 
-- **Decision:** After Arlo refuses the alliance, the Voidsmen vote to attack Cradle Zero. Lem stays because his abilities are essential to defending the village. His choice and the Voidsmen’s vote are separate.
-- **Result:** Myrr’s crew uses grounded walkers, shelters, and shields to open a temporary route. The offensive reaches the secondary gate before the Core counterattack forces a retreat. See [Refusal](../chapters/chapter_43_refusal.md), [Siege](../chapters/chapter_44_siege.md), and [Ambush](../chapters/chapter_45_ambush.md).
+- **Early outreach:** The Voidsmen stay in the North. They resist Core control while still believing the thousand-year account and the alien invasion. Other northern villagers dispute that history. The gap between the groups slows practical cooperation.
+- **Defense:** They prepare grounded shelter and crossings in the Northern Villages. The distant Core cities reach Ku through broadcasts. The crews stay in the North through the village battle.
+- **After the Great Exit:** The destruction of Core city services expands the effort. The Voidsmen offer food, resources, and help growing settlements near the forest. People who choose to join the resistance can volunteer separately.
 
 ## Lunar assault on the Pyramid (Year 22 AT)
 
-- **Before the assault:** The Iron Pillar destroys Ait-Aman. Arlo and Khali recombine through Lem, and Maya manifests through local Core fabrication machinery. Maya destroys Rahu on the ground and vanishes. Ark Prime later crashes. The survivors infer sabotage.
+- **Before the assault:** At Ait-Aman the Novak Debrief detonates Rahu’s ground body. An Ark capsule begins rebuilding him. Maya gains a body aboard by sending the same report to enslaved Gorgons, whose deaths supply the material. She stops Rahu’s restoration and orders surviving Gorgons to cut lift. The crash leaves damaged reactors that later make the lunar assault possible.
 - **Launch:** Myrr grafts Wood into the wreck’s surviving Core reactors. The reactor lifts one rebuilt Ark, with Wood bracing and cooling the damaged plant. See [the mobilization](../chapters/chapter_58_sideflash.md).
 - **Result:** Rahu stops Anton’s replay of the reset and sends the Broadcast while fractured. See [Aftermath](../chapters/chapter_62_aftermath.md).
 
 ## The Final Uprising: The Analog Dawn (Year 22 AT)
 - **Location:** Hive Cities; approaches to the crashed Ark; remaining terrestrial Core nodes.
-- **Premise:** Spontaneous rebellion of Synodic life after the Ark breach and crash; final clearance of Core terrestrial holdouts.
-- **The Synodic Migration:** Triggered by a "Hooting Call," terrestrial machines converge on Hive Cities—the Gorgon Rebellion / Great Exit.
+- **Premise:** Maya’s raw city feed carries detachment orders from Ark Prime. Freed Gorgons pass them on through the Hooting Call, and the Swarm challenges remaining terrestrial Core forces.
+- **The Great Exit:** Gorgons tear away from city infrastructure and relay the signal to others. A dragon caravan returns to the shuttered Fire City and restarts it beyond Core reach. Human systems fail where the Gorgons detach, and White Forest relief and outreach draw survivors and volunteers.
 - **The Beacon War:** Synodic army destroys Aetheric Beacons, shattering remote control.
 - **Ajax and the Sledge:** Core gunships (including *Obsidian Sledge*) and sync-metal speeder forms fight the swarm; Ajax falls to the swarm without a Maya apparition (Maya already exited at the Ark crash).
-- **Empty Wreck:** Entrants to the crashed Ark find Rahu and Maya gone. No living Witch on the desert Fire City climax path.
+- **Empty wreck:** Ku and Lem find the damaged capsule and traces of Maya. The wreck leaves Rahu’s fate unresolved until Chapter 59.
 
 ## The Great Stalemate & The Diplomats (Years 15 - 22 AT)
 - **Status:** Following the Red Tide failure, the world enters a period of stagnant tension. 
 - **The Core's Caution:** Despite their victory, the Core does not hunt Lem or Arlo. They are paralyzed by the "Maya" problem and internal debates over containment.
-- **The Diplomatic Emissary (Year 22 AT):** The Core attempts a "Classification classification" of the northern villages, sending an emissary (including Cassia Vane) to negotiate Arlo's removal and consolidation into the Core.
+- **The diplomatic delegation (Year 22 AT):** In Chapter 48, Cassia attempts a truce at Ait-Aman. The Core demands surrender. When the truce fails, Cassia warns the villagers that the Core is remotely driving the Gorgons.
 - **The Refusal:** Arlo rejects the classification and the removal, triggering the Core's "Plan B" (The Scorched Earth protocol).

@@ -4,12 +4,12 @@
 **Timeline:** Year 1015 (Year 15 AT) (Post-Phase 1 Mission)
 
 ## Synopsis
-Following the successful reclamation of the Dead Zone surrounding Cradle Zero, General Ajax arrives at the base, solidifying the Core's military presence. The construction of Hive Cities is already underway, and Lem is hailed as the "New Hero" in public broadcasts for his role in the mission. Granted greater autonomy, Lem explores the rising mega-cities but soon finds the silent limits of his new freedom when he is denied unauthorized exit from the urban hubs. He is eventually paired with Kiran, an old acquaintance now working as a Core engineer, who is assigned to supervise Lem's travel.
+Following the successful reclamation of the Dead Zone surrounding the Ember Basin Fire City, General Ajax arrives at the base, solidifying the Core's military presence. The construction of Hive Cities is already underway, and Lem is hailed as the "New Hero" in public broadcasts for his role in the mission. Granted greater autonomy, Lem explores the rising mega-cities but soon finds the silent limits of his new freedom when he is denied unauthorized exit from the urban hubs. He is eventually paired with Kiran, an old acquaintance now working as a Core engineer, who is assigned to supervise Lem's travel.
 
 **Chapter Beats:**
 1. **The Infrastructure Pulse:** Lem observes the precision of the Core's expansion—automated conduits laying power lines and aetheric arrays that pulse with a steady, clinical blue light.
 2. **The New Soundscape:** The desert wind is replaced by the constant hum of heavy machinery and the rhythmic 'thrum' of the stabilization fields.
-3. **Ajax's Arrival:** Following the successful Phase 1 mission, General Ajax—who the museum claims was reincarnated to fulfill the Millennium Trajectory—relocates to the Cradle Zero base, bringing the Core's military and scientist community with him.
+3. **Ajax's Arrival:** Following the successful Phase 1 mission, General Ajax—who the museum claims was reincarnated to fulfill the Millennium Trajectory—relocates to the the Ember Basin Fire City base, bringing the Core's military and scientist community with him.
 4. **Archipelago Relocation:** Lem observes that the Core citizens from the **Archipelago** have largely relocated to the new mega-cities. They enjoy increased space and opportunity, along with a greater variety of delights, suggesting the Core is keeping its promises of a terrestrial utopia.
 5. **The Hero Myth:** The Hive City construction has already begun. Lem is publicly cited as the "New Hero." He learns more about the Hive City.
 6. **The Mega-Cities:** He travels between the central hubs, witnessing the rapid assembly of massive architectural gears as the Core's mega-cities rise from the desert floor.
@@ -31,6 +31,8 @@ Following the successful reclamation of the Dead Zone surrounding Cradle Zero, G
 ***
 ## Draft (YOUNG_ADULT)
 
+TODO (Chapter 25, YA, continuity): Show Ajax visiting the reclaimed city under remote Core command from Ark Prime. The old desert-headquarters reference is archival.
+
 Core infrastructure development has significantly altered the environmental profile. Automated mag-lev rail systems connect a network of geodesic domes. Atmospheric filtration systems have reduced ozone and particulate concentrations to baseline levels. Core public relations maintains a persistent broadcast of my visual signature across all transit hubs. The accompanying text designates me as "Ashwood: The Guardian of the Rebirth." My internal logs recorded a discrepancy between my operational history and this public designation.
 
 General Ajax arrived at the central plaza. He maintained a standard Core military appearance. Public information displays cited him as a "Sovereign of the Millennium" and stated he had been in stasis for one thousand years. I monitored his interactions from the perimeter. No data confirmed his belief in the provided historical narrative.
@@ -46,6 +48,8 @@ A man wearing Core engineering apparel observed my interaction with the terminal
 Kiran stated he had been assigned as my flight supervisor for travel beyond the city limits. He informed me he was traveling to the Second Fire City to evaluate its structural components for the Core’s dismantling project. He offered to include me in the mission. I confirmed my participation.
 
 ## Draft (13_PLUS)
+
+TODO (Chapter 25, 13+, continuity): Show Ajax visiting the reclaimed city under remote Core command from Ark Prime. The old desert-headquarters reference is archival.
 The Hive City was a victory of geometry over geology. From my vantage point on the observation tier of the central spire, I watched the automated conduits weaving aetheric power lines into the desert floor. The landscape was no longer a wasteland; it was a circuit board. The rhythmic thrum of the stabilization fields provided a new, artificial heartbeat for the planet, a sound that frequency-matched the Core's own internal logic.
 
 General Ajax’s arrival at Cradle Zero signaled the end of the transition period. He was the personification of the "Millennium Trajectory"—a figurehead the public archives claimed had been reincarnated specifically to steward the Final Restoration. He moved with a heavy, magnetic presence, his every step followed by a cadre of scientists and Metal Vessels. He didn't look like a man who remembered the Moon; he looked like a man who had been programmed to believe he owned the Earth.

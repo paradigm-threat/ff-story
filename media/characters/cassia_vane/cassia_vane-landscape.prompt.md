@@ -9,4 +9,4 @@ Key relationships, short and exact:
 
 Do not label Elowen as Mother. Do not call Cassia Elowen's daughter.
 
-Small scenes: Aetheric singing to pacify wild Synodics; first encounter welcoming Lem at Cradle Zero. Short labels only. No readable paragraphs inventing a mother-daughter bond.
+Small scenes: Aetheric singing to pacify wild Synodics; first encounter receiving Lem aboard Ark Prime. Short labels only. No readable paragraphs inventing a mother-daughter bond.

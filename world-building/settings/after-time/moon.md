@@ -24,7 +24,7 @@ The two circuits belong to the same capacitor. The Core grew them to concentrate
 - **Moon Atmosphere:** The fragments remain close enough to retain a shared atmospheric environment with Earth. Their surfaces carry Synodic wildlife and construction remnants.
 - **Nocturnal Devastation:** The lack of biologically-essential moonlight has permanently disrupted the natural rhythms of Earth's flora and fauna.
 - **Low-Power Hibernation:** Wild Synodic life, dependent on external heat or light, enters a state of immobile "low-power hibernation" during the dark nights.
-- **Cradle Prime:** The largely intact pyramid on the slab that broke free from the far-side shell. Its roots still reach through the rock. It serves as the headquarters for the Archivist Council. Along with Cradle Zero, it is the only location designated as a **Cradle**, housing the primary Synodic reincarnation laboratories.
+- **Cradle Prime:** The Lunar Pyramid remains rooted in the slab that broke free from the far-side shell. Human Core agents secretly had Synodics build the complex. Its archives and full-scale restoration chambers remain there. Elowen first arrives as its reincarnated caretaker. Ark Prime is a later mobile stronghold with a compact chamber.
     - **The Central Nexus:** The chamber in Cradle Prime that controls the capacitor’s two lunar rings. The circuits extend through the Moon beyond the Pyramid.
     - **The New Lab:** A refashioned Archivist laboratory within Cradle Prime where Lem's aetheric presence was analyzed by Cassia Vane.
 - **The Farside / The Apollo Landing Site:** The location of the initial 1971 infection and Rahu's long exile.

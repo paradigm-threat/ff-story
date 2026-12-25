@@ -1,4 +1,4 @@
-# Chapter 11: Cradle Alpha
+# Chapter 11: Cradle Prime
 
 **Setting:** Lunar plain; Pyramid interior (Central hall)
 **Timeline:** Year Before Time (202X, Late); Day 0 AT (Cataclysm Day)

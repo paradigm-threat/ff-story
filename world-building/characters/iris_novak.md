@@ -1,7 +1,7 @@
 # Character Profile: Commander Novak (Iris Novak)
 
-**Status:** Active (Year 15 AT)
-**Role:** Chief Science Officer; High Command Liaison; Core Operative
+**Status:** On the page during the first Moon mission and its immediate aftermath (Year 0 AT)
+**Role:** Senior Technocratic Core scientist; chief science officer and military liaison
 **Reporting Structure:** Directly to Lynn and General Ajax (Pre-Cataclysm)
 **Authority Level:** Second only to Lynn and Ajax aboard *The Caucasian Eagle*
 **Typical Placement:** Bridge (with Ajax); Planning room (with Lynn)
@@ -10,46 +10,45 @@
 
 ## Background
 
-Commander Novak (born Dr. Iris Novak) is a career military scientist and logistics officer, deeply embedded within the Technocratic Core's command structure. Unlike Lynn, who operates as a mysterious figure of ambiguous authority, Novak is visibly integrated into the military hierarchy—a facade of legitimacy that masks her Core allegiance.
+Iris Novak is a career military scientist with senior operational authority and a compartmentalized Core clearance. She translates scientific and operational findings into decisions for Lynn, Ajax, and the strike force. Leadership controls which records and objectives she can see, even when she is directing people in the field.
 
-Novak serves as the human intermediary between Lynn's shadowy directives and Ajax's formal military command. While Ajax believes he is working within standard military protocol, Novak ensures that every major decision aligns with Core objectives. She is the translator of Lynn's will into operational orders.
+She initially works from the official justification for the lunar strike. The assault, Rahu’s denial of responsibility for the attacks on Earth, and what she observes inside the pyramid make that explanation untenable as a settled account. She files her doubts through the Core’s own procedures. The leadership is already consolidating the lunar base and keeping its long-running plan to establish its order on Earth outside her brief.
 
 ## Personality & Demeanor
 
 - **Professional & Calm:** Novak maintains composure under extreme pressure; never displays panic or uncertainty.
 - **Efficient & Precise:** She speaks in technical language but is accessible to military personnel; no pretension.
 - **Observant & Detail-Oriented:** She notices contradictions, inconsistencies, and deviations from protocol.
-- **Ambiguous Loyalty:** To observers, her allegiance appears to be to military success. In truth, her allegiance is to the Core's mission.
-- **Collective Responsibility:** As a member of the Core's inner collective, Novak feels a crushing sense of personal responsibility for the Moon Cataclysm and the state of the world. She believes that she has no choice but to remain within the collective, as her identity is part of their shared technological and psychological structure. She stays in a position of high authority because she believes she can "do good" from the inside, if she still can—managing the aftermath more humanely than others might while remaining trapped within the system she helped create.
+- **Institutional Loyalty:** Novak serves the Core as a scientist and accepts responsibility for her operational decisions. She takes the discrepancies seriously enough to put them in the official record even as she continues to report through the chain of command.
 
 ## Role in the Narrative
 
-### Chapters 7-13 (The Mission)
-- **Chapter 8:** Novak is present on the bridge during the soldier's panic and Lynn's response. She observes Lynn's decision and records the incident for Core documentation.
-- **Chapter 10:** Novak relays Ajax's speech through ship systems; she monitors the crew's psychological response. She is present when the Cataclysm begins; her reactions (or lack thereof) suggest she had foreknowledge.
-- **Chapter 17:** Novak manages the logistics of the strike force's entry into the pyramid.
+### First Moon mission and the Novak Debrief (Year 0 AT)
+- **Chapters 7–11:** She works with Lynn and Ajax, manages scientific and operational information, and takes field command after the loss of the flagship.
+- **Chapter 12:** She hears Rahu deny responsibility for the attacks on Earth. She enforces discipline during an outburst by a soldier who lost family in those attacks. The loss is real regardless of who directed the attack.
+- **Chapters 13–15:** She witnesses the confrontation, the Reset, and its interruption from inside the pyramid. Her containment orders give her direct knowledge of the mission’s aftermath.
+- **Chapter 17:** Anton debriefs her while the Core takes control of the remaining lunar base. Novak then files the **Novak Debrief**, the official record of what she observed and which parts of the original briefing she can no longer substantiate. She records Rahu’s denial as testimony and does not have access to the Core’s actual recovery plan.
 
-### Chapters 14-15 (The Fry & Capture)
-- **Chapter 18:** Following the Great Fry, Novak assumes direct control of the remaining strike force. She coordinates the rescue of survivors and the capture of Lem, whom she views as a "defective asset."
-- **Chapter 19:** Novak attempts to secure Lem for the Core's Archivist labs. She is the one who initiates the "Gamma-Six" extraction protocol, only to be thwarted by Lem's remote detonation. This failure marks a significant stain on her record and drives her pursuit of him in the After Time.
+### The record’s custody and later use
+- Gorgons preserve a complete analog copy of the filed report before the Core puts it under forbidden-record enforcement. They keep it in their own hidden archive as part of their practice of retaining records.
+- Anton’s leadership later makes exposure to the report lethal for affected Core-controlled Synodic systems. Maya obtains the preserved report and sends it to Rahu as a raw analog signal at Ait-Aman. The report still bears Novak’s testimony. The lethal response belongs to the Core’s enforcement on the receiving system.
 
-#### Section 13 (The Diplomatic Duel & The Stalemate)
-- **The Peace Offering:** Novak emerges from seclusion to act as a moderate mediator. She offers Lem a deal: information on the Gorgons and a potential peace.
-- **The Broken Word:** While Novak appears sincere in her negotiation, her efforts are undermined or overridden by the Core Council and the "Strategic Sanction" division. The stalemate she brokered is immediately used as a tactical distraction to launch a propaganda campaign against the Northern Villages.
-- **The Observation Drive:** Her primary motivation in Year 22 AT is the scientific "Observation" of the Vessels' evolution, specifically Lem's ability to command the Gorgons—a variable the Core cannot account for.
+### Later influence
+
+The filing ends Iris’s on-page role. The Novak Debrief survives her involvement in the first Moon mission and drives the later events at Ait-Aman and Ark Prime. Cassia leads the Year 22 truce attempt. The [legacy mediation outline](../../docs/PLAN_NOVAK_DEBRIEF_ARK_PRIME.md#earlier-mediation-outline) preserves the original Iris version.
 
 ## Character Dynamics
 
 **With Lynn:**
 - Novak defers to Lynn completely but without visible subservience
 - They communicate efficiently; Novak serves as Lynn's translator to the military crew
-- Lynn trusts Novak's operational competence; Novak executes Lynn's directives without question
+- Lynn trusts Novak's operational competence; Novak follows Lynn’s operational directives within the scope of the mission
 
 **With General Ajax:**
 - Novak appears to be Ajax's trusted lieutenant and scientific advisor
 - She provides him with briefings, intelligence, and operational recommendations
 - Ajax relies on her expertise and defers to her judgment on technical matters
-- Novak subtly guides Ajax's decisions toward Core objectives without his awareness
+- Novak advises Ajax from the same compartmentalized mission brief
 
 **With Anton Drexler:**
 - Novak reports to Drexler on matters of "Strategic Sanction"—situations where a mission's failure threatens the Core's broader security.
@@ -62,21 +61,11 @@ Novak serves as the human intermediary between Lynn's shadowy directives and Aja
 
 - **Military Protocol:** Expert in chain of command, logistics, and operational procedure
 - **Scientific Expertise:** Strong background in physics, systems analysis, and technology assessment
-- **Core Briefings:** Privy to classified information about the Vessels, the Cataclysm timeline, and Core objectives
+- **Core Briefings:** Authorized to see mission data and selected classified information about the Vessels. Core leadership controls access to its strategic plans.
 - **Decision Authority:** Can make independent choices on tactical matters; can override junior officers
 - **Psychological Assessment:** Trained observer of crew morale and psychological stability (explains her presence during soldier crisis)
 
 ## Critical Questions / Ambiguities
-
-❓ **How much does Novak know about the Cataclysm?**
-- Is she informed beforehand? Does she know the fleet is being sent into a known catastrophe?
-- Does her apparent calm during Chapter 10's events suggest foreknowledge?
-- **Impact:** Determines if she's a willing participant in potential sacrifice or genuinely surprised
-
-❓ **Why does Novak serve the Core?**
-- Ideological alignment? Blackmail? Genuine belief in their mission?
-- Does she have doubts about Core objectives, or is she fully committed?
-- **Impact:** Affects whether she could become an ally to protagonists later
 
 ❓ **What is Novak's relationship to Dr. Elowen Vane?**
 - Do they know each other? Do they work together?
@@ -98,13 +87,7 @@ Novak serves as the human intermediary between Lynn's shadowy directives and Aja
 
 ## Narrative Significance
 
-Novak represents the Core's penetration of human military command. While Lynn is the mysterious operative, Novak is the efficient functionary who ensures Core interests are served through legitimate military channels.
-
-She may become a crucial character in later sections:
-- As an antagonist (if she opposes protagonists)
-- As a reluctant ally (if her doubts outweigh her loyalty)
-- As a source of Core knowledge and operational details
-- As a character whose awakening/conversion is parallel to Ajax's
+Novak puts doubts raised inside the Core into its own official record. The buried copy gives that report a consequence far beyond her clearance and carries forward the testimony of a scientist who saw the strike from inside.
 
 ---
 

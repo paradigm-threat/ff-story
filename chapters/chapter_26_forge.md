@@ -4,7 +4,7 @@
 **Timeline:** Year 1015 (Year 15 AT)
 
 ## Synopsis
-Lem and Kiran journey to the remains of a Fire City, a massive structure Lem helped design but is now dormant. During the trip, Kiran expresses his total devotion to the Core's vision, viewing the old machines as wasteful relics. Lem, however, recognizes the "Silent Forge" as a fully functional engine of power that has been intentionally deactivated. He is disturbed by Kiran’s dismissal of the Gorgons as mere software errors and realizes the Core is using the Vessels as "artificial saints" to manipulate the populace. As they conclude their visit, Cassia summons Lem back to Cradle Zero for his next mission: Phase 2 of the reclamation plan.
+Lem and Kiran journey to the remains of a Fire City, a massive structure Lem helped design but is now dormant. During the trip, Kiran expresses his total devotion to the Core's vision, viewing the old machines as wasteful relics. Lem, however, recognizes the "Silent Forge" as a fully functional engine of power that has been intentionally deactivated. He is disturbed by Kiran’s dismissal of the Gorgons as mere software errors and realizes the Core is using the Vessels as "artificial saints" to manipulate the populace. As they conclude their visit, Cassia summons Lem back to Ark Prime for his next mission: Phase 2 of the reclamation plan.
 
 **Chapter Beats:**
 1. **The Vision of Progress:** During the journey, Kiran speaks about the success of the Core's vision. He has fully embraced the sterile, urban lifestyle and harbors resentment for the villagers who reject the Technocracy. Like Cassia, he believes technology is the only path to human improvement.
@@ -14,8 +14,8 @@ Lem and Kiran journey to the remains of a Fire City, a massive structure Lem hel
 5. **The Software Myth:** Kiran surprises Lem by dismissing the Gorgons as nothing more than "runaway automated software" that has lost its primary user. Lem realizes the depth of misinformation provided to Core citizens.
 6. **The Nature of Vessels:** Lem wonders if the citizens even know the Vessels are constructed from the same Synodic technology as the Gorgons they fear.
 7. **The Artificial Saints:** Lem realizes the Core has successfully "reincarnated" their old strategy: creating artificial humans (Vessels) who are viewed as holy or exalted figures by the public to maintain control.
-8. **Mission Call:** Lem and Kiran conclude their visit and begin their journey back to the city. During the transit, Cassia contacts them via the transport's comms, ordering Lem to report directly to the Core's desert base at Cradle Zero for his next deployment.
-9. **The Drop-Off:** Kiran offers to divert the transport to drop Lem at the base before continuing back to his life in the city.
+8. **Mission Call:** Cassia contacts Lem on the transport and orders him to report aboard Ark Prime for the next deployment.
+9. **The drop-off:** Kiran arranges Lem’s transfer to the Core’s lift transport before returning to the city.
 10. **Phase Two:** Following his elevation to "New Hero," Lem is reassigned to the next target: an equatorial Fire City a thousand miles away.
 
 **YA Progress:** 28% (276/1000 words)
@@ -24,6 +24,8 @@ Lem and Kiran journey to the remains of a Fire City, a massive structure Lem hel
 
 ***
 ## Draft (YOUNG_ADULT)
+
+TODO (Chapter 26, YA, continuity): Distinguish Ark Prime’s compact chamber and briefings from the ground cities built on reclaimed Fire City sites. Any inherited desert-base reference belongs to the older setting.
 
 The transport maintained a constant low-vibration cruise. Kiran worked on a data-tablet, the display light reflecting off his chassis. His physical data suggested a stabilization of health and social integration compared to his status at the Outpost. He now functioned as a civil engineer for the Core. Kiran presented data-graphs indicating that the Hive City’s resource efficiency surpassed all recorded historical benchmarks. He characterized this as an optimization of human habitation.
 
@@ -34,6 +36,8 @@ Kiran designated the site as "The Silent Forge." He performed an architectural s
 Kiran explained that the public perceived the Gorgons as a threat, but the Core classified them as resource inefficiencies. He described Rahu and me as "reincarnated" figures, social icons used to facilitate the transition to Core governance. He characterized our function as a psychological bridge for the human population. At 15:45, Cassia transmitted a redirect order to Cradle Zero. She announced the commencement of Phase Two of the equatorial project. Kiran adjusted the flight path to the desert base.
 
 ## Draft (13_PLUS)
+
+TODO (Chapter 26, 13+, continuity): Distinguish Ark Prime’s compact chamber and briefings from the ground cities built on reclaimed Fire City sites. Any inherited desert-base reference belongs to the older setting.
 The transport’s interior was a vacuum of silence, broken only by the clinical tap of Kiran’s stylus against his data-pad. The engineer, once a creature of the Earth's raw elements, had been distilled into a functionary of the Core. He spoke of the "New World" with the fanatical certainty of a convert.
 
 "The resource management of the Hive is a masterpiece of aetheric engineering," Kiran remarked, his eyes fixed on the power-grid simulations. "We have eliminated the waste of the individualistic era. History is finally being rationalized."

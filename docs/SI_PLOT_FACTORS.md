@@ -56,19 +56,19 @@ The northern villagers' rejection and the woods people's analog system account f
 
 ## 3. Khali's independence
 
-Khali (full name Khalida) appears only sporadically in Lem's vision. She is not always there, not in control of him, not thinking for him. She operates entirely independently and detaches in the end. She is built separate from the court/city SI and stays separate when she recombines with Lynn and destroys Core Cradle Zero.
+Khali (full name Khalida) appears only sporadically in Lem's vision. She is not always there, not in control of him, not thinking for him. She operates entirely independently and detaches in the end. She is built separate from the court/city SI and stays separate when she recombines with Lynn and destroys Core the retired desert-headquarters sequence.
 
 Lynn is a Vessel strategist, not an SI herself. Lem's mind is HyperAware, not labeled superintelligent.
 
-**Cross-references.** The name, the Africa naming, and the third-person speech are in [`world-building/characters/lynn.md`](../world-building/characters/lynn.md), [`world-building/characters/lem.md`](../world-building/characters/lem.md), and Chapters 8, 16, and 21. HyperAware is in [`world-building/facts.md`](../world-building/facts.md) and Lem's file. Lynn as strategist, saint, and reset architect is her character file, not an SI label. The Cradle Zero sequence is Chapters 51–56. [`docs/FINAL_MISSION_ROSTER.md`](FINAL_MISSION_ROSTER.md) already keeps Khali off the lunar raid and sends Witch Maya out of the story after Cradle Zero.
+**Cross-references.** The name, the Africa naming, and the third-person speech are in [`world-building/characters/lynn.md`](../world-building/characters/lynn.md), [`world-building/characters/lem.md`](../world-building/characters/lem.md), and Chapters 8, 16, and 21. HyperAware is in [`world-building/facts.md`](../world-building/facts.md) and Lem's file. Lynn as strategist, saint, and reset architect is her character file, not an SI label. The the retired desert-headquarters sequence sequence is Chapters 51–56. [`docs/FINAL_MISSION_ROSTER.md`](FINAL_MISSION_ROSTER.md) already keeps Khali off the lunar raid and sends Witch Maya out of the story after the retired desert-headquarters sequence.
 
 **Conflicts with current files.**
 
 - `facts.md` says Khali lacks the original spirit's independence and supplies guidance and mission directives in a fail-safe mode. `lem.md` says Lem is influenced by those directives, and that the final confrontation is a moral choice layered over an artificial directive. Chapter 4 installs her as a focus for mission objectives. Chapter 21 has her answer because a compulsion will not accept his silence.
 - The Young Adult drafts of Chapters 13 and 14 have her run Join, Recombine, Separation, and the Reset protocol while Lynn is still present. The beats of those chapters give the same commands to Lynn.
 - Chapter 36 beat 5 still has her introduce herself as a copy of Lynn. The TODO on that page says she is the SI Lynn named and that she is not Lynn.
-- Chapter 51 has her weave her own matrix into a village phantom (the Inception Procedure) and produce Witch Maya, whom Lem follows to the Hive. Lynn's file, section 5, describes Witch Maya as Lynn's own silent spirit-signature, with no acknowledgement of the living. The author's note is the later decision: Khali stays a separate mind when she recombines with Lynn for the destruction of Cradle Zero, and she detaches afterward.
-- `docs/FINAL_MISSION_ROSTER.md` calls her a fail-safe, not a combatant. Destruction of Cradle Zero is an action. The roster does not describe that recombination.
+- Chapter 51 has her weave her own matrix into a village phantom (the Inception Procedure) and produce Witch Maya, whom Lem follows to the Hive. Lynn's file, section 5, describes Witch Maya as Lynn's own silent spirit-signature, with no acknowledgement of the living. The author's note is the later decision: Khali stays a separate mind when she recombines with Lynn for the destruction of the retired desert-headquarters sequence, and she detaches afterward.
+- `docs/FINAL_MISSION_ROSTER.md` calls her a fail-safe, not a combatant. Destruction of the retired desert-headquarters sequence is an action. The roster does not describe that recombination.
 
 ## 4. Lem's two walk-aways
 

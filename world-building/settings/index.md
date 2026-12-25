@@ -21,7 +21,7 @@ Earth is the primary stage for the Human-Tripod conflict and the environmental c
 - **The Obsidian Heights:** A range of jagged mountains and volcanic dead zones covering the former Middle East.
 - **[The High Enclave](after-time/northern_villages.md):** Alpine northern region of **Alkebulan** and the technical-absolutist villages.
 - **[The Silver Bight](after-time/white_forest.md):** Equatorial coastal sanctuary and the luminescent White Forest.
-- **[The Ember Basin (Cradle Zero)](after-time/fire_city.md):** The primary terrestrial command center and industrial "Silent Forge" in the central desert of **Alkebulan**.
+- **[The Ember Basin Fire City](after-time/fire_city.md):** The original Gorgon refuge and the region of Lem’s overgrown Earth lab.
 - **The Cable Trail:** Continental data and energy conduits.
 - **[The Northern Villages](after-time/northern_villages.md):** Traditional human settlements and resistance territory.
 - **[The White Forest](after-time/white_forest.md):** A mechanical-biological hybrid ecosystem immune to Core signals.

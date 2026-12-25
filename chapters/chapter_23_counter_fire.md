@@ -9,7 +9,7 @@ Lem, now known as Ashwood, joins Rahu and a Metal Vessel squad for the reclamati
 **Ecology continuity:** The scene identifies its creature as an unnamed Monolith. Sleeping near a forest does not identify it as a solar bull, and the buoys provoke it rather than proving command. Keep its identity separate from the named Great Beast unless a later source explicitly joins them.
 
 **Chapter Beats:**
-1. **The Dead Zone Mission:** Lem joins Rahu and a team of Metal Vessels to reclaim the territory surrounding the fallen Fire City - a mission code named Counter Fire. TODO: Rahu is still fielded on this mission. After the Fire City collapse he is in the slow-burn and barred from it (`world-building/characters/rahu.md`). This page was left that way on purpose. Do not remove him until that contradiction is decided.
+1. **The Dead Zone Mission:** Lem joins Rahu and Vector’s Metal squad in Counter Fire. Cassia has restored Rahu aboard Ark Prime and persuaded him that the Fire City memory was a trap. He goes back into the field under that account.
 2. **The Hovercraft Pursuit:** The team operates high-speed hovercrafts to outpace the psionic monoliths and other wild technologies that attempt to reclaim the zone.
 3. **The Aetheric Buoys:** To deter the psionic wildlife, Lem and the team deploy buoys that emit "Repeating commands" to leave, along with digital interference and electroshock deterrents.
 4. **The Metal Secret:** During the mission, Lem learns that the Metal Vessels are a hive mind; Vector can simultaneously see through and operate multiple bodies or detach a primary node for tactical independence.
@@ -21,10 +21,12 @@ Lem, now known as Ashwood, joins Rahu and a Metal Vessel squad for the reclamati
 
 **YA Progress:** 28% (285/1000 words)
 **13+ Progress:** 39% (387/1000 words)
-**POV:** Lem
+**POV:** Cassia
 
 ***
 ## Draft (YOUNG_ADULT)
+
+TODO (Chapter 23, YA, continuity): Show Rahu returning to duty after the Ark Prime restoration. Use Cassia’s observations and mission feeds. Preserve the Monolith incident without opening Lem’s or Rahu’s mind directly.
 
 The hovercraft’s turbine emitted a consistent high-frequency tone. I was positioned on the *Counter Fire* transport deck. Rahu maintained a stationary posture, monitoring the horizon. Our trajectory was toward the ruins of the Fire City. My internal archives identified the location as a site of my previous architectural operations. Sensors recorded minimal thermal output from the ruins.
 
@@ -39,6 +41,8 @@ Vector confirmed the alert. His transmission was synchronized across multiple no
 The *Obsidian Sledge* fired a second volley, targeting the Monolith’s articulation joints. The entity suffered total locomotor failure. Its massive chassis tilted toward our transport. Rahu issued a brace command. A secondary impact occurred as a large fragment of the Monolith struck our deck. My optical sensors were disabled by the impact. My systems entered an emergency shutdown state.
 
 ## Draft (13_PLUS)
+
+TODO (Chapter 23, 13+, continuity): Show Rahu returning to duty after the Ark Prime restoration. Use Cassia’s observations and mission feeds. Preserve the Monolith incident without opening Lem’s or Rahu’s mind directly.
 
 The hovercraft’s engine was a rhythmic scream against the oppressive silence of the Dead Zone. I stood on the *Counter Fire* transport deck, watching the purple dunes blur into a singular, violet haze. Rahu was beside me, a silhouette of lead and purpose, his eyes fixed on the horizon where the ruins of the Second Fire City—my city—lay in cooling cinders.
 

@@ -1,23 +1,24 @@
 # Chapter 46: Cult
 
-**Setting:** Deep Wilderness (The Retreat); The Aetheric Dreamscape
+**Setting:** Voidsmen camp in the North / Core city transmissions
 **Timeline:** Year 1020–1022 (Year 20–22 AT)
 
 ## Synopsis
-Sheltered within the deep wilderness, the survivors of the **Voidsmen** resistance watch as the Core’s propaganda machine transforms them into the "**Wuxan Cult**." They monitor intercepted signals revealing that the Core has identified **Ait-Aman** as a hub of planetary terrorism. Realizing that the Hive is preparing a "Revisionist" justification for a total strike, Myrr and Lem commit their remaining forces to a final, desperate defensive mission: creating an aetheric "Wooden Shield" around the **Wuxan Pentad** to stop the coming Sanitization.
+The Voidsmen listen from the North as the Core labels them a Wuxan cult and rewrites the history of Ait-Aman. The failed outreach has left them without a shared account with the villages. Myrr keeps the crew in the North and commits their grounded assets to preparing the Wooden Shield. He tells Ku he sees no way forward against the Core and commits to defending the Northern Villages.
 
 **Chapter Beats:**
 1. **The Aetheric Radio:** Using analog receivers, the team monitors the Hive’s public broadcasts. They discover that they are no longer just "terrorists"; they have been designated as the "**Wuxan Cult**"—a group of digital extremists supposedly worshiping an ancient, destructive SI.
 3. **Real-Time Revisionism:** Lem observes the Core rewriting history in real-time: **Ait-Aman** is now described as a historical site of "Gorgon-handler" aggression, making it a legitimate target for the upcoming northern sanitization.
-5. **The Collective Burden:** The **Voidsmen** crew is devastated. They realize that their tactical defeat has been converted into a narrative weapon that will be used to incinerate the very people they tried to liberate.
-6. **The New Mission:** Myrr realizes the Core is setting the stage for a false-flag operation—an intentional "terrorist" strike against a Hive city that will "justify" the total destruction of Arlo's valley.
-7. **The Wooden Shield:** Despite the risks, the team decides to move all remaining Tree Army assets to the periphery of the **Wuxan Pentad**. They will build a "living shield"—a physical and aetheric barrier to protect the villages from the coming fire.
+5. **The Burden of the Broadcast:** The Core uses northern disagreement and selective city footage to paint the resistance as a cult. Myrr separates what his people know firsthand from what they hear over the receivers.
+6. **The Next Threat:** Myrr suspects the Core is preparing an attack it can justify as a rescue. The Voidsmen concentrate on defending the Northern Villages.
+7. **The Wooden Shield:** Myrr commits grounded assets to sheltering the Northern Villages. The survivors can warn and defend communities. They still have no means of reaching Ark Prime.
 9. TODO: Integrate a snippet of found media or Core propaganda playing nearby. TBD: the snippet hints that the witch edited Rahu's memory and cast herself as the hero against an evil cabal, and a defensive line from Rahu uses that cover. The exact sentences are not yet written. The brainwashing itself stays off screen.
+8. **Myrr and Ku:** Myrr tells Ku he is at a loss about how to move forward. He has no way to reach the Core and will do everything he can to protect Ait-Aman and the other Northern Villages. End Myrr’s viewpoint while they are still talking. Ku’s response opens Chapter 47.
 12. TODO (closed / superseded): Locket custody is Azar → Arlo → **Ku** (partner gift when she joined the resistance). Chapter 47 does not re-gift it to Myrr. See `world-building/relics.md` and `docs/LOCKET_RETCON.md`.
 
 **YA Progress:** 12% (123/1000 words)
 **13+ Progress:** 29% (292/1000 words)
-**POV:** Lem
+**POV:** Myrr
 
 ***
 ## Edition Differences
@@ -25,6 +26,8 @@ Sheltered within the deep wilderness, the survivors of the **Voidsmen** resistan
 This is the older version of the approach to Ait-Aman. See the current plan for the grounded defense and locket custody.
 
 ## Draft (YOUNG_ADULT)
+
+TODO (Chapter 46, YA, continuity): Keep the radio and Wooden Shield decisions. End on Myrr’s admission to Ku and his resolve to protect the villages. Leave Ku’s response for Chapter 47. The crew has not returned from a desert battle. Do not treat the Core city broadcasts as direct observation.
 
 > Archived draft (superseded by the current plan). This is the older version of the approach to Ait-Aman. See the current plan for the grounded defense and locket custody.
 
@@ -36,6 +39,8 @@ Conflict report: The machines did NOT engage in combat. Instead, they performed 
 
 Critical Observation: Maya's signature changed from "Signal" to "Transmitter." She is now serving as the local hub for the autonomous swarm. Subject recording a 90% probability of total Hive-control collapse in this sector.
 ## Draft (13_PLUS)
+
+TODO (Chapter 46, 13+, continuity): Keep the radio and Wooden Shield decisions. End on Myrr’s admission to Ku and his resolve to protect the villages. Leave Ku’s response for Chapter 47. The crew has not returned from a desert battle. Do not treat the Core city broadcasts as direct observation.
 
 > Archived draft (superseded by the current plan). This is the older version of the approach to Ait-Aman. See the current plan for the grounded defense and locket custody.
 

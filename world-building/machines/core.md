@@ -18,7 +18,7 @@ The Core is an owner, operator, and manufacturer. Its fleet includes purpose-bui
 |---|---|---|
 | **Cable Trail and transmission buoys** | The Trail carries power and data over long distances. Buoys provide local wireless coverage and can deter Vessels and Synodic life within their coverage. | [Cable Trail](../technology.md#the-cable-trail) |
 | **Cradle Prime** | A dry, flexible, grown lunar facility. Wood roots bind Earth and Metal around Fire channels. No Synodic Water. During the Great Fry the lunar slab it is rooted to breaks away, carrying the intact facility. | [The Moon](../settings/after-time/moon.md) |
-| **Aether-Cradles** | Incubation and reconstitution hardware used by the Core. Cradle Zero and Cradle Prime are facilities. The facility name alone does not establish that a scene contains an incubation chamber. | [Facts](../facts.md), [Terms](../terms.md) |
+| **Aether-Cradles** | Core restoration chambers. Cradle Prime houses the full-scale installation, and Ark Prime carries a compact derivative. |
 | **Overseer Link** | Core command interface for Synodic units. Use it when a Core operator overrides the unit's behavior. Its White Forest counterpart is a local person-to-person interface with a different purpose. | [Technology](../technology.md#synodic-technology), [Mechanical ecology](../entities/synodics.md) |
 | **Authorized Gorgon labor, Striders, and Monoliths** | Core-controlled deployments of Synodic forms. A Core assignment changes who directs the machine, while its silhouette and underlying technology still follow the [Synodic inventory](synodic.md). | [Synodic Service](../technology.md#pure-synodic-systems), [Duel](../../chapters/chapter_49_duel.md) |
 

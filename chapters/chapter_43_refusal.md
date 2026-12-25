@@ -4,7 +4,7 @@
 **Timeline:** Year 1020 (Year 20 AT - The Stabilization Era)
 
 ## Synopsis
-Lem enters **Ait-Aman** as an unarmed envoy but finds Arlo transformed into a resolute **Wuxan** Prophet. Arlo delivers a sermon on the purity of oral tradition and the necessity of rejecting all technology, even the "clean" analog gear of the **Voidsmen**. He identifies the "Apex Autocracy" as a recurring technocratic trap that hides behind masks of divinity or extraterrestrial mystery to enforce a mundane system of power and extraction. Arlo concludes that the Core’s history is a "Sanitized" fiction, specifically noting the scrubbing of the "Third Man" from the world's records. He identifies Lem as a walking manifestation of that missing history but refuses his offer of an alliance. Lem returns to the ridge with the news of the failed diplomacy, where he stays because his abilities are essential to the village’s defense. The Voidsmen separately vote to attack Cradle Zero.
+Lem carries the northern Voidsmen’s appeal to Ait-Aman. Arlo rejects an alliance on the proposed terms and refuses the offer to recover Lynn’s memories. Myrr hears the outcome and keeps the crew near the villages, where the disagreement over history hinders an early attempt at outreach.
 
 **Chapter Beats:**
 1. **The Entry of the Spirit:** Lem walks into the village. The "Monitoring Pillars" hum loudly on the periphery, but the village center is a pocket of unsettling silence.
@@ -13,11 +13,11 @@ Lem enters **Ait-Aman** as an unarmed envoy but finds Arlo transformed into a re
 4. **The Third Man:** Arlo addresses the "Scrubbing" or "Harmonization"—the process where the Core deleted Lem's original human identity from history.
 5. **The Gorgon Realization:** Arlo reveals that the mountain mine incident was a "False Flag." The Gorgons were just scavenging to reach the Moon; the Core funneled them into the village to justify "Rescue."
 6. **The Final Refusal:** Lem offers the Analog Mind Link to restore Arlo's memories of Lynn. Arlo rejects it, claiming "forgetting" is the only sovereign act left.
-7. **The Terminal Vote:** Lem returns to Myrr. Seeing that Arlo has abandoned the physical war for a spiritual one, the Voidsmen vote to attack Cradle Zero. Lem brings back what Arlo said and remains with the crew to help defend the village.
+7. **The Northern Decision:** Lem brings Arlo’s refusal back to Myrr. The Voidsmen stay in the North and keep a channel open for limited relief and cooperation. They do not agree on history or on the use of forest technology.
 
 **YA Progress:** 20% (205/1000 words)
 **13+ Progress:** 82% (817/1000 words)
-**POV:** Lem
+**POV:** Myrr
 
 ***
 
@@ -26,6 +26,8 @@ Lem enters **Ait-Aman** as an unarmed envoy but finds Arlo transformed into a re
 The older version names the desert operation. The name is open for the rewrite.
 
 ## Draft (YOUNG_ADULT)
+
+TODO (Chapter 43, YA, continuity): Keep Arlo’s refusal in the northern sequence. Myrr can hear Lem report the discussion or hear it through an established channel. Replace the archived vote for a desert attack with the decision to remain nearby.
 
 > Archived draft (superseded by the current plan). The older version names the desert operation. The name is open for the rewrite.
 
@@ -42,6 +44,8 @@ Arlo rejected the "Analog Mind Link" interface for memory-restoration of "Maya/L
 Subject returned to the Voidsmen (Myrr). Strategic failure confirmed. Myrr transitioned the squad from a defensive to a kinetic posture. The Voidsmen command voted to initiate "Mission Sideflash": a terminal assault on the Cradle Zero manufacturing hub. Objective: Direct strike against the heart of the Apex Autocracy.
 
 ## Draft (13_PLUS)
+
+TODO (Chapter 43, 13+, continuity): Keep Arlo’s refusal in the northern sequence. Myrr can hear Lem report the discussion or hear it through an established channel. Replace the archived vote for a desert attack with the decision to remain nearby.
 
 > Archived draft (superseded by the current plan). The older version names the desert operation. The name is open for the rewrite.
 
@@ -96,4 +100,4 @@ The Voidsmen began to prime their analog batteries. The air hummed with the soun
 ✅ **The Apex Autocracy:** The philosophical definition of the Core as a recurring technocratic trap.
 ✅ **The Third Man:** The missing record of Lem's human origin, deleted by the Core's Harmonizers.
 ✅ **False Flag Operations:** The tactical use of orchestrated threats (like the Gorgon mine incident) to force village submission.
-✅ **Mission Sideflash:** Transitioning from a survival strategy to a terminal offensive against Cradle Zero.
+✅ **The refusal and outreach:** Arlo rejects an alliance. The Voidsmen stay in the North and keep trying limited relief and cooperation.

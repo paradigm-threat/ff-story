@@ -16,7 +16,7 @@ The familiar Elder Monolith is a stadium-scale harvester with two main legs and 
 
 ### Wasteland Monoliths
 
-Wasteland forms retain the industrial silhouette of two legs and two support arms. Where persistent smog blocks the sun, these giants live on external heat and range from one source to another. They linger near Fire Cities and warm ruins, become sluggish when a source cools, and move on when they can. A dormant one can look like a landmark. **The Great Beast** is the named Monolith at the exclusion zone near Cradle Zero. Use this individual for recurring sightings there. A different animal does not become the Great Beast just because a witness uses “beast” as a generic name.
+Wasteland forms retain the industrial silhouette of two legs and two support arms. Where persistent smog blocks the sun, these giants live on external heat and range from one source to another. They linger near Fire Cities and warm ruins, become sluggish when a source cools, and move on when they can. A dormant one can look like a landmark. **The Great Beast** is the named Monolith at the exclusion zone near the Ember Basin Fire City. Use this individual for recurring sightings there. A different animal does not become the Great Beast just because a witness uses “beast” as a generic name.
 
 ### White Forest bulls
 
@@ -36,7 +36,7 @@ Wind in the aether can stir Synodic technology. At the opening reset, the Moon�
 
 Before the White Forest replay, the Core attributes an alleged ideological contagion to Arlo and calls it the Maya Effect. Near the destruction in White Forest country, local aetheric wind stirs the actual machine memory. Arlo and Khali recombine through Lem. Maya manifests through nearby Core machine-building technology. Machines in the affected area may fall silent, refuse service, leave, or act vengefully. Bulls remain bound by sunlight, and serpents retain their attachment to familiar villagers and Wood.
 
-The local disruptions and Maya’s actions bring down floating Core installations. Ku sees Ark Prime fall. After the crashes Maya is gone into the aether, with no local influence. The Sovereign Swarm makes its own moves, and Rahu’s later Broadcast gives Core-bound machines a permanent choice. See [Maya Effect and the original reset](../facts.md#maya-effect-and-the-original-reset).
+During the regional replay, Maya forms aboard Ark Prime from enslaved Synodic Gorgons killed by the Core’s response to the Novak Debrief. She uses Lynn’s original keys to issue orders to the surviving Gorgons. They disable the lift, and Ku sees the island fall. See [Maya Effect and the Original Reset](../facts.md#maya-effect-and-the-original-reset).
 
 [Surrender](../../chapters/chapter_48_surrender.md) · [Specter](../../chapters/chapter_51_specter.md) · [Breach](../../chapters/chapter_52_breach.md) · [Swarm](../../chapters/chapter_53_swarm.md) · [End Transmission](../../chapters/chapter_61_end_transmission.md) · [Aftermath](../../chapters/chapter_62_aftermath.md)
 
@@ -71,7 +71,7 @@ The local disruptions and Maya’s actions bring down floating Core installation
 - **Psychology & Wisdom**: Highly intelligent, wise, and almost contemplative. However, they possess an "animalistic" failure state; if physically damaged or cornered, they become explosively violent and vengeful.
 - **The Scapegoat Plot**: While naturally passive-isolationalists, they have been designated as the primary "Alien Enemy" in the **Thousand-Year Fallacy**. The Archivists (Core) intentionally disturb Gorgon routines or damage their infrastructure to trigger their violent failure state, then "rescue" human settlements from the resulting rampage to maintain their political authority. 
 - **Control**: Enslaved via secret embedded programming that only the Core can control. Used in the After Time to build "Utopian Cities" or instigate conflicts.
-- **Habitat**: Many remain on the Moon, but others migrate to **Fire Cities** like **Cradle Zero** for warmth and safety.
+- **Habitat**: Many remain on the Moon, but others migrate to **Fire Cities** like **the Ember Basin Fire City** for warmth and safety.
 - **Nature**: They are technicians of a dead routine. They are benign unless their routine is interrupted or they are manipulated by the Archivists to provoke a conflict.
 
 ## 3. Fire Cities (The Energy Nests)

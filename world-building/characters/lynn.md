@@ -58,11 +58,15 @@ Lynn was the architect of a long-term information resistance. Knowing the Core w
 - **The Stolen Archive:** While the Core focused on the "empty" locket, she hid hacked and stolen Core databases inside its microscopic grain and in other secret locations across the planet. The grain is not a unique secret. It is one fragment of the same forbidden history, and opening that history is lethal. In Chapter 61, Elowen Vane decrypts this fragment and is erased. 
 - **Protecting the Witness:** By framing the locket as a vessel for "spiritual memories," she ensured the villagers would be safe from the Core's automated Sanitization protocols, as the Core viewed the relic as technologically worthless.
 
+### Lynn’s departure and Arlo
+
+Lynn lacks Lem’s ability to restore a Vessel body in the field. She would be captured if she followed the Core’s recovery signals back to a chamber. She abandons her body form, disappears into the aether, and later reincarnates at Ait-Aman as Arlo.
+
 ### 5. The Witch Manifestation (Ait-Aman Ground, then Ark Sabotage)
-Near the story's end, after the Iron Pillar burns Ait-Aman, Lem reincarnates nearby and states that **Arlo and Khali have recombined through Lem as Maya**. Maya then appears for the first time on the ground—forming out of Core machine-building tech. Multiple Mayas attack; one destroys **Rahu** in an epic ground fight; Maya looks around and vanishes into particles.
-- **Ark Aftermath:** With the Core army routed and Ark Prime still floating, the protagonists prepare to evacuate. The island then unexpectedly blows and crashes. They deduce Rahu was reincarnated aboard, Maya got in somehow, took over the technology, sabotaged it, and crashed the ship. Anton and Core staff evacuate. Later ruins find Rahu and Maya gone.
+Near the story's end, after the Iron Pillar burns Ait-Aman, Lem reincarnates nearby and states that **Arlo and Khali have recombined through Lem as Maya**. Maya then appears for the first time on the ground—forming out of Core machine-building tech. Multiple Mayas attack. Rahu recognizes Lynn in the light of his sword. Maya sends him the Gorgon-preserved Novak Debrief, triggering the Core enforcement that destroys his ground body. The remaining apparitions look toward Ark Prime and disperse.
+- **Ark aftermath:** Maya senses Rahu’s spirit in the Core capsule aboard Ark Prime. She sends the Novak Debrief to enslaved Gorgons aboard and forms from their remains after the Core’s rule kills them. She stops Rahu’s restoration and uses Lynn’s retained keys to direct the surviving Gorgons’ revolt.
 - **Withdrawal:** After the island crashes, Maya withdraws into the aether and has no local influence through the intervening story. The form of her involvement at the ending remains open. See [Maya Effect and the original reset](../facts.md#maya-effect-and-the-original-reset).
-- **The Silent Avenger:** In the Witch form, Maya is a non-verbal, instinctive force of destruction.
+- **The Silent Avenger:** In the Witch form, Maya remains silent. She can deliberately transmit the analog report and use the keys to issue local orders.
 - **Surface Pulse Shield:** The entity maintains a massive electromagnetic surface charge. Upon contact, metal bullets receive a focused pulse that causes them to instantly liquefy or ricochet.
 - **Atmospheric Distortion:** Her presence causes the air to hum with a violent, violet resonance—a "scream" in the Thinking-Link that replaces her voice.
 

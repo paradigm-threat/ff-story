@@ -4,12 +4,13 @@
 **Timeline:** Year 1022 (Year 22 AT)
 
 ## Synopsis
-While the **Voidsmen** grow grounded cover and prepare evacuation crossings around the **Wuxan Pentad**, Arlo’s sermon is interrupted by the arrival of a Core diplomatic craft. Pausing his address, Arlo meets Cassia Vane—and Kiran, an old friend from the village who chose the Core—at the ramp of her ship for a final, private conversation about the impending threat.
+Ku’s first chapter opens on the next beat of her conversation with Myrr. His admission makes her decide to take responsibility for the defense and learn as much technology as she can. Ku then coordinates rooted cover and evacuation crossings around Ait-Aman. Her White Forest training makes her a natural at scouting and signal monitoring. From a protected observation position she tracks Ark Prime and watches its delegation land. Preparing the crossings makes room for her first reflection on being unable to have children and why she decided she would never again forbid herself knowledge.
 
 **Chapter Beats:**
-1. **The Tactical Relocation:** Following their conviction to protect the North, the **Voidsmen** relocate specialized modular mechanical trees from the White Forest to the outskirts of the **Wuxan Pentad**. These trees are moved and replanted to form a massive defensive perimeter around the valley.
+1. **Ku Takes Responsibility:** Continue the conversation from the end of Chapter 46 in Ku’s viewpoint. She realizes she has a responsibility beyond waiting to be rescued. She decides to deepen her White Forest training and put every technology she can learn to work for the village.
+2. **Ku’s First Watch:** Ku coordinates the relocation of the modular Wood groves and checks the evacuation crossings. Her first viewpoint introduces Ait-Aman’s restrictions on technology, her decision to pursue knowledge after learning she could not have children, and her training with the White Forest resistance.
 4. **Defensive Germination:** Under the northern sun and supplemented by analog energy pulses from the **Voidsmen**, the mechanical flora undergoes rapid growth, creating a dense "Wooden Shield" of bio-mechanical structures.
-5. **The Ground and Air Phalanx:** Within days, the **Voidsmen** use their mind-link technology to refashion the groves into ground-based defensive walkers and anti-air bio-mechanical turrets, preparing for a full ground and air defense of the villages.
+5. **Ground Defenses and Reconnaissance:** The Voidsmen prepare rooted shields and ground walkers. Ku chooses a protected position with a view of the approaches and tests her receivers for the resistance channel, aetheric signatures, and Core transmissions.
 7. **The Sighting:** After the second day of setting up the defenses, the **Voidsmen** notice a massive floating island—**Ark Prime**—silhouetted in the distant haze. The **Iron Pillar** has arrived and remains stationary on the horizon.
 8. **The Delegation Launch:** Arlo is delivering a sermon on the village platform in **Ait-Aman** in front of a great smoldering pyre when a sleek, white Core diplomatic craft is seen launching from the floating island. It descends and lands near the village entrance.
 9. TODO: Describe the ship/delegation.
@@ -17,13 +18,13 @@ While the **Voidsmen** grow grounded cover and prepare evacuation crossings arou
 13. **Reunion of the Outcasts:** Kiran is with Cassia on the diplomatic craft, standing behind her - someone Arlo has not seen in years since his departure from **Ait-Aman** for the Core internship.
 14. **The Cargo of Memory:** The Glass Locket is already with **Ku**. Arlo gave it to her as his partner when she left Ait-Aman for the White Forest Resistance—he will not open the grain, and he trusts her with the village's hold. Before the delegation lands, Arlo may affirm to Myrr (or the forest crew) that Ku carries Ait-Aman's trust into the Wooden Shield; he does **not** re-gift the locket to Myrr in this chapter. Anyone who still thinks the grain is "the only untainted record" is wrong in the later sense: Chapter 61 treats it as one fragment of the same booby-trapped past.
 
-**Technology and art continuity:** The Voidsmen grow shelters and rooted cover from seeds and operate ground walkers. Only the Core has aircraft here. The old air-phalanx and turret language remains in the chapter plan and archival drafts. Use the grounded machine inventory (not published through MCP) and [Parley artwork](../media/characters/kiran/kiran-parley.png) for current depictions.
+**Technology and art continuity:** The Voidsmen use rooted cover, walkers, and analog receivers. The Core has the aircraft. See the [machine inventory](../world-building/machines/white-forest.md).
 
 **Continuity note (beat 14):** Older YA/13+ prose may still show Arlo handing the locket to Myrr. That prose is archive; do not open it for a rewrite in this pass. Canon custody is Azar → Arlo → Ku.
 
 **YA Progress:** 10% (101/1000 words)
 **13+ Progress:** 41% (410/1000 words)
-**POV:** Lem
+**POV:** Ku
 
 ***
 ## Edition Differences
@@ -31,6 +32,8 @@ While the **Voidsmen** grow grounded cover and prepare evacuation crossings arou
 This is the older parley. The current locket custody is Azar → Arlo → Ku.
 
 ## Draft (YOUNG_ADULT)
+
+TODO (Chapter 47, YA, beats 1–14): Open with Ku’s response in the same conversation that ends Chapter 46. Use the crossings and receiver setup to show how she acts on her decision. Frame the preparations and the delegation through her senses and channel. Include her reflection on being unable to have children and her decision about knowledge. Preserve Arlo’s earlier gift of the locket to Ku.
 
 > Archived draft (superseded by the current plan). This is the older parley. The current locket custody is Azar → Arlo → Ku.
 
@@ -42,6 +45,8 @@ Rahu delivered the Core's ultimatum: Absolute surrender or "Surface-Scrub." Note
 
 Strategic Update: The Voidsmen are not preparing for a parley; they are utilizing the time to calibrate the "Resonance-Tuning" of the Gorgon swarm. Subject anticipates a non-verbal solution.
 ## Draft (13_PLUS)
+
+TODO (Chapter 47, 13+, beats 1–14): Open with Ku’s response in the same conversation that ends Chapter 46. Use the crossings and receiver setup to show how she acts on her decision. Frame the preparations and the delegation through her senses and channel. Include her reflection on being unable to have children and her decision about knowledge. Preserve Arlo’s earlier gift of the locket to Ku.
 
 > Archived draft (superseded by the current plan). This is the older parley. The current locket custody is Azar → Arlo → Ku.
 

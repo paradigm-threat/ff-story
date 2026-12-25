@@ -13,7 +13,7 @@ Following his flawless performance in the desert, Lem is personally cleared by A
 6. **The Protector's Gambit:** Lem realizes that Cassia was the one who advocated for him, convincing Anton to let him lead missions instead of being locked in permanent stasis. For the first time, he feels a genuine sense of gratitude, knowing she is physically coming to support him.
 8. **The Priority of the Ghost:** Cassia briefs Lem that while their primary mission is "Ground Wire"—defending the village from wildlife attacks—searching for signs of a "Maya Cult" is a high priority for the Core. She specifies rumors of a "Glass Locket" held by a leader named Azar in Ait-Aman, allegedly a gift from Maya whom the villagers call Selene.
 11. **The Fear of Influence:** Lem asks what else he should look for, and Cassia shares rumors of northern leaders possessing incredible influence. She mentions the "Glass Locket" specifically, which the cult believes contains the memories of their goddess. Cassia insists it’s impossible, as the Core has no record of Selene/Maya ever visiting the Black Tundra, and she views the relic as a fabrication meant to bolster the cult's influence.
-14. BIG TODO: Explain Rahu's absense.
+14. **Rahu Out of the Field:** Following the second Fire City detonation, Rahu does not join Ground Wire. The Core is handling his restoration and memory reconstruction. Lem is deployed with controls reinstalled after Vector’s recapture.
 
 **YA Progress:** 47% (466/1000 words)
 **13+ Progress:** 78% (782/1000 words)
@@ -21,6 +21,8 @@ Following his flawless performance in the desert, Lem is personally cleared by A
 
 ***
 ## Draft (YOUNG_ADULT)
+
+TODO (Chapter 29, YA, continuity): Carry Rahu’s absence from the second detonation and Lem’s reinstalled subroutines into the briefing.
 
 We transitioned north into the Arctic zone. Atmospheric clarity increased as Core industrial emissions decreased. Iris Novak confirmed that Anton Drexler had authorized my command for Operation "Ground Wire." The mission objective is the identification and neutralization of a tech-resistant cult. Intelligence reports suggest a high-influence individual is coordinating these groups.
 
@@ -39,6 +41,8 @@ Cassia stated that the secondary objective is the investigation of the "Maya Cul
 Core propaganda played on the transport’s internal displays: *Purity Through Integration. The Grid is Your Shield.* After crossing the 60th parallel, the density of Core infrastructure decreased. Supply lines relied on isolated aetheric relay stations. We entered the "Analog Frontier," a region with minimal technological integration. I continued to monitor the landscape for the presence of the suspected Prophet.
 
 ## Draft (13_PLUS)
+
+TODO (Chapter 29, 13+, continuity): Carry Rahu’s absence from the second detonation and Lem’s reinstalled subroutines into the briefing.
 We pierced the northern front under a sky of blinding, crystal blue. The Hive’s heavy, copper-tasting smog dissolved into air that smelled of ancient pine and sacred snow. Novak’s voice was a cold, sharp melody in my ear. She reminded me that my unwavering focus in the desert had convinced Anton Drexler to personally clear me for this command: the Ground Wire. We were there to dismantle a cult whose influence threatened to push back the Hive's authority, led by a figure who the Core believed was reviving the forbidden teachings of the "Witch."
 
 The psychological weight of this promotion was immense. In the desert, I was a soldier; here, I was expected to be an inquisitor. My Wood-resonance, usually so vibrant in the presence of life, felt brittle in the negative-forty-degree temperatures. I had to divert nearly forty percent of my internal power just to prevent my joints from freezing into place. It was a constant, draining battle against the environment, a physical manifestation of the moral struggle I felt about hunting my own kind.

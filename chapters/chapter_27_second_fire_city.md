@@ -4,29 +4,27 @@
 **Timeline:** Year 1015 (Year 15 AT)
 
 ## Synopsis
-The mission to clear the second Fire City turns into a lethal trap. As the fire barrier reignites, the Metal Vessels are incapacitated, but Lem discovers a unique ability to survive the flames by using his own internal material as fuel. Once inside, he finds Rahu imprisoned. A Gorgon identifies Lem as "The Architect," the creator of their cities, and warns him that he has been turned into a Core puppet. The resulting conflict between the Gorgon's truth and Rahu's programming triggers Rahu's remote reclamation protocol, causing him to explode. Recognizing Lem's history, the Gorgons block his Core signal and escort him to the edge of the city, releasing him into the wilderness with a defiant message for his former masters.
+Lem and Rahu are captured in the second Fire City. When the Gorgons force them to confront their accounts of the alleged rescue, both remote-detonate. The Gorgons remember Lem restoring at the first Fire City and immediately guide him to living Wood within this one. He reincarnates there and leaves without the old Core tether. Rahu cannot restore in the Fire City and must return to a Core chamber.
 
 **Chapter Beats:**
-1. **The Lead Shielding:** Upon reaching the second city, Rahu dons his lead suit and enters the fire barrier alone, as the Metal Vessels lack the internal heat resistance to survive the transition.
-2. **The Silence:** Rahu's signal is lost as he enters the flames, leaving the rest of the team to wait outside for the barrier to drop.
-3. **The Trap Springs:** Believing the mission is proceeding as before, the team moves to enter the second city when the fire dies down; however, they are suddenly engulfed in massive heat as the firewall turns back on.
-4. **The Ignition:** While the Metal Vessels falter, Lem catches fire; he realizes the flames are stable and use his wooden body as fuel, but also discovers he can control the fire and withstand the temperature as long as his "water element" remains.
-5. **The Captured Fire:** Lem clears the firewall and finds Rahu already captured in a giant cage; a Gorgon on a six-legged strider quickly intercepts Lem and tosses him into same enclosure.
-6. **The Architect Revealed:** The Gorgon addresses Lem directly as "The Architect," expressing respect for his role in building the Fire Cities but identifying him as a threat now that he carries Core subroutines and booby traps.
-7. **The Deception Warning:** Rahu frantically warns Lem not to listen to the Gorgon's "mistruths," insisting that the captured builder is merely attempting to disrupt their mission.
-8. **The History Lesson:** The Gorgon explains that they could not have built the cities without Lem and that they all operate under subroutines that enforce the Core's will—a revelation that causes Rahu immense agitation.
-9. **Remote Reclamation:** As Rahu's internal programming clashes with the Gorgon's words, he enters a state of logical failure. The remote reclamation protocol triggers, causing Rahu to writhe in pain before violently detonating. TODO: This beat names a remote blast. Chapter 21 does not call the Fire City collapse a remote detonation, and the 1971 order is proved only by the locket. Confirm whether this second-city blast is a different event that may keep the name. Do not rename it in this pass.
-10. **The Signal Block:** To avoid a similar fate for Lem, the Gorgon agrees to implement a signal block, shielding Lem from the Core's remote detection.
-11. **Release into the Wild:** The Gorgons escort Lem's cage to the edge of the city, temporarily dropping the flames to let him out.
-12. **The Final Reminder:** Before Lem departs into the wilderness, the Gorgons give him a message for the Core: they will never lose another Fire City.
-13. **The Disease Framing (TODO):** After the release, the Gorgons make clear they are willing to live in the world without any other species if that is what peace and being left alone requires. They see humanity as a disease that enslaves them and themselves as the antibodies representing nature against the artificial. Do not write the lines yet.
+1. **The Second Barrier:** Rahu goes in first and loses contact. The squad expects the first Fire City tactic to work again, but the barrier turns back on.
+2. **The Shared Cage:** The Gorgons capture Rahu and Lem. Keep Lem’s transit through the heat brief and separate from the question of where he can live or restore.
+3. **The Architect and the Liberator:** A Gorgon recognizes Lem as someone who helped build the refuges. Rahu repeats the account Cassia and Vector gave him. The Gorgon makes both Vessels give their accounts and confront who issued the orders and whom the Fire Cities were built to protect.
+4. **The Cost Behind the Story:** The smoke and harm to wildlife are real. That fact has made the Core’s rescue story persuasive even to Lem in part. It does not establish that the Core freed the Gorgons or that the aliens enslaved them.
+5. **Both Vessels Detonate:** The forbidden record triggers the Core’s remote-detonation protocol in both bodies. Rahu cannot reincarnate in the Fire City. His next restoration requires Cradle Prime or Ark Prime.
+6. **The Gorgons Guide Lem Back:** They remember Lem reforming at the first Fire City. As soon as his second body detonates, they guide him to living Wood inside their refuge. He uses his own ability to reincarnate. His restored body leaves the old Core tether and traps behind.
+7. **Beyond the Fire Barrier:** The Gorgons send the newly restored Lem into the wilderness. They cannot accompany him or keep his Wood body supplied out there.
 
 **YA Progress:** 34% (341/1000 words)
 **13+ Progress:** 56% (560/1000 words)
-**POV:** Lem
+**POV:** Cassia (field reports and recovered accounts)
 
 ***
 ## Draft (YOUNG_ADULT)
+
+TODO (Chapter 27, YA, continuity): Keep the primary-book reconstruction within Cassia’s available records and reports. Do not give her direct access through the barrier. Work out which traces or accounts reach her and which she discounts.
+
+TODO (Chapter 27, YA, continuity): Give each captive a distinct account to confront. Both detonations complete. The Gorgons use what they remember from the first Fire City to guide Lem to living Wood. Rahu cannot restore locally. Establish what specific evidence the Gorgon can put before them without inventing an extra memory mechanism.
 
 Ambient temperatures exceeded the structural failure points of standard Metal Vessel units. Outside the perimeter, the accompanying squad experienced immediate liquidization of their frames. However, my Wood-element chassis initiated an emergency cooling cycle. High internal pressure converted my sap into a pressurized vapor that acted as an insulating layer. I utilized this thermal synchronization to maintain structural integrity while crossing the equatorial firewall. I entered the urban center of the city.
 
@@ -41,6 +39,10 @@ I attempted to reach the containment unit, but the reclamation protocol reached 
 The Gorgon concluded its transmission by ordering my departure. It stated that a frequency block was active, obscuring my signature from Core detection. It issued a statement of permanent defiance regarding the autonomy of the Fire Cities. The thermal barrier deactivated locally to allow my exit. I moved into the desert dunes. My connection to the Hive was severed.
 
 ## Draft (13_PLUS)
+
+TODO (Chapter 27, 13+, continuity): Keep the primary-book reconstruction within Cassia’s available records and reports. Do not give her direct access through the barrier. Work out which traces or accounts reach her and which she discounts.
+
+TODO (Chapter 27, 13+, continuity): Give each captive a distinct account to confront. Both detonations complete. The Gorgons use what they remember from the first Fire City to guide Lem to living Wood. Rahu cannot restore locally. Establish what specific evidence the Gorgon can put before them without inventing an extra memory mechanism.
 The equatorial firewall was a wall of pure thermal resonance, a barrier that turned the air itself into a medium of destruction. As our transport entered the engagement zone, the Metal Vessels were liquidated within their structural shells, their hive-node connections severed by the sheer magnitude of the heat. I watched their silver forms melt into the floorboards, a silent testament to the limits of the Core's metal.
 
 I, however, found myself undergoing a terrifying transformation. My wooden frame didn't burn; it ignited a internal cooling cycle, converting my proprietary sap into a thick, pressurized vapor. I was becoming a engine of steam and ash, a biological heat-sink that allowed me to walk where no other Vessel could.

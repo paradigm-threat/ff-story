@@ -1,7 +1,7 @@
 # Research Note — Vaccination, Sterility Rumors, and the Enclave Wound
 
 **Status:** Author research / inspiration. Not required on-page exposition.
-**Rationale:** Optional deep backstory for why villages treat Core "help" as unspeakable evil the Hive denies. Prefer vague terms in prose and images. Do not stage medical procedure, sterility proof, or childlessness unless a later author pass asks for it. This file is research only. It does not treat real-world WHO immunization programs as secretly sterilizing populations.
+**Rationale:** Optional author background for village distrust of the Core’s protection campaigns. Ku’s first viewpoint includes her own reflection on being unable to have children. The story leaves the medical cause unstated.
 
 **Canon home:** [`world-building/characters/ku.md`](../world-building/characters/ku.md), [`world-building/characters/arlo.md`](../world-building/characters/arlo.md), [`world-building/society.md`](../world-building/society.md), [`world-building/settings/after-time/northern_villages.md`](../world-building/settings/after-time/northern_villages.md), [`world-building/facts.md`](../world-building/facts.md).
 
@@ -11,7 +11,7 @@
 
 Default on-page treatment: **vague**. Villages remember an unspeakable Core crime under a protection banner; the Core and citizens deny it. That is enough for distrust and ideological threat.
 
-Full medical/sterility detail stays in this research file unless the author later asks to surface it. Ku and Arlo's visible story is partnership, the locket, and her joining the resistance for him—not a medical subplot.
+Ku reflects on being unable to have children in her first viewpoint chapter. Her decision to stop forbidding herself knowledge belongs to the story. The medical cause and the historical research below remain in author background.
 
 ---
 
