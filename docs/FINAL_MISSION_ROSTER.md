@@ -31,7 +31,7 @@ A raid on Cradle Prime — the lunar base — with **no exit strategy**. Even in
 
 ### Location Unknown / Unaccounted
 - **Myrr joins the resistance for the final mission.** He is on that raid and in the pyramid. **Ku** offers Elowen the locket and keeps it throughout Chapter 61. Myrr falls in the fight, is badly hurt, and survives to speak in Chapter 62. Myrr is not required to have been with them through the crashed-Ark ruin sequence.
-- **Anton Drexler** — his voice orders the fight until Rahu stops, and in Chapter 62 he orders Rahu to fight again and then goes silent. He is not shown on the Moon for the reset. His hold on the pyramid is remote. The book does not say what becomes of him. Myrr survives the Chapter 61 fall and speaks the guess that Anton could be anywhere, even inside the Sun. The guess is not confirmed. The shuttle exit stays retired.
+- **Anton Drexler** — out of desperation he lures the resistance to the temple to capture them. His fighters try to take the resistance humans alive. His voice orders the fight until Rahu stops, and in Chapter 62 he orders Rahu to fight again and then goes silent. He is not shown on the Moon for the reset. His hold on the pyramid is remote. The book does not say what becomes of him. Myrr survives the Chapter 61 fall and speaks the guess that Anton could be anywhere, even inside the Sun. The guess is not confirmed. The shuttle exit stays retired.
 - **Dr. Elowen Vane** — hard-coded into the Core (Ch 58), unreachable. Dies after pulling the locket’s raw signal in Ch 61. She did not plan that death.
 
 ## Who's For the Mission
@@ -50,7 +50,7 @@ A raid on Cradle Prime — the lunar base — with **no exit strategy**. Even in
 
 1. **Total refusal.** Maya is gone — the woman who anchored his identity dissolved into the mesh. He has no stake in humanity's survival and is ready to walk away from everyone.
 2. **The undecided middle.** Allies split around him. He doesn't argue; he just doesn't show up.
-3. **The flip.** Anton broadcasts through Elowen. The message carries two facts and nothing about the snare: she is still alive, and the rebuilt Lunar Capacitor is about to be started, which will destroy everything. Until that broadcast, nobody is supposed to know she survived. The allies find Lem already wandering and tell him. Meeting her, under that warning, is why he goes. Debt to Elowen cannot be the reason, because her death is inside the mission.
+3. **The flip.** Anton broadcasts through Elowen. The message carries two facts and nothing about the snare: she is still alive, and the rebuilt Lunar Capacitor is about to be started, which will destroy everything. Until that broadcast, nobody is supposed to know she survived. Out of desperation Anton is trying to lure them to the temple, knowing they can make the journey and infiltrate it. He counts on Rahu being undefeatable, and on capturing the human leaders, especially Lem. The allies find Lem already wandering and tell him. Meeting her, under that warning, is why he goes. Debt to Elowen cannot be the reason, because her death is inside the mission.
 
 ## Open Questions
 

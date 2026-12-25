@@ -1,3 +1,4 @@
+91c6795 docs: apply Dec 25 canon decisions and continuity fixes
 91eb2c2 Merge branch 'art/canon-refresh' into 'main'
 7137dff docs(art): illustrate the Earth Ruin and Gorgon story beats
 95a5411 Merge branch 'story/novak-debrief' into 'main'

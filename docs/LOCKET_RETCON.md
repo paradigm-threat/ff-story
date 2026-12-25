@@ -29,6 +29,7 @@ The locket's significance is **never revealed to the reader before the reader ca
 - Elowen gives **no further response** — she is trying to give nothing away, is afraid somebody will be punished for further talking about something forbidden, and does not want to tell anyone else what she is up to. Her nature, after so long cautious and obedient, is to do nothing when she realizes something. It is not strategy; it is habit.
 
 ### 3. The Fall and the Extraction (mid-battle, Ch 61)
+- Anton’s snare is a capture trap. Out of desperation he lured the resistance to the temple, knowing they could make the journey and infiltrate it. He counted on Rahu being undefeatable, and on capturing the human leaders, especially Lem. Core fighters try to take the resistance humans alive. Destroying Lem would lose him. They talk to each other. The decisive action is among Rahu, Lem, Ajax, Vector taking sides, and Elowen’s intervention and sacrifice.
 - During the battle, in a desperate moment, **Myrr** falls. He is badly hurt and alive. The locket is still Ku’s; it hits the ground in the fight. Ku keeps custody of it.
 - Elowen does **not** move. She waits. She has been watching from the corner of the room the entire battle. She never leaves the room.
 - The current round ends. During the break — everyone scrambling, unsure what to do, seeing that the fight will keep cycling — she moves from her corner.

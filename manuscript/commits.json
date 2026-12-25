@@ -1,5 +1,10 @@
 [
     {
+        "hash": "91c6795",
+        "date": "2026-12-25",
+        "message": "docs: apply Dec 25 canon decisions and continuity fixes"
+    },
+    {
         "hash": "91eb2c2",
         "date": "2026-12-25",
         "message": "Merge branch 'art/canon-refresh' into 'main'"
@@ -93,10 +98,5 @@
         "hash": "cb98844",
         "date": "2026-12-23",
         "message": "Merge remote-tracking branch 'origin/main' into feat/forgotten-future-public-faq"
-    },
-    {
-        "hash": "6ebc8f8",
-        "date": "2026-12-23",
-        "message": "Merge branch 'feat/lore-art-and-site-refresh' into 'main'"
     }
 ]
