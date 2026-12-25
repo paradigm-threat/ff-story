@@ -36,7 +36,7 @@ Wind in the aether can stir Synodic technology. At the opening reset, the Moon鈥
 
 Before the White Forest replay, the Core attributes an alleged ideological contagion to Arlo and calls it the Maya Effect. Near the destruction in White Forest country, local aetheric wind stirs the actual machine memory. Arlo and Khali recombine through Lem. Maya manifests through nearby Core machine-building technology. Machines in the affected area may fall silent, refuse service, leave, or act vengefully. Bulls remain bound by sunlight, and serpents retain their attachment to familiar villagers and Wood.
 
-The local disruptions and Maya鈥檚 actions bring down floating Core installations. Ku sees Ark Prime fall. After the crashes Maya is gone into the aether, with no local influence. The Sovereign Swarm makes its own moves, and Rahu鈥檚 later Broadcast gives Core-bound machines a permanent choice. See [Maya Effect and the original reset](../facts.md#maya-effect-and-the-original-reset).
+During the regional replay, Maya forms aboard Ark Prime from enslaved Synodic Gorgons killed by the Core鈥檚 response to the Novak Debrief. She uses Lynn鈥檚 original keys to issue orders to the surviving Gorgons. They disable the lift, and Ku sees the island fall. See [Maya Effect and the Original Reset](../facts.md#maya-effect-and-the-original-reset).
 
 [Surrender](../../chapters/chapter_48_surrender.md) 路 [Specter](../../chapters/chapter_51_specter.md) 路 [Breach](../../chapters/chapter_52_breach.md) 路 [Swarm](../../chapters/chapter_53_swarm.md) 路 [End Transmission](../../chapters/chapter_61_end_transmission.md) 路 [Aftermath](../../chapters/chapter_62_aftermath.md)
 

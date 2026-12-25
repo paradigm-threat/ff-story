@@ -16,7 +16,7 @@ In the wake of the Hive's terrestrial collapse, the Voidsman outreach hub still 
 4. **The Lunar Vision:** Lunar Gorgon dump—Drexler preparing Archive Reset. (Ku sees Lem receive it, or hears the alarm.)
 5. **The Elowen Silence:** Hard-coded; cannot help. Maya/Lynn/Khali remain gone.
 6. **The Rushed Mobilization:** Myrr pivots from water outreach to the wreck. Calls for volunteers to crew the **rebuilt Ark**, not a flyer navy.
-7. **Core-AG Graft:** Wood grown into damaged Synodic anti-gravity engines; Wood-Water channels for thermal grounding against lunar plasma. Ugly, incomplete lift.
+7. **Core-AG Graft:** Myrr salvages the lift reactors that survived the Gorgons’ sabotage and the Ark’s impact. Wood braces the damaged plant and channels ordinary coolant for lunar plasma exposure. The recovered Core machinery provides the limited lift.
 8. **Mission 5 - The Void Assault:** One fortress to the Lunar Pyramid. No permanent hold plan; stop the Reset. **TODO (Lem):** The crew votes and mobilizes without securing Lem’s assent. Carry his refusal through this beat. After the warning that Elowen lives and the Capacitor is about to fire, give him a narrow reason to go that does not imply he volunteers as a fighter or wants to hold the Pyramid.
 9. **The Launch:** The scarred island rises. Surface world watches. Wood flight exists only because Core plant was stolen and regrown.
 

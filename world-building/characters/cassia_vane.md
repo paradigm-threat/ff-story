@@ -32,6 +32,8 @@
 - **Mission Briefing Voice:** She provides the tactical and psychological framing for every major mission, serving as the calm, guiding presence in the Vessels' Aether-Drives.
 - **The Ethical Shadow:** Her character serves to highlight the gap between the Core's "benevolent" self-image and the reality of their control. She is "kind" in the way a programmer is kind to a complex piece of software.
 
+- **The Truce Attempt (Year 22 AT, Chapter 48):** Cassia seeks a temporary pause before the Northern Village assault. The delegation’s demand for surrender blocks the deal, and she warns Ait-Aman about remote driving. She returns during the attack in Chapter 49, knowing the Core will target her with the village. Rahu stops fighting when he sees her.
+
 ## Skills & Abilities
 - **Thinking-Link Mastery:** Expert usage of the Thinking-Link device to project complex harmonic codes.
 - **Aetheric Singing:** The ability to modulate her mental broadcast to pacify "wild" tech-life forms (Synodics).

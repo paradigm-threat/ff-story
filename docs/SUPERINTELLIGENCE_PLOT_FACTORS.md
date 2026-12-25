@@ -225,9 +225,9 @@ Manuscripts repeat the chapter drafts. Citations point at the chapter or lore fi
 - **Reference:** `chapters/chapter_51_specter.md` (Chapter 51, "Specter"), current synopsis/beats; `world-building/characters/lynn.md` §5.
 - **Intelligence:** Lem states Arlo and Khali have recombined through Lem as Maya; Maya forms from Core machine-building tech (first sighting). Not a Clearing Inception-to-desert path.
 - **Who relies on it:** Ku and crew as witnesses; Maya then kills Rahu in revenge (he had stood down since Cassia).
-- **What it provides:** Rahu destroyed on the ground; Maya vanishes; later inferred Ark sabotage (Ch 52). Maya/Lynn/Khali do not return.
-- **When it is absent:** Without Maya, Rahu remains standing down after Cassia; no revenge duel; Ark crash deduction changes.
-- **Canon status:** Live beats. Archived drafts still show Welcoming Path / Cradle Zero inception—ignore for primary book.
+- **What it provides:** The preserved Novak Debrief triggers Rahu’s ground detonation. Maya pursues him to Ark Prime, forms aboard from Gorgon remains, aborts his restoration, and uses Lynn’s keys to direct the surviving Gorgons’ sabotage.
+- **When it is absent:** Rahu remains standing down after Cassia. The ground detonation, Ark pursuit, and lift sabotage do not follow.
+- **Canon status:** Current beats. Conflicting draft passages in both editions are replaced with beat-specific TODOs.
 
 ### 20. The city voice is gone
 

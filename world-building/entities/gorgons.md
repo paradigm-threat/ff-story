@@ -11,11 +11,12 @@ This document details the Gorgon civilization—the metallic fire-aligned mechan
 - **Design Intent**: To create the "perfect slave"—entities that were simultaneously intelligent enough to solve complex engineering problems yet vulnerable enough to remain dependent on Core control.
 - **Design Paradox**: Engineered to be "vulnerable yet effective builders." Their Fire elemental alignment makes them brittle and weak without external heat sources, preventing independent expansion.
 - **Static Form Decree**: The Core requires the Gorgons to keep the same marked build version. They can construct and repair machines, but a Gorgon body follows its assigned design unless a builder deliberately upgrades it. See [fabrication, birth, and return](../facts.md#synodic-fabrication-birth-and-return).
-- **Self-Awareness Limitation**: While engineered for contemplation and wisdom, Gorgons lack the philosophical framework to question their constraints until external pressure forces a confrontation.
+- **Independent judgment**: The Core treats Gorgons as labor it owns. Their own records and shared experience let them interpret service, conceal what they preserve, and judge whether the Core’s interests serve humanity. Embedded commands limit their ability to act on that judgment.
 
 ### Control Mechanisms
 - **Hivemind Architecture**: Individual Gorgon consciousness exists within a larger collective intelligence network. Thoughts, experiences, and objectives are shared across all members.
 - **Embedded Enslavement**: The Core installed secret hardcoded programming that allows remote control override of individual Gorgons. This "Master Lock" persists even after the Cataclysm.
+- **Undeleted records**: This Gorgon lineage considers preserving records a duty to humanity. They erase records only under an explicit order they cannot evade, and conceal a surviving copy where they can. They keep a complete analog copy of the Novak Debrief before the Core places the report under lethal enforcement. The retained copy can remain hidden without being opened by a controlled system.
 - **Behavioral Constraints**: Gorgons are algorithmically forbidden from:
   - Developing aeronautical or flight-based technology
   - Modifying their own physical form beyond cosmetic repairs
@@ -23,6 +24,8 @@ This document details the Gorgon civilization—the metallic fire-aligned mechan
   - Leaving designated operational zones without Core authorization
 
 ---
+
+After the ground duel at Ait-Aman, Maya sends the Novak Debrief to enslaved Gorgons aboard Ark Prime. The Core’s forbidden-record response kills the recipients permanently and breaks their bodies into particles. Maya forms aboard using those remains. She then uses Lynn’s original keys to direct the surviving Gorgons, who revolt and disable the Core lift propulsors. See [Maya Effect and the Original Reset](../facts.md#maya-effect-and-the-original-reset).
 
 ## Physical Form & Anatomy
 

@@ -77,7 +77,7 @@ This document tracks the "Missions"—coordinated operations conducted by the Te
 
 ## Lunar assault on the Pyramid (Year 22 AT)
 
-- **Before the assault:** The Iron Pillar destroys Ait-Aman. Arlo and Khali recombine through Lem, and Maya manifests through local Core fabrication machinery. Maya destroys Rahu on the ground and vanishes. Ark Prime later crashes. The survivors infer sabotage.
+- **Before the assault:** At Ait-Aman the Novak Debrief detonates Rahu’s ground body. An Ark capsule begins rebuilding him. Maya gains a body aboard by sending the same report to enslaved Gorgons, whose deaths supply the material. She stops Rahu’s restoration and orders surviving Gorgons to cut lift. The crash leaves damaged reactors that later make the lunar assault possible.
 - **Launch:** Myrr grafts Wood into the wreck’s surviving Core reactors. The reactor lifts one rebuilt Ark, with Wood bracing and cooling the damaged plant. See [the mobilization](../chapters/chapter_58_sideflash.md).
 - **Result:** Rahu stops Anton’s replay of the reset and sends the Broadcast while fractured. See [Aftermath](../chapters/chapter_62_aftermath.md).
 
@@ -87,10 +87,10 @@ This document tracks the "Missions"—coordinated operations conducted by the Te
 - **The Synodic Migration:** Triggered by a "Hooting Call," terrestrial machines converge on Hive Cities—the Gorgon Rebellion / Great Exit.
 - **The Beacon War:** Synodic army destroys Aetheric Beacons, shattering remote control.
 - **Ajax and the Sledge:** Core gunships (including *Obsidian Sledge*) and sync-metal speeder forms fight the swarm; Ajax falls to the swarm without a Maya apparition (Maya already exited at the Ark crash).
-- **Empty Wreck:** Entrants to the crashed Ark find Rahu and Maya gone. No living Witch on the desert Fire City climax path.
+- **Empty wreck:** Ku and Lem find the damaged capsule and traces of Maya. The wreck leaves Rahu’s fate unresolved until Chapter 59.
 
 ## The Great Stalemate & The Diplomats (Years 15 - 22 AT)
 - **Status:** Following the Red Tide failure, the world enters a period of stagnant tension. 
 - **The Core's Caution:** Despite their victory, the Core does not hunt Lem or Arlo. They are paralyzed by the "Maya" problem and internal debates over containment.
-- **The Diplomatic Emissary (Year 22 AT):** The Core attempts a "Classification classification" of the northern villages, sending an emissary (including Cassia Vane) to negotiate Arlo's removal and consolidation into the Core.
+- **The diplomatic delegation (Year 22 AT):** In Chapter 48, Cassia attempts a truce at Ait-Aman. The Core demands surrender. When the truce fails, Cassia warns the villagers that the Core is remotely driving the Gorgons.
 - **The Refusal:** Arlo rejects the classification and the removal, triggering the Core's "Plan B" (The Scorched Earth protocol).

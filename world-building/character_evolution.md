@@ -8,12 +8,12 @@
 
 2.  **Lynn / Maya / Maya (Water Vessel)**
     *   **202X:** Presented as "Maya," a serene goddess in her late 40s or 50s with a shimmering water-like aura.
-    *   **After Time:** Becomes "The Witch (Maya)," a shaggy, flickering manifestation of disintegrated metal fragments and aetheric pulses. She is silent and does not communicate; she exists only as a force of elemental dismantling. After defeating Rahu at Cradle Zero, her form crystallizes and shatters, leaving her existence to be carried only in the "Maya Match" sequence.
+    *   **After Time:** Maya appears as a silent Witch of flickering metal and aetheric pulses. She triggers Rahu’s detonation with the Novak Debrief at Ait-Aman and senses the capsule restoring him aboard Ark Prime. She forms aboard from Gorgon remains, interrupts his restoration, and directs the surviving Gorgons to disable lift.
 
 3.  **Rahu (Fire Vessel)**
     *   **1971/202X:** An astronaut with an intense fire-aura, appearing in his physical prime due to frozen growth coding.
     *   **After Time:** Rebuilt by the Core with a clinical, ultra-efficient physical form, his once-wild fire-nature constrained by Archivist hardware.
-    *   **The End:** Overwhelmed by Maya's apparitions at Cradle Zero, he is struck down by his own blade and explodes in a catastrophic thermal burst. The Core fields one more iteration for the Lunar Pyramid. That iteration is not destroyed. In Chapter 61, contact with the administrative record stuns him: it contains the remote detonation Anton Drexler's crew had cut out of every restored memory. Survival after the stun is undecided.
+    *   **The End:** At Ait-Aman he recognizes Lynn and hesitates with his sword raised. Maya transmits the Novak Debrief, which triggers the Core enforcement that detonates his ground body. The Core’s Ark capsule starts to restore him, and Maya aborts that attempt. He next appears fully restored and memory-wiped at the Lunar Pyramid. That iteration is not destroyed. In Chapter 61, contact with the administrative record stuns him: it contains the remote detonation Anton Drexler's crew had cut out of every restored memory. Survival after the stun is undecided.
 
 4.  **Ajax (Earth Vessel)**
     *   **202X:** A massive, domineering military commander known as "General Ajax," pushing the limits of human proportions.

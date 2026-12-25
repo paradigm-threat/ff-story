@@ -1,6 +1,6 @@
 # Character Profile: Dr. Halden Voss
 
-<!-- Rationale: Post-Cassia Core-side information device. Anton needs a scapegoat for Synodic/Maya failures; Halden carries that blame rant to Ku after Ark crash capture. Testimony only—not a viewpoint. -->
+<!-- Halden witnesses the crisis aboard Ark Prime and recounts it to Ku after his capture. The crash stays in her ground viewpoint. -->
 
 **Role:** Mid-level Core systems / predictive-stability scientist
 **Affiliation:** The Technocratic Core (Archivists) — Synodic behavior models, including “Maya Effect” forecasts
@@ -13,7 +13,7 @@
 ## Physical Description
 - **Age:** Middle-aged by Year 22 AT (older than Cassia; junior to Novak/Anton).
 - **Appearance:** Clinical Archivist lab kit—sterile coat or systems-suite uniform, headset for model feeds. Looks like someone who lived behind glass, not on a battlefield.
-- **Key Features:** Soft-spoken until broken; after the crash he talks too much and says nothing useful.
+- **Key Features:** Soft-spoken until the crash. Under questioning he recalls firsthand details alongside Anton’s accusations.
 
 ## Background & Origin
 - **Predictive Stability:** Halden’s work was forecasting Synodic behavior envelopes—how machine spirits, memetic “infection,” and the Core’s own tech would interact under stress. The public Fallacy called the worst case the **Maya Effect**; his models treated it as a containable variable inside systems the Core already owned.
@@ -23,12 +23,12 @@
 ## Personality & Psychology
 - **Believer turned hollow:** He trusted that enough measurement would keep Synodic dependency safe. After the Ark, he is disillusioned: the plans hinged on things they never controlled.
 - **Scapegoat, not traitor:** He does not defect with secrets. He dumps Anton’s panic because he is stranded, captured, and finished believing the models.
-- **No useful intel:** Under White Forest / resistance questioning he offers rant and self-pity—failure lists, blame, “we could not predict her in our own tech”—not keys, layouts, codes, or how to beat the Core.
+- **Limits of his account:** He can identify the events he saw and what the systems showed. He offers no keys, layouts, or instructions for attacking the surviving Core.
 
 ## Narrative Role
 - **Anton blame sink after Cassia:** With Cassia dead, Anton still needs someone to yell at for recent failures. The worst: Core science could not predict Maya’s influence on Synodic systems the Core chose to depend on.
 - **Ark freakout (off Ku’s eyes):** During the island’s failure, Anton berates Halden—listing failures, centering the Maya Effect blind spot. Anton evacuates. Halden does not get clear in time (Maya-effect disruption / lift chaos) and comes down with the wreck into forest/village ground.
-- **Capture → Ku testimony:** Stranded among villagers about to be taken by the enemy (from his POV), he is captured by White Forest / resistance. Ku hears him recount what Anton yelled. That is how the reader gets Anton’s Maya confusion—**never** from Anton’s mind, **never** from a Halden viewpoint chapter.
+- **Capture and testimony:** The resistance finds him near the wreck. He tells Ku about the fatal disassembly, Maya forming aboard, the capsule abort, and the surviving Gorgons disabling lift. His account also carries Anton’s reaction. He leaves Rahu’s fate unresolved.
 
 ## Relationships
 - **Anton Drexler:** Superior who treats him as disposable blame after Cassia is gone. Peer-level science (Novak) is not this role.
@@ -36,5 +36,5 @@
 - **Ku / White Forest crew:** Captors. He talks; they gain narrative clarity, not operational leverage.
 
 ## Key Moments
-- **Ark Prime failure:** Anton’s yell; Halden stranded.
-- **Post-crash capture:** Testimony under Ku—disillusionment + Anton’s failure litany; no actionable Core secrets.
+- **Ark Prime failure:** Halden witnesses the Gorgon deaths, Maya’s entry, Rahu’s interrupted restoration, and the loss of lift.
+- **Post-crash capture:** His eyewitness account turns Ku’s speculation into an explanation for the crash.

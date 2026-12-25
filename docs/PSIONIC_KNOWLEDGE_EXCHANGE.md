@@ -24,7 +24,7 @@ What that first touch passes is unexpected knowledge. It is not the betrayal he 
 
 - The last battle is between Lem and Rahu and their respective allies.
 - **Only Lem and Rahu are capable of reincarnation** in this battle.
-- Rahu can reconstruct only in that pyramid chamber. If the resistance holds the chamber, he cannot come back.
+- During the lunar battle, Rahu depends on the apparatus in the Pyramid chamber to reconstruct. If the resistance holds the chamber, he cannot come back during the fight.
 - Lem uses **all of the tree machinery** the allies brought with them. The Core's success is preventing that recombination.
 - The fight's moves are later work. The resistance does not know what to do about the reinforcements gathering outside. The battle ends only when Rahu gives up. They try to hold him in stasis. It fails. He is too nimble for that tactic now.
 

@@ -4,7 +4,7 @@
 **Timeline:** Year 1022 (Year 22 AT - The Surface Climax)
 
 ## Synopsis
-<!-- Rationale: Maya/Rahu duel already happened on Ark; no Maya on page after Ch 52. Swarm still uses Core/sync-metal AG forms. -->
+<!-- The duel ended at Ait-Aman before the Ark fell. Maya withdraws after the sabotage. The swarm is a separate threat in this chapter. -->
 The false victory dissolves as battlefield wreckage liquefies into silver swarm forms—including high-speed sync-metal craft (Core/liquid metamorphism stays). They hit remaining terrestrial fortifications. The *Obsidian Sledge* is dismantled and driven into gates or perimeters. **Maya does not appear**; Rahu is not in this fight. General Ajax makes a last stand and is destroyed by the swarm (not by a Maya apparition). Remaining defenders flee. The Core cuts the global feed—final digital blackout. The crashed Ark still waits as physical truth beyond the screen.
 
 **Chapter Beats:**

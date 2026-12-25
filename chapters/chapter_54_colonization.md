@@ -4,7 +4,7 @@
 **Timeline:** Year 1022 (Year 22 AT - The Surface Climax)
 
 ## Synopsis
-<!-- Rationale: Rahu already fought on Ark Prime and fell with it; media false victory uses Ajax/Sledge against the swarm near remaining nodes / crash zone. -->
+<!-- The duel ended at Ait-Aman before the Ark fell. Maya withdraws after the sabotage. The swarm is a separate threat in this chapter. -->
 From the White Forest outpost, Ku watches Core media try to rewrite the war after Ark Prime’s fall. General Ajax’s *Obsidian Sledge* and kinetic batteries shred the first swarm waves around remaining terrestrial nodes and approaches to the crash. Rahu is not on these feeds as a living field champion—Ku saw Maya destroy him on the ground at Ait-Aman. Propaganda still names old heroes and frames the fight as victory against a “Wuxan Cult” invasion. A Gorgon diversion toward the **Fire Cities** ruins is dismissed. The Hive celebrates Ajax while the wreck of Ark Prime smolders off-screen as “terrorist sabotage.”
 
 **Chapter Beats:**

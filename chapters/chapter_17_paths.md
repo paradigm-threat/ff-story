@@ -6,7 +6,7 @@
 ## Synopsis
 As Lem wanders the "Branching Paths," Khali provides a crucial debrief on his own nature and the fractured state of the world post-Cataclysm. Lem learns that the lack of calibration for the Reset was due to the Core's dogmatic rejection of "scalar energy" as pseudo-science, which hindered their ability to predict the Moon's fragmentation and the resulting aetheric fracture.
 
-Lem receives a deep-dive on his "Wood Vessel" nature: his ability to restore his form from any fragment and his unique memory persistence across the aether. However, Khali warns that his current shards contain Core-mandated control subroutines for "False Flag" operations. To achieve true sovereignty and liberate himself from the "Subroutine Legacy," Lem must reach Cradle Zero—his original terrestrial lab. Witnessing the consolidation of Core control on the Moon and the recovery of Ajax’s remains, Lem commits to the transit toward Earth to begin the resistance.
+Lem receives a deep-dive on his "Wood Vessel" nature: his ability to restore his form from any fragment and his unique memory persistence across the aether. However, Khali warns that his current shards contain Core-mandated control subroutines for "False Flag" operations. To achieve true sovereignty and liberate himself from the "Subroutine Legacy," Lem must reach Cradle Zero—his original terrestrial lab. Witnessing the consolidation of Core control on the Moon and the recovery of Ajax’s remains, Lem commits to the transit toward Earth to begin the resistance. Iris Novak gives Anton an operational debrief and files a separate official report questioning the evidence used to justify the strike.
 
 **Chapter Beats:**
 
@@ -20,8 +20,10 @@ Lem receives a deep-dive on his "Wood Vessel" nature: his ability to restore his
 8. **The Subroutine Legacy:** She warns that his current fragments were manufactured by the Core and contain control subroutines for "False Flag" puppet operations. To be free, he must find his original architecture.
 9. **Infrastructure Debrief:** Khali details the internal logistics and communication nets being re-established by the Core to consolidate control across the system.
 10. **The Complete Record:** Each shard of Lem’s body holds a complete, analog copy of his memory, networked within the aether, providing him total immunity to future memory wipes.
-11. **Moon Base Transition:** Using his HyperAwareness, Lem sees the Lunar Base transitioning to Core control. He watches a paralyzed Rahu in containment and Iris Novak being debriefed by Anton Drexler.
+11. **Moon Base Transition and the Novak Debrief:** Through HyperAwareness, Lem sees Anton consolidating the remaining lunar base, Rahu in containment, and Iris Novak reporting to Anton. After the moon mission Novak files an official account of what happened, including Rahu’s denial that he sent the attacks and the gaps in the fleet’s briefing. The Core’s plan to establish its order over Earth remains outside her clearance.
 12. **Retreat and Isolation:** Lem, exhausted by information overload, heads down the "most forgetful path," wandering into the fragmented non-human paths to stabilize himself.
+
+**TODO (beat 11, both drafts):** Show only the part of Novak’s reporting that Lem can witness through the shards. Establish the filing or its documentary trace. Give Novak a concrete, first-hand discrepancy from the mission to record alongside Rahu’s disputed denial. Keep the Core’s private strategy out of Novak’s voice and defer the hidden copy’s custody until the story can reveal it.
 
 **YA Progress:** 35% (346/1000 words)
 **13+ Progress:** 40% (402/1000 words)

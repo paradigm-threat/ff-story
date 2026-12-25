@@ -21,13 +21,13 @@ A raid on Cradle Prime — the lunar base — with **no exit strategy**. Even in
 
 ### Confirmed Dead by This Point
 - **Arlo** — burned with Ait-Aman (Ch 50), Stoic Trinity.
-- **Lynn (physical body)** — gone from the present after reforming into Maya with Khali (ground vanishing + inferred Ark sabotage). Her original body does not survive into the After Time as a living character. Cassia Vane is not Lynn. No Lynn/Maya/Khali on-page after Ch 51–52 exit / Ch 56’s empty wreck.
+- **Lynn (physical body)** — her original body is gone. Arlo is her reincarnation, and Khali carries her surviving memories. Both contribute to the Maya who manifests at Ait-Aman.
 - **General Ajax** — falls to the swarm in the surface blackout arc (Ch 55); lunar Ch 60 may still use other vaporization beats for remaining Metal units.
 - **Vector** — as in lunar beats if still required; not Maya’s desert-gate kill.
-- **Maya (Witch Maya)** — first seen after Ait-Aman; destroys Rahu on the ground; vanishes; inferred Ark sabotage; ruins find her and Rahu gone. Ajax’s surface death is swarm, not Maya.
 
-### Out of the fight — survival not stated
-- **Rahu** — after the Chapter 61 slump, Chapter 62 has him abort a playback of Lynn's reset, send the Broadcast while fractured, recombine, and fall faint. He is not killed. Lem does not send the Broadcast.
+### Departed or out of the fight
+- **Maya (Witch Maya)** — withdraws into the aether after forming aboard Ark Prime, aborting Rahu’s restoration, and directing the survivors’ attack on lift.
+- **Rahu** — returns fully restored and memory-wiped in the Pyramid after the aborted Ark restoration. After the Chapter 61 slump, Chapter 62 has him abort a playback of Lynn's reset, send the Broadcast while fractured, recombine, and fall faint. He is not killed. Lem does not send the Broadcast.
 
 ### Location Unknown / Unaccounted
 - **Myrr joins the resistance for the final mission.** He is on that raid and in the pyramid. **Ku** offers Elowen the locket (primary-book map; she carries it from Arlo). Myrr is not required to have been with them through the crashed-Ark ruin sequence.

@@ -125,7 +125,6 @@ The chapter plans specify Cassia for Chapter 34 and Chapters 49–50, Myrr for C
 ### Author decisions
 
 - **Myrr, Chapters 61–62.** Chapter 62 suggests Myrr as the speaker who speculates about Anton, but leaves his fate after the fall open. Decide whether Ku hears Myrr speak or hears the speculation from someone else.
-- **Iris Novak.** The public timeline ends with Anton debriefing her in Chapter 17. Her character profile gives her a later role mediating with Lem in Year 22 AT, with no matching beat identified in the current chapter plan. Decide if she returns or leaves the story after Chapter 17.
 - **Lem, Chapters 44 and 58.** Chapter 44 still shows him leading the assault while its rewrite note calls for an objective of his own and leaves Myrr’s escalation to Myrr. Decide what Lem chooses to do at Cradle Zero. Chapter 59 identifies the warning about Elowen and the Capacitor. Chapter 58 still needs Lem’s reason for acting on it and boarding the Ark.
 - **Ajax, Chapters 55 and 59.** Ajax dies in the swarm and is restored before he defects. Decide who restores him if that information belongs on the page.
 - **Ait-Idar and Ait-Ignan, Chapters 48 and 50.** Chapter 48 names both villages as the source of the bodies on Arlo’s pyre. Chapter 50 destroys both villages. Confirm whether the pyre follows earlier strikes or contains victims from different settlements.
