@@ -586,6 +586,10 @@
           "_lqip": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAACwAQCdASoLABAABUB8JYwCdABtHMmAAPVPF8gkLZuwTssDrIBo7SJLk7mK81zxcPmnOmW7MAAAAA=="
         },
         "rahu-duel.prompt.md": {},
+        "rahu-fire-city-encounter.png": {
+          "_lqip": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAACwAQCdASoQAAkABUB8JZgCdADBTjSAAP7sjRuRjUehYxayyWS34KWZ41rrMyh/GYAAAA=="
+        },
+        "rahu-fire-city-encounter.prompt.md": {},
         "rahu-landscape.png": {
           "_lqip": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAACwAQCdASoQAAsABUB8JbACdAEVT8gAAP7Q73fI8GqEj3s7iAV449OIvgJEAw5Jo4Agz9ci1ngTFIwuyOZ3FAAA"
         },
@@ -614,7 +618,7 @@
           "_lqip": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoQAAsABUB8JbACdAC9V7dBgADeKrhfdPkPJvPK6zqn3WffExwuOj8IoEyjBALRkPk5cTwsleqjscnLblF1NqAA"
         },
         "rahus-blade.prompt.md": {},
-        "_count": 20
+        "_count": 22
       },
       "vector": {
         "vector-breach.png": {
@@ -639,7 +643,7 @@
         "vector-wide2.prompt.md": {},
         "_count": 10
       },
-      "_count": 142
+      "_count": 144
     },
     "entities": {
       "gorgons": {
@@ -758,18 +762,14 @@
           "_count": 8
         },
         "fire_city": {
-          "cradle_zero_as_fire_city.png": {
-            "_lqip": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADwAQCdASoQAAsABUB8JbACdAEPDYHmFgAA/qjKCvP9K0mX6NEiIYsoq9ZAm2zZcJdLMctJmRpqa50GR3gAAA=="
-          },
-          "cradle_zero_as_fire_city.prompt.md": {},
           "dead_zone.png": {
             "_lqip": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADQAQCdASoQAAsABUB8JbACdADHS7CJ+AD+5FkwhfVxaNWaYIVKhBMUy+QKbJcPY70SUlpJZiLKtmTswgA="
           },
           "dead_zone.prompt.md": {},
-          "fire_city.png": {
-            "_lqip": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoQAAsABUB8JbACdAECscgQYAD+5CH122sEcz7KC6jChanuM8msdkhtq7zpwyu5KbbH5gkylQl5xBn4COy9eAAA"
+          "ember-basin-fire-city.png": {
+            "_lqip": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAACQAQCdASoQAAkABUB8JbACdABV2sAA9HHkNGxV5Tw9XYQwh8DNYg3h+WcHzvAStjfI8yMnK34AAA=="
           },
-          "fire_city.prompt.md": {},
+          "ember-basin-fire-city.prompt.md": {},
           "fire_city2.png": {
             "_lqip": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAQAgCdASoQAAsABUB8JZACdAC3yIcJDwwAAP7ZQ/D3gdhJqeVTbfUjHc/SpO0TJCoVEZdAYbe/ChFHlWSxKXAAAAA="
           },
@@ -778,13 +778,17 @@
             "_lqip": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADwAQCdASoQAAkABUB8JZgCdAEO9f87RgAA/s1m6Uouyw1sLQIxG/KDbHvRgzMBlKUAAA=="
           },
           "fire_city3.prompt.md": {},
-          "_count": 10
+          "_count": 8
         },
         "megacities": {
           "gorgon-builders.png": {
             "_lqip": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAQCdASoQAAsABUB8JYwCdADv/H+jgAD+0d3cZ0LUFwraI9HY89UcWfI5178jH0qVAAAA"
           },
           "gorgon-builders.prompt.md": {},
+          "gorgon-great-exit.png": {
+            "_lqip": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAACwAQCdASoQAAkABUB8JQBOgBVXBiIAAP7QQYQUMdRNkJFHn7g5mk0BqxctO8sczbR6LseAAAA="
+          },
+          "gorgon-great-exit.prompt.md": {},
           "lunar-lament.png": {
             "_lqip": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAABwAQCdASoQAAsABUB8JYwCdAFAAAD+7WOgKsP9rldW9+bQaZljRLjiOAiQAA=="
           },
@@ -809,7 +813,7 @@
             "_lqip": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAABwAQCdASoQAAsABUB8JZQCw7GIQAD+7Du7JRrOAf+9GNhuAEltx3or3gM1RXJWV2oX+yWE6OAAAA=="
           },
           "rahu-sword-exhibit.prompt.md": {},
-          "_count": 14
+          "_count": 16
         },
         "moon": {
           "great-fry-northern-africa.png": {
@@ -911,11 +915,18 @@
           "white_forest3.prompt.md": {},
           "_count": 15
         },
-        "_count": 73
+        "_count": 75,
+        "earth-ruin": {
+          "lem-earth-ruin.png": {
+            "_lqip": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAABwAQCdASoQAAkABUB8JQBOgAq+QAD6DimJIVLUGPvsYJOdhjUYnwk/88h7e/HppSAAAA=="
+          },
+          "lem-earth-ruin.prompt.md": {},
+          "_count": 2
+        }
       },
-      "_count": 73
+      "_count": 75
     },
-    "_count": 256
+    "_count": 260
   },
   "public-reference": {
     "faq.json": {},
@@ -1084,5 +1095,5 @@
     },
     "_count": 45
   },
-  "_count": 405
+  "_count": 409
 }

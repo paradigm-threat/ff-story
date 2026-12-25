@@ -6,6 +6,8 @@
 ## Synopsis
 Lem restores immediately in the abandoned Earth laboratory, overgrown with living Wood, Metal, and other Synodic forms. The site was attacked when the apparent alien invasion began. Its human staff fled and are believed to have gone somewhere remote. Lem and Khali find surviving captive Gorgons and free them from confinement. Their vulnerability to remote Core control remains.
 
+![Lem wakes among pale roots in a wrecked Earth lab.](../media/settings/after-time/earth-ruin/lem-earth-ruin.png)
+
 **Chapter Beats:**
 1. **Immediate Restoration:** Living Wood in the overgrowth anchors Lem. The damaged laboratory is a ruin; its equipment is not what restores him.
 2. **The Evacuated Site:** Lem examines the damage and the traces of the Core staff’s departure. He lacks evidence that they are operating on the Moon or that the invasion was staged to stop Rahu.

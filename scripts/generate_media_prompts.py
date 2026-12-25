@@ -94,11 +94,11 @@ chapters = [
     },
     {
         "id": "11",
-        "name": "return_to_cradle_zero",
-        "synopsis": "Lem finds his way to the original laboratory beneath the Fire City, where he discovers the memory of Elowen.",
+        "name": "lem_awakens_in_the_earth_ruin",
+        "synopsis": "Lem immediately restores through living Wood in the damaged and abandoned Earth laboratory.",
         "prompts": [
-            "Foreground: Lem standing in a circle of blue light on a stone floor. Background: A towering pillar of silver-glass—Elowen's memory-core—pulsing with rhythm. Setting: A cavernous laboratory hidden beneath the heavy foundations of a city.",
-            "Foreground: Lem's wood-and-copper hand merging with a sleek interface. Background: The humming walls of the city above, visible through structural gaps. Setting: A junction between ancient roots and futuristic engineering."
+            "Wide view of the overgrown Earth lab. Daylight enters through a breached roof. The old equipment is dead. Pale living roots and dark Synodic metal cross the floor where Lem wakes.",
+            "Lem wears a tan scarf and has light hair. In the damaged holding alcove, surviving Gorgons wait in the shadows."
         ]
     },
     {
@@ -223,7 +223,7 @@ chapters = [
         "name": "the_shattered_mirror",
         "synopsis": "Lem faces the truth of his own creation—he was a tool of the Core meant to test its limits—and shatters the illusion to become truly free.",
         "prompts": [
-            "Foreground: Lem looking at his own reflection in a massive, polished glass wall. Background: A white cathedral of futuristic towers (Cradle Zero) piercing a dark sky. Setting: The entrance to the Core's primary control center.",
+            "Lem studies his reflection in cracked glass, with the wreckage of Ark Prime visible on the other side.",
             "Foreground: The glass wall shattering into a million shards that turn into drops of water. Background: Lem's form turning from copper to a radiant, organic wood. Setting: A moment of internal revolution and spiritual liberation."
         ]
     },

@@ -7,6 +7,8 @@
 <!-- The raw Ark feed starts the breakaway. Ku learns the events inside Ark Prime from Halden after the crash. The city revolt spreads through the Gorgons’ Hooting Call. -->
 After Ark Prime falls, Ku follows the Gorgon breakaway from the outpost. The resistance recovers **Dr. Halden Voss**. He describes the fatal disassembly and Maya’s formation aboard, the aborted capsule, and the surviving Ark Gorgons’ sabotage. Rahu’s fate remains unknown. Gorgons reached by the raw city feed tear free from the systems they serve and carry the signal to others as the Hooting Call. Cities begin losing infrastructure as the Great Exit spreads.
 
+![Residents watch a caravan of Gorgons leave the Core city for the Fire City.](../media/settings/after-time/megacities/gorgon-great-exit.png)
+
 **Machine continuity:** Maya’s city sub-band initiates the detachment. The Gorgons carry it further through their Hooting Call, even after Maya withdraws and the live feed ends. Some machines depart with the caravan, some join the Swarm near the wreck and surviving Core nodes, and others go their own ways. Rahu’s later Broadcast has a different reach and offers a separate choice.
 
 **Chapter Beats:**

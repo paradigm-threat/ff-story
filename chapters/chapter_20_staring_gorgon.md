@@ -6,6 +6,8 @@
 ## Synopsis
 Rahu comes to shut down the Ember Basin Fire City. His squad breaches the fire barrier and makes the Core’s commands reach its occupants. One Gorgon stands and stares while the others flee. Rahu strikes the unidentified Gorgon. The body disintegrates and reforms as a humanoid in front of him.
 
+![Rahu faces one Gorgon that holds its ground as the others withdraw.](../media/characters/rahu/rahu-fire-city-encounter.png)
+
 **Chapter Beats:**
 1. **Rahu Arrives:** In Rahu’s viewpoint, the mission is a rescue. The Core has taught him that ancient Fire Cities fill the sky with black clouds and kill wildlife, and that the Gorgons may be captives of the alien invaders. He believes closing the city will free them.
 2. **The Barrier Breach:** Rahu crosses in a protected suit and reaches the service connection from inside the signal barrier.
