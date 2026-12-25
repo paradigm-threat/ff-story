@@ -1,0 +1,1 @@
+Lem restores in the overgrown Earth laboratory. A breached roof floods the dead lab with light. Pale roots and dark Synodic metal cross the floor. Lem, with light hair and a tan scarf, wakes within the roots. Captive Gorgons wait in a damaged alcove. Based on Chapter 18.

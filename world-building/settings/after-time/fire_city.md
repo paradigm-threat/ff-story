@@ -38,3 +38,5 @@ The **Equatorial Dead Zone** is the vast, scorched territory that surrounds the 
 ## The two Fire City encounters
 
 Rahu’s shutdown at the Ember Basin refuge ends when he reads Lem’s forbidden Moon memory and remote-detonates. On Ark Prime, Cassia and Vector explain it away as a Gorgon trap. The Core promotes a story in which Rahu freed Gorgons from alien captivity and put them to work for humans. The smoke damages wildlife, but the Core uses that fact to conceal its forced labor. At the second Fire City, Gorgons expose the deception. Rahu detonates again. Lem also detonates. Remembering his earlier restoration, the Gorgons guide him to living Wood inside the city. Rahu cannot restore there. Lem leaves for the wilderness in the body he has grown without his old Core systems.
+
+![Gorgon builders work beneath the Ember Basin Fire City’s pillar of fire.](../../../media/settings/after-time/fire_city/ember-basin-fire-city.png)
