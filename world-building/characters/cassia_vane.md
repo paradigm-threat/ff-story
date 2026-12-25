@@ -28,11 +28,17 @@
 - **Restricted Dreamer:** Despite her high status, Cassia is restricted to the Core's primary bases for her own "safety." She serves as the voice of authority and calm in the ears of every mission team during briefings, but she longs for a world where the "Optmized Order" is complete so she can finally travel the Earth freely.
 
 ## Narrative Role
-- **The First Face:** Cassia is the first person **Lem** sees upon his awakening in Year 15 AT ([Chapter 23](../chapters/chapter_24_the_awakening.md)). She is the one tasked with "reformatting" him and preparing him for his new role in the Cradle Zero reclamation.
+- **The first intake:** Cassia receives the captured Lem aboard Ark Prime in [Chapter 22](../../chapters/chapter_22_ashwood.md). The island’s compact chamber is operational when she performs later restorations and memory work.
 - **Mission Briefing Voice:** She provides the tactical and psychological framing for every major mission, serving as the calm, guiding presence in the Vessels' Aether-Drives.
 - **The Ethical Shadow:** Her character serves to highlight the gap between the Core's "benevolent" self-image and the reality of their control. She is "kind" in the way a programmer is kind to a complex piece of software.
 
 - **The Truce Attempt (Year 22 AT, Chapter 48):** Cassia seeks a temporary pause before the Northern Village assault. The delegation’s demand for surrender blocks the deal, and she warns Ait-Aman about remote driving. She returns during the attack in Chapter 49, knowing the Core will target her with the village. Rahu stops fighting when he sees her.
+
+- **Restoration and playback:** While restoring Lem and Rahu and preparing later missions, Cassia can review their stored memories. In her viewpoint the reader follows her access, including what the archive omits and what the Core asks her to restore. See the [overlap map](../../docs/NARRATIVE_STYLE.md#overlap-and-evidence).
+
+- **Multiple bodies:** Cassia knows Vector directs multiple Metal bodies through one soul. She speculates that the other elemental designs could show a comparable ability. Maya’s later appearances answer the question after Cassia’s death.
+
+- **Restoring Rahu on Ark Prime:** Cassia sincerely accepts the doctored-memory explanation. She persuades Rahu that the first Fire City incident was a Gorgon attack and positions Lem as an unknown subject worth examining. She reads Rahu’s curated records without direct access to the memories of his destroyed body. Vector’s corroboration makes her explanation more convincing.
 
 ## Skills & Abilities
 - **Thinking-Link Mastery:** Expert usage of the Thinking-Link device to project complex harmonic codes.

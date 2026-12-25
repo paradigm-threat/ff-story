@@ -5,7 +5,7 @@
 
 ## Synopsis
 <!-- Rationale: Empty crashed-Ark ruin replaces desert-base Maya dissolution; Lem’s disillusionment is Maya gone from that wreck. -->
-After the visit to the wreck leaves Rahu’s fate unresolved, Ku’s path leaves the wreck as remaining Core staff who escaped the island flee for moon fragments. On the return, she witnesses the global network collapse’s effects. Gorgons reclaim autonomy and reignite Fire Cities; Voidsmen pivot to humanitarian work. At an outreach center, displaced Hive citizens long for the Archipelago; surviving islands are unstable after the blackout and Ark’s fall. Lem (seen through Ku) is disillusioned: Maya is gone; he has no stake.
+After the visit to the wreck leaves Rahu’s fate unresolved, Ku follows the Gorgons’ caravan to the shuttered Fire City through reconnaissance and field reports. The Gorgons restart the city and the Core loses signal access to it. In the cities the Gorgons left, people are stranded without basic services. Ku coordinates White Forest food, water, and help establishing settlements near the forest. The outreach brings the resistance’s way of life to people who grew up on the Core’s account of it and opens a path to voluntary recruitment for the lunar raid.
 
 ## TODO
 **MAJOR ADDITION — Lunar Mission Debate:** After the Archipelago tomb beat (beat 7), insert the scene where Ku and Myrr pitch a follow-up assault on Cradle Prime. The mission is a raid with no exit strategy — even if they take the base, they cannot hold it against the Core's remaining arsenals. Lem is completely disillusioned after finding Maya gone in the crashed Ark and does not want to help anyone with anything; he has no stake and sees no path back to her. Some allies are for the mission (Ku, refugee volunteers), some against (White Forest relief teams, freed Gorgons building Hearth Spires). Myrr joins the resistance for this final mission. He is on the raid and in the pyramid. **Ku** already carries the Glass Locket from Arlo and is the one who offers it to Elowen. Myrr is not required to have been with them through the crash-ruin sequence. Lem refuses. He says that if the Core captures him this time, he may not get free again. The others accept that, and they accept they cannot go without him, so the mission stops. What flips him is not a debt to Elowen. Her death is inside the mission, so it cannot be the reason he launches. Anton broadcasts through her, and the message carries two facts and nothing about the snare: she is still alive, and the rebuilt Lunar Capacitor is about to be started, which will destroy everything. Until that broadcast, nobody is supposed to know she survived. The allies find Lem already wandering and tell him the broadcast has come from the Moon, from her. Meeting her, under that warning, is why he goes. Cross-reference `docs/FINAL_MISSION_ROSTER.md`. Maya/Lynn/Khali do not return.
@@ -14,9 +14,9 @@ After the visit to the wreck leaves Rahu’s fate unresolved, Ku’s path leaves
 
 ## Chapter Beats
 1. **Departure from the Grave:** Leave the crashed Ark’s melted decks. Any remaining staff scramble for lunar-capable craft.
-2. **The Awakening Earth:** On the return with Lem visible to Ku, Fire Cities reignite—Gorgon hearths, not slavery.
-3. **The Humanitarian Pivot:** White Forest teams lead rescue in failing urban centers (walkers/shields; no Wood flyers).
-4. **The Outreach Center:** Temporary medical camp; Hive citizens in dust. TODO: city SI dependence visible; exact incidents TBD. Do not write the lines yet.
+2. **The Fire City Reawakens:** The dragon caravan reaches the shuttered Fire City. The freed Gorgons restart its hearth. Ku confirms that Core signals no longer reach it.
+3. **The Humanitarian Pivot:** Gorgon detachment has torn up the systems the Core cities rely on. Ku coordinates White Forest rescue and practical aid through ground routes, walkers, and rooted shelter.
+4. **Aid and Outreach:** White Forest crews distribute food and water and help people establish settlements near the forest. Myrr passes on the values, rituals, and ways of living with the forest that someone of his faith taught him after his own evacuation. Ku witnesses the work. Joining the resistance remains voluntary.
 5. **The Sky Desire:** Refugees want the floating Archipelago back.
 6. **The Harsh Truth:** Blackout and Ark crash have compromised island lift. Sky life is a falling ruin—except what Myrr may later steal back from the wreck’s reactors.
 7. **The Commitment to the Soil:** Surface future over digital clouds; Lem’s stake is empty without Maya. **TODO (Lem):** Explain what remains worth tending for Lem after Maya’s loss. Let him contribute to relief if a concrete person or need reaches him. Preserve his refusal of the lunar raid and the later warning through Elowen as the reason he goes.
@@ -33,6 +33,10 @@ This is the older outreach sequence. The current plan follows Ku after the surfa
 
 ## Draft (YOUNG_ADULT)
 
+TODO (Chapter 57, YA, continuity): Replace legacy Cradle Zero headquarters or battle geography with the Core cities, their perimeters, or remote feeds as appropriate. The Northern group does not travel to the desert during the village battle.
+
+TODO (Chapter 57, YA, continuity): Show the Fire City’s restart and failed Core access through evidence Ku can verify. Give the loss of urban services a concrete human consequence and keep aid and voluntary recruitment visible in the same outreach.
+
 > Archived draft (superseded by the current plan). This is the older outreach sequence. The current plan follows Ku after the surface climax.
 
 Exfiltrating Cradle Zero. Civilian dispersion: High. Lunar shuttles detected on "Terminal Ascent"—Core leadership is vacating the surface.
@@ -46,6 +50,10 @@ Atmospheric Alert: Anti-gravity failure. The "Archipelago" islands are losing al
 ***
 
 ## Draft (13_PLUS)
+
+TODO (Chapter 57, 13+, continuity): Replace legacy Cradle Zero headquarters or battle geography with the Core cities, their perimeters, or remote feeds as appropriate. The Northern group does not travel to the desert during the village battle.
+
+TODO (Chapter 57, 13+, continuity): Show the Fire City’s restart and failed Core access through evidence Ku can verify. Give the loss of urban services a concrete human consequence and keep aid and voluntary recruitment visible in the same outreach.
 
 > Archived draft (superseded by the current plan). This is the older outreach sequence. The current plan follows Ku after the surface climax.
 

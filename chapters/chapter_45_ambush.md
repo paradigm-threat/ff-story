@@ -1,6 +1,6 @@
-# Chapter 45: Ambush
+# Chapter 45: Fragmented Accounts
 
-**Setting:** The Desert Plain; *Obsidian Sledge* (Flagship)
+**Setting:** Northern Villages / Voidsmen receiver post
 **Timeline:** Year 1020 (Year 20 AT)
 
 ## Technology and art continuity
@@ -8,22 +8,21 @@
 The loss of the White Forest lead carrier is shown as a disabled seed-grown ground walker. The remaining crew withdraws. The airborne *Obsidian Sledge* is the Core’s flagship and remains active after Ambush. The older flagship language below describes a superseded vehicle design. See the [Ambush artwork](../media/characters/rahu/rahu-ambush.png) and Core inventory (not published through MCP).
 
 ## Synopsis
-General Ajax’s *Obsidian Sledge* drops out of the thermal haze as Rahu enters under cover of dust. The Voidsmen lose their lead ground walker. Myrr calls a retreat, and the surviving crews leave the remaining equipment behind as they flee toward the northern mountains.
+Myrr follows the stalled outreach while Core city transmissions reach the North. The Voidsmen have only fragments of the desert story. They keep resources nearby and prepare how to help the villages survive as pressure from the Core mounts.
 
 **Chapter Beats:**
-2. **Rahu's Ambush:** However, the flagship of the Tree Army crewed by a **Voidsman** crashes to the ground unexpectedly. Its engines explode leaving the hull of the ship stranded. Other ships suddenly explode as well. The crew identifies Rahu who has deceptively entered the battle camouflaged with desert colors.
-5. **Rahu:** The Tree Army focuses on Rahu but to no avail. He is hard to see in the rising dust and his entire vehicle is camouflaged. He is too battle hardened for the **Voidsmen** who themselves have never experienced a battle.
-7. **Retreat:** Rahu destroys another flagship with a human **Voidsman** in the cockpit and the ship crashes, except this time it explodes completely in a bright fireball. This is too much for the **Voidsmen** and they evacuate the remaining personnel from the battle while leaving their tree army behind to continue fighting.
-10. **Defeat:** The battle turns in the Core's favor as the **Voidsmen** are no longer in the battle to direct it. Rahu and Vector waste no time, coordinating a pincer movement that burns the remaining tree army to ashes. Vector's detachment provides the tactical precision to identify and target the primary mind-link hubs, ensuring the bio-mechanical giants cannot regenerate.
-11. **The Long Retreat:** Following the slaughter at Cradle Zero, Lem and the surviving **Voidsmen** retreat into the "Deep Wilderness"—a region of unmapped gray-growth where the Core’s sensors are thin. **TODO (Lem):** Give Lem a reason to stay through the failed operation, such as finding an injured crew or keeping the retreat route usable. The evacuation can succeed for some people even though Lem never defeats Rahu or saves the operation.
-12. **The Final Realization:** Myrr notes that the **Iron Pillar** hung back in view during the entire battle but never engaged. He realizes with finality that the enemy has vastly outmatched them in war tactic and experience; the Core knew its ground forces were enough and kept the massive weapon as a psychological anchor.
+1. **Conflicting Reports:** Myrr hears the version the Core broadcasts from its cities and compares it with northern testimony. The Voidsmen have no eyewitnesses in the distant desert.
+2. **Why the Offer Fails:** Some villagers distrust the tools and hear the Core’s calendar in the Voidsmen’s account. Myrr can recognize gaps in the records the forest collected. His people still believe their inherited history, and the two groups cannot settle who staged the attacks from the evidence they have.
+3. **What Remains Possible:** Keep food, seed, shelter, and routes available. Set up the northern defense and continued contact that lead into the Wooden Shield. Leave the larger aid effort for the fall of the Core cities.
 
 **YA Progress:** 18% (175/1000 words)
 **13+ Progress:** 39% (387/1000 words)
-**POV:** Lem
+**POV:** Myrr
 
 ***
 ## Draft (YOUNG_ADULT)
+
+TODO (Chapter 45, YA, continuity): Replace the archived ambush, lost flying vehicles, and desert retreat with the northern response to failed outreach. Show distant events only through available transmissions.
 
 Assault on the Cradle Zero base terminated by Core counter-offensive. General Ajax's flagship "Obsidian Sledge" entered the sector coordinates from the thermal-haze. Secondary threat identified: "Unit Rahu" (Combat-specialist). 
 
@@ -40,6 +39,8 @@ The "Iron Pillar" (Ark Prime remnant) remained in a high-altitude observation st
 Subject and surviving Voidsmen retreated into the "Deep Wilderness" (Gray-Growth sector). Core sensor-density in the target sector is <5%.
 
 ## Draft (13_PLUS)
+
+TODO (Chapter 45, 13+, continuity): Replace the archived ambush, lost flying vehicles, and desert retreat with the northern response to failed outreach. Show distant events only through available transmissions.
 
 The hope we had cultivated in the shade of the White Forest was incinerated in a single, scorching heartbeat. The *Obsidian Sledge*, the great iron whale of General Ajax, broke through the desert haze with the weight of a dying star. Its presence alone was an apex predator’s roar, chilling the blood of every resistance fighter in the sky. But the true horror was far more precise. 
 

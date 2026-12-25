@@ -11,6 +11,16 @@ The forest is inhabited by the **Voidsmen**, a self-identified group of survivor
 - **Other:** 1%
 - **Metal / Fire:** 0%
 
+## The hidden founder and the thousand-year account
+
+The Voidsmen’s founder concealed their identity so the Core could not use a public name or recorded affiliation to trace the refuge. Nobody knows who they were. Elowen Vane’s research made the sanctuary’s living technology possible, and later generations credit her as its founder. That is their tradition. Her lab imprint does not identify the person who organized the refuge.
+
+The anonymous founder deliberately gave the Voidsmen a founding account that accepted the Core’s thousand-year chronology and treated the alien invasion as real. Later generations believe it. They place their remembered flight after the alleged occupation and piece together everything else from fragments. Elowen’s lab imprint is their only surviving analog source from the Before Time. Its recent dates clash with the inherited account, but the community mistakes the fidelity of its surviving records for a complete view of the past.
+
+The Core eventually attacks anyway. The sanctuary’s independent people and technology threaten it, and the Forest’s defenses against surveillance do not stop a physical assault. Most survivors leave for a hidden refuge. Myrr leads the smaller band that stays to protect the North or seek vengeance.
+
+Myrr remembers being taken in by someone of his faith and learning its rituals and ways of living with the forest. He does not place that childhood evacuation at the Before Time and After Time boundary, though it happened around the Moon Cataclysm. The encounter identifies a teacher in his memory and leaves the founder unknown. The Voidsmen later offer those same practices to people displaced from the Core cities.
+
 ## The Voidsman Philosophy
 The Voidsmen believe that digital signals are a corruption of true energy. They live by a strict "Analog Code":
 - **Living networks:** Connected Wood carries heat, power, water, and analog communication. Voidsmen with helmets can talk between sites along continuous Forest growth, often hundreds of miles apart. This network stays within the living infrastructure.
@@ -28,9 +38,9 @@ The largest Synodic Monoliths are bull-shaped animals that live near the forest�
 White Forest crews grow ground vehicles, structures, armor, and **Wooden Shields** from seeds shaped through the Analog Interface Helmet. Cloud-Piercers supply grove power. Crews can graft Wood into grounded foreign machinery to brace the structure or carry heat away. When Myrr repairs the crashed **Ark Prime**, the surviving Core antigravity plant supplies all its lift. See the [ground vehicles and fabrication rules](../../technology.md#white-forest-ground-vehicles).
 
 ## Elowen’s incomplete lab signal
-All Voidsmen technology and know-how comes from Core laboratory work under **Elowen Vane**—not independent invention. Around the Fry / early After Time, White Forest founders secured a **pure analog copy** of that lab record: inventions and use cases imprinted into Analog Wood. The indexed **crystal** (local-only; physical presence required; answers questions like an analog search engine) is that same archive—not a separate digital store.
+The Voidsmen build from the surviving analog imprint of Elowen Vane’s laboratory work. The local crystal indexes that same archive. The records preserve what the lab recorded and do not identify the founder who set the refuge’s history in motion.
 
-They can rebuild from what’s in the signal without needing a Core laboratory. They are **limited to what’s in the signal**. They never learn the copy is incomplete: **redacted and hidden Core material was never in it**. Their picture of “the Core” is mostly **Elowen**—her research, mannerisms, and lab life. The recordings never show councils, military command, or Anton-scale politics. That blindness lasts until the Core’s heat ray destroys the White Forest (Chapter 37): capacity outside the labs was never in the imprint.
+They can rebuild from the signal. Its copy preserves what was recorded with fidelity, but it does not hold the Core’s concealed councils, military plans, or complete history. Myrr grew up treating a pure record as if it were sufficient. His encounter with Lem shows the difference. The burned forest reveals how badly the Voidsmen underestimated what the Core knew and could do.
 
 The imprint preserves Elowen’s original helmet and trials showing Wood’s aptitude for healing and construction. The crystal remains a local archive even where the living network carries long-distance conversations. See [Wood-Water technology](../../technology.md#wood-water-analog-tech) for seed growth, behavioral routines, and keys formed by combining analog signals.
 

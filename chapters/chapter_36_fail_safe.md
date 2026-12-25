@@ -4,24 +4,30 @@
 **Timeline:** Year 1015 (Year 15 AT) (Third Mission Continuation)
 
 ## Synopsis
-Lem and Myrr connect using an analog neural bridge, entering Lem's digital dreamscape. Myrr, a **Voidsman**, is fascinated by the clinical precision of the Core's technology but deeply unsettled by its unnatural "digital markers." In the archives, Myrr encounters Khali, the digital remains of the woman who would become the "Witch Maya," a discovery that floors the analog keeper. Myrr suggests that the Core's previous orders in **Ait-Aman** were actually a subconscious search for Lynn's data, accusing the Technocracy of using "witchcraft" subroutines. Driven by curiosity, Myrr dives into Lem's most guarded memories, uncovering the "King of the Gorgons" and a fleeting glimpse of the Lunar cataclysm. However, the revelation triggers a dormant fail-safe planted by Anton Drexler. The dreamscape turns blood-red as a brutal ultimatum is delivered to the White Forest, and the feedback surge physically shatters the interface devices. Lem awakens to find Myrr injured and his own frame approaching a supercritical state, as the Core initiates a remote detonation to sanitize the site and purge the unauthorized data.
+Myrr uses the bridge to compare Lem’s lived record with the history he inherited. The Fire City memories run back to the Moon Cataclysm without the thousand-year gap. Elowen’s research dates fit the sequence Myrr is seeing. The trap injures him before he can make sense of the implications. It is a private discovery about the limits of his own sources. The Voidsmen still believe their inherited account, and the bridge does not reveal who founded their refuge.
+
+**TODO (primary viewpoint, both editions):** Follow Myrr into the live dreamscape through the analog bridge. He sees the Moon memory, the fail-safe triggers, and the feedback injures him. From the failure onward use only what Myrr can still sense or later verify.
 
 **Chapter Beats:**
-2. **The Procedure:** They both put on head devices connected with a large vine-like cable. Lem enters his dreamscape and sees Myrr there looking around at all his data.
+2. **The Procedure:** Myrr and Lem put on the linked headsets. Myrr’s chapter follows what he can see in Lem’s dreamscape and feel through the bridge.
 3. **Digital Version:** Myrr has used the device before and was familiar with the human dreamscape as well as that of the analog forest and machine wildlife. However, he has never encountered a digital version before. He noticed unnatural digital markers pervading Lem's entire dreamscape leading to various data and memories. He was impressed with the battle and mission planning strategy and path finding software.
 5. **Khali:** Myrr continues investigating Lem's data archives. He eventually notices Khali who greets him. He asks who she is but she asks Lem's permission first before informing him that she is a copy of the original Lynn before she died on the Moon - remembered after as the 'Witch Maya'. This, beyond anything else he sees, impresses Myrr.
 7. **Investigation:** Myrr notes that according to Lem's previous mission the Core was requesting he investigate the 'Maya Cult' (their term for **Wuxan** influence) in **Ait-Aman**, but the mission ended finding no Maya signals or cult. Myrr surmises that perhaps the Core was searching for Maya in the village without Lem realizing it - such is the nature of the digital "witchcraft" the Core uses. Lem is surprised that Myrr is accusing the Core of witchcraft.
-8. **Forbidden:** Myrr becomes obsessed with finding the truth and dives deeper into Lem's memories. He finds the 'King of the Gorgons' memory but cant stick around to be impressed. He finally finds the moon cataclysm memory preceding it. For a second, Myrr can see the pyramid chamber before the reset, with Lem, Lynn and Ajax battling Rahu.
-9. **The Narrative Hijack:** Immediately after Myrr reaches the Moon memory, everything goes red for both Lem and Myrr. A noise is heard blocking out all others as a hidden sub-channel, embedded by Anton Drexler, triggers. It plays back an ultimatum showing the White Forest consumed by fire, demanding the installation of Core Beacons or total annihilation. Both feel a surge of pain as the devices shatter on their heads.
-12. **The Stolen Past:** Lem realizes his memories of Lynn and the Moon were quarantined as "Corruption" after they couldn't be deleted, and although Anton could not monitor him in the forest, he had planted a fail-safe device in case anyone got close to the moon memory.
-15. **The Seeding:** Lem wakes to see Myrr on the floor, injured. Lem’s body begins to glow with a blinding, supercritical light. The **Voidsmen** watch him as Lem's core is detonated remotely.
+8. **The Missing Thousand Years:** Myrr traces Lem’s Fire City memories back to the Moon Cataclysm and finds no room for the inherited millennium. The sequence fits the recent dates in Elowen’s lab record. He can compare the two sources, although he has not yet learned why his community kept the other account. Crossing into the protected Moon memory trips the Core trap.
+9. **The Narrative Hijack:** Opening the Moon memory trips the new embedded fail-safe. A Core ultimatum takes over the channel. Feedback crosses the analog bridge, shatters the headsets, and injures Myrr. The trap is inside the reconnected frame and can fire even where the Core cannot scan the forest.
+12. **The Cost of the Read:** From the final moments of the connection, Myrr can distinguish the authentic memory from the Core program that interrupted it. He cannot see what Lem understands privately.
+15. **The Seeding:** When the bridge breaks, Myrr’s access ends. The connected frame fails and fragments of living Wood remain in the forest. Keep Lem’s route back to Ark Prime out of Myrr’s direct experience.
 
 **YA Progress:** 20% (205/1000 words)
 **13+ Progress:** 35% (354/1000 words)
-**POV:** Lem
+**POV:** Myrr
 
 ***
 ## Draft (YOUNG_ADULT)
+
+TODO (Chapter 36, YA, continuity): Use the bridge to give Myrr firsthand access to Lem’s remembered sequence. Separate the dates he can compare from the hidden founder’s identity and motive, which this source cannot establish. Preserve the bridge feedback injury.
+
+TODO (Chapter 36, YA, continuity): Pay off the new restraint installed after Vector’s recapture. The analog bridge carries the feedback that injures Myrr. End his access when it breaks. Keep the injury separate from Rahu’s two remote detonations and the historic 1971 order.
 
 Analog neural bridge synchronization achieved via bi-manual cranial interface. Subject consciousness localized in internal dreamscape. Voidsman-unit Myrr observed the rigid architecture of the Core's digital heuristics. Myrr identified unnatural "digital markers" within the data-streams, characterizing them as parasitic. He performed a deep-scan of the battle-strategy and path-finding subroutines.
 
@@ -31,9 +37,13 @@ Myrr bypassed tertiary firewalls, accessing "King of the Gorgons" and "Lunar Cat
 
 Dreamscape output shifted to 100% red-spectrum. Sub-channel audio broadcasted a mandatory ultimatum: "Beacons must be installed or the sector will be sanctioned via fire." Feedback surge exceeded hardware thresholds, resulting in the physical destruction of the interface headsets.
 
-TODO: Keep the return to the body, Myrr injured by the burst interface, the heat climbing in Lem, and the forest marked for burning. Do not name the failsafe a remote detonation. That name belongs to the 1971 order in the locket, and Chapter 21 does not use it for the Fire City collapse. Say what the failsafe does to the body only after that is confirmed.
+TODO (Chapter 36, YA, continuity): The trap reinstalled after Vector’s recapture fires when Myrr reaches the Moon memory. Feedback injures him through the bridge. Keep this distinct from Rahu’s two Fire City detonations and the 1971 order.
 
 ## Draft (13_PLUS)
+
+TODO (Chapter 36, 13+, continuity): Use the bridge to give Myrr firsthand access to Lem’s remembered sequence. Separate the dates he can compare from the hidden founder’s identity and motive, which this source cannot establish. Preserve the bridge feedback injury.
+
+TODO (Chapter 36, 13+, continuity): Pay off the new restraint installed after Vector’s recapture. The analog bridge carries the feedback that injures Myrr. End his access when it breaks. Keep the injury separate from Rahu’s two remote detonations and the historic 1971 order.
 
 We wove our spirits together through the bridge of wood and wire. I stood within the cathedral of my own mind, watching as Myrr, the **Voidsman** keeper of waves, navigated the jagged, cold geometry of the Core’s design. He traced the "digital markers" like a tracker following a trail of blood, marveling at the ruthless efficiency of my tactical subroutines even as he recoiled from their lack of soul.
 

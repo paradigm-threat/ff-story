@@ -19,12 +19,12 @@ As the Reset intensifies, the Sun begins to fail and Earth suffers catastrophic 
 10. **Disintegration:** Everyone watches as he lurches towards the vortex with great trouble, eventually catching on fire and disintegrating just like Lynn did.
 11. **Abortion:** Shortly after Rahu disintegrates, the reset is aborted and rapidly shuts down.
 12. **The moon and earth calm**, and Rahu is seen restoring in the center of the pyramid.
-15. **As he falls to the floor in a weakened state**, Iris once again orders the soldiers to fire and they paralyze him in a stasis field.
-17. **Iris then orders the soldiers to paralyze Lem**, and he is struck by the same weapons.
+15. **Rahu Restores:** Rahu restores at the Cradle Prime chamber after interrupting the reset. The watching crew sees him weaken again. Soldiers bring him down into stasis.
+17. **Lem Taken:** The soldiers fire on Lem and trap him in stasis. TODO (beat 17): Confirm whether Iris gives the order for both Rahu and Lem.
 18. **Darkness:** Lem's vision goes dark.
-22. **The Dark Return:** Lem awakens in the dreamstate following his paralysis, but the environment is pitch black. He hears Lynn’s voice announcing mission failure.
-23. **The Whiteout:** In the darkness of his mind, Lem hears Lynn's voice one last time—an apology whispered before a blinding flare of white light consumes his awareness.
-24. **The Shattering:** Lem’s vision whiteouts as an internal failure triggers. His perception shatters alongside his senses. He finds himself viewing the pyramid chamber through thousands of glass-like fragments simultaneously, as if his very eyes have been splintered.
+22. **The Dark Return:** Lem’s view of the chamber closes. In stasis he becomes aware of Khali, the surviving copy of Lynn’s mind.
+23. **Khali’s Choice:** Khali sees that the Core can keep Lem in custody as long as his body remains in stasis.
+24. **The Whiteout:** The sequence leads into Khali’s remote detonation in Chapter 16. Keep the act distinct from Lynn’s disappearance and the aborted reset.
 25. **Global Perspective:** TODO: The template asked for a world-power reaction as the Great Fry is reported across what remains of the grid. Is that a scene in this chapter, or only the prompt? Do not write it until that is decided.
 
 **YA Progress:** 30% (302/1000 words)
@@ -37,6 +37,8 @@ As the Reset intensifies, the Sun begins to fail and Earth suffers catastrophic 
 The draft calls Rahu the Wood Vessel. In the current plan Rahu is the Fire Vessel and Lem is the Wood Vessel.
 
 ## Draft (YOUNG_ADULT)
+
+TODO (Chapter 15, YA, continuity): Keep the reset interruption and the two stasis strikes within Lem’s perception. Mark the attribution to Iris as tentative. Stage Khali’s escape act in Chapter 16.
 
 > Archived draft (superseded by the current plan). The draft calls Rahu the Wood Vessel. In the current plan Rahu is the Fire Vessel and Lem is the Wood Vessel.
 
@@ -61,6 +63,8 @@ A Restoration sequence initiated within the central chamber. Aetheric shards con
 Iris Novak authorized an immediate re-containment strike. The secondary stasis launchers, now calibrated to the new magnetic environment, successfully immobilized the Wood Vessel. Novak then authorized a stasis-strike against my unit. The launchers discharged and the field locked my skeletal-motor system. My visual feed transitioned to total darkness as my consciousness was forced into a reset-cycle.
 
 ## Draft (13_PLUS)
+
+TODO (Chapter 15, 13+, continuity): Keep the reset interruption and the two stasis strikes within Lem’s perception. Mark the attribution to Iris as tentative. Stage Khali’s escape act in Chapter 16.
 
 > Archived draft (superseded by the current plan). The draft calls Rahu the Wood Vessel. In the current plan Rahu is the Fire Vessel and Lem is the Wood Vessel.
 

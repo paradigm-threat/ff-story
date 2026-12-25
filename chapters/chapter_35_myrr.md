@@ -4,28 +4,24 @@
 **Timeline:** Year 1015 (Year 15 AT) (Third Mission Continuation)
 
 ## Synopsis
-On his second attempt to penetrate the White Forest, Lem reaches a clearing without incident. The Guardian of the Shore lies dormant this time, and Lem passes without an encounter. He meets Myrr, a **Voidsman** and caretaker of the analog forest who explains the unique nature of the woods—a repository of analog data that is invisible to the Core's digital intrusion. Myrr reveals a deep schism between the **Voidsmen** and the villages of the **Wuxan Pentad**, driven by their choice to harness analog technology while their kin reject all machines. He also mentions the legend of the "King of the Gorgons," a title Lem reflects on with detached skepticism based on his own memories of the Fire City. Recognizing Lem's struggle against his own programming, Myrr offers to help him bypass the Core's encryption using an analog neural bridge.
-
-**Serpent continuity:** Myrr can explain how the serpent recognizes its caretakers and compatible Wood. The historical shorthand about “Programmed” intent does not describe a literal rule. The first attack is a misidentification of Lem in Core gear. See the serpent ecology (not published through MCP).
+Myrr remembers being evacuated to the White Forest and taken in by someone who shared his faith. That person taught him the community’s values, rituals, and ways of living with the forest. He remembers the flight clearly enough to know it happened, but treats it as a separate upheaval. It actually took place across the Moon Cataclysm, at the transition from Before Time to After Time. Meeting Lem gives Myrr a way to compare the history he inherited with the recent dates in Elowen’s laboratory record.
 
 **Chapter Beats:**
-1. **No Snakes:** On his second attempt, he encounters no deadly snakes. The "Guardian of the Shore" lies dormant in the white ash. He reaches a clearing where the trees are arranged in a perfect, pulsating Fibonacci spiral. A **Voidsman** named Myrr appears and greets him, explaining that the snakes only hunt "Programmed" intent.
-2. **The News from the South:** Myrr reveals heavy news from **Ait-Aman**: **Old Man Azar** has died. He passed at his drum, in the middle of a chant, his glass locket still clutched in his hand.
-3. **The Leadership Crisis:** Myrr explains the tragedy of Azar’s passing—none of the other adults in the village are willing to take up the drum. They are "burned out" by years of Core gaslighting and the fear that a new preacher will be a target for Historical Harmonization (not published through MCP).
-4. **The Inheritor:** Arlo, having no relatives and being the only one who learned the songs, is now the only "hard drive" for the village's history. Arlo is reportedly considering leaving the village for a Core internship to escape the crushing weight of the responsibility.
-5. **Myrr's Curiosity:** Myrr is fascinated by Lem’s Wood Element chassis. He explains that the trees in the forest are high-tech analog defense systems. They operate on analog infinitely-indexed memories—pure waves with no backdoors, making the region invisible to the Core's digital "witchcraft."
-6. **Schism:** He details the Great Schism of the **Wuxan Pentad**. While they share the same faith and calendar, the Voidsmen were exiled for their belief that the "Programmer" intended for them to use the tools of the old world to protect the new one.
-7. **The King of the Gorgons:** Myrr mentions second-hand legends about the "King of the Gorgons"—a savior said to walk among the machines. Lem reflects on his time in the Fire City, noting that the Gorgons never used such hierarchical titles; they were a collective hive, and he was simply a part of the rhythm.
-8. **The Interface Proposal:** Myrr offers to bypass the Core's encryption using an analog neural bridge. He presents a set of biological-copper filaments that can bypass Lem's digital firewalls.
-9. **The Sensory Sanctuary:** Description of the "Analog Silence"—a lack of background static that allows Lem to hear the movement of the binary sap within the Cloud-Piercer trees.
-10. **Adaptive Flora:** Technical exposition on the "Mirror-Leaves" of the forest, which reflect the Hive's radar signals back into the sky to create a false reading of empty space.
+1. **The Evacuation He Remembers:** Open on a remembered task or ritual. A member of Myrr’s faith took him in during the evacuation and taught him how to live with the forest. Keep the scene within what he understood as a child. He remembers it as a separate crisis and does not date it to the Moon Cataclysm.
+2. **The History He Inherited:** In the present Myrr still believes the millennium and the alien invasion happened. Myrr places his own evacuation outside that story. The reader can eventually connect the memory to the dawn of the After Time. Myrr cannot draw that connection from the archive he has.
+3. **The Elowen Discrepancy:** Myrr’s only surviving Before Time analog source is Elowen’s lab imprint, whose dates point to recent discoveries. The Voidsmen credit Elowen as their founder, and Myrr has inherited that explanation without knowing who organized the migration or taught the founding account. He still believes the millennium happened.
+4. **Meeting Lem:** Myrr meets Lem in the clearing on his second approach. The Guardian of the Shore lies dormant. Myrr can explain how familiar caretakers and compatible Wood affect its response. He recognizes Wood shaped in ways the imprint cannot explain.
+5. **Two Accounts in the Room:** Myrr recounts the stories he knows, including the King of the Gorgons. Lem can describe his part in the Fire City directly. Myrr does not yet have to believe him. The news of Azar’s death and Arlo inheriting the oral tradition gives their disagreement a present cost.
+6. **The Bridge Offer:** Myrr proposes the analog bridge because Lem may remember the period the forest archive cannot cover.
 
 **YA Progress:** 21% (208/1000 words)
 **13+ Progress:** 54% (538/1000 words)
-**POV:** Lem
+**POV:** Myrr
 
 ***
 ## Draft (YOUNG_ADULT)
+
+TODO (Chapter 35, YA, continuity): Open on Myrr being taken in and taught by someone of his faith. He remembers the evacuation as unrelated to the Moon Cataclysm. Return to his viewpoint at the meeting. Keep the memory of the teacher separate from the identity of the unknown founder. Keep Azar and Arlo in the conversation. No adult founder motive in Myrr’s childhood viewpoint.
 
 Secondary transit of the White Forest threshold initiated. "Guardian of the Shore" unit remained in a dormant power-state. Reached core sector coordinates: Fibonacci-spiral grid of Cloud-Piercer trees. Intercepted by Voidsman-unit "Myrr." Myrr exhibits 85% human-biological signatures with polished-brass ocular implants.
 
@@ -38,6 +34,8 @@ Myrr referenced a Southern socio-political title: "King of the Gorgons." Subject
 Myrr identified "Executive Override" encryption layers within subject consciousness. Myrr proposed a "Neural Bridge" interface: biological-copper filaments utilizing pure wave frequencies to bypass digital firewalls. Proposal accepted. Analog interface initiated. 
 
 ## Draft (13_PLUS)
+
+TODO (Chapter 35, 13+, continuity): Open on Myrr being taken in and taught by someone of his faith. He remembers the evacuation as unrelated to the Moon Cataclysm. Return to his viewpoint at the meeting. Keep the memory of the teacher separate from the identity of the unknown founder. Keep Azar and Arlo in the conversation. No adult founder motive in Myrr’s childhood viewpoint.
 
 The forest was a sanctuary of "Analog Silence." As I moved deeper into the Northern Sector, the background static of the Hive faded until I could hear the rhythmic pulse of the binary sap within the trunks of the Cloud-Piercer trees. The "Mirror-Leaves" above reflected the Hive’s radar signals back into the stratosphere, ensuring that to the Core’s sensors, this clearing didn't exist. This was where I met Myrr.
 

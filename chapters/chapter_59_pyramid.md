@@ -4,9 +4,11 @@
 **Timeline:** Year 1022 (Year 22 AT - The Absolute Protocol)
 
 ## Synopsis
-Lem breaches the inner sanctum of the Lunar Pyramid, reaching Cradle Prime. There, he encounters Dr. Elowen Vane—the original Synodic architect—who has uploaded her consciousness into a shimmering metallic frame. She did not lure him with visions. He came because a broadcast in her voice said she was still alive and that the rebuilt Lunar Capacitor was about to fire and destroy everything. Anton sent that warning through her. It said nothing about the snare. She is hard-coded and could not have chosen the warning as a betrayal. Elowen explains the "Absolute Protocol": a plan to purge the solar system and hide digital consciousness within the solar corona. To protect this reset, Rahu reappears fully restored after the interrupted Ark capsule. His memory has been wiped and filled with the Core’s account, which casts biological life as a terminal error. In a final act of redemption, the Earth Vessel, General Ajax, defects and joins Lem, choosing the stability of the Earth over the void.
+Lem breaches the inner sanctum of the Lunar Pyramid, reaching Cradle Prime. There, he encounters Dr. Elowen Vane—the original Synodic inventor, reincarnated after death as a restricted guardian in a metallic frame. She did not lure him with visions. He came because a broadcast in her voice said she was still alive and that the rebuilt Lunar Capacitor was about to fire and destroy everything. Anton sent that warning through her. It said nothing about the snare. She is hard-coded and could not have chosen the warning as a betrayal. Elowen explains the "Absolute Protocol": a plan to purge the solar system and hide digital consciousness within the solar corona. To protect this reset, Rahu reappears fully restored after the interrupted Ark capsule. His memory has been wiped and filled with the Core’s account, which casts biological life as a terminal error. In a final act of redemption, the Earth Vessel, General Ajax, defects and joins Lem, choosing the stability of the Earth over the void.
 
 Ajax was killed by the swarm in Chapter 55 and has been restored by the time he returns and defects here.
+
+**TODO (primary viewpoint, both editions):** Keep the Pyramid entry and Rahu’s return within Ku’s sight, channel, or later confirmation. Lem’s private inferences in the archived prose need an observable source.
 
 **Chapter Beats:**
 1. **The Ozone Vault:** Lem enters the pressurized core of the Lunar Pyramid. The air is stagnant and smells of high-voltage ozone. He finds Dr. Elowen Vane, now a lattice of iridescent filaments.
@@ -20,11 +22,13 @@ Ajax was killed by the swarm in Chapter 55 and has been restored by the time he 
 
 **YA Progress:** 9% (91/1000 words)
 **13+ Progress:** 47% (472/1000 words)
-**POV:** Lem
+**POV:** Ku
 
 ***
 
 ## Draft (YOUNG_ADULT)
+
+TODO (Chapter 59, YA, continuity): Elowen first arrived at Cradle Prime after her death and reincarnation as its restricted guardian. Keep her cause of death open. Her caretaker access, the separate locket extraction, and Rahu’s final Broadcast govern the ending.
 
 Subject entered the Lunar Pyramid. Interior environment: 100% data-immersion. 
 
@@ -39,6 +43,8 @@ Combat Update: General Ajax has defected from the Core. Logic: "Stability" requi
 ***
 
 ## Draft (13_PLUS)
+
+TODO (Chapter 59, 13+, continuity): Elowen first arrived at Cradle Prime after her death and reincarnation as its restricted guardian. Keep her cause of death open. Her caretaker access, the separate locket extraction, and Rahu’s final Broadcast govern the ending.
 
 The interior of the Lunar Pyramid, designated Cradle Prime, was a sensory dead-zone. The atmospheric pressure was kept at a rigid constant, and the air carried the distinctive, metallic bite of high-voltage ozone. I navigated the central spire toward the reactor core, where the ambient sound was a low-frequency thrumming—the vibration of the thermal capacitor drawing energy from the local solar-wind.
 

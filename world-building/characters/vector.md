@@ -15,9 +15,13 @@ He serves as the primary point of contact for Core leadership (General Ajax, Cas
 - **Personality:** Rigid, clinical, and absolutely loyal. He has a dry, mission-focused demeanor and shuts out information that conflicts with his orders.
 
 ## Narrative Role: The Loop of Loyalty
-Vector is the Core’s principal humanoid Metal Vessel. One soul can pilot several matching bodies at once. If a body falls, another can take over with the same underlying identity. Core fabricators replace destroyed bodies, and the Core can curate the memories those rebuilds carry. Anton has tried to turn Vector into a standing army. One soul can concentrate on a small squad, and increasing the number of bodies beyond that makes the formation ineffective.
+Vector was Elowen’s original Metal Vessel and the fifth of the original five. The Core later made him its principal humanoid Metal soldier. One soul can pilot several matching bodies at once. If a body falls, another can take over with the same underlying identity. Core fabricators replace destroyed bodies, and the Core can curate the memories those rebuilds carry. Anton has tried to turn Vector into a standing army. One soul can concentrate on a small squad, and increasing the number of bodies beyond that makes the formation ineffective.
 
 He acts as a foil to Lem and Ajax, both of whom undergo profound internal changes. Vector is the "constant"—a man-machine who denies all contradictory information and remains a perfect slave to his programming until the very end.
+
+## Restorations and recapture
+
+After the first Fire City, Vector knowingly backs the Core’s explanation that Rahu was shown a doctored memory. He thinks keeping Rahu from pursuing the forbidden record is part of protecting him and doing his duty. After the second Fire City, he physically recaptures the untethered Lem in the wilderness. The Core reconnects Lem once he is in custody.
 
 ## Key Relationships
 - **Lem (The Wood Vessel):** Vector views Lem as a tactical asset to be managed, showing no resentment or kinship despite their shared status as Vessels.

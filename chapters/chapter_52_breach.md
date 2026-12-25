@@ -7,17 +7,17 @@
 
 ## Synopsis
 <!-- Ku witnesses the crash from the ground. Details from inside the Ark reach her via later evidence, including Halden’s recollection of Anton. -->
-The protagonists prepare to evacuate beneath a still-floating **Ark Prime**. Explosions break the silence. Ku watches the island burn, lose lift, and crash. Anton and most Core staff escape. The stranded **Dr. Halden Voss** later explains how Maya formed from the bodies of Gorgons she killed with the Novak Debrief, interrupted Rahu’s restoration, and used Lynn’s retained authority to order the survivors to sabotage the lift.
+The survivors prepare to evacuate when explosions break the silence beneath Ark Prime. Ku sees the crash from the ground and follows Maya’s unedited live feed from the island to the Core’s cities. The feed carries an analog sub-band ordering bound Gorgons to detach and leave. Halden later explains how Maya formed aboard, interrupted Rahu’s restoration, and directed the surviving Ark Gorgons to sabotage the lift.
 
 **Chapter Beats:**
 1. **Evacuate Under the Island:** After Maya’s vanishing and the Core army’s rout, the crew has no plan for Ark Prime. They prepare to leave.
 2. **Unexpected Blow-Up:** The survivors hear explosions and see fire spread above them. Aboard the Ark, outside Ku’s view, Maya transmits the Novak Debrief to enslaved Gorgons under her control. The forbidden-record response kills them permanently and disintegrates their bodies. Maya gathers their particles and forms aboard the Ark. She breaks into Rahu’s chamber and aborts his restoration. She uses Lynn’s original keys to order the surviving Gorgons to disable the Core lift propulsors, bringing the island down.
-3. **The Crash (Ku’s Sight):** Ku sees evacuation craft clear the burning island before Ark Prime crashes into the forest in a final explosion. Enough damaged reactor plant survives for Myrr to salvage later.
-4. **Anton Evacuates; Halden Does Not:** Core employees flee for surviving craft / lunar tether. Off-page on the island (Halden’s later memory): Anton yells at **Dr. Halden Voss**, listing recent failures and the unpredicted Maya Effect on their own Synodic systems. Anton clears. Halden is stranded in the wreck/forest-village zone.
-5. **The Crew Speculates:** Ku connects the timing of Maya’s disappearance to the Ark’s failure. The survivors can speculate about sabotage or about Rahu being aboard. Halden’s account after the crash establishes what happened.
+3. **Maya’s Raw City Feed:** As the explosions begin, Ku detects an uncontrolled feed from Ark Prime reaching the Core cities. Its uncut images expose the damage. Ku detects a raw analog sub-band carrying Maya’s orders, through Lynn’s retained authority, for Gorgons to tear free and leave. The crew still lacks the chamber sequence and confirmation of Rahu’s whereabouts.
+4. **The Crash (Ku’s Sight):** Ku sees evacuation craft clear the burning island before Ark Prime crashes into the forest in a final explosion. Enough damaged reactor plant survives for Myrr to salvage later.
+5. **Anton Evacuates; Halden Does Not:** Core employees flee for surviving craft / lunar tether. Off-page on the island (Halden’s later memory): Anton yells at **Dr. Halden Voss**, listing recent failures and the unpredicted Maya Effect on their own Synodic systems. Anton clears. Halden is stranded in the wreck/forest-village zone.
 6. **Withdrawal:** Maya withdraws into the aether after the sabotage. Rahu’s fate after the aborted reincarnation remains unknown until he appears fully restored in the Lunar Pyramid.
 
-**TODO (beats 2, 5, and 6, both drafts):** Keep the Gorgon deaths, Maya’s formation, and the capsule abort outside Ku’s view. Give her escape craft, fire, explosions, and failed lift to observe. This chapter ends with speculation. Halden’s testimony supplies the cause in Chapter 53. Other Core islands come down through the local disruption and its consequences.
+**TODO (beats 2–6, both drafts):** Track Ku’s direct view and the hijacked feed in parallel while the Ark falls. The feed shows destruction and carries the detachment orders. Ku still needs Halden to establish the Gorgon deaths aboard, Maya’s reformation, and the capsule abort. Keep Maya’s local access distinct from the city network carrying the orders.
 
 **YA Progress:** 0% (0/1000 words)
 **13+ Progress:** 0% (0/1000 words)
@@ -31,11 +31,11 @@ The current plan follows Ku watching Ark Prime crash. The survivors infer sabota
 
 ## Draft (YOUNG_ADULT)
 
-TODO (Chapter 52, YA, beats 1–6): Write from Ku on the ground as explosions break the silence and Ark Prime crashes. Let the survivors speculate. Keep Maya’s arrival aboard, the Gorgon deaths, and Rahu’s interrupted restoration for Halden’s later testimony.
+TODO (Chapter 52, YA, beats 1–6): Write from Ku on the ground as explosions break the silence and Ark Prime crashes. Let Ku identify the raw feed and its detachment sub-band while the survivors speculate about what happened inside. Keep Maya’s arrival aboard, the Gorgon deaths, and Rahu’s interrupted restoration for Halden’s later testimony.
 
 ## Draft (13_PLUS)
 
-TODO (Chapter 52, 13+, beats 1–6): Keep Ku beneath the Ark. Use fire, evacuation craft, and loss of lift to convey the crash. Leave the sabotage and the capsule abort off page until Halden tells her what he witnessed.
+TODO (Chapter 52, 13+, beats 1–6): Keep Ku beneath the Ark. Use fire, evacuation craft, and loss of lift to convey the crash. Show Ku monitoring the unedited city feed and detecting the sub-band. Leave the chamber events off page until Halden tells her what he witnessed.
 
 ## Character Arc (13_PLUS)
 

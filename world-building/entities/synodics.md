@@ -16,7 +16,7 @@ The familiar Elder Monolith is a stadium-scale harvester with two main legs and 
 
 ### Wasteland Monoliths
 
-Wasteland forms retain the industrial silhouette of two legs and two support arms. Where persistent smog blocks the sun, these giants live on external heat and range from one source to another. They linger near Fire Cities and warm ruins, become sluggish when a source cools, and move on when they can. A dormant one can look like a landmark. **The Great Beast** is the named Monolith at the exclusion zone near Cradle Zero. Use this individual for recurring sightings there. A different animal does not become the Great Beast just because a witness uses “beast” as a generic name.
+Wasteland forms retain the industrial silhouette of two legs and two support arms. Where persistent smog blocks the sun, these giants live on external heat and range from one source to another. They linger near Fire Cities and warm ruins, become sluggish when a source cools, and move on when they can. A dormant one can look like a landmark. **The Great Beast** is the named Monolith at the exclusion zone near the Ember Basin Fire City. Use this individual for recurring sightings there. A different animal does not become the Great Beast just because a witness uses “beast” as a generic name.
 
 ### White Forest bulls
 
@@ -71,7 +71,7 @@ During the regional replay, Maya forms aboard Ark Prime from enslaved Synodic Go
 - **Psychology & Wisdom**: Highly intelligent, wise, and almost contemplative. However, they possess an "animalistic" failure state; if physically damaged or cornered, they become explosively violent and vengeful.
 - **The Scapegoat Plot**: While naturally passive-isolationalists, they have been designated as the primary "Alien Enemy" in the **Thousand-Year Fallacy**. The Archivists (Core) intentionally disturb Gorgon routines or damage their infrastructure to trigger their violent failure state, then "rescue" human settlements from the resulting rampage to maintain their political authority. 
 - **Control**: Enslaved via secret embedded programming that only the Core can control. Used in the After Time to build "Utopian Cities" or instigate conflicts.
-- **Habitat**: Many remain on the Moon, but others migrate to **Fire Cities** like **Cradle Zero** for warmth and safety.
+- **Habitat**: Many remain on the Moon, but others migrate to **Fire Cities** like **the Ember Basin Fire City** for warmth and safety.
 - **Nature**: They are technicians of a dead routine. They are benign unless their routine is interrupted or they are manipulated by the Archivists to provoke a conflict.
 
 ## 3. Fire Cities (The Energy Nests)

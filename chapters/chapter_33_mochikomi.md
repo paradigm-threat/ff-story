@@ -1,11 +1,11 @@
 # Chapter 33: Mochikomi
 
-**Setting:** Cradle Zero; Briefing Chamber
+**Setting:** Ark Prime; Briefing Chamber
 **Timeline:** Year 1015 (Year 15 AT) (Project Ground Wire - The Ground Wire)
 **POV:** Lem
 
 ## Synopsis
-Lem re-awakens in a specialized "Deep-Cold" frame in Cradle Zero immediately after his death in the High Enclave. He is greeted by Cassia Vane, but notices she has fundamentally changed—no longer the cheery, hopeful handler he knew, now focused solely on his survival. She reveals she had to fight Anton Drexler to save Lem from permanent decommissioning after his hesitation in **Ait-Aman**. This argument echoes a recent conflict with Anton over allowing Lem to continue missions rather than enter permanent stasis—the same argument Cassia had just made regarding Anton's insistence that Lem destroy the Gorgons.
+Lem re-awakens in a specialized "Deep-Cold" frame in Ark Prime immediately after his death in the High Enclave. He is greeted by Cassia Vane, but notices she has fundamentally changed—no longer the cheery, hopeful handler he knew, now focused solely on his survival. She reveals she had to fight Anton Drexler to save Lem from permanent decommissioning after his hesitation in **Ait-Aman**. This argument echoes a recent conflict with Anton over allowing Lem to continue missions rather than enter permanent stasis—the same argument Cassia had just made regarding Anton's insistence that Lem destroy the Gorgons.
 
 Cassia begins her briefing on Mission **Mochikomi**, part of Project Ground Wire: the **Ground Wire**. She explains that the Metal Vessels have already been briefed, but they will not be entering the White Forest themselves. The **Voidsmen** represent a major threat in the region; they are capable of mastering mechanical forest technology to rival the Core's control over Synodic life. Although they have been mostly defensive and secretive, the Core is wary of their resistance to any ambassadorship and fears a potential Voidsmen Incursion. They do not take prisoners. Cassia notes that she didn't choose the project name **Mochikomi**, but she understands the systemic need to keep the White Forest "contained."
 
@@ -18,7 +18,7 @@ Cassia explains that the White Forest is protected by an unseen defense network,
 Cassia then reveals the true reason Lem was chosen for this mission: his ability to retain memory. Unlike other Vessels, Lem will remember every moment of this mission—including, Cassia's tone implies, his own death if the mission fails. Lem understands from her subtle shift in demeanor that this is effectively a suicide mission, and he alone among Vessels will carry the conscious awareness of his own ending.
 
 **Chapter Beats:**
-1. **The Cradle Reawakening:** Lem wakes in a specialized "Deep-Cold" frame in Cradle Zero. His memories of dying in the High Enclave are intact.
+1. **The Cradle Reawakening:** Lem wakes in a specialized "Deep-Cold" frame in Ark Prime. His memories of dying in the High Enclave are intact.
 2. **The Changed Handler:** Cassia is there to greet him. Lem immediately notices she is different—no longer cheery and hopeful, but focused entirely on his survival.
 3. **The Reprieve from Decommissioning:** Cassia explains that Anton wanted Lem in permanent stasis after his hesitation in **Ait-Aman**. She had to fight to save him.
 4. **The Recent Argument:** Cassia reveals she recently had a bad argument with Anton to allow Lem to continue on missions rather than enter permanent stasis—the same argument she just made about not forcing Lem to destroy the Gorgons.
@@ -45,6 +45,8 @@ Cassia then reveals the true reason Lem was chosen for this mission: his ability
 ***
 ## Draft (YOUNG_ADULT)
 
+TODO (Chapter 33, YA, continuity): Distinguish Ark Prime’s compact chamber and briefings from the ground cities built on reclaimed Fire City sites. Any inherited desert-base reference belongs to the older setting.
+
 Consciousness re-established in a "Deep-Cold" frame at Cradle Zero following termination event in High Enclave. Initial sensory input indicates cold-start protocols and restoration of all memory archives including "death-event" data. Handler Cassia Vane observed performing limb-calibration on the obsidian-chassis.
 
 Administrator Anton Drexler recommended permanent decommissioning following "Ait-Aman" mission failure, categorized as a "structural failure of sovereignty protocols." Handler Vane successfully contested the recommendation, citing high-integration metrics. 
@@ -56,6 +58,8 @@ Metal Vessel deployment restricted due to Voidsmen hostility toward remote-contr
 Acoustic and signal absorption detected; forest functions as a 100% data-sink. Mission parameters include high-probability termination. Memory retention protocols remain active for post-mission data recovery.
 
 ## Draft (13_PLUS)
+
+TODO (Chapter 33, 13+, continuity): Distinguish Ark Prime’s compact chamber and briefings from the ground cities built on reclaimed Fire City sites. Any inherited desert-base reference belongs to the older setting.
 
 The transition was a silent, icy snap. I awoke in a frame of obsidian and shadow in Cradle Zero, designed for low-temperature operations in the frozen North. The "Deep-Cold" chassis was heavier, more deliberate, its internal hydraulics singing with the high-viscosity fluid required for sub-zero endurance. I expected the void—the cold storage of the decommissioned—but instead found Cassia waiting in the sterile light of the briefing chamber.
 

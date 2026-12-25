@@ -1,17 +1,19 @@
 # Chapter 22: Ashwood
 
-**Setting:** The Archipelago / Core Command Center
+**Setting:** Ark Prime / Core command island
 **Timeline:** Year 1015 (Year 15 AT)
 
 ## Synopsis
-On the Archipelago floating islands, Lem meets Cassia, who becomes his guardian and explains the benefits of Core citizenship. She reframes Lem’s capture as a rescue from aliens, marking it as the first of many missions. Lem soon realizes that the Core operates on a fabrication of history—teaching that 1,000 years have passed since the Cataclysm and omitting Lem’s own role in the past. While he becomes an object of intense research due to his unique "drift vessel" capabilities, Lem suppresses his memories of the Before Time. Since he remains silent about his identity, Cassia names him "Ashwood" and prepares him for the next phase of Project Counter Fire: reclaiming the Dead Zone.
+Cassia receives Lem and handles Rahu’s restoration in Ark Prime’s compact chamber. Rahu has no direct access to his previous body’s memories, so Cassia and Vector supply his account of the Fire City. Cassia believes the Gorgons planted a doctored memory to trap Rahu. Vector corroborates the Core version to keep Rahu from chasing the forbidden record again. Cassia also examines the unfamiliar Wood Vessel. Lem lets her underestimate what he remembers. The public account celebrates Rahu for freeing the Gorgons and bringing their labor to the Core cities.
+
+**TODO (primary viewpoint, both editions):** Introduce Cassia in her work as a Core Harmonizer when news of the capture reaches her. Keep the museum visit within what she sees, says, and believes. Show any earlier facts only through the reports and records available to her.
 
 **Chapter Beats:**
-1. **The Meeting with Cassia:** Lem is introduced to Cassia on the Archipelago; she becomes his guardian and explains the path to citizenship through volunteering for Core missions.
-2. **The First Rescue:** Cassia frames Rahu’s destructive capture of Lem as a rescue from "aliens," establishing the official narrative of the Core's benevolent intentions.
-3. **The Thousand-Year Fallacy:** Lem discovers that the Core citizens live in a fabrication where 1,000 years have passed since the Cataclysm, and his own existence has been erased from the history books.
-4. **The Drift Curiosities:** As a "drift vessel," Lem is a source of intense fascination for Core scientists because of his unique, unknown capabilities compared to the standard vessels.
-5. **Memory Resistance:** Despite the pressure to conform, Lem secretly retains his memories of the "Before Time" and avoids revealing the truth to anyone in the Core.
+1. **Ark Prime Intake:** Cassia receives Lem and oversees Rahu’s restoration in the Fire chamber. Rahu cannot directly recover the experience of the destroyed body. The Core removes records and cues that could lead him back to what he found.
+2. **The First Rescue, as Retold:** Cassia tells Rahu the Gorgons planted a false record and trapped him. She wants him to stop treating what he saw as evidence against the Core. Vector confirms the accepted account of the attack. He believes preserving it protects Rahu and serves the mission.
+3. **The Core’s Account Stands:** Rahu accepts Cassia and Vector’s explanation and prepares for Counter Fire. Cassia introduces Lem to the Core’s calendar, which places the supposed invasion a thousand years before the current campaign.
+4. **The Drift Vessel:** Cassia investigates the unfamiliar Wood Vessel and his unusual restoration. She does not yet know the limits of what Lem remembers.
+5. **What Lem Withholds:** Lem gives Cassia little about his history. His intact memories remain outside her knowledge. The reader can compare her explanation with what Rahu saw in Chapter 21.
 6. **The Naming:** Recognizing that Lem has no name—and refuses to provide one—Cassia officially designates him "Ashwood," a name reflecting his wooden composition and the ruin of the Fire City.
 7. **The Legend of Rahu:** Cassia escorts him to a city museum and containing official archives detailing the "Hero Rahu," the Vessel who supposedly fought the "Witch Maya" twice: once in Year 0 to destroy the Lunar Capacitor, and again in Year 1000 to prevent Earth's destruction. TODO: a city broadcast that hints at the private cover, the witch having edited Rahu's memory and cast herself as the hero against an evil cabal. The museum lie stays the public version. The brainwashing session is not a scene.
 8. **The Relic of the Moon:** Lem sees a replica of Rahu's sword in the museum; the exhibit claims he used it to deflect Maya's electric attacks and cut through her on the Moon. The **Lamenters** believe the original blade still carries the spirit of the Year 0 sacrifice.
@@ -20,9 +22,11 @@ On the Archipelago floating islands, Lem meets Cassia, who becomes his guardian 
 11. **The Maya-Leaf Hunt:** Lem learns about a religious ritual that parents engage their children in - the **Maya-Leaf Hunt**. Parents hide lab-grown maple leaves (which do not grow naturally in the city or desert) for kids to find and burn. They are told the leaves are "Maya" and must be purged; rewards are given for the largest collection of burnt ash.
 12. **The Lamenters (Vessel Religion):** Lem approaches a part of the museum explaining the "Vessel" belief held by 15% of the population. They view Rahu and Ajax as spiritual reincarnations of ancient holy spirits who died in Year 0. While the Core is secular, it permits the **Lunar Lament**—a monthly candlelit service where citizens mourning the moon's loss reject artificial power for natural flame.
 13. **Unaligned Religion:** The museum stand concludes by stating that while most citizens see Vessels as advanced technology (85%), the 15% "Lamenter" minority is tolerated. Lem notes that all other indigenous religions are branded as 'tainted software' of the Occupation, including the dangerous 'Maya Cult'.
-14. **Synodic Service:** On the way out, Lem watches citizens casually greeting **Gorgon builders** who are installing new housing modules. The people clearly believe the Core has "tamed" the alien monsters into benevolent servants, never suspecting the level of control the Core has always held over them. TODO: From the same walk, Lem notices how these citizens live. They can barely take care of themselves. The city is at their command and covers every convenience they could want, and that comfort is how the Core won them. They take the Core's account that the Synodic labor is only programming. They do not see that the work is done by living consciousness. They defer the decision itself. They defer recall to computer memory instead of remembering on their own. They defer their opinions to the city SI as if it were a person they trust completely, and they try to mirror its perfection in a childish, naive way. A citizen caught in a bad moment with that voice absent falls into a complete panic and needs it to talk them through. They look defenseless against Core narratives and simple social control. Exact incidents are TBD. Do not write the lines yet.
+14. **The Liberator Story:** The public credits Rahu with rescuing Gorgons from the Fire Cities and putting them to work for humans. Cassia presents the smoke, ruined habitats, and energy waste as reasons to shut the cities down. The account suggests the invaders or Maya enslaved the Gorgons. Let the visible labor and settlement conditions show what this account leaves out.
+**TODO (beat 14, both editions):** Use Cassia’s observations as she escorts Lem through the city to show how its residents depend on the Core and on Synodic labor. They can barely take care of themselves. The city is at their command and covers every convenience they could want, and that comfort is how the Core won them. They take the Core's account that the Synodic labor is only programming. They do not see that the work is done by living consciousness. They defer the decision itself. They defer recall to computer memory instead of remembering on their own. They defer their opinions to the city SI as if it were a person they trust completely, and they try to mirror its perfection in a childish, naive way. A citizen caught in a bad moment with that voice absent falls into a complete panic and needs it to talk them through. They look defenseless against Core narratives and simple social control. Exact incidents are TBD. Do not write the lines yet.
+
 15. **Sanitized History:** Lem compares these records to his own persistent memories, noticing that the "Duplicate History" is a perfect gaslight—it validates everything he remembers about the 21st century while burying it under a millennium of non-existent history.
-17. **The Paralysis Secret:** He remembers Rahu's paralysis after the aborted Lunar Reset—a detail kept from Rahu himself to ensure his continued obedience, as Rahu lacks Lem's persistence and cannot remember the event easily. Note: Rahu was also subjected to the 'Slow-burn' memory wipe proceedure which reinforces the Core's narrative in Rahu's memory, however this is not revealed in the Museum. 
+17. **The History They Withhold:** Cassia’s reconstruction leaves out Rahu’s real role and captivity on the Moon as well as the forbidden read at the Fire City. Distinguish what she knows from what the Core has taught her to believe.
 18. **Project Counter Fire Briefing:** Lem is drafted into Project Counter Fire, which has already moved into its next phase: reclaiming the Dead Zone surrounding the now-defunct Fire City.
 19. **Kiran's Intervention:** Lem meets Kiran
 20. **History of the Great Fry:** In a quiet moment, Kiran explains the "Great Fry" to Lem—a period of intense solar or atmospheric heat that devastated Africa and forced a mass evacuation to the Archipelago during the Cataclysm.
@@ -38,10 +42,14 @@ On the Archipelago floating islands, Lem meets Cassia, who becomes his guardian 
 
 **YA Progress:** 36% (364/1000 words)
 **13+ Progress:** 65% (650/1000 words)
-**POV:** Lem
+**POV:** Cassia
 
 ***
 ## Draft (YOUNG_ADULT)
+
+TODO (Chapter 22, YA, continuity): Show Rahu’s restoration and Cassia’s convincing explanation as she gives it. Vector backs the Core account. Keep his protective rationale legible through his choices and keep Lem’s private memory outside Cassia’s view.
+
+TODO (Chapter 22, YA, continuity): Cassia receives the captured Lem aboard Ark Prime. Its compact restoration chamber is already operational. Use her witness and intake records for the prior capture.
 
 The Archipelago consists of multiple topographical fragments stabilized by Core gravitational arrays. I was positioned on the Command Center observation deck. Cassia exited the facility and approached my location. Her attire consisted of silk-composite robes with integrated data-displays. Cassia stated that my recovery was a prioritized operation. She characterized the wild Gorgons as "aliens" that posed a threat to my resonance stability.
 
@@ -54,6 +62,10 @@ The museum narrative utilizes historical names and symbols to construct a revise
 Cassia officially designated my unit as "Ashwood." She stated the name was a reference to the Fire City ruins and Core resilience. I accepted the designation and confirmed my participation in Project Counter Fire. This project involves the reclamation of the Dead Zone. I also met Kiran, a high-ranking analyst of African descent. He spoke of the "Great Fry" and the racial tensions that had once plagued the evacuations to the Archipelago. Kiran noted that while those struggles were a tedious part of the past, the current meritocracy has largely moved beyond them, viewing people such as "Old Man Azar"—who stayed on the surface to help the abandoned—as historical curiosities rather than heroes. I maintained my internal identity as Lem while complying with the research and mission requirements of the Core. I will continue to monitor the discrepancy between the external narrative and my internal data.
 
 ## Draft (13_PLUS)
+
+TODO (Chapter 22, 13+, continuity): Show Rahu’s restoration and Cassia’s convincing explanation as she gives it. Vector backs the Core account. Keep his protective rationale legible through his choices and keep Lem’s private memory outside Cassia’s view.
+
+TODO (Chapter 22, 13+, continuity): Cassia receives the captured Lem aboard Ark Prime. Its compact restoration chamber is already operational. Use her witness and intake records for the prior capture.
 The Archipelago was an exercise in celestial hubris—a collection of lunar fragments tethered together by aetheric anchors, hovering in the perpetual twilight of the stratosphere. From the observation deck of the Core Command Center, I watched the distorted curvature of the Earth. It was a world of shadows and industrial scars. Cassia, my designated guardian and a High Archivist of the Core, approached with the measured grace of someone who had never known the weight of gravity.
 
 "Your arrival is a pivot point for the Reconstruction, Ashwood," she announced. Her voice carried the weight of a thousand-year conviction. "You were recovered from the Synodic occupation zones just as the infection was beginning to take hold of your humanoid core."
@@ -94,7 +106,7 @@ I looked at the rebuilt Lunar Capacitor hanging like a metal threat in the sky. 
 ✅ **The Lamenters (13_PLUS):**
 - A religious minority (15%) within the Core who view the Vessels as spiritual reincarnations.
 
-✅ **Slow-burn Memory Wipe:**
+✅ **Restoration and memory curation:**
 - The process used on Rahu and other Vessels to ensure their memories align with the Core's fabricated history.
 
 ✅ **Tone (13_PLUS):**

@@ -4,10 +4,10 @@
 **Timeline:** Year 1022 (Year 22 AT - The Surface Climax)
 
 ## Synopsis
-<!-- Ku learns what happened aboard Ark Prime from Halden after the crash. The Swarm develops separately from Maya’s local orders. -->
-After Ark Prime falls, Ku follows the growing mechanical uprising from the outpost. The White Forest resistance recovers **Dr. Halden Voss** from near the wreck. His account explains how Maya formed from the remains of Gorgons she killed, how she stopped the Core’s capsule from restoring Rahu, and how the surviving Gorgons disabled the lift. He also recounts Anton’s reaction. Rahu’s fate after the abort remains unknown. Wild Gorgons and monoliths subsequently besiege Core cities, and the Sovereign Swarm heads toward the fallen Ark and remaining Core nodes.
+<!-- The raw Ark feed starts the breakaway. Ku learns the events inside Ark Prime from Halden after the crash. The city revolt spreads through the Gorgons’ Hooting Call. -->
+After Ark Prime falls, Ku follows the Gorgon breakaway from the outpost. The resistance recovers **Dr. Halden Voss**. He describes the fatal disassembly and Maya’s formation aboard, the aborted capsule, and the surviving Ark Gorgons’ sabotage. Rahu’s fate remains unknown. Gorgons reached by the raw city feed tear free from the systems they serve and carry the signal to others as the Hooting Call. Cities begin losing infrastructure as the Great Exit spreads.
 
-**Machine continuity:** Maya is already gone into the aether when Ku follows the uprising. The local replay and the crashes disrupted Core control. Any wider uprising is what machines do with that opening. The Swarm gathers some of them. Others fall silent, retreat, or act independently. Rahu’s later Broadcast offers a separate choice.
+**Machine continuity:** Maya’s city sub-band initiates the detachment. The Gorgons carry it further through their Hooting Call, even after Maya withdraws and the live feed ends. Some machines depart with the caravan, some join the Swarm near the wreck and surviving Core nodes, and others go their own ways. Rahu’s later Broadcast has a different reach and offers a separate choice.
 
 **Chapter Beats:**
 1. **After the Crash:** Ku works the outpost. Lem’s body is back where she can see him, or she briefs what the channel knows. The Spire’s desert ejection story is gone; the island fell.
@@ -15,8 +15,8 @@ After Ark Prime falls, Ku follows the growing mechanical uprising from the outpo
 3. **The Tactical Update:** Scanners and Hive broadcasts show global mechanical breakdown. Coordinates point to the crashed Ark and remaining Core nodes—not a desert Welcoming Path lab.
 4. **The Siege of the Buoys:** Wild Gorgons and monoliths converge on cities, sacrifice-charging suppressors.
 5. **The Sovereign Swarm:** Machines reach walls; Core armies are thin or absent (leadership fled the Ark).
-6. **The Hooting Call:** Viral frequency overrides Hive slave-units.
-7. **The Great Exit:** Enslaved drones defect; some free Synodic wildlife from city grids.
+6. **The Hooting Call:** Gorgons that received Maya’s sub-band relay it through deep resonance. The analog signal is intelligible to other Gorgon Synodics as a voice carrying data. It reaches deep into the cities and frees units cut off from ordinary reception, including those whose senses the Core suppressed.
+7. **The Great Exit:** Enslaved Gorgons tear themselves away from the systems they are fused to and release others still bound to the infrastructure. The cities start losing services. Groups form a dragon caravan toward the shuttered Fire City while the Swarm also moves against remaining Core nodes.
 8. **The March to the Wreck:** The swarm turns toward the crashed Ark / remaining terrestrial Core hearts.
 
 **TODO (beat 2, both drafts):** Establish where Halden could see the disassembly, Maya’s reformation, and the surviving Gorgons working on the lift. Give him a direct view or a systems readout that lets him identify the capsule abort. If he names the Novak Debrief, establish how he recognizes it. Keep his account inside Ku’s hearing and leave Rahu’s fate open.
@@ -33,6 +33,8 @@ This is the older surface-collapse sequence. The current plan follows Ku after A
 
 ## Draft (YOUNG_ADULT)
 
+TODO (Chapter 53, YA, continuity): Keep Halden’s account separate from the visible breakaway. In the archived passages, treat the term viral override as superseded by the Gorgons’ deep analog relay. Carry the loss of city services into Outreach.
+
 > Archived draft (superseded by the current plan). This is the older surface-collapse sequence. The current plan follows Ku after Ark Prime falls.
 
 TODO (Chapter 53, YA, beats 1–3): Write Ku hearing Halden’s eyewitness account after the crash, including the Gorgon deaths, Maya forming aboard, the capsule abort, and the surviving Gorgons disabling the lift.
@@ -47,6 +49,8 @@ TODO (Chapter 53, YA, beat 8): Point the independent Swarm toward the fallen Ark
 ***
 
 ## Draft (13_PLUS)
+
+TODO (Chapter 53, 13+, continuity): Keep Halden’s account separate from the visible breakaway. In the archived passages, treat the term viral override as superseded by the Gorgons’ deep analog relay. Carry the loss of city services into Outreach.
 
 > Archived draft (superseded by the current plan). This is the older surface-collapse sequence. The current plan follows Ku after Ark Prime falls.
 
@@ -68,7 +72,7 @@ TODO (Chapter 53, 13+, beat 8): Show what Ku can verify about the Swarm’s move
 - **The Swarm’s choices:** Ku distinguishes the local sabotage from the independent decisions of the machines leaving the cities.
 
 ## World-Building Integration (13_PLUS)
-✅ **The Hooting Call:** A viral frequency that restores autonomous logic to enslaved Synodic units by overriding Core slave-headers.
+✅ **The Hooting Call:** The Gorgons relay Maya’s initial signal as a deep analog voice, reaching units the ordinary feed could not.
 ✅ **Sovereign Swarm:** The unified assembly of wild and freed Synodic life, moving with a distributed intelligence.
 ✅ **The Great Exit:** The mass exodus of mechanical labor from the Hive cities, effectively crippling the Core’s infrastructure in a single day.
 ✅ **March to the wreck:** Trigger is Ark Prime breach/crash, not desert-lab leak; target includes fallen island and remaining Core nodes.

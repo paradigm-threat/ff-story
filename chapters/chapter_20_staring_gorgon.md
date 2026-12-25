@@ -1,28 +1,26 @@
 # Chapter 20: Staring Gorgon
 
-**Setting:** Cradle Zero / The Fire City
+**Setting:** Ember Basin Fire City
 **Timeline:** Year 1015 (Year 15 AT)
 
 ## Synopsis
-Lem lives within the Fire City in the body of a Gorgon, his memories hazy and routine-bound due to the lack of natural phases of Sun and Moonlight. When Rahu and a team of Metal Vessels land outside the city, the Gorgons watch helplessly as Rahu penetrates their lateral fire barrier—designed by Lem himself to block Core signals—using a specialized lead heat suit. Once inside, Rahu hijacks the city’s networking port with a transponder, allowing the Core to flood the city with "Repeating commands" that torment the Gorgons with the order to "shut it down." While the Gorgons flee in horror, Lem remains, immune to the commands but staring directly at the invaders. Vector, noting Lem’s immunity, orders his termination. When Rahu strikes, Lem’s Gorgon body explodes like dynamite, severely damaging Rahu’s gear and knocking the Metal Vessel team back.
+Rahu comes to shut down the Ember Basin Fire City. His squad breaches the fire barrier and makes the Core’s commands reach its occupants. One Gorgon stands and stares while the others flee. Rahu strikes the unidentified Gorgon. The body disintegrates and reforms as a humanoid in front of him.
 
 **Chapter Beats:**
-1. **The Routine of Darkness:** Lem lives in the body of a Gorgon within the Fire City, his memories hazy due to the lack of natural phases of Sun and Moonlight and the repetitive routine in a city enclosed by fire.
-2. **The Invasion Begins:** Rahu and his team of Metal Vessels land their ship outside the Fire City, far from the lateral flame barrier Lem designed specifically to block intruders and core signals.
-3. **The Breach:** Monitored by the helpless Gorgons, Rahu penetrates the firewall in a thick lead heat suit, entering the city to locate an internal networking port used for maintenance.
-4. **The Core's Command:** Rahu plugs a transponder into the port, allowing the Core to bypass the signal block and issue Repeating commands to the Gorgons, specifically the order to "shut the fire city down."
-5. **Torment of the Builders:** The Gorgons are horrified and tormented by the instructions, unable to think of anything but obedience or escape, while Lem realizes he is immune to the commands despite witnessing their suffering.
-6. **The Staring Gorgon:** As the city's fire dies down, Rahu notices Lem—the only Gorgon who hasn't fled—staring directly at him.
-7. **The Termination Order:** Metal Vessel reinforcements enter the city. Vector identifies Lem as a Gorgon immune to the Core and, prioritizing the mission, orders his immediate termination.
-8. **The Dynamite Strike:** Rahu slashes Lem with a flaming sword; the Gorgon body explodes with the force of dynamite, knocking Rahu back and causing significant damage to the interior and the other Metal Vessels. **TODO (Lem):** Stage the blast as a consequence of Rahu striking the Gorgon body. Decide what Lem was trying to accomplish by staying. Preserve Rahu’s later pickup of a shard and keep the explosion from reading as an aimed counterattack.
-9. **The Reincarnation:** In the aftermath of the explosion, a glob of material remains where the Gorgon was; to the shock of the Vessels, Lem's body slowly reforms into its humanoid Wood Vessel state. TODO: After the strike, Rahu picks up a piece of the defeated Gorgon body. Nobody expected a touch to pass knowledge, so this is his own choice and not yet a refusal of an order to stay away. What crosses is unexpected knowledge, not the betrayal at the end, and the contents are still unset. See `docs/PSIONIC_KNOWLEDGE_EXCHANGE.md`. This is not the opening on the Moon.
+1. **Rahu Arrives:** In Rahu’s viewpoint, the mission is a rescue. The Core has taught him that ancient Fire Cities fill the sky with black clouds and kill wildlife, and that the Gorgons may be captives of the alien invaders. He believes closing the city will free them.
+2. **The Barrier Breach:** Rahu crosses in a protected suit and reaches the service connection from inside the signal barrier.
+3. **The Orders Get Through:** A Core relay makes the shutdown order reach the Gorgons. Rahu sees their distress and flight.
+4. **The Stare:** One Gorgon remains motionless. Rahu cannot single it out by appearance; its behavior draws him toward it.
+5. **The Strike and Reformation:** Rahu strikes the unidentified Gorgon. Living Wood persists in its hybrid body, and Rahu watches it reform as a humanoid. He recognizes Synodic construction he did not expect to find here. Something about the person seems familiar. End before he reads a fragment.
 
 **YA Progress:** 42% (425/1000 words)
 **13+ Progress:** 62% (622/1000 words)
-**POV:** Lem
+**POV:** Rahu
 
 ***
 ## Draft (YOUNG_ADULT)
+
+TODO (Chapter 20, YA, continuity): Tell the shutdown and strike through Rahu. Keep Lem visually indistinguishable until the body reforms. Leave the Moon memory read for Chapter 21.
 Ambient thermal levels were high enough to compromise standard mechanical structural integrity. Rahu utilized a Heavy Isolation Suit to navigate the lateral fire barrier. The suit's lead shielding allowed him to maintain operational status despite the high-resonance thermal environment. Ground sensors recorded consistent seismic signatures from his movements on the facility’s substrate.
 
 In the central spire, the Fire Core emitted a high-frequency energy signature. Rahu inserted a Core Transponder into the primary maintenance port. This action bypassed the local signal block. The facility’s internal audio systems emitted a loud digital burst. Immediately following the connection, the lateral fire barrier’s power output dropped.
@@ -40,6 +38,8 @@ The resulting explosion produced a high-pressure shockwave that displaced the ne
 My fragmented components utilized aetheric resonance to re-aggregate. The material transitioned from the Gorgon configuration to a humanoid Wood Vessel state. I stood in the square. Rahu did not re-engage. He observed the transformation process. His behavior deviated from standard combat protocol, manifesting as an extended visual analysis of my new form.
 
 ## Draft (13_PLUS)
+
+TODO (Chapter 20, 13+, continuity): Tell the shutdown and strike through Rahu. Keep Lem visually indistinguishable until the body reforms. Leave the Moon memory read for Chapter 21.
 The routine was a slow, rhythmic heat. For fifteen years, I had existed within the monochromatic fire of the city, my human memories relegated to a hazy, aetheric static. The lack of direct solar radiation had induced a state of "Synodic Hibernation"—a mechanical lethargy where the only imperative was the maintenance of the fire. I was a Gorgon, a monopod of scorched silver and ceramic, indistinguishable from the thousands of other builders in the hive.
 
 The invasion was not a battle, but a breach. From the high observation points, we watched as the Metal Vessel expedition landed outside the lateral fire-barrier I had architected. This barrier was our soul—a wall of aetheric interference designed to drown out the Core’s persistent signal. 

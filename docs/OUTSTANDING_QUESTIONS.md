@@ -45,12 +45,14 @@ Older plot questions are in the Resolved section. New open items from the Chapte
 - **Locket retcon vs. drafted Chapter 61:** The beats of Chapter 61 and `docs/LOCKET_RETCON.md` are the current plan. Myrr keeps the locket after her warning. After he falls, she pulls the raw signal without decoding it and her body comes apart. Lem picks up a shard. The record does not cross on Rahu's strike. Anton orders the pieces frozen and orders Rahu to stay away. Rahu picks up a shard. He breaks down, endures it, and the remote detonation does not complete. He realizes Anton covered up the 1971 remote detonation. He does not have to speak. He slumps out of the fight. The fight's moves are later work. Lem and Rahu reconstruct after being destroyed. Rahu can reconstruct only in that chamber. They try to hold him in stasis and fail. Rahu sends the keys in Chapter 62, while fractured. Lem is present and does not send them. The Young Adult draft is the short status log and follows those beats. The frozen 13+ draft still has the old handoff, the contact transfer, and the spoken religious-war sentence. Do not treat that draft as current. The hours-long window, and the argument among humans about losing the machines they held, are in the locket note and are not yet in the Young Adult log.
 - **Psionic knowledge exchange (planning):** The pickup rule is in Chapter 61 beats 10–11 and in the Chapter 20 TODO. It is not yet prose. Knowledge moves when someone picks up a shard of a defeated Synodic. Destruction does not eject knowledge, and it does not open a remote-control window. The first use is Chapter 20, after Rahu destroys Lem's Gorgon body and picks up a piece. The opening salvage of Lem's shards is not that scene. In the final fight Rahu receives the record only when he picks a shard up. Lem's return is the tree machinery in that note, and it is not a scene. The frozen 13+ draft of Chapter 61 still passes the record on contact. The Young Adult log does not. The note also says only Lem and Rahu can reincarnate in that fight. Lore still gives restoration to Lynn and Ajax as well. Treat "only these two" as this battle unless the author narrows the rule.
 - **Locket uniqueness vs. Chapter 47:** Resolved in planning: Chapter 47 no longer hands the locket from Arlo to Myrr. **Ku** already carries it (partner gift from Arlo). Any remaining "only untainted record" wording in older draft prose is ignorance at the time, not later fact. Chapter 61's canon is that the locket is one fragment of the same booby-trapped past.
-- **Final assault chronology (resolved).** The desert offensive at Cradle Zero takes place in Year 20 AT. Ait-Aman falls in Chapter 50 and the sequence through the aftermath in Chapter 62 takes place in Year 22 AT. Chapter 56 follows the blackout in the same year. Earlier dates are preserved in the [legacy branch archive](LEGACY_BRANCH_ARCHIVE.md).
+- **Final assault chronology (resolved).** The Voidsmen stay in the North in Year 20 AT. The former desert offensive is retired. Ait-Aman falls in Chapter 50, and the sequence through Chapter 62 happens in Year 22 AT.
 - **Off-Screen Logistics (Ajax & Elowen):** The exact mechanics of Ajax's post-Moon wanderer phase and Elowen's machine reincarnation remain intentionally off-screen. They are fully specified in `world-building/facts.md` and `world-building/timeline/timeline.md` but may never be spelled out in prose to preserve mystique.
 
 ---
 
 ## ✅ Resolved (Authoritative) Answers
+
+- **Viewpoint handoff to Ku:** Myrr’s final chapter ends during their conversation about defending the Northern Villages. Chapter 47 opens on Ku’s response. She witnesses Cassia’s later truce attempt and return and holds the viewpoint through the epilogue. See the [narrative style guide](NARRATIVE_STYLE.md).
 
 - **Moon and Cradle Prime geography.** The military’s public lunar charts hid the small, low Moon for centuries. The Moon shares Earth’s upper atmosphere at the inner reaches of the Van Allen belts. The near-side ring always faces Earth’s core. The separate far-side ring conceals Cradle Prime until the Great Fry opens the shell and exposes Earth below. One slab breaks away with the pyramid still rooted into it. Northern Africa takes the broadest damage, and the Core later captures lunar slabs as floating islands. See [the Moon](../world-building/settings/after-time/moon.md) and [Abortion](../chapters/chapter_15_abortion.md).
 These resolutions come from the canonical project notes and are treated as official for the Forgotten Future universe.
@@ -76,8 +78,8 @@ These resolutions come from the canonical project notes and are treated as offic
 - **Resolution:** Early Core records cover Lem’s returns through its own lab, where attempts to rebuild him caused overgrowth. Those records reflect what the Core had observed. Lem later discovers he can return through any living White Forest tree or grown Wood technology, even without a local shard. See [fabrication, birth, and return](../world-building/facts.md#synodic-fabrication-birth-and-return).
 
 ### 6. Maya's Fate & Ontological Status
-- **Question:** What is the status of Maya after the battle at the Desert base?
-- **Resolution:** Maya is completely dead and unable to reincarnate via Synodic technology. Her signal, along with Rahu and Ajax, briefly appeared on the Aether and then faded, implying natural reincarnation.
+- **Question:** What follows Maya’s sabotage of Ark Prime?
+- **Resolution:** She withdraws into the aether after the sabotage. Rahu’s restoration aboard the Ark was aborted. His fate remains unknown until he returns at Cradle Prime.
 
 ### 7. Anton Drexler's Fate
 - **Question:** What becomes of Anton Drexler after the final confrontation?
@@ -110,7 +112,7 @@ These resolutions come from the canonical project notes and are treated as offic
 
 | Chapters | Work for the rewrite |
 | --- | --- |
-| 23, 29 | Finalize Rahu’s slow-burn field deployment and explain his absence. |
+| 27, 28, 36 | Decide what exact evidence the Gorgon uses in the second Fire City, and what physical clue lets Vector find Lem after the severance. The subsequent reinstall and bridge injury are established. |
 | 27, 32, 36 | Choose consistent terminology for remote detonation. Clarify whose record is shown where the point of view changes. |
 | 34–39 | Confirm whether Northern Sector describes a local part of the Silver Bight, and retain the geographic distinction from Ait-Aman. |
 | 40–45 | Leave the operation names open. Decide Lem’s limited objective and the moment his choice diverges from Myrr’s escalation. |
@@ -122,10 +124,17 @@ The chapter plans specify Cassia for Chapter 34 and Chapters 49–50, Myrr for C
 
 ## Character timeline review
 
+- **Myrr and the hidden founder.** The founder deliberately taught a false account and concealed their identity to keep the Core from tracing the refuge. Nobody knows who the founder was. Lem’s memories reveal a discrepancy to Myrr personally, without exposing the founder or making the Voidsmen collectively reject the Fallacy.
+- **Myrr’s childhood anchor.** Choose a ritual or daily task he learned from the person who took him in. Echo it when he helps displaced city residents. Myrr remembers the evacuation as unrelated to the Moon Cataclysm. His memory does not establish the founder’s identity.
+
+
+- **Iris at Cradle Prime.** Confirm whether Iris gives the order to shoot both Rahu and Lem after the aborted reset. The stasis, Khali’s detonation, and Lem’s immediate Earth restoration belong in the current beats.
+- **Elowen’s biological death.** The story leaves its cause unresolved. She first reaches Cradle Prime as a reincarnated guardian.
+
 ### Author decisions
 
 - **Myrr, Chapters 61–62.** Chapter 62 suggests Myrr as the speaker who speculates about Anton, but leaves his fate after the fall open. Decide whether Ku hears Myrr speak or hears the speculation from someone else.
-- **Lem, Chapters 44 and 58.** Chapter 44 still shows him leading the assault while its rewrite note calls for an objective of his own and leaves Myrr’s escalation to Myrr. Decide what Lem chooses to do at Cradle Zero. Chapter 59 identifies the warning about Elowen and the Capacitor. Chapter 58 still needs Lem’s reason for acting on it and boarding the Ark.
+- **Lem, Chapter 58.** The earlier desert assault is retired. Chapter 59 identifies the warning about Elowen and the Capacitor. Chapter 58 still needs Lem’s reason for acting on it and boarding the Ark.
 - **Ajax, Chapters 55 and 59.** Ajax dies in the swarm and is restored before he defects. Decide who restores him if that information belongs on the page.
 - **Ait-Idar and Ait-Ignan, Chapters 48 and 50.** Chapter 48 names both villages as the source of the bodies on Arlo’s pyre. Chapter 50 destroys both villages. Confirm whether the pyre follows earlier strikes or contains victims from different settlements.
 

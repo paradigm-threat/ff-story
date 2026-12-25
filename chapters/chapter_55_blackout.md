@@ -4,7 +4,7 @@
 **Timeline:** Year 1022 (Year 22 AT - The Surface Climax)
 
 ## Synopsis
-<!-- The duel ended at Ait-Aman before the Ark fell. Maya withdraws after the sabotage. The swarm is a separate threat in this chapter. -->
+<!-- Maya has withdrawn. The Gorgons carry on the breakaway while the Core tries to regain control of the remaining perimeters and feeds. -->
 The false victory dissolves as battlefield wreckage liquefies into silver swarm forms—including high-speed sync-metal craft (Core/liquid metamorphism stays). They hit remaining terrestrial fortifications. The *Obsidian Sledge* is dismantled and driven into gates or perimeters. **Maya does not appear**; Rahu is not in this fight. General Ajax makes a last stand and is destroyed by the swarm (not by a Maya apparition). Remaining defenders flee. The Core cuts the global feed—final digital blackout. The crashed Ark still waits as physical truth beyond the screen.
 
 **Chapter Beats:**
@@ -16,7 +16,7 @@ The false victory dissolves as battlefield wreckage liquefies into silver swarm 
 6. **Ajax's Last Stand:** Ajax defends with kinetic suppressors.
 7. **Ajax Falls:** Swarm overwhelms him; he shatters or burns without a Maya duel partner.
 8. **The Deployment Scatter:** Remaining Core vessels flee.
-9. **The Final Blackout:** Core cuts the global feed.
+9. **The Final Blackout:** The Core cuts the surviving public feed. The Hooting Call still travels among Gorgons through analog resonance. Ku follows reports of lost infrastructure and the caravan’s movement.
 
 **YA Progress:** 9% (86/1000 words)
 **13+ Progress:** 36% (356/1000 words)
@@ -29,6 +29,10 @@ The false victory dissolves as battlefield wreckage liquefies into silver swarm 
 This is the older blackout sequence. The sovereign swarm kills Ajax in the current plan.
 
 ## Draft (YOUNG_ADULT)
+
+TODO (Chapter 55, YA, continuity): Replace legacy Cradle Zero headquarters or battle geography with the Core cities, their perimeters, or remote feeds as appropriate. The Northern group does not travel to the desert during the village battle.
+
+TODO (Chapter 55, YA, continuity): Track what the blackout removes from Ku’s view and what ground reports still establish. Distinguish the clashes at the perimeters from the Gorgons leaving for the Fire City.
 
 > Archived draft (superseded by the current plan). This is the older blackout sequence. The sovereign swarm kills Ajax in the current plan.
 
@@ -44,6 +48,10 @@ Outcome: General Ajax neutralized by a phantom-unit utilizing Rahu’s recovered
 ***
 
 ## Draft (13_PLUS)
+
+TODO (Chapter 55, 13+, continuity): Replace legacy Cradle Zero headquarters or battle geography with the Core cities, their perimeters, or remote feeds as appropriate. The Northern group does not travel to the desert during the village battle.
+
+TODO (Chapter 55, 13+, continuity): Track what the blackout removes from Ku’s view and what ground reports still establish. Distinguish the clashes at the perimeters from the Gorgons leaving for the Fire City.
 
 > Archived draft (superseded by the current plan). This is the older blackout sequence. The sovereign swarm kills Ajax in the current plan.
 

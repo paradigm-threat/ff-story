@@ -1,23 +1,25 @@
 # Chapter 41: Signal
 
-**Setting:** Global Landscapes; The Charred Periphery of **Ait-Aman**
+**Setting:** Charred White Forest approaches
 **Timeline:** Year 1020 (Year 20 AT)
 
 ## Synopsis
-After years of exile, a persistent vision of a golden flame in Lem's dreamscape eventually compels him to travel physically to its source. He refuses to use the painful process of reincarnation or remote-viewing, choosing instead a long pilgrimage on foot. He arrives back at the location of Project Ground Wire outside **Ait-Aman**, finding a landscape of charred ruins and blackened trees—a graveyard of giants left behind by the Core's "Sanitization" strike. There, amidst the ash and skeletal remains, he is intercepted by Myrr and a band of **Voidsmen**, who are stunned to find their old friend has returned.
+After years with the remaining Voidsmen, Myrr encounters Lem near the site where the White Forest burned. Myrr has seen what the Core did to the sanctuary and what the survivors could preserve. Lem can explain what drew him back if he chooses.
 
 **Chapter Beats:**
-3. **The Dreamscape Signal:** One night, deep in his internal archives, Lem spots a familiar golden flame at the end of a long, winding tunnel. It is a persistent resonance that refuses to be ignored.
-4. **The Physical Pilgrimage:** Refusing to endure the agony of a remote-jump or reincarnation, Lem decides to find the source of the flame on foot. He spends days walking towards the destination following markers in his vision.
-7. **The Return to the North:** The journey leads him back to the site of his Project Ground Wire detonation. The area is a graveyard; the lush trees he once tried to protect have been transformed into blackened, skeletal husks against a grey sky. The metal frames of the destroyed striders still lay on the ground.
-10. **The Voidsmen Reunion:** Myrr and his team of **Voidsmen** emerge from the forest having detected his signal in the area. They are very happy to see Lem.
+1. **The Return to the Ruins:** Myrr’s band checks the charred approaches and looks for anyone passing through.
+2. **A Familiar Figure:** Myrr sees Lem approach on foot. He has not tracked him through Core equipment.
+3. **The Golden Flame:** The vision happened during Lem’s exile. It enters Myrr’s chapter only through what Lem tells him.
+4. **The North Reunion:** Myrr learns enough to bring Lem back into contact with the survivors and tell him what has happened in the North.
 
 **YA Progress:** 14% (139/1000 words)
 **13+ Progress:** 23% (232/1000 words)
-**POV:** Lem
+**POV:** Myrr
 
 ***
 ## Draft (YOUNG_ADULT)
+
+TODO (Chapter 41, YA, continuity): Keep Lem’s pilgrimage and the golden flame out of Myrr’s direct viewpoint. Open on the meeting and let Lem report what he chooses.
 
 Persistent golden-resonance signal detected within internal data-archives at T+5 years post-separation. Signal localized at the coordinates of the previous "Project Ground Wire" sector. User-intent: Physical traversal initiated. Traversal method: Walking; avoidance of high-trauma reincarnation or remote-jump protocols. 
 
@@ -28,6 +30,8 @@ Intercepted by a Voidsmen tactical patrol. Unit Myrr identified subject signal a
 Current status: Reunion with Voidsmen command completed at the charred periphery. Subject is operational. Analyzing current mission-parameters in the context of the surviving resistance forces.
 
 ## Draft (13_PLUS)
+
+TODO (Chapter 41, 13+, continuity): Keep Lem’s pilgrimage and the golden flame out of Myrr’s direct viewpoint. Open on the meeting and let Lem report what he chooses.
 
 But the flame was a persistent melody in the dark.
 

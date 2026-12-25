@@ -1,7 +1,7 @@
 # Psionic Knowledge Exchange — TODO
 
-**Status:** Planning note / world-building mechanic to harden across the manuscript.
-**Rationale:** The two transfers Rahu receives are physical. He picks up a piece of Lem. The first is after he destroys the Gorgon body in Chapter 20. The opening on the Moon is not that scene. The drafts are not revised in this pass.
+**Status:** Current continuity for the Fire City memory read and the locket pickup.
+**Rationale:** Rahu accesses a surviving fragment from the first Fire City encounter in Chapters 20–21. He deliberately picks up a separate shard carrying the locket record in Chapter 61.
 **Cross-reference:** Chapter 20, Chapter 61 revised beats, `docs/LOCKET_RETCON.md`.
 
 ## The Mechanic
@@ -12,13 +12,11 @@ The spoken word "Sinotic" in discussion is Synodic.
 
 The opening on the Moon is not this transfer. Technicians there gather Lem's shards as salvage. The first time the story uses the pickup is Chapter 20. What a given shard passes is the knowledge that scene is about. A shard is not a complete download of everything the defeated Synodic ever knew.
 
-## The First Pickup (Chapter 20)
+## The First Fire City Pickup
 
-Chapter 20, inside the Fire City. Lem is in a Gorgon body. Vector orders that Gorgon terminated. Rahu strikes, and the body explodes. In the aftermath he picks up a piece.
+In Chapter 20 Rahu strikes the staring Gorgon and sees it reform as an unexpectedly familiar humanoid Synodic. In Chapter 21 he uses an intact fragment to open the compelled memory channel. He already knows how to read defeated Synodics. What surprises him is the subject and the age of the record. Lem’s account joins the founding of the Fire City to the end of the Moon mission. Rahu suspects an edited memory but follows it back to Lynn and the reset. The forbidden information triggers his remote detonation.
 
-No one expected a transfer. There is no order to stay away from the pieces, because no one knows a touch can pass knowledge. The pickup is still his own choice. It is not the disobedience of a known danger. He does not do this in the opening on the Moon, when Lem's frame shatters in the pyramid.
-
-What that first touch passes is unexpected knowledge. It is not the betrayal he understands at the end. This note does not script the contents, and it does not rewrite Chapter 20 or the Fire City interrogation in Chapter 21.
+On Ark Prime, Cassia restores Rahu and supplies a plausible account of a doctored Gorgon memory. Vector backs that explanation. Rahu cannot directly retrieve the experience from his destroyed body. He takes that explanation into the second Fire City, where the Gorgons make him confront the same history and he detonates again.
 
 ## The Final Battle Symmetry
 
@@ -30,9 +28,9 @@ What that first touch passes is unexpected knowledge. It is not the betrayal he 
 
 ## Lem's Sacrifice Play
 
-Lem is broken into pieces. The record he carries does not cross on the strike. Anton knows a touch can pass knowledge, because it happened in Chapter 20. He orders Rahu to freeze the pieces in stasis and to stay away from them.
+Lem is broken into pieces. The record he carries does not cross on the strike. Anton knows a touch can pass knowledge, because of the first Fire City read. He orders Rahu to freeze the pieces in stasis and to stay away from them.
 
-Rahu disobeys that order. He has to know the truth. The confusion from the first pickup is more than he can keep carrying. He picks up a piece. The shard is still forbidden. He breaks down the way he did at the Fire City, realizes the truth itself is what the programming forbids, and endures it. The remote detonation does not complete. He is emptied, hobbles to a corner, slumps, and is out of the fight. The 1971 order and the religious-war explanation are writer context for that realization. They are not lines he has to speak. See `docs/LOCKET_RETCON.md`.
+Rahu disobeys that order. He has to know the truth. Previous restorations left Rahu without direct access to his earlier bodies’ memories. The locket’s record gives him proof of the specific 1971 command. He picks up a piece. The shard is still forbidden. He breaks down the way he did at the Fire City, realizes the truth itself is what the programming forbids, and endures it. The remote detonation does not complete. He is emptied, hobbles to a corner, slumps, and is out of the fight. The 1971 order and the religious-war explanation are writer context for that realization. They are not lines he has to speak. See `docs/LOCKET_RETCON.md`.
 
 By Chapter 62, Lem has recombined through the tree machinery. That return is still not a scene. He is in the chamber. He does not send the Broadcast. Rahu sends it while fractured, then recombines and falls faint. Anton's fate is untold. His hold on the pyramid is remote.
 

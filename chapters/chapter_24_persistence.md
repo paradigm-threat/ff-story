@@ -1,29 +1,35 @@
 # Chapter 24: Persistence
 
-**Setting:** Cradle Zero Base
+**Setting:** Ark Prime Base
 **Timeline:** Year 1015 (Year 15 AT)
 
 ## Synopsis
-Lem awakens within the clinical confines of Cradle Zero Base, greeted by Cassia. Operating under the assumption that his memories have been purged by his recent "death" during the Monolith engagement, Cassia initiates a "memory fill" procedure to restore his records. Lem chooses to conceal his inherent memory persistence, watching as the Hive's official narrative—supplemented by Rahu's data to bridge gaps the Core lacked—is uploaded into his mind. He learns that while he regenerates with uncanny speed, his crew lags behind in their own reincarnation cycles. Lem realizes the Core is selectively editing his history, starting from his "rescue" by Rahu, and decides to maintain a facade of a loyal, amnesiac soldier.
+Lem awakens within the clinical confines of Ark Prime Base, greeted by Cassia. Operating under the assumption that his memories have been purged by his recent "death" during the Monolith engagement, Cassia initiates a "memory fill" procedure to restore his records. Lem chooses to conceal his inherent memory persistence, watching as the Hive's official narrative—supplemented by Rahu's data to bridge gaps the Core lacked—is uploaded into his mind. He learns that while he regenerates with uncanny speed, his crew lags behind in their own reincarnation cycles. Lem realizes the Core is selectively editing his history, starting from his "rescue" by Rahu, and decides to maintain a facade of a loyal, amnesiac soldier.
+
+**TODO (primary viewpoint, both editions):** Separate Cassia’s review of Lem’s and Rahu’s memories from what she plays into Lem during restoration and mission preparation. Lem’s private reaction and surviving memories must remain beyond her access unless he reveals them.
 
 ## Chapter Beats
-1. **The Second Awakening:** Lem wakes up in a medical bay within Cradle Zero Base. Cassia is there to greet him, her tone professionally warm but observational.
+1. **The Second Awakening:** Lem wakes up in a medical bay within Ark Prime Base. Cassia is there to greet him, her tone professionally warm but observational.
 2. **The Memory Gap assumption:** Cassia treats Lem as if he should have no recollection of her or his previous life, explaining that his recent destruction requires a "memory fill" procedure.
 3. **The Data Restore:** She explains that the procedure will provide him with a complete record of his service with the Core, beginning from the moment they started recording his memories up until his most recent termination.
 4. **Initiating the Procedure:** Lem, sensing the need to play along, allows Cassia to begin the procedure. He braces for the influx of data.
-5. **The Hive's Narrative:** Memories flood back, but Lem notes the curation: the feed starts exactly when he met Rahu and was "freed from alien control." He notices the early footage is actually Rahu’s own memories, used to fill gaps where Core cameras were absent.
+5. **The Hive’s Narrative:** Cassia plays the reconstruction assembled from Core sensors and the surviving parts of Rahu’s records. It starts at the supposed rescue at the first Fire City. The forbidden memory read and Rahu’s detonation are absent.
 6. **Omissions and Questions:** Lem wonders why the Core chose to start there, omitting any records of his original life, mission planning, or the true nature of his first arrival on the Moon.
 7. **The Familiar Stranger:** As the procedure concludes, Cassia immediately shifts her tone, speaking to him with the familiarity expected of someone he now "remembers" as his handler.
 8. **The Solitary Survivor:** Lem asks about his crew; Cassia informs him they are still in the process of reincarnating. She notes that the procedure is much slower for "standard" vessels and is visibly impressed by Lem’s unique ability to regenerate and reintegrate rapidly.
 9. **Victory Report:** She informs him that Phase 1 of the reclamation mission was a success. The Monolith threat is neutralized, and the foundation for new cities is already being laid in the cleared zones.
-10. **The Facade:** Lem decides to keep his natural memory persistence a secret. He allows Cassia to believe the "fill" was his only source of truth, establishing a hidden layer of independence from the Hive's control.
+10. **The Façade:** Cassia sees a cooperative Vessel and has little reason to doubt the fill. Lem lets her think it is his only source of the past. The reader can judge his omissions from the earlier chapters.
 
 **YA Progress:** 33% (328/1000 words)
 **13+ Progress:** 54% (543/1000 words)
-**POV:** Lem
+**POV:** Cassia
 
 ***
 ## Draft (YOUNG_ADULT)
+
+TODO (Chapter 24, YA, continuity): Use Cassia’s clinical playback and the visible signs of Lem’s compliance. Keep the Core’s edited rescue record distinct from Rahu’s private view before his first Fire City detonation.
+
+TODO (Chapter 24, YA, continuity): Distinguish Ark Prime’s compact chamber and briefings from the ground cities built on reclaimed Fire City sites. Any inherited desert-base reference belongs to the older setting.
 
 Consciousness returned in the medical bay of Cradle Zero. Atmospheric sensors recorded a high concentration of ozone and sterilized air. I opened my optical sensors to the standard 5000K lighting of the facility. Cassia was present. Her biometric profile indicated an alert but controlled state.
 
@@ -40,6 +46,10 @@ The upload concluded at 11:30. Cassia’s interaction style shifted immediately.
 Cassia reported that Phase 1 of the reclamation was successful. The Monolith was neutralized. I recorded the information without revealing my knowledge of the omissions in the data stream. I maintained the facade of the amnesiac soldier. I functioned as the Core’s asset while protecting my private data.
 
 ## Draft (13_PLUS)
+
+TODO (Chapter 24, 13+, continuity): Use Cassia’s clinical playback and the visible signs of Lem’s compliance. Keep the Core’s edited rescue record distinct from Rahu’s private view before his first Fire City detonation.
+
+TODO (Chapter 24, 13+, continuity): Distinguish Ark Prime’s compact chamber and briefings from the ground cities built on reclaimed Fire City sites. Any inherited desert-base reference belongs to the older setting.
 The awakening was a systematic restoration of sensory input. First came the sterile, ionized scent of the medical bay, followed by the hum of cooling fans and the rhythmic pulse of a bio-monitor. I opened my eyes to the high-efficiency lighting of Cradle Zero. Cassia was there, her expression a mask of clinical concern.
 
 "Functionality check," she said, her voice devoid of the performative warmth she saved for the public. "Status, Ashwood?"
@@ -83,7 +93,7 @@ I would wait. I would be their perfect soldier, their amnesiac hero. But every m
 - The standard Core procedure for restoring the memories of terminated Vessels.
 - **Narrative Curation:** The specific editing of history to remove all traces of pre-cataclysm life and frame the Core as liberators.
 
-✅ **Cradle Zero Base:**
+✅ **Ark Prime restoration chamber:**
 - The primary medical and reconstruction facility for the Core's Vessel programs.
 
 ✅ **Reintegration Differential:**

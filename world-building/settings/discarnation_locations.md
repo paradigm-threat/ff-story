@@ -7,12 +7,12 @@ Lem's **Sovereign Reincarnation** lets him take root in any living [White Forest
 
 | Location | Event | Status | Connection Type |
 | :--- | :--- | :--- | :--- |
-| **Cradle Zero BT (The Forest Base)** | **Origin:** Where Lem was created in the Before Time and experimented on. His destroyed body grew into an uncontrollable fungi of machinery that had to be contained. He can reincarnate in secret labs deep within the base even after it became a Fire City. | **Deeply Rooted** | Aetheric Fungi / Machine Mycelium |
-| **Cradle Zero AT (The Fire City)** | **First Mission:** Shattered by Rahu's remote detonation (Year 15 AT). | **Connected** | Physical Shards (Gorgon Body) |
+| **Abandoned Earth laboratory** | **First return:** Khali detonates Lem at Cradle Prime. He immediately restores through living Wood in the overgrown Earth ruin. | **Connected** | Living Wood |
+| **Ember Basin Fire City** | **First Fire City encounter:** Rahu strikes Lem’s mixed-element Gorgon frame. He sees Lem reform as a humanoid and later reads his memories. | **Connected** | Material inside the refuge |
 | **Equatorial Dead Zone** | **Second Mission:** Multiple scout deaths during the "Aggressive Expansion" (Year 15 AT). | **Connected** | Dormant Seeds (Wood Vessel) |
 | **The Northern Villages** | Third Mission: Destroyed during the "Ground Wire" intervention (Year 15 AT). | **Connected** | Sprouting Fragments (Wood Vessel) |
 | **The White Forest** | Mission Emissary: Consumed by the Electronic Snake (Year 16 AT). | **Connected** | Spiritual Fragments / Organic Integration |
-| **The Core's Lab (Cradle Prime)** | Final Confrontation: Laboratory incinerated by Anton Drexler's order (Year 20 AT). | **Severed** | **Incinerated** (No remains) |
+| **Cradle Prime and Ark Prime** | **Core chamber sites:** Full-scale restoration infrastructure at Cradle Prime and a compact derivative aboard Ark Prime. | **Restricted** | Compatible chambers for Rahu and Ajax |
 
 ## The Three Paths of Reincarnation
 During the discarnation/dream state, several "lights" or paths manifest to guide a Vessel's consciousness.

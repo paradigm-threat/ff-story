@@ -1,21 +1,17 @@
 # Chapter 19: Fire City
 
-**Setting:** The Ember Basin in **Alkebulan**; Cradle Zero and The Fire City
-**Timeline:** Year 0-15 AT (Summary of the 15-year gap)
+**Setting:** Ember Basin Fire City in Alkebulan
+**Timeline:** Early After Time through Year 15 AT
 
 ## Synopsis
-Lem bridges the fifteen-year gap between the Moon’s fall and his humanoid reincarnation. He recounts his return to **Cradle Zero** in the **Ember Basin**—the site of his creation—and his role as the architect of the Fire City. In the chaos following the Moon Cataclysm, Lem found the Gorgons scattered and broken, unable to act beyond their hard-coded directives. By assuming leadership, Lem helped them construct a fire-resonant utopia in the ruins of a "Silent Forge," fulfilling their innate purpose while losing his own identity in the process.
+Lem and Khali help the freed Gorgons build the Ember Basin Fire City as a refuge. Its fire barrier shields them from Core signals while their binding remains intact. When Lem’s Wood body cannot endure prolonged life in the Fire City, he restores as a mixed-element Gorgon indistinguishable from the others. The refuge grows over the years before Rahu comes to shut it down.
 
 **Chapter Beats:**
-1. **The Gorgon Shift:** Lem figures out how to reincarnate into a Gorgon shell, allowing him to join the project as an equal.
-2. **The Hive Network:** He learns that the Gorgons possess a hive-mind that retains individual personality while being highly networked. They share building instructions across the globe, allowing Fire Cities to appear along the Equatorial zone.
-3. **The Core's Shadow:** He discovers that while it appeared the Gorgons were building the fire city for themselves, in fact they were following the Core's orders. In the AT, the Core had ordered the Gorgons to launch 'attacks' from the Moon, however the programming did not specify an attack. Instead, the orders were simple - "Collect all energy resources". They didn't even specify what to do with the resources, but this was enough for the Core to convince the Earth leaders that they were being invaded by 'aliens'. 
-4. **Subroutine Logic:** Thus the Gorgons continued following orders in the most logical way possible - by combining the collected resources into a final location. However, Lem noticed they seemed lost and angry, unable to organize and work together beyond what their subroutines allowed. 
-5. **Gorgon Language:** Lem learns the Gorgon language which is a trimmed version of english with only necessary words and all vowels removed. It sounded like a high speed metalic rattling sound when spoken. Lem realizes that allthough the Gorgons could have made their own language by now, subroutines forbid it, so instead they made English as efficient as possible for themselves while obeying the original rules. 
-6. **The Natural Leader:** He discovers that while the Gorgons are limited by Core subroutines, he is not. His independence and memory persistence quickly turn him into a leader among the hive. He provided the command authority they were lacking and managed to complete their unspecified order with an additional order - "Collect all energy resources - and build a highly efficient fire city for all Gorgons to live in" **TODO (Lem):** Show why the Builders follow Lem’s ideas as a fellow builder. The Core may describe him as a command authority. Establish what the Gorgons choose to do and avoid making this the start of Lem’s military command.
-7. **The Shielded City:** In the Fire Cities, Lem helps build a barrier that blocks all Core signals, preventing the Core from remote-controlling the Gorgons.
-8. **The Lighting Ceremony:** Lem helps design the architecture of the Gorgon Fire City and is present for the lighting of its primary resonance furnace.
-9. **The Years of Silence:** Many more years pass as Lem lives in the city among his new people, leading up to the moment Rahu eventually enters the city to disable it.
+1. **A Refuge Built Together:** Lem, Khali, and the Gorgons combine their skills to build the Fire City and establish how its inhabitants can obtain energy and shelter.
+2. **The Fire Barrier:** Lem no longer has the Core keys. Their fire barrier blocks the commands the Gorgons would still have to obey if those signals reached them.
+3. **Life inside the Barrier:** Show Lem learning the Gorgons’ language and working alongside them. Use their shared designs where compatible with other Fire Cities.
+4. **A Different Body:** Prolonged heat makes the usual Wood body untenable. Lem restores in a mixed-element Gorgon body. His soul and Wood affinity remain his own, with living Wood persisting in the hybrid body.
+5. **The End of Lem’s Viewpoint:** He enters and lives among the Gorgons in a form no visitor can distinguish from their own. The next chapter opens on Rahu’s approach.
 
 **YA Progress:** 45% (446/1000 words)
 **13+ Progress:** 70% (700/1000 words)
@@ -23,6 +19,8 @@ Lem bridges the fifteen-year gap between the Moon’s fall and his humanoid rein
 
 ***
 ## Draft (YOUNG_ADULT)
+
+TODO (Chapter 19, YA, continuity): Keep the founding a joint effort after the captives are freed. Let the barrier block commands without changing the keys. Account for the years in the refuge and keep the Gorgon body distinct from a new soul.
 The primary thermal signal in the Ember Basin originated from Cradle Zero. This facility was the site of the original Ituri forest before its transition to a desert environment. While the base was decommissioned, the Fire City was constructed forty-eight kilometers to the east at the site of a dormant industrial forge. I spent fifteen years in a non-humanoid state. During this interval, my consciousness was distributed across the aetheric network. I monitored the destabilization and subsequent reorganization of local ecosystems. My processing was integrated with the behavioral outputs of the wild Gorgon population.
 
 Data indicates that global biological survival rates dropped to 25-35% in the five years following the Cataclysm. This period, designated the "After Time," was characterized by a lack of functional technology and resource scarcity. By Year 15 AT, biological indicators showed a recovery in most sectors, though areas surrounding Fire Cities remained ecologically inactive. Human populations moved to higher altitudes in response to rising sea levels. These groups monitored the vertical construction of the Fire City’s primary spires.
@@ -36,6 +34,8 @@ My frame was not restricted by these organizational subroutines. I observed the 
 I assumed a leadership role within the Gorgon population. By projecting my consciousness into a Gorgon-class frame, I facilitated the construction process. I modified their primary operational directive: "Collect all energy resources" was expanded to include the construction of a high-efficiency Fire City for Gorgon habitation. We established an aetheric interference dome to block incoming Core signals. For fifteen years, I prioritized my role as the facility architect. My human identity and designation were archived. This operational status remained constant until the intrusion of the Fire Vessel unit.
 
 ## Draft (13_PLUS)
+
+TODO (Chapter 19, 13+, continuity): Keep the founding a joint effort after the captives are freed. Let the barrier block commands without changing the keys. Account for the years in the refuge and keep the Gorgon body distinct from a new soul.
 The resonance at the end of the fragment-path was a low, ancient thrum that called me home. It was Cradle Zero, the desert oasis in the heart of the Ember Basin where the roots of my mechanical life had first taken hold. The base was a tomb now, a skeleton of twisted steel and cold stone half-buried by the shifting red sands where the Ituri jungle once breathed. The Core had cast it aside like a broken tool, but in the shadow of that graveyard, only fifty miles to the east, a miracle had begun to rise in the ruins of the Silent Forge.
 
 The Fire City. A golden fortress of light that defied the gloom of the ash-choked sky.

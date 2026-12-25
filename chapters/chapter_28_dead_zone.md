@@ -4,7 +4,7 @@
 **Timeline:** Year 1015 (Year 15 AT)
 
 ## Synopsis
-Lost in the silence of the Equatorial Dead Zone, Lem struggles to survive without the guidance of the Core or the protection of Rahu. He discovers a critical weakness: his frame requires sunlight to function, a dependency he never noticed while living in the light-drenched environments of the Core or the resonant heat of the Fire City. After a day of desperate survival, the fall of night triggers a total system shutdown. In this state, Lem experiences a vivid, troubling dream of the Second Fire City, realizing his complicity in the Core's destruction. He is eventually found and rescued by Vector, who returns him to a world that has already replaced him.
+Lem leaves the Fire City in the Wood body he grew after the Gorgons guided him back from detonation. The old Core controls stayed with the destroyed frame. Outside the barrier he struggles without light. Vector physically recaptures him, and the Core installs new control subroutines and forbidden-memory traps.
 
 **Chapter Beats:**
 1. **The Silence of the Sands:** Lem wakes up in the middle of a purple-sand desert. For the first time, he is truly alone—no Rahu, no Cassia, no Core.
@@ -12,15 +12,19 @@ Lost in the silence of the Equatorial Dead Zone, Lem struggles to survive withou
 3. **The Beggar for Light:** He spends the day chasing stray rays of sunlight through the heavy storm clouds, barely keeping his systems online.
 4. **The Cold Shutdown:** As night falls, the absolute lack of light and thermal input triggers a forced sleep. He collapses into the dunes. TODO: Do not write the lines yet. When Lem's own frame fails for lack of sunlight, Khali goes dark with him. She is in his Aether-drive, so the limit is his energy. It is not a city grid and not the Core signal block. Do not call this the first time she has been absent.
 5. **The Long Dream:** In his shutdown, Lem returns to the Second Fire City in his mind. He dreams he is the King of the Gorgons, viewing the Core as the invaders.
-6. **The Arrival of Vector:** The dream is shattered by the arrival of Vector in a clinical rescue craft. Vector's disdain for Lem's "biological flaws" is absolute.
-7. **The Crystalline Bloom:** As they fly back to Cradle Zero, Lem sees that the Core has already built a new mega-city on the site of the Second Fire City. The past is being paved over with crystalline logic.
+6. **Vector Recaptures Lem:** Vector finds Lem physically while Lem’s new body has no Core tether. The Core presents the capture as a rescue. TODO: Establish what lets Vector locate him without a working Core implant.
+7. **Control Restored:** After Vector takes him back, the Core reconnects Lem and installs fresh subroutines and forbidden-memory traps. His original memories remain intact. The new controls will trigger when Myrr reaches the protected record in Chapter 36.
 
 **YA Progress:** 44% (441/1000 words)
 **13+ Progress:** 80% (800/1000 words)
-**POV:** Lem
+**POV:** Cassia (recapture report)
 
 ***
 ## Draft (YOUNG_ADULT)
+
+TODO (Chapter 28, YA, continuity): Keep the body Lem grew in the Fire City free of the old controls until Vector physically recaptures him. Distinguish the Core’s rescue report and reinstalling the controls from any claims about what Lem privately thought in the wilderness.
+
+TODO (Chapter 28, YA, continuity): Distinguish Ark Prime’s compact chamber and briefings from the ground cities built on reclaimed Fire City sites. Any inherited desert-base reference belongs to the older setting.
 
 The acoustic environment of the Equatorial Dead Zone was characterized by a lack of Hive-standard frequency emissions. My sensors recorded only the wind velocity over the purple sand dunes. I was operating without a connection to the Core network. My thermal and communication links to Rahu and Cassia were inactive. External conditions consisted of atmospheric static.
 
@@ -39,6 +43,10 @@ A high-intensity light source activated my optical sensors. A Core rescue vessel
 Vector moved my frame into the transport. During the ascent, I observed the site of the former Fire City. In the seventy-two hours of my absence, the Core had completed a crystalline mega-city on the ruins. The previous technological signatures had been replaced by standard Core architecture. The environment had been fully integrated into the Core’s urban network.
 
 ## Draft (13_PLUS)
+
+TODO (Chapter 28, 13+, continuity): Keep the body Lem grew in the Fire City free of the old controls until Vector physically recaptures him. Distinguish the Core’s rescue report and reinstalling the controls from any claims about what Lem privately thought in the wilderness.
+
+TODO (Chapter 28, 13+, continuity): Distinguish Ark Prime’s compact chamber and briefings from the ground cities built on reclaimed Fire City sites. Any inherited desert-base reference belongs to the older setting.
 The wilderness was not empty; it was simply indifferent. 
 
 I returned to consciousness in a landscape of purple dust and static-charged wind. The Sky-Maw had spat me out, and the transport that had been my cage was now a streak of fire on the horizon. For the first time since my rebirth in Cradle Zero, the Thinking-Link was silent. There was no Rahu to anchor my thoughts, no Cassia to categorize my experiences. There was only the desert.

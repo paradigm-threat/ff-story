@@ -4,6 +4,10 @@
 
 This appendix contains the detailed background, history, and lore records mentioned during Lem's aetheric transitions.
 
+## The Earth laboratories and the five Vessels
+
+Other scientists developed self-assembling Synodic matter. Elowen Vane developed the egg that lets a compatible reincarnating soul supply the blueprint and initiate the body’s energy. Five labs produced Lem, Rahu, Lynn, Ajax, and Vector. The Core took the technology into its secret lunar program and used Synodic labor to build Cradle Prime while withholding that work from Elowen.
+
 ## Archival Record: The Prophetess (Late 20th Century)
 In the late 20th century, The Core had Selene (Lynn) visit specific locations to create a strategic religious spread. As Selene, Lynn played the part of a reincarnated Spirit, winning over skeptics through perceived benevolence. She spoke of a coming apocalypse but insisted the only way to prepare was spiritually.
 
@@ -16,8 +20,8 @@ In 1971, Rahu was embedded within the Apollo crews as a humanoid asset. He belie
 ## Archival Record: The Betrayal & The Reclamation
 Unknown even to Rahu, his "mission" was a cover; his optical and sensory feeds were being used by the Technocratic Core to plan for the removal of the indigenous Selenites. When Rahu discovered he was a pawn and attempted to expose them, the Core triggered the remote Reclamation Protocol, shattering his body into millions of metal shards on the lunar surface.
 
-## Archival Record: The Far Side (Cradle Alpha)
-Rahu remanifested at the Far Side base, Cradle Alpha. From this advantageous position, Rahu stalled the Core's plans for decades, as they could neither control the remote base nor remove him without risking primary lunar infrastructure.
+## Archival Record: The Far Side (Cradle Prime)
+Rahu remanifested through the heat and chamber conditions at Cradle Prime. From this advantageous position, Rahu stalled the Core's plans for decades, as they could neither control the remote base nor remove him without risking primary lunar infrastructure.
 
 ## Archival Record: Strategic Sabotage
 Lynn realized early on that the Core was building a global trap. She identified the Lunar Capacitor as the primary control node for the eventual global "Reset." Her return to the mission was not an act of service, but the first step in a multi-decade plan to sabotage the Synodic resonance before it could solidify.

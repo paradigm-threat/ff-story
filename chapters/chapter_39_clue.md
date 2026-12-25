@@ -4,23 +4,25 @@
 **Timeline:** Year 1015 (Year 15 AT)
 
 ## Synopsis
-Confronted by suspicious **Voidsmen** soldiers at the edge of the burning White Forest, Lem is saved by a wounded Myrr. Myrr provides a critical revelation: the Core is hunting Arlo as the catalyst of the "Maya Effect." Myrr identifies Lem as an unwitting tool used by the Core to locate and sanitize the "Maya Cult"—the Wuxan-based resistance—believing Arlo to be the new Prophet whose influence could destabilize the entire Hive network. He urges Lem to reach Arlo first to prevent his capture. Despite the urgency, a fellow soldier points out that the Core likely struck **Ait-Aman** long ago. Disillusioned and refusing to be a pawn any longer, Lem ignores the warning and vanishes into the wilderness alone.
+Myrr reaches the forest perimeter still injured and stops his survivors from harming Lem. He suspects the Core used Lem’s mission to find Ait-Aman and asks him to help warn Arlo. Lem refuses to commit. Myrr stays with his survivors and has no immediate means of striking the Core.
 
 **Chapter Beats:**
-2. **The Armed Watch:** As Lem stands by the crashed transport at the forest's edge, a squad of **Voidsmen** soldiers emerges from the shimmering foliage. They are armed with pulse-rifles and look at Lem's new analog frame with deep suspicion. They debate whether to eliminate him, as he has witnessed their secret evacuation route.
-5. **Myrr’s Advocacy:** Myrr appears, his face bandaged and his steps heavy from the previous mission's injuries. He orders the soldiers to stand down. He then explains that they are moving to a new sanctuary. While the others blame Lem for the sanitization strike and the ultimatum he delivered, Myrr defends him, identifying Lem as an unwitting tool of the Core.
+2. **The Armed Watch:** Myrr’s group finds Lem near the crashed ground transport. They guard its perimeter and question how he got there. They do not carry the route to the farther refuge.
+5. **The Survivors’ Leader:** Myrr arrives still injured and tells the armed survivors to stand down. He takes responsibility for those who remained after the evacuation. Their desire for vengeance does not give him a viable means of attacking the Core.
 8. **The Clue:** Myrr tells Lem he must continue the investigation into the Maya signal in **Ait-Aman**, both physically and in his dreamscape. Myrr is convinced the Core sent Lem to that village specifically for some purpose. He deduced that the Core identified Arlo as the strategic key to the Maya Cult and is waiting for him to become a martyr.
-11. **Urgency:** He's afraid the Core may have already initiated a Sanitization protocol in **Ait-Aman** and that Lem must act urgently if he is to intervene to prevent Arlo's capture. A fellow **Voidsman** reminds Myrr that the Core probably acted on that village already, long before Lem arrived at White Forest, and there probably isn't anything to be done about it now.
+11. **The Northern Choice:** Myrr fears Ait-Aman may be next. He asks Lem to help investigate and warn the villages. The survivors can scout and protect people on the ground; they cannot reach the Core’s airborne command.
 12. **The Molecular Dissolve:** As they speak, Myrr’s team activates a recovery protocol on the crashed transport. The vehicle doesn't blow up; it dissolves into a stream of silver fragments that flow into the root systems of the nearby trees, physically merging with the forest's bulk.
 13. **The Departure:** Lem refuses to promise anything. He remains silent as Myrr’s team informs Myrr that their window for evacuation is closing. They board a silent vehicle and vanish into the northern shadows, leaving Lem alone.
-14. **The Great Refusal:** Despite the urgency of the revelation and the stirrings of the Khali in his mind, Lem is consumed by a cold exhaustion. He decides he is done being a pawn for both the Core and the resistance. He ignores the clue about Arlo and wanders deeper into the untouched forest, seeking isolation from humanity.
+14. **The Great Refusal:** Myrr hears no promise from Lem and watches him leave. He can only infer why. He keeps his own band together near the surviving villages.
 
 **YA Progress:** 21% (214/1000 words)
 **13+ Progress:** 55% (547/1000 words)
-**POV:** Lem
+**POV:** Myrr
 
 ***
 ## Draft (YOUNG_ADULT)
+
+TODO (Chapter 39, YA, continuity): Keep the meeting in Myrr’s viewpoint. Connect his injury and new responsibility for the remaining Voidsmen to Lem’s refusal to commit.
 
 Subject intercepted at the White Forest perimeter by a Voidsmen tactical squad. Unit composition: human-biologicals equipped with pulse-rifles. Group debate initiated regarding subject elimination due to unauthorized knowledge of evacuation routes. Subject frame identified as a potential Hive beacon.
 
@@ -35,6 +37,8 @@ Recovery protocol initiated on the crashed transport vehicle. Molecular dissolut
 Voidsmen evacuation completed via silent-propulsion craft. Subject declined to engage with the resistance mission. Subject remains in the Northern sector. Navigation subroutines (Arlo-intercept) suppressed by user-intent. Subject moved into the deep-forest sector to maximize signal-shielding and avoid secondary detection.
 
 ## Draft (13_PLUS)
+
+TODO (Chapter 39, 13+, continuity): Keep the meeting in Myrr’s viewpoint. Connect his injury and new responsibility for the remaining Voidsmen to Lem’s refusal to commit.
 
 The keepers of the forest emerged from the shimmering foliage like sentries—**Voidsmen**, their glowing lances leveled at my heart. Their voices were a low, grim debate over my existence. To them, my new, crystal-woven frame was a breach of their silence—a witness to their flight who could not be trusted.
 

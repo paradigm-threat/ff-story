@@ -7,7 +7,7 @@
 
 A raid on Cradle Prime — the lunar base — with **no exit strategy**. Even in the best case (breach, seize the base, capture remaining Broadcast infrastructure), the allies lack the resources to hold it indefinitely against the Core's remaining arsenals. It is a one-way pressure play, not a conquest.
 
-**Trigger:** Telemetry from independent Gorgons on Cradle Alpha reveals Drexler preparing the Archive Reset — a total memory-wipe of the human collective. The surface war is won, but the war for memory is not.
+**Trigger:** Telemetry from independent Gorgons at Cradle Prime reveals Drexler preparing the Archive Reset — a total memory-wipe of the human collective. The surface war is won, but the war for memory is not.
 
 ## Living Cast at This Point
 

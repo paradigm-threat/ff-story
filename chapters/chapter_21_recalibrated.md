@@ -1,33 +1,31 @@
 # Chapter 21: Recalibrated
 
-**Setting:** Cradle Zero / The Fire City, then the flight to the Archipelago
+**Setting:** Ember Basin Fire City
 **Timeline:** Year 1015 (Year 15 AT)
 
-**Rationale:** The Fire City floor is where Rahu reads Lem's moon record, loses the hero story, and comes apart. Vector takes the squad. The collapse is not named. Khali answers only from Lynn's plan. The flight and the rebuilt Lunar Capacitor stay, under Vector's command.
+**Rationale:** The first Fire City ends in a Core-triggered remote detonation after Rahu reads the forbidden Moon record. The 1971 order remains a separate event, proved by the locket later.
 
 ## Synopsis
-Lem has just reformed into his humanoid Wood Vessel on the Fire City floor. Vector puts him in stasis. Rahu opens a channel and compels Lem to answer like a machine under orders. The record shows Maya with Lem, and the clocks disagree: Lem's says the cataclysm was fifteen years ago, Rahu's says Year 1015. Rahu can hold that. He accepts that he was Earth's enemy and that Maya was on a mission to stop him. He stays an investigating officer until he asks, without that guard, why she tried to destroy the Earth, and why she made the Great Fry and the reset. Lem cannot answer. Khali, the SI Lynn named in Africa, comes forward and speaks of Lynn in the third person. She does not say remote detonation. She tells him Lynn tried to destroy the solar system so it could begin again within a few decades; that Rahu had wanted to beat the Core by force and Lynn had believed nothing could; that they would seize any resistance and come out stronger, and that truth would be boobytrapped; that the only way Lynn saw was to destroy every planet. The Great Fry was the first hot strike from the Moon. The quakes would have torn the Earth apart. Rahu reached the column and aborted it. As she widens the debrief he comes apart, falls, and burns. Lem is snapped out of stasis. Vector and the other Synodic soldiers seize him, put him in a container on a transport, and are afraid of him. Rahu is not on the flight. From the ascent Lem sees the rebuilt Lunar Capacitor.
+Rahu recognizes the reformed Gorgon as a humanoid Synodic and opens its memory through a surviving fragment. Lem remembers helping establish the Fire City soon after the Moon mission, although the Core told Rahu the cities were ancient. Rahu suspects tampering. He follows the memory back to the Moon, where Lem and Lynn appear together in events that contradict the Core’s account of Rahu saving Earth from the Witch Maya. Rahu’s exposure to the forbidden record triggers a breakdown and remote detonation. Vector takes custody of Lem, and the next chapter opens with Cassia on Ark Prime.
 
-## Chapter Beats
-1. **The Reformed Wood:** Lem is humanoid again on the scorched floor. Rahu's lead suit is cracked and melted. Vector stands over Lem.
-2. **Stasis:** Vector classifies Lem as a drift vessel, absent from the archives, and puts him in stasis for transport.
-3. **The Compelled Channel:** Rahu opens a channel into the stasis. He speaks to Lem. Lem must answer, flat, the way a machine answers an officer. Lem can see Rahu and, later, hear Khali, because the link is inside him.
-4. **The Two Clocks:** The record shows Maya with Lem. Lem's clock says the cataclysm was fifteen years ago. Rahu's says Year 1015. Rahu holds. The false hero story strips away. He accepts that he was Earth's enemy, and that Maya was on a mission to stop him. Maya is Lynn's stolen public name.
-5. **The Unguarded Question:** Until this question he is careful and methodical. He asks, out of the inability to understand, why she tried to destroy the Earth, and why she made the Great Fry and the reset.
-6. **Khali Answers:** Lem cannot answer in his own words. The compulsion still requires a reply. Khali comes forward. Lynn named her in Africa, before the book. She speaks of Lynn in the third person. She does not say remote detonation. That record was purged from her store before the mission.
-7. **Lynn's Plan:** Khali says Lynn tried to destroy the solar system so it could begin again, and that Lynn believed life would return within a few decades. Rahu's feud with her, before the book, was this plan. He held that the future could be secured by defeating the Core militarily. She held that nothing could defeat the Core. They would hijack any resistance and come out stronger. Truth would be boobytrapped. The only way she saw to erase Synodic technology, and the Core's hold on it, was to destroy every planet in a great reset.
-8. **The First Strike:** She got as far as the first strike. A hot force from the Moon hit part of the Earth. That is the Great Fry. The quakes would have continued until the Earth came apart. Rahu reached the column and aborted it. She starts to widen the debrief.
-9. **The Collapse:** Rahu comes apart. He falls and burns. The page does not call this a remote detonation. The blast snaps Lem out of stasis. **TODO (Lem):** Make Rahu’s collapse a consequence of contact with the forbidden record. Lem is under compulsion and does not choose to fire a memory weapon. Keep Vector’s subsequent fear as his interpretation and leave the collapse unnamed.
-10. **The Container:** Vector and the other Synodic soldiers seize Lem and put him in a container on a transport. They are afraid of him, and unsettled by whatever came out of him and destroyed Rahu. Rahu does not plead for Cassia and is not on the flight. Vector commands the haul.
-11. **The Archipelago Flight:** They ascend toward a floating island of the Archipelago, moon chunks orbiting the Primary Chunk.
-12. **The Rebuilt Lunar Capacitor:** Lem sees the sky. The Core has nearly restored the circular Moon, replacing missing rock with metal to rebuild the Lunar Capacitor.
+**Chapter Beats:**
+1. **An Unexpected Synodic:** The humanoid frame and its fragments look familiar to Rahu. Vector places Lem in stasis. Rahu already knows how to read the memories of a defeated Synodic and chooses to look.
+2. **The City Is Too Young:** Rahu sees Lem and Khali build the refuge with the Gorgons. Its founding is only years after the Moon mission. The Core taught Rahu that the Fire Cities were much older. He suspects a doctored or incomplete record and follows the sequence back to its beginning.
+3. **The Same Moon Mission:** The Fire City memory starts as a direct consequence of the Moon mission Rahu was taught to remember as his victory over the aliens and Maya. This record places Lem inside Lynn’s operation and suggests Maya is the person he once knew as Lynn. Keep Rahu’s inference separate from what Lem intended.
+4. **The Unguarded Question:** Rahu’s inquiry shifts from checking a suspect record to asking why Lynn tried to reset the system. Khali answers from what survived in her own store. She has no record of the 1971 detonation order.
+5. **Forbidden History:** The intact record triggers the Core’s booby trap. Rahu suffers a mental breakdown, collapses, and remote-detonates. His curiosity brought him to the memory. Lem is restrained and has not chosen to attack him with it.
+6. **End of Rahu’s Viewpoint:** End the chapter at the detonation. Vector’s recovery of Lem and the transfer of both cases to Ark Prime reach readers through Cassia’s intake.
 
 **YA Progress:** 47% (469/1000 words)
 **13+ Progress:** 52% (524/1000 words)
-**POV:** Lem
+**POV:** Rahu
 
 ***
 ## Draft (YOUNG_ADULT)
+
+TODO (Chapter 21, YA, continuity): Replace the unnamed-collapse cue with an actual remote detonation triggered by the forbidden Moon record. Keep Rahu skeptical throughout the read. Leave Cassia’s restoration and the explanation of the incident to Chapter 22.
+
+TODO (Chapter 21, YA, continuity): Begin with Rahu facing the humanoid Lem after the strike. Rahu reads Lem’s Moon record in this chapter. Keep the transport off page until Cassia opens Chapter 22 on Ark Prime.
 
 My Wood Vessel frame completed reintegration on the scorched floor. Rahu's lead containment suit was cracked and fused to his chassis. Vector stood over me. He found no archive entry for my designation. He classified me as a drift vessel and engaged a stasis field.
 
@@ -48,6 +46,10 @@ Vector and the other Synodic soldiers took hold of me and placed me in a contain
 The transport climbed toward the Archipelago, a set of lunar fragments in orbit around the Primary Chunk. From that altitude the Moon was a closed circle. Sections lost in the cataclysm had been replaced with industrial metal and aetheric panels. The Lunar Capacitor had been rebuilt to a functional state.
 
 ## Draft (13_PLUS)
+
+TODO (Chapter 21, 13+, continuity): Replace the unnamed-collapse cue with an actual remote detonation triggered by the forbidden Moon record. Keep Rahu skeptical throughout the read. Leave Cassia’s restoration and the explanation of the incident to Chapter 22.
+
+TODO (Chapter 21, 13+, continuity): Begin with Rahu facing the humanoid Lem after the strike. Rahu reads Lem’s Moon record in this chapter. Keep the transport off page until Cassia opens Chapter 22 on Ark Prime.
 
 I was the Wood Vessel again, kneeling on stone that still held the heat of the blast. Rahu's lead suit hung off him in cracked plates. Vector looked down at me the way a clerk looks at a form that should not exist.
 
@@ -83,6 +85,6 @@ We rose toward the Archipelago, pieces of the Moon hung in orbit around the Prim
 
 ## Revision Notes (13_PLUS)
 - **Rationale:** Restores the Fire City interrogation in place of Rahu overriding Vector and pleading for a trip to Cassia.
-- The collapse is shown as a fall and a burning. It is not named.
+- **Current beat:** Rahu collapses and remote-detonates after opening the forbidden memory. His later explanation of the event comes from Cassia and Vector.
 - Vector commands the haul. Rahu is absent from the flight.
 - The rebuilt Moon remains the last image, so chapter 22 still opens on the Archipelago.

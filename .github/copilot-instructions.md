@@ -70,16 +70,18 @@ The `chapters/` directory contains chapter **planning documents**, not finished 
 ### Character Status Matrix
 Track the location, physical state, and alignment of major characters across timelines:
 
-**The Four Vessels (Before Time → After Time):**
+**The Five Original Vessels (Before Time → After Time):**
 1. **Lem (Wood)** - Hidden in suburban anonymity until the Cataclysm reveals his nature; aligns with humanity afterward.
 2. **Rahu (Fire)** - Always in physical form; exiled to the Moon after defection, broadcasts warnings that are twisted into propaganda. Recognizes Lynn in the pyramid; enraged by her collaboration with the Core.
 3. **Lynn (Water)** - Publicly worshiped as Maya, privately self-identifies as Lynn, vilified as Maya after the Fry; initiates solar system reset via Lunar Capacitor (Chapter 15) after being embedded as a Core soldier.
 4. **Ajax (Earth)** - Believes he is a human general; obedience shatters during Cataclysm, becomes Year 15 AT wanderer seeking purpose.
 
+5. **Vector (Metal)** - Elowen’s original Metal Vessel. His single soul can direct more than one matching body.
+
 **Key Humans:**
-- **Dr. Elowen Vane:** Lead Core scientist and the only true Archivist. She died of natural causes in the early AT and entered a specialized artificial Synodic body. Detached from Core politics, she silently gathered unredacted records until the end of the story, when she gives them to Lem to broadcast.
-- **Maya:** The silent, unstable "witch" form of the original Water Vessel (Lynn). She never talks and does not communicate via language or pulses; she exists as a force of elemental dismantling. After defeating Rahu at the desert base (Cradle Zero), her form crystallizes and shatters. She is never seen again.
-- **The Maya Match:** A technical mnemonic and handshake sequence Lem uses for the final broadcast. It is a signature, not a message from Maya herself.
+- **Dr. Elowen Vane:** Inventor of the Synodic egg. Her cause of death is unknown. She reaches Cradle Prime as a restricted reincarnated guardian. She extracts the raw locket signal; Rahu sends the final Broadcast.
+- **Maya:** Arlo and Khali recombine through Lem. Maya fights Rahu at Ait-Aman, reforms aboard Ark Prime, and interrupts Rahu’s restoration. The hijacked city feed carries her orders to the Gorgons.
+- **The final Broadcast:** Rahu sends the unredacted record and original keys after the final Pyramid fight.
 - **Commander Dr. Iris Novak** - Chief Science Officer; Core operative embedded in military hierarchy; high authority below Lynn and Ajax; often seen with one of them.
 
 **Organizations:**
@@ -92,10 +94,10 @@ See [OUTSTANDING_QUESTIONS.md](../OUTSTANDING_QUESTIONS.md) for the active list 
 - [x] **Lynn's Capacitor Role & Agency:** She intended a total solar system reset. The Great Fry is the first hot strike, begun when she enters the column. Rahu's entry aborts the rest. Her spirit is gone, but the SI she named (**Khali**, short for Khalida) remains in Lem's Aether-Drive. In story docs, say SI, not AI. See [docs/TERMINOLOGY_SI.md](docs/TERMINOLOGY_SI.md).
 - [x] **Ajax's Consciousness Model:** He was shaken at the Moon but later recaptured and reset by the Core. He remains a loyal commander in Year 15 AT.
 - [x] **Rahu's Physical Form:** Rebuilt and reset by the Core after several years in stasis. He now leads missions to reclaim the "Fire Cities."
-- [x] **Dr. Vane's Status:** Surviving with the Core (Archivists). She was coerced into creating the Metal Vessels for "peaceful" reconstruction.
-- [x] **Metal Vessel Status:** Shared-consciousness units, physically powerful but lacking individual spirits.
-- [x] **Core Survival:** Evacuated to a safe Earth location before the Fry; later moved headquarters to the shielded Lunar Pyramid.
-- [x] **Location Disambiguation:** **Base Alpha** is deprecated. The terrestrial Core base is **Cradle Zero**. The enemy lunar base (and first contact site) is **Cradle Prime**.
+- [x] **Dr. Vane’s status:** Her human work was in the Earth labs. She enters Cradle Prime after her death and reincarnation as its caretaker.
+- [x] **Metal Vessel status:** Vector is the original Metal Vessel. One soul can control multiple matching bodies.
+- [x] **Core survival:** The Core secretly built the Lunar Pyramid. Later its mobile Ark Prime directs the ground cities remotely.
+- [x] **Location disambiguation:** Cradle Prime is the Lunar Pyramid. Ark Prime is the flying stronghold later armed as the Iron Pillar. Fire Cities are energy settlements. The early Earth laboratory is abandoned.
 - [x] **Archivist Evolution:** The transition from Core to Archivists occurs rapidly (Year 1 AT). Their technology is "alien" (Synodic-grown), not traditional human industrial design.
 - [x] **The Selenites' Fate:** They are gone from the story entirely. Following the 1971 betrayal, they removed all traces of their paths; nobody knows where they went.
 - [x] **The Lunar Capacitor's Blueprint:** Discovered not by Vane, but by Core scientists monitoring machine growth on the Moon's Far Side via remote subroutines.

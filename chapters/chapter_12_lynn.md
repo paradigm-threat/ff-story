@@ -7,9 +7,9 @@
 The mission team reaches the heart of the lunar pyramid, where General Ajax confronts Rahu. The situation escalates into a battle as Rahu reveals the Core's deception, leading to the destruction of Ajax and the shocking discovery that another being of light has been hidden among the human ranks.
 
 **Chapter Beats:**
-1. **The Inner Nexus:** Ajax leads the mission team into the pyramid's heart. Rahu stands bathed in a column of light. Lem, concealed in a standard military jumpsuit, follows close behind the unit.
+1. **The Inner Nexus:** Ajax takes the mission team into Cradle Prime. Under Lynn’s remote direction, Lem stays with the crew and witnesses the confrontation with Rahu. He has no independent fighting role.
 2. **The Ultimatum:** General Ajax demands Rahu’s immediate surrender, calling for the cessation of hostilities.
-3. **The Core Refusal:** Rahu refuses to cede control of "Cradle Alpha" to the Core Technocracy, challenging their right to the lunar facility.
+3. **The Core Refusal:** Rahu refuses to cede control of "Cradle Prime" to the Core Technocracy, challenging their right to the lunar facility.
 4. **The People's Mandate:** Ajax rebuffs Rahu, stating he speaks not for the Core, but for a unified Earth government and the billions demanding an end to the "alien" invasion. He demands a full military occupation of the outpost.
 5. **The Staged Revelation:** Rahu’s fire-signature flares in anger. He declares the invasion is a staged performance orchestrated by the Core itself to seize global power.
 6. **The Soldier's Grief:** A mission soldier breaks rank, screaming that his family’s death from the Monolith strikes was no "staged attack." Iris Novak silences the outburst with sharp authority.

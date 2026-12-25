@@ -6,7 +6,9 @@
 **TODO:** Do not open the Glass Locket in this chapter. The grain stays sealed. Elowen may know what it is. She does not pull the signal here. Her death and the record are Chapter 61, and that chapter follows `docs/LOCKET_RETCON.md`: she pulls the raw signal during a break and does not decode it first. Her capacitor intervention here uses only the access she already holds.
 
 ## Synopsis
-In the heart of the Lunar Pyramid, Lem and the defected General Ajax engage in a brutal elemental confrontation with Rahu and the unwavering Vector. Vector engages Ajax in a mirror-duel of tactical mastery, pinning the general long enough for Rahu to deliver a killing blow. General Ajax is incinerated in a flash of purple light alongside Vector, whose loyalty remains absolute until the instant of his vaporisation. As Lem stands alone against the absolute power of the Void, Dr. Elowen Vane — already in the Synodic body she built for herself — seizes the Lunar Capacitor with the access she already holds and begins to dump its charge into the Moon's crust. The Glass Locket is still sealed. She does not decrypt it.
+In the heart of the Lunar Pyramid, Lem and the defected General Ajax engage in a brutal elemental confrontation with Rahu and the unwavering Vector. Vector engages Ajax in a mirror-duel of tactical mastery, pinning the general long enough for Rahu to deliver a killing blow. General Ajax is incinerated in a flash of purple light alongside Vector, whose loyalty remains absolute until the instant of his vaporisation. As Lem stands alone against the absolute power of the Void, Dr. Elowen Vane — already in her restricted Synodic guardian body — seizes the Lunar Capacitor with the access she already holds and begins to dump its charge into the Moon's crust. The Glass Locket is still sealed. She does not decrypt it.
+
+**TODO (primary viewpoint, both editions):** Show the Hub battle and Elowen’s intervention from Ku’s position in the chamber. She can track the intact Glass Locket and what the fighters actually do.
 
 **Chapter Beats:**
 1. **The Battle of the Hub:** A violent collision of elemental fields. Ajax and Lem coordinate to ground Rahu’s cold thermal strikes, while Vector leads a detachment of high-tier Metal Vessels in a perfect defensive phalanx. **TODO (Lem):** Keep Lem’s work defensive and physically specific. Decide what he can brace, ground, or keep open for other people in the chamber, and let the defense fail at the scale of Rahu’s pulse. Combat between the other Vessels is a separate track.
@@ -20,11 +22,13 @@ In the heart of the Lunar Pyramid, Lem and the defected General Ajax engage in a
 
 **YA Progress:** 8% (80/1000 words)
 **13+ Progress:** 32% (316/1000 words)
-**POV:** Lem
+**POV:** Ku
 
 ***
 
 ## Draft (YOUNG_ADULT)
+
+TODO (Chapter 60, YA, continuity): Elowen first arrived at Cradle Prime after her death and reincarnation as its restricted guardian. Keep her cause of death open. Her caretaker access, the separate locket extraction, and Rahu’s final Broadcast govern the ending.
 
 Combat Report: Ajax vs. Rahu/Vector. The vault is saturated with high-intensity radiation ($10^{12}$ Hz resonance).
 
@@ -37,6 +41,8 @@ Dr. Vane status: Capacitor intervention in progress. She bridges the Lunar Capac
 ***
 
 ## Draft (13_PLUS)
+
+TODO (Chapter 60, 13+, continuity): Elowen first arrived at Cradle Prime after her death and reincarnation as its restricted guardian. Keep her cause of death open. Her caretaker access, the separate locket extraction, and Rahu’s final Broadcast govern the ending.
 
 The final confrontation in the Hub was a study in elemental extremes. Ajax and I operated in a defensive sync-state, attempting to ground the nihilistic output of the new Rahu. The Pyramid’s structural integrity was being tested by the mass thermal discharge. Vector, the Core's ultimate loyalist, coordinated the Metal Vessel detachment with a surgical precision that made a mockery of our bravery.
 

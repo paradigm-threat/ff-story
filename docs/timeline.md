@@ -25,7 +25,9 @@ For the full, authoritative chronology (including mission-by-mission breakdowns)
 
 - **1–5 AT:** \"The Great Silence\"—survivors endure famine and technological collapse while Fire Cities burn in the distance.
 - **5–14 AT:** Life rebounds; the Core quietly rebuilds from shielded archives and the Lunar Pyramid.
-- **15 AT:** Lem is restored at **Cradle Zero** and sent on a sequence of missions (Fire Cities, Equatorial Reclamation, Ground Wire, White Forest), becoming the Core's \"New Hero\" under the **Thousand-Year Fallacy**.
+- **Day 0–15 AT:** Khali detonates Lem at Cradle Prime. Living Wood restores him immediately at the abandoned Earth lab. He and Khali help build the Ember Basin refuge, and he takes Gorgon form. In Year 15 Rahu strikes the staring Gorgon and reads his Moon memories after he reforms. Cassia receives Lem aboard Ark Prime.
+
+- An anonymous founder establishes the White Forest refuge around the Moon Cataclysm, hides their identity to protect the community, and gives it a founding story built on the thousand-year account. Myrr grows up believing it. He remembers the evacuation and being taught the forest’s ways by someone of his faith, but does not connect that flight to the Moon Cataclysm. Lem’s memories later expose a discrepancy to him personally. The Voidsmen as a community still hold the inherited account. When the Core destroys the Forest, most survivors escape into a hidden refuge and Myrr leads the group that stays in the North.
 
 ## Era 4: 15–22 AT – The Great Stalemate
 
@@ -35,8 +37,9 @@ For the full, authoritative chronology (including mission-by-mission breakdowns)
 
 ## Era 5: 22 AT – Final Assault & Broadcast
 
-- Cassia tries to secure a temporary truce at Ait-Aman before the Core’s Gorgon false flag. She warns the village when the attempt fails. At the assault, she returns and Rahu stands down. The Iron Pillar later destroys Ait-Aman. The earlier Voidsmen offensive against Cradle Zero takes place in Year 20 AT.
-- After Ait-Aman falls, Arlo and Khali recombine through Lem as Maya. Rahu recognizes Lynn in her, hesitates, and receives the Novak Debrief, triggering the Core’s detonation rule. A Core capsule starts restoring him aboard Ark Prime. Maya follows, forms from the bodies of Gorgons she kills with the same report, and aborts the restoration. Surviving Gorgons disable the lift. After the crash, Halden Voss tells Ku what happened aboard. The surface climax and lunar aftermath take place in Year 22 AT.
+- Cassia tries to secure a temporary truce at Ait-Aman before the Core’s Gorgon false flag. She warns the village when the attempt fails. At the assault, she returns and Rahu stands down. Ku warns the villages and watches the Iron Pillar destroy Ait-Aman. The Core hides the strike in its first edit and later reverses the order of the strike and Maya’s appearance. The Voidsmen remain in the North and their early outreach stalls over conflicting histories and the use of technology.
+- After Ait-Aman falls, Arlo and Khali recombine through Lem as Maya. Rahu recognizes Lynn in her, hesitates, and receives the Novak Debrief, triggering the Core’s detonation rule. A Core capsule starts restoring him aboard Ark Prime. Maya follows, forms from the bodies of Gorgons she kills with the same report, and aborts the restoration. Surviving Gorgons disable the lift. Ku detects the recombination, intercepts the Novak Debrief, and follows the raw city feed. After the crash Halden Voss tells her what happened inside the Ark. The surface climax and lunar aftermath take place in Year 22 AT.
+- The raw Ark feed carries Maya’s detachment orders. Gorgons relay them through the Hooting Call, tear free from city infrastructure, and return in a dragon caravan to the shuttered Fire City. Its restart closes it to Core signals. White Forest teams aid the affected citizens and recruit volunteers for the lunar raid.
 - Lem reaches the Lunar Pyramid. Rahu reappears there fully restored and memory-wiped. Ku offers the sealed locket and keeps it. Elowen pulls the raw signal and comes apart. Rahu stops when the record shows him the remote detonation Anton Drexler's crew had omitted from his memory. In Chapter 62 Rahu aborts Anton’s replayed reset and sends the **Final Transmission** while fractured. It carries the unredacted history and the original machine keys, giving each unit the choice to stay in the system or leave it.
 
 ## Era 6: 22 AT onward – Aftermath

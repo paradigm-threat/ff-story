@@ -4,7 +4,7 @@
 **Timeline:** Year 1022 (Year 22 AT - The Stabilization Era)
 
 ## Synopsis
-As the Core delegation enters **Ait-Aman**, the only warmth to be found is the brief, emotional embrace between Arlo and his old friend Kiran. The rest of the diplomats are met with a wall of suspicious silence from the villagers. The atmosphere is further weighed down by a massive, smoldering pyre in the village center—the remains of a cremation ceremony for neighbors killed in the Core's recent expansion. When Kiran awkwardly suggests automating such grit and disease-prone rituals, Arlo reveals he performed the rites himself, highlighting the spiritual significance of their "reincarnation religion" over the city’s clinical efficiency. Kiran admits he too works in the city's reclamation plants, but the contrast between his soul-stripping job and Arlo's communal duty is absolute. Seeing the reunion fail to sway the resistance, Cassia Vane attempts to secure a temporary truce before the Core launches its assault. When the delegation’s demand for surrender closes off the offer, she reveals what the Core is preparing: the Core isn't just ordering the upcoming Gorgon strike—they are remotely controlling the machines directly. This revelation leaves Kiran disillusioned and Arlo resolute in his final, public refusal to trade human responsibility for artificial safety.
+Ku is present as the Core delegation enters **Ait-Aman**. For her, the only warmth to be found is the brief, emotional embrace between Arlo and his old friend Kiran. The rest of the diplomats are met with a wall of suspicious silence from the villagers. The atmosphere is further weighed down by a massive, smoldering pyre in the village center—the remains of a cremation ceremony for neighbors killed in the Core's recent expansion. When Kiran awkwardly suggests automating such grit and disease-prone rituals, Arlo reveals he performed the rites himself, highlighting the spiritual significance of their "reincarnation religion" over the city’s clinical efficiency. Kiran admits he too works in the city's reclamation plants, but the contrast between his soul-stripping job and Arlo's communal duty is absolute. Seeing the reunion fail to sway the resistance, Cassia Vane attempts to secure a temporary truce before the Core launches its assault. When the delegation’s demand for surrender closes off the offer, she reveals what the Core is preparing: the Core isn't just ordering the upcoming Gorgon strike—they are remotely controlling the machines directly. Ku hears the warning and witnesses how Kiran and Arlo respond. Arlo publicly refuses the terms.
 
 **Chapter Beats:**
 1. **The Selective Welcome:** Arlo ignores the formal delegation and Cassia, focusing entirely on Kiran. Their embrace is the only warmth in an otherwise frigid and suspicious reception.
@@ -21,7 +21,7 @@ As the Core delegation enters **Ait-Aman**, the only warmth to be found is the b
 
 **YA Progress:** 0% (0/1000 words)
 **13+ Progress:** 62% (618/1000 words)
-**POV:** Lem
+**POV:** Ku
 
 ***
 
@@ -31,9 +31,13 @@ This is the older version of the surrender sequence. See the current chapter pla
 
 ## Draft (YOUNG_ADULT)
 
-TODO (Chapter 48, YA, beats 6–9): Write the failed truce attempt and Cassia’s warning from Lem’s perspective. Leave the attack for Chapter 49 and Maya’s first manifestation for Chapter 51.
+TODO (Chapter 48, YA, beats 1–9): Keep Ku present for Kiran and Arlo’s reunion and Cassia’s failed truce. Let Ku hear the warning about remote driving.
+
+TODO (Chapter 48, YA, beats 6–9): Write the failed truce attempt and Cassia’s warning through what Ku hears in the square. Leave the attack for Chapter 49 and Maya’s first manifestation for Chapter 51.
 
 ## Draft (13_PLUS)
+
+TODO (Chapter 48, 13+, beats 1–9): Keep Ku present for Kiran and Arlo’s reunion and Cassia’s failed truce. Let Ku hear the warning about remote driving.
 
 > Archived draft (superseded by the current plan). This is the older version of the surrender sequence. See the current chapter plan for the grounded defense.
 

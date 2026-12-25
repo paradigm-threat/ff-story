@@ -48,4 +48,4 @@ TODO (Chapter 56, 13+, beats 1–6): Write Ku and Lem entering the wreck, findin
 
 <!-- TODO: Add a technical sidebar or explanation of how the equipment/nature here functions. -->
 
-✅ **Fire Cities Restoration:** The independent Gorgons' first act of sovereignty is to restart their elemental energy centers.
+✅ **The Fire City:** The Gorgon caravan heads to the shuttered Fire City during the collapse. Its restart is confirmed during Ku’s return from the wreck in Chapter 57.

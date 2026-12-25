@@ -27,6 +27,8 @@ This document details the Gorgon civilization—the metallic fire-aligned mechan
 
 After the ground duel at Ait-Aman, Maya sends the Novak Debrief to enslaved Gorgons aboard Ark Prime. The Core’s forbidden-record response kills the recipients permanently and breaks their bodies into particles. Maya forms aboard using those remains. She then uses Lynn’s original keys to direct the surviving Gorgons, who revolt and disable the Core lift propulsors. See [Maya Effect and the Original Reset](../facts.md#maya-effect-and-the-original-reset).
 
+Maya’s hijacked city feed carries her original detachment orders. Gorgons that receive them extend the signal through the Hooting Call, deep resonance that carries analog data as a voice. It reaches Gorgons fused to infrastructure or cut off from ordinary reception. In the Great Exit they free one another, leaving human systems damaged, and a dragon caravan moves to the shuttered Fire City. The returning Gorgons restart it beyond Core signal control.
+
 ## Physical Form & Anatomy
 
 ### Appearance
@@ -121,7 +123,7 @@ Gorgons are primarily designed to interface with mechanical systems. Their most 
 Gorgons have established two primary civilizations:
 
 #### 1. The Fire Cities (Earth-Based)
-**Cradle Zero** and other Fire Cities serve as Gorgon population centers in the After Time.
+The Ember Basin refuge and the other Fire Cities become Gorgon population centers in the After Time.
 
 **Structure & Organization**
 - **Population**: Anywhere from 200-5,000 Gorgons per Fire City, depending on the city's energy output.
@@ -227,7 +229,7 @@ When a Gorgon is damaged, cornered, or experiences prolonged control violation:
 
 ## Notable Gorgon Settlements & Figures
 
-### Cradle Zero's Gorgon Population
+### The Ember Basin Gorgons
 The primary Fire City hosts approximately 3,000 Gorgons who manage the city's infrastructure and defend against external threats.
 
 **Notable Areas**

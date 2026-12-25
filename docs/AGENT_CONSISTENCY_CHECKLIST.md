@@ -167,7 +167,7 @@ Before committing substantial narrative or lore changes, quickly verify:
   - [ ] Chapter `**Timeline:**` headers agree with the master timeline.
 
 - **Structure**
-  - [ ] `chapters/INDEX.md` still lists exactly 55 chapters in correct order.
+  - [ ] `chapters/INDEX.md` still lists exactly 62 chapters in correct order.
   - [ ] `PLAN_YOUNG_ADULT.md` and `PLAN_13_PLUS.md` match the chapter index.
 
 - **Lore & Characters**
@@ -199,7 +199,8 @@ If any item fails, either fix it immediately or leave a **clear note** in `OUTST
 
 - **Place names**
   - Verify place names against `world-building/geography/geography.md`:
-    - **Cradle Zero** (Desert Base / Fire City).
+    - **Ember Basin Fire City** and **the abandoned Earth laboratory** are surface sites.
+    - **Ark Prime** is the mobile command island, later refitted as the Iron Pillar.
     - **Cradle Prime** (Lunar Pyramid).
     - **Ait-Aman** (The Water Village, High Enclave).
     - **The White Forest** (Silver Bight).
@@ -263,7 +264,7 @@ If any item fails, either fix it immediately or leave a **clear note** in `OUTST
 ## 12. POV & Narrative Voice
 
 - **One viewpoint per chapter**
-  - Follow the [primary viewpoint map](NARRATIVE_STYLE_OPEN.md). The book uses limited third person and moves from Lem to Rahu, Cassia, Myrr, and Ku.
+  - Follow the [narrative style guide](NARRATIVE_STYLE.md) and [chapter viewpoint map](NARRATIVE_STYLE_OPEN.md). Use limited third person. The order of introduction is Lem, Rahu, Cassia, Myrr, and Ku. The handoff to Ku falls during her conversation with Myrr across Chapters 46–47. Ku holds the viewpoint through the epilogue.
   - Keep each account within what that chapter’s viewpoint character can perceive, recall, think, or learn through testimony. Use the viewpoint map for the memory playback exception.
 
 - **Human consciousness, not software**
@@ -323,7 +324,7 @@ If any item fails, either fix it immediately or leave a **clear note** in `OUTST
 
 - **Shared constraints (both versions)**
   - [ ] No "galaxies" (solar system only).
-  - [ ] Lem's POV only.
+  - [ ] The editions share the primary story’s viewpoint plan. Archived drafts retain their original viewpoints.
   - [ ] Plot beats identical between versions.
   - [ ] Lore facts identical between versions.
 
@@ -358,7 +359,7 @@ Before committing substantial narrative or lore changes, verify:
   - [ ] Mission dates in `world-building/missions.md` match chapter timelines.
 
 - **Structure**
-  - [ ] `chapters/INDEX.md` still lists exactly 55 chapters in correct order.
+  - [ ] `chapters/INDEX.md` still lists exactly 62 chapters in correct order.
   - [ ] `PLAN_YOUNG_ADULT.md` and `PLAN_13_PLUS.md` match the chapter index.
   - [ ] All chapter file links are valid (no broken markdown links).
 
@@ -375,7 +376,7 @@ Before committing substantial narrative or lore changes, verify:
   - [ ] Edition-specific terminology is correct (reincarnation vs Restoration).
 
 - **POV & Style**
-  - [ ] Narrative is Lem's POV only (no other character perspectives).
+  - [ ] The primary book follows the five-viewpoint map. Ku holds the viewpoint from Chapter 47 through the epilogue.
   - [ ] Lem thinks like a human (no "subroutines" or "processors").
   - [ ] Style matches `docs/writing-strategies.md` and `manuscript/STYLE_GUIDE.md`.
 

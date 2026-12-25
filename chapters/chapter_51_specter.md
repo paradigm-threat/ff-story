@@ -7,20 +7,20 @@
 
 ## Synopsis
 <!-- Rationale: Rahu stood down after Cassia (Ch 49); Maya’s revenge is the first time he fights again. First Maya sighting on the ground. -->
-After **Ait-Aman** is destroyed, **Rahu is still on the field but not fighting**—stunned since Cassia’s return—with much of the Core army held off to the side. Ku’s viewpoint continues from the blast. Lem reincarnates in a nearby tree and tells Ku and the crew that **Arlo and Khali have recombined through Lem as Maya**. As he is saying it, they see Maya appear for the first time—forming out of the technology the Core uses to build its machines. Multiple Mayas attack. One engages Rahu on the ground. He survives repeated blows, raises his burning sword, and hesitates when its light reveals Lynn’s likeness. He says **Lynn**. Maya uses the opening to send him the complete Novak Debrief from the Gorgons’ hidden archive as a raw analog signal. The Core’s forbidden-record enforcement triggers his detonation before he can make sense of the report. A Core capsule aboard Ark Prime immediately tracks Rahu’s spirit in the aether and starts restoring him. Maya senses him aboard and turns toward the island to continue her pursuit. Ku sees the remaining apparitions look up toward the island and disperse into particles. In the silence that follows, the Core army is defeated and running. **Ark Prime still floats** overhead. The protagonists have no idea what to do next and prepare to evacuate. (Anton never understood the Maya phenomenon; that confusion reaches the page later only when captured **Dr. Halden Voss** recounts Anton’s Ark rant to Ku—not from Anton’s mind.)
+After **Ait-Aman** is destroyed, Ku reports that the Core feed left out the strike. Lem returns in a nearby tree. Ku detects an enormous aetheric signature as Arlo and Khali recombine through Lem. Maya forms from fallen Synodic machinery. Rahu recognizes Lynn in her and hesitates. Ku intercepts the complete analog Novak Debrief as Maya transmits it to Rahu. His body detonates. A capsule aboard Ark Prime immediately begins restoring Rahu. Maya senses him and turns toward the island. Ku sees the apparitions disperse. A second Core edit puts footage of Maya before the strike.
 
 **Chapter Beats:**
 1. **After the Last Village:** Ait-Aman is ash. Cassia, Lem, and Arlo are gone from the square. Ku holds the channel.
 2. **Rahu Standing Down:** Rahu remains in the field but has not resumed combat since Cassia stunned him. Core army waits aside.
 3. **Tree Return:** Lem reincarnates in a nearby tree. Ku and the crew see him whole again.
-4. **Arlo and Khali → Maya:** Lem explains that Arlo, Lynn’s reincarnation, and Khali, who carries Lynn’s surviving memories, recombine through him as Maya.
-5. **First Sighting:** Mid-speech, Maya appears, forming out of Core machine-building tech. This is the first place Maya is seen.
+4. **Ku Reads the Recombination:** From her lookout Ku detects and reports the immense aetheric signature as Arlo, Lynn’s reincarnation, and Khali, who carries Lynn’s memories, recombine through Lem. The resonance is large enough to register on working aetheric monitoring equipment. Ku separates what she detects from anything Lem can later confirm.
+5. **First Sighting:** Fallen Synodic machinery breaks apart and reforms as Maya while Ku reports the resonance. Multiple apparitions form.
 6. **Multiplicity:** Multiple Mayas attack the field.
-7. **Recognition and the Novak Debrief:** Rahu withstands Maya’s blows. He raises the burning sword and hesitates when it lights her face. He recognizes Lynn and says her name. Maya sends the entire Gorgon-preserved report as a raw analog signal. Rahu begins to register its contents as the Core’s suppression rule takes effect inside his own system. He detonates on the ground before he can respond.
+7. **Recognition and the Novak Debrief:** Rahu recognizes Lynn in the light of his sword and hesitates. Maya transmits the complete analog Novak Debrief directly to him. Ku intercepts the high-frequency transmission and can read the record. When Rahu remote-detonates, she recognizes the Core’s known practice of trapping classified records.
 8. **Vanishing:** The Core’s automated reincarnation capsule aboard Ark Prime tracks Rahu’s spirit through the aether and begins reconstructing him. Maya senses his presence there and follows. Ku sees the other apparitions look up at the island and disperse. The capsule and Maya’s reason for looking up remain outside Ku’s knowledge until after the crash.
-9. **Silence and Flight:** Core army breaks and runs. Ark Prime still hangs in the sky. Protagonists prepare to evacuate—no plan yet for the island.
+9. **The Second Core Edit:** The Core claims to air the missing footage. Its edit shows Maya in unidentified ruins before the Ark fires, reversing the order to justify the sanitization. Ku knows the strike came first. On the ground the Core army breaks and runs. The Ark is still aloft and the resistance prepares to evacuate.
 
-**TODO (beats 4–8, the local replay):** Give Ku a visible sign that nearby Synodic machines remember the original event when the aetheric wind reaches them. Keep Lem’s tree return separate from Maya’s manifestations: Arlo and Khali recombine through Lem. Maya manifests through Core fabrication machinery. That exceptional use of a builder is what the Core thought impossible. Keep the replay local. The original reset’s reach remains unique. Establish how Ku can hear Rahu say Lynn or learn what he said, what she can witness of his delayed reaction, and how readers later learn what Maya transmitted. Chapter 53 supplies the evidence for the capsule and her pursuit. Establish how Maya obtains the Gorgons’ analog copy. The Glass Locket carries the separate record used in Chapter 61.
+**TODO (beats 4–9, both editions):** Show Ku discovering the recombination through aetheric monitoring, with Lem still the means through which Arlo and Khali combine. Establish how Ku can hear Rahu name Lynn. Let the original chronology establish what the second Core edit reverses. Keep the Ark capsule outside Ku’s knowledge until Halden’s account. The [Novak Debrief](../world-building/facts.md#maya-effect-and-the-original-reset) and Glass Locket remain different records.
 
 **YA Progress:** 0% (0/1000 words)
 **13+ Progress:** 0% (0/1000 words)
@@ -34,11 +34,11 @@ The current plan starts at Ait-Aman. Arlo and Khali recombine through Lem, and M
 
 ## Draft (YOUNG_ADULT)
 
-TODO (Chapter 51, YA, beats 4–9): Write Ku’s ground witness of Maya’s first appearances, Rahu’s recognition of Lynn, and the detonation triggered by the raw Novak Debrief. End with the apparitions looking up and dispersing beneath a still-floating Ark Prime. Leave the reason for their glance to Halden’s later testimony.
+TODO (Chapter 51, YA, beats 4–9): Write Ku’s ground witness of Maya’s first appearances, Rahu’s recognition of Lynn, and the detonation triggered by the raw Novak Debrief. Include Ku’s resonance detection and her interception of the report. The Core’s second edit reverses what Ku saw. Leave the reason for their glance to Halden’s later testimony.
 
 ## Draft (13_PLUS)
 
-TODO (Chapter 51, 13+, beats 4–9): Write Ku witnessing the local Maya manifestations and the battle on the ashes of Ait-Aman. Make the sword light and recognition audible or visible to her, carry the report’s lethal consequence through Rahu’s reaction, and end with the apparitions looking toward the still-floating Ark before dispersing.
+TODO (Chapter 51, 13+, beats 4–9): Write Ku witnessing the local Maya manifestations and the battle on the ashes of Ait-Aman. Make the sword light and recognition audible or visible to her, carry the report’s lethal consequence through Rahu’s reaction, and show Ku recognizing the trap from the signal and the detonation. Make the second Core cut legible against the sequence she witnessed.
 
 ## Character Arc (13_PLUS)
 

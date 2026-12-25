@@ -5,28 +5,28 @@
 
 ## Synopsis
 <!-- Rationale: Plan B follows foiled false flag + Cassia already returned (Ch 49). Not “Lem neutralized Rahu.” Anton sanitizes Cassia as ideology leak; his confusion about Maya stays off-page. -->
-The Gorgon false flag has failed: White Forest defense held once Rahu stood down after Cassia’s return. The Core pivots to open threats—villages will be destroyed if **Cassia** does not leave. **Anton** chooses to destroy Cassia anyway: long-term strategy is to erase the village revolution (and with the White Forest sanctuary already burned earlier, finish the anchors of that ideology). Cassia now represents the biggest leak forcing Synodic assets—Gorgons, slaves, even Rahu—toward disobedience. The Core authorizes "Plan B"—total kinetic redaction via the **Iron Pillar** (**Ark Prime**). Ultimatums and angry threats fill the channels. On the Voidsmen closed net, **Ku** refuses to rebroadcast the island’s text but marks each transmission with **"Signal."** After ground tricks are spent, Ku’s last **"Signal."** precedes **Ait-Idar**—the first strike. Later vaporization warnings go in plain speech. Arlo holds a final vigil in **Ait-Aman**. Cassia is already among them (returned in Ch 49); she does not leave. Ku confirms the seven-minute recharge. The "Stoic Trinity"—Lem, Cassia, and Arlo—stand as the island locks and fires. Cassia’s viewpoint ends before the discharge; she does not narrate her own death.
+The Core turns from the failed Gorgon false flag to threats of destruction. From her protected post, Ku works the closed evacuation channel, tracks the seven-minute recharge, and warns each village before the weapon fires. She witnesses the final strike on Ait-Aman. The public city feed jumps from the Gorgon fighting to the destruction and conceals the island and the strike.
 
 **Chapter Beats:**
 1. **Threats After the Foil:** False flag failed. Core sends direct threats: leave Cassia, or the villages burn.
 2. **Anton Sanitizes Cassia:** Off-page choice, on-page result—Plan B includes destroying Cassia with the North. White Forest sanctuary already hit earlier; this finishes villages + the leak.
 3. **Island Pivot:** **Ark Prime** (already watching) opens ultimatums, last warnings, angry threats. Does **not** vaporize a village yet.
-4. **Closed Channel Discipline:** Ku will not relay threat text on the Voidsmen net; each island transmission = **"Signal."**
+4. **Closed Channel Discipline:** Ku tracks the weapon from her lookout and warns the villages on the Voidsmen net. She marks threats with **“Signal”** without relaying the Core’s language.
 5. **Signal → Ground Surprise (1):** After the first Signal, a ground setback. Channel learns Signal means something bad follows. *(Specific surprise TBD; backlog closed.)*
 6. **Signal → Ground Surprise (2):** Second Signal; second ground surprise spends more Core tricks.
 7. **Last Signal / Ait-Idar:** Tricks spent. Ku’s last **"Signal."** **Ait-Idar** erased. Code word retired.
-8. **Cassia Stays:** She already returned (Ch 49). No escape window she will take. She remains with the villagers.
+8. **Cassia Stays:** Ku learns from what she can see or hear on the channel that Cassia is staying in the square. Ku saw Cassia return in Chapter 49.
 9. **The Island Weapon:** Ark Prime as lunar fragment / city-sized scalar cannon.
 10. **Plain Warning / Ait-Ignan:** Ku warns plainly. **Ait-Ignan** glassed; seven-minute recharge confirmed.
 11. **The Vigil of the Square:** Arlo’s stoic stand; Cassia and Lem with him.
 12. **Plain Warning / Lock on Ait-Aman:** Final lock. Zero-conductivity glow.
-13. **The Stoic Trinity:** Lem, Cassia, Arlo. Water boils; metal sings. Cassia’s chapter ends before the beam.
-14. **The Descent of the Iron:** Pillar discharges (seen by others—Ku’s next movement). Village incinerated.
-15. **After the Last Village (bridge):** Ait-Aman gone. **Rahu is on the field but still standing down** (stunned since Cassia), Core army mostly aside. Maya’s revenge lands in Chapter 51.
+13. **The Stoic Trinity:** Ku can see or verify that Lem, Cassia, and Arlo remain in the square. She warns Ait-Aman before the final discharge.
+14. **The Descent of the Iron:** Ku sees the Pillar fire and Ait-Aman burn from her protected position.
+15. **The First Core Edit:** Ku compares the live scene and the city feed. The feed jumps from a Gorgon fight to the devastated village, concealing Ark Prime and leaving the impression of an alien invasion. Ku reports the omission. The ground survivors are in despair when Chapter 51 begins.
 
 **YA Progress:** — (Signal → ground setbacks, then last Signal = first village)
 **13+ Progress:** — (Signal → ground setbacks, then last Signal = first village)
-**POV:** Cassia (stops before the pillar fires)
+**POV:** Ku
 
 ***
 
@@ -35,6 +35,8 @@ The Gorgon false flag has failed: White Forest defense held once Rahu stood down
 This version gives the locket to Myrr. In the current plan, Ku already carries it from Arlo.
 
 ## Draft (YOUNG_ADULT)
+
+TODO (Chapter 50, YA, beats 1–15): Keep the threats, strike timing, warnings, and impact in Ku’s viewpoint. Compare her direct view with the Core’s first edit. Any information about Cassia in the square must reach Ku through observation or the channel.
 
 > Archived draft (superseded by the current plan). This version gives the locket to Myrr. In the current plan, Ku already carries it from Arlo.
 
@@ -83,6 +85,8 @@ The Iron Pillar discharged. White void. My last frame was mud turning to light.
 ***
 
 ## Draft (13_PLUS)
+
+TODO (Chapter 50, 13+, beats 1–15): Keep the threats, strike timing, warnings, and impact in Ku’s viewpoint. Compare her direct view with the Core’s first edit. Any information about Cassia in the square must reach Ku through observation or the channel.
 
 > Archived draft (superseded by the current plan). This version gives the locket to Myrr. In the current plan, Ku already carries it from Arlo.
 

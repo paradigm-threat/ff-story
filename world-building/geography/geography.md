@@ -4,7 +4,7 @@ In the After Time, the geography of the Earth is defined by environmental devast
 
 ## Naming Conventions
 - **No BT Names:** Locations are named based on their physical characteristics, climate, or historical significance in the After Time.
-- **The Core's Grid:** The Core uses technical designations (e.g., "Sector 7", "Cradle Zero") which are gradually entering common parlance.
+- **The Core’s grid:** The Core gives sectors and local infrastructure administrative names. Its leadership directs ground operations from lunar and airborne sites.
 
 ## Global Shifts (The Great Reconstruction)
 The Great Fry and lunar fracture caused catastrophic tectonic shifts. The broadest initial damage covered northern Alkebulan (Before Time northern Africa) coast to coast and reached beyond it into adjacent continents. Some shelves rose and exposed former seabed, some subsided and flooded, and shallow basins lost water. The landscape continued changing after the event.
@@ -27,9 +27,9 @@ The Great Fry and lunar fracture caused catastrophic tectonic shifts. The broade
 
 ### The Ember Basin
 - **Inspiration:** Central Basin of **Alkebulan**.
-- **Element Profile:** Metal: 68% | Earth: 15% | Fire: 17% | Wood: 0% | Water: 0%
+- **Element profile:** Predominantly Metal, Earth, and Fire. Localized living Wood survives in the abandoned laboratory during Lem’s return; the later exposed desert is nearly devoid of it.
 - **Description:** Once a lush jungle, now a vast red-sand desert due to the persistent thermal output of the original "Pillar of Fire."
-- **Key Site:** **Cradle Zero** (The Desert Base) and the **Silent Forge** (Deactivated Fire City). These facilities are dual anchors of the basin, situated approximately 50 miles apart.
+- **Key sites:** The ruined Earth laboratory where Lem first returns, the nearby Ember Basin Fire City he helps build, and the Silent Forge industrial ruins. The Core later reclaims Fire City infrastructure for human settlements.
 
 ### The Great Rift
 - **Inspiration:** Great Rift Area of **Alkebulan**.
@@ -51,9 +51,9 @@ The Core's primary population hubs, situated to consolidate control over the Emb
 - **The Obsidian Gate (Southwest Coast):** The primary maritime hub, situated where the Ember Basin transitions into the Bight's shoreline.
 
 ## Active Fire Cities (Energy Hubs)
-Massive industrial nodes that generate the global smog-cloud via the Pillars of Fire. These are automated "high-heat" zones uninhabitable by humans, serving as the power plants for the planetary grid. **Note:** Aside from the **Silent Forge** (located 50 miles from Cradle Zero), all other active Fire Cities are distributed across the continent at distances of several hundred to a thousand miles from the Ember Basin to avoid thermal saturation.
+The Fire Cities are industrial energy settlements with a Pillar of Fire. Gorgons can live inside their thermal infrastructure. After reclamation, the Core builds human cities around the energy sites and relies on remotely commanded Synodic labor.
 
-- **Cradle Zero (Ember Basin):** The progenitor site, situated in the heart of the central desert.
+- **Ember Basin Fire City:** The desert refuge that Lem, Khali, and the Gorgons build. Certain Core cities later rise on or near reclaimed Fire City sites.
 - **The Salt Pillar (Continental Bridge):** A colossal facility located in the Northern Salt Flats, anchoring the energy grid of the Northern Bridge.
 - **The Steam Spire (Bight Perimeter):** Situated on the high-entropy edge of the **Silver Bight**, where the moisture of the White Forest meets the heat of the desert.
 - **The Rift Furnace (Great Rift):** A string of thermal hubs along the **Great Rift**, siphoning tectonic energy to fuel the southern Hive Cities.

@@ -4,24 +4,22 @@
 **Timeline:** Year Before Time (202X, Late); Day 0 AT (Cataclysm Day)
 
 ## Synopsis
-Following the revelation of Lynn's presence, Lem's consciousness merges with her essence to form a powerful entity of vine and shifting water. This dual presence engages Rahu in a supernatural combat, utilizing a swarm offensive to overwhelm him and leave him neutralized under a final stasis strike.
+Lynn joins with Lem in the Lunar Pyramid. The merged form brings Wood and Water together against Rahu’s Fire and defeats him. Lem experiences the fight from inside the merger. Lynn separates from him before she moves to initiate the reset.
 
 **Chapter Beats:**
-1. **The Discovery of Lynn:** Rahu deduces she has allied with a hidden power and demands Iris explain her presence.
-2. **The Dreamstate Anchor:** Lem's consciousness slips into a dreamstate. He sees the chamber from multiple perspectives and witnesses Lynn’s presence speaking to herself, noting that Lem is anchoring her essence to this physical location.
-3. **The Joining:** Lynn initiates the merging of their two forms. 
-4. **The Merger:** The scattered fragments of her form swarm around Lem, merging with him to create a massive, vine-covered figure.
-5. **The Cleave:** Rahu attacks the figure, slicing it in two. 
-6. **Rapid Regrowth:** The halves reform into two smaller, identical entities.
-7. **The Swarm Offensive:** The entities circle and relentlessly strike Rahu. He slices one down only to see it reform into two smaller figures. The two smaller figures continue to feign attacks, distracting Rahu who tries to slice through them but fails. This allows the one larger remaining entity to time its attack during Rahu's distraction. **TODO (Lem):** Separate Lynn’s agency from Lem’s involuntary role as anchor. Give his Wood contribution a concrete function such as holding the shared form together or keeping an exit open. Decide what he can feel or refuse from the dreamstate instead of making him choose the attacks.
-8. **Neutralization:** The larger figure lands a crushing blow, knocking Rahu to the ground. His internal fire and sword are extinguished. **TODO (Lem):** Find a way to create the opening Iris needs for stasis without treating the crushing blow as Lem’s combat victory. Preserve the transition into Chapter 14 and decide whether Lynn or the Core squad causes Rahu’s physical defeat.
-9. **The Final Stasis:** Iris orders a final "Stasis" strike. The soldiers fire their electric weapons, leaving Rahu fully paralyzed and defeated.
+1. **Lynn Revealed:** The presence guiding Lem becomes apparent. Rahu demands to know why she is there.
+2. **Wood and Water:** Lynn merges with Lem. Their combined affinity gives her a way to withstand Rahu’s fire and defeat him.
+3. **The Witness Inside:** Lem experiences the joined form while Lynn directs it. The joint fight does not extend into a separate duel for Lem.
+4. **The Separation:** Lynn and Lem separate. Lem watches what happens to Rahu and what Lynn does next.
+
 **YA Progress:** 27% (268/1000 words)
 **13+ Progress:** 53% (527/1000 words)
 **POV:** Lem
 
 ***
 ## Draft (YOUNG_ADULT)
+
+TODO (Chapter 13, YA, continuity): Use the Wood and Water advantage only during the merger. Let Lem witness from the joined form and then from his separate body. Keep the later stasis orders in the reset aftermath.
 Rahu directed a verbal query to Iris Novak regarding the Khali’s presence. My consciousness transitioned into a partitioned observation state. I received visual data from multiple localized perspectives within the Nexus. Khali’s signature was active within the chamber. She reported that my physical hardware was serving as a stable anchor for her awareness.
 
 Rahu moved to threaten Iris Novak with his thermal blade. Khali initiated the "Join" protocol. The metallic shards on the floor responded to a magnetic or aetheric pull, converging on my primary frame. The shards integrated with my suit and sensory arrays. My physical dimensions increased as the materials formed a high-density structure. The exterior displayed vine-patterned growth and blue aetheric illumination.
@@ -35,6 +33,8 @@ One unit achieved a direct impact on Rahu’s chestplate. The kinetic force comp
 Iris Novak authorized an immediate stasis-strike. The squad deployed their launchers, successfully immobilizing Rahu within a high-persistence field. The threat was neutralized. My consciousness remained integrated with the expanded aetheric form.
 
 ## Draft (13_PLUS)
+
+TODO (Chapter 13, 13+, continuity): Use the Wood and Water advantage only during the merger. Let Lem witness from the joined form and then from his separate body. Keep the later stasis orders in the reset aftermath.
 
 He turned to Iris, his voice a scream of rage. "Why is she here? Why is she serving them?"
 

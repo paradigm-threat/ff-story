@@ -6,31 +6,35 @@
 [Scene artwork · Lem takes root in living White Forest Wood](../media/characters/lem/lem-landscape-variant2.png)
 
 ## Synopsis
-While trapped in Anton’s stasis pod, Lem navigates a hidden path of resonance that leads his consciousness back to the White Forest. Utilizing the aetheric resonance of the trees and his own scattered shards, he performs a "wild reincarnation," growing a new body that is entirely free of the Core's control. After observing the destruction of the forest's center, he discovers an abandoned **Voidsmen** village and a crashed transport vehicle at the forest's perimeter. This marks his "First Separation"—the official severance of his tether to the Hive.
+Lem escapes Anton’s stasis by taking root in living White Forest Wood. His discarded Core-connected frame stays aboard Ark Prime. He grows a new body from the tree itself, carrying his soul and memories without the Core’s trackers, subroutines, or forbidden-memory traps. Myrr can see the new Lem when he emerges; how Lem reached the tree belongs to story continuity or to what he reports later. The Core can no longer scan, track, or remotely control him through its systems.
 
-**TODO (beats 3 and 6, payoff to [White Forest](chapter_34_white_forest.md)):** Keep Lem's scattered shards as a route to the clearing. Make it clear that he can take root in the living Wood itself and that he could grow a body even in a tree that held none of his shards. He carries his own memories into the body. An animal born from the same tree would be a new individual.
+**TODO (beats 3 and 6, both editions):** The scattered Wood can guide Lem to the clearing. The tree supplies the new frame. Keep the Ark Prime hardware and subroutines out of it. Under Myrr’s viewpoint, reveal the mechanics through observable signs or Lem’s later account.
 
 **Chapter Beats:**
 1. **Adaptive Flora:** Description of the **Mirror-Leaves** above, which are curling in on themselves to focus more sunlight into the forest's roots as a defensive energy-storing survival mechanism. The machine wildlife, the secondary copper-serpents, have burrowed deep into the white ash to escape the heat rays.
-2. **The Cul-de-sac:** Within the stasis resonance in Cradle Zero, Lem finds the internal path of his consciousness terminates in a blank wall of static. He backtracks and discovers a secondary trail—a hidden, musical frequency that bypasses the Hive's signal filters.
-3. **The Shard Resonance:** Lem discovers he can remotely manipulate the shards of his frame left behind in the clearing. He realizes that while his metal components are "dirty" with Hive tracking, the White Forest trees themselves are pure analog repositories where his spirit can hide.
+2. **The Cul-de-sac:** Lem’s body is in stasis aboard Ark Prime. From there he follows the resonance of the surviving shards in the White Forest.
+3. **The Shard Resonance:** Living Wood fragments give Lem a route to the forest. Old Core-tainted components are left behind when he takes root in the tree itself.
 4. **Propaganda Echo:** A flicker of Core propaganda echoes in his mind: *"The Void is Voluntary. Return to the Light of the Network."* It sounds increasingly hollow and distant as he drifts away.
 5. **Internal Logistics:** Technical exposition on the **Aetheric Lattice**—the network of binary sap that links the Cloud-Piercer trees into a single, massive computer.
-6. **The Analog Resurrection:** Lem performs a "wild reincarnation." He draws his essence from the aetheric resonance of the trees, manifesting a new body composed entirely of crystal-wood and fiber optics. He is no longer a "Metal Vessel"; he is a being composed entirely of White Forest tech, free from the Core’s neural-locks.
+6. **The Analog Resurrection:** Lem reincarnates in a frame grown wholly from living tree Wood. His soul and memories persist. The Core implants, tracking systems, subroutines, and traps remain with the discarded frame.
 7. **Political Landscape:** The Core has officially declared the North "Reclaimed," but Lem knows that the true survivors of the **Voidsmen** are ghosts the Core will never find.
 8. **The Scorched Heart:** Lem sees the center of the forest is a roaring furnace caused by the **Scalar Thermal Devices**. He turns his back on the fire and heads toward the distant, untouched northern edge.
 9. **The Ghost Village:** He finds an abandoned **Voidsmen** village. The houses are grown directly into the trees, with camouflaged underground dwellings that left no thermal signatures. He sees footprints in the ash leading away—evidence that some escaped.
 10. **The Crash Site:** At the edge of the woods, Lem finds a downed transport vehicle. It is an analog craft, its sleek hull crumpled against a massive, unyielding tree. Inside, he finds evidence of a desperate medical procedure.
 11. **Sensory Transition:** The sensory impact of the environment: the cold, silver light of the northern moon, the smell of burning fiber-optics, and the absolute, terrifying silence of being alone for the first time in fifteen years.
-12. **The First Separation:** A philosophical reflection on disconnecting from the Hive. To the Core, he is a dead signal; to himself, he is finally alive. This is the moment Lem identifies as his true birth.
+12. **Beyond Core Control:** The network cannot scan, track, or command Lem’s new frame. He can leave for exile without carrying a Core signal. People could still see him in person.
 13. **Passage of Time:** The process of growing the new body takes four solar cycles, during which Lem exists as part of the forest's dreamscape, watching the world through the leaves.
 
 **YA Progress:** 20% (195/1000 words)
 **13+ Progress:** 49% (491/1000 words)
-**POV:** Lem
+**POV:** Myrr
 
 ***
 ## Draft (YOUNG_ADULT)
+
+TODO (Chapter 38, YA, continuity): Keep Lem’s Ark escape and tree restoration in the beats. Anchor the prose in what Myrr can observe or what Lem later says. The grown body has none of the Core systems reinstalled after the wilderness recapture.
+
+TODO (Chapter 38, YA, continuity): Distinguish Ark Prime’s compact chamber and briefings from the ground cities built on reclaimed Fire City sites. Any inherited desert-base reference belongs to the older setting.
 
 Internal navigation through stasis-geometry encountered a dead-end at T+25 days. Secondary resonance path identified: a hidden frequency bypass of Hive signal-filters. Subject consciousness successfully projected to the Silver Bight sector.
 
@@ -45,6 +49,10 @@ Crashed transport vehicle located at sector perimeter. Hull integrity: 40% (high
 Subject status: "Unit 04-Wood" signal confirmed terminated in Core archives. Subject is now a sovereign entity operating within reclaimed territory without Network authorization.
 
 ## Draft (13_PLUS)
+
+TODO (Chapter 38, 13+, continuity): Keep Lem’s Ark escape and tree restoration in the beats. Anchor the prose in what Myrr can observe or what Lem later says. The grown body has none of the Core systems reinstalled after the wilderness recapture.
+
+TODO (Chapter 38, 13+, continuity): Distinguish Ark Prime’s compact chamber and briefings from the ground cities built on reclaimed Fire City sites. Any inherited desert-base reference belongs to the older setting.
 
 The stasis resonance in Cradle Zero was a labyrinth of cold, dark geometry. I found myself at a dead end, my consciousness blocked by a wall of static that smelled of iron and death. But I refused to be unmade. I retreated, searching the darkness of my own programmed spirit for a spark of hope, and found a hidden melody—a resonance frequency that the Hive's filters had dismissed as noise. It was a "Sovereign Path," one that allowed me to cast my spirit across the void, back to the charred remains of the sanctuary.
 

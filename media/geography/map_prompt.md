@@ -21,7 +21,7 @@ Use the landmass of **Alkebulan** as the foundation, but apply "The Great Recons
 **Elemental Flux Overlays (Visual Focus):**
 The map should look like a multi-layered spectral analysis or heat-map showing the saturation of elemental energy (Aetheric Resin):
 1. **Metal (Cyan Neon Aura):** 68% concentration in the **Ember Basin**, and high density along the **Great Rift**.
-2. **Fire (Intense Orange Glow):** 17% concentration in the **Ember Basin** (peaking at Cradle Zero) and pulsing along the **Rift Furnace**.
+2. **Fire (Intense Orange Glow):** 17% concentration in the **Ember Basin** (peaking at Ember Basin Fire City) and pulsing along the **Rift Furnace**.
 3. **Wood (Luminescent Emerald Green):** 40% concentration in the **Silver Bight**, bleeding into the **White Forest**.
 4. **Water (Deep Azure Ripples):** 33% concentration in the **Silver Bight** coastal regions.
 5. **Earth (Deep Ochre Texture):** Distributed across the **Silver Bight** (26%) and **Ember Basin** (15%).
@@ -34,7 +34,7 @@ The map should look like a multi-layered spectral analysis or heat-map showing t
 *   **Megacities (Icon: Cyan Circle):**
     *   **Azure Zenith** (North), **Crystalline Reach** (North), **The Glass Spires** (Northeast), **Iron Meridian** (East), **Radiant Dawn** (East), **The Obsidian Gate** (Southwest Coast).
 *   **Fire Cities (Icon: Orange Flame):**
-    *   **Cradle Zero** (Central), **The Salt Pillar** (North), **The Steam Spire** (Equatorial Coast), **The Rift Furnace** (East), **The Meridian Forge** (East).
+    *   **Ember Basin Fire City** (Central), **The Salt Pillar** (North), **The Steam Spire** (Equatorial Coast), **The Rift Furnace** (East), **The Meridian Forge** (East).
 *   **Villages (Icon: Small Grey Triangle):**
     *   **The Wuxan Pentad** clustered in the **High Enclave**.
 *   **Key Sites (Icon: Yellow Hexagon):**

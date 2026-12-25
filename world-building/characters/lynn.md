@@ -58,6 +58,10 @@ Lynn was the architect of a long-term information resistance. Knowing the Core w
 - **The Stolen Archive:** While the Core focused on the "empty" locket, she hid hacked and stolen Core databases inside its microscopic grain and in other secret locations across the planet. The grain is not a unique secret. It is one fragment of the same forbidden history, and opening that history is lethal. In Chapter 61, Elowen Vane decrypts this fragment and is erased. 
 - **Protecting the Witness:** By framing the locket as a vessel for "spiritual memories," she ensured the villagers would be safe from the Core's automated Sanitization protocols, as the Core viewed the relic as technologically worthless.
 
+### Lynn’s departure and Arlo
+
+Lynn lacks Lem’s ability to restore a Vessel body in the field. She would be captured if she followed the Core’s recovery signals back to a chamber. She abandons her body form, disappears into the aether, and later reincarnates at Ait-Aman as Arlo.
+
 ### 5. The Witch Manifestation (Ait-Aman Ground, then Ark Sabotage)
 Near the story's end, after the Iron Pillar burns Ait-Aman, Lem reincarnates nearby and states that **Arlo and Khali have recombined through Lem as Maya**. Maya then appears for the first time on the ground—forming out of Core machine-building tech. Multiple Mayas attack. Rahu recognizes Lynn in the light of his sword. Maya sends him the Gorgon-preserved Novak Debrief, triggering the Core enforcement that destroys his ground body. The remaining apparitions look toward Ark Prime and disperse.
 - **Ark aftermath:** Maya senses Rahu’s spirit in the Core capsule aboard Ark Prime. She sends the Novak Debrief to enslaved Gorgons aboard and forms from their remains after the Core’s rule kills them. She stops Rahu’s restoration and uses Lynn’s retained keys to direct the surviving Gorgons’ revolt.

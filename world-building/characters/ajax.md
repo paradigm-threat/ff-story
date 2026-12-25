@@ -27,9 +27,11 @@ The Moon Cataclysm was the first event powerful enough to "shake him to the core
 - **Year 15 AT+:** Re-installed as "General Ajax," he now leads the Core's expansionist missions from a distance. Within the **Thousand-Year Fallacy**, he is revered as a holy **Vessel** who fought alongside Rahu in Year 0. He is believed to have been reincarnated in Year 1000 to defend the Hive from the "Duplicate Strike."
 - **The Vessel Identity:** While 85% of citizens view him as the ultimate military hardware, the 15% **Lamenter** minority worships him as a reincarnated earth-spirit. Ajax himself is unaware of his artificial nature, believing his "reincarnation" is a divine right granted by his loyalty to the Core.
 - **The Utopian Conviction:** Ajax is a firm believer in the Archivists' rebranded mission. He views the chaos of the After Time as a failure of discipline and indigenous human culture. He honestly believes that by bringing the world under Core control, he is creating a paradise free from want, pain, and "historical error." To him, the erasure of local culture is a necessary surgical removal of a "disease" that prevents human evolution.
-- **Current Objective:** His current objective is the "liberation" of human settlements from the autonomous machines and the reclamation of **Cradle Zero**. In his mind, every mission is an act of mercy.
+- **Current Objective:** Ajax leads the Core’s reclamation campaigns at the Fire Cities and the cities built over reclaimed sites. He understands those missions as acts of mercy.
 
 ## Elemental Mechanics (Wuxing)
 - **Strengths:** Boundless physical strength, near-indestructibility, and the ability to influence "Metal" (Earth generates Metal).
 - **Weaknesses:** Vulnerable to "Wood" (Wood exhausts Earth). Lem's growth acts as a direct counter to his rigidity.
 - **Signature Ability:** *Tectonic Command* - He can stabilize or collapse structures within a local radius by harmonizing his Aether-Drive with the earth's frequency.
+
+**Restoration through pressure:** Ajax needs a chamber at Cradle Prime or Ark Prime. Pressure is sufficient for his Earth frame, so it is easier to restore than Rahu’s Fire frame.

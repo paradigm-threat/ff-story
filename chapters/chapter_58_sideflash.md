@@ -10,12 +10,12 @@
 In the wake of the Hive's terrestrial collapse, the Voidsman outreach hub still delivers clean water (Wood-Water distillers) to displaced Hive citizens. Peace breaks when lunar Gorgon telemetry shows Anton preparing an Archive Reset. Myrr has been studying the crashed Ark’s Synodic anti-gravity reactors—the first time he has stood inside Core flight plant. He grafts Analog Wood into that damaged plant so the wreck can lift again: scarred, half-dead, a fortress, not a native Wood flyer fleet. Volunteers crew the rebuilt island. Mission 5 launches that single fortress toward Cradle Prime. The surviving Core reactors provide lift. The Wood graft braces and cools the damaged plant.
 
 **Chapter Beats:**
-1. **The Outreach Conversion:** Voidsmen in the open. Wood-Water distillers; grounding/water/shielding tech—not flyers.
+1. **Relief and Recruitment:** Voidsmen keep the water distillers and outreach centers running for displaced Core citizens while volunteers gather for the lunar raid. Ku witnesses the relief and how recruits encounter the White Forest way of life.
 2. **The Analog Fascination:** Refugees touch untreated wood and stone of Voidsman ground machines.
-3. **The Spiritual Void:** Myrr teaches the Wuxan Pentad; names what he still does not understand about Core lift.
+3. **What Myrr Passes On:** Myrr teaches displaced city residents the values and practices he learned when he was taken in by the Forest. Let Ku see how that teaching accompanies food, shelter, and a way to live from the land.
 4. **The Lunar Vision:** Lunar Gorgon dump—Drexler preparing Archive Reset. (Ku sees Lem receive it, or hears the alarm.)
 5. **The Elowen Silence:** Hard-coded; cannot help. Maya/Lynn/Khali remain gone.
-6. **The Rushed Mobilization:** Myrr pivots from water outreach to the wreck. Calls for volunteers to crew the **rebuilt Ark**, not a flyer navy.
+6. **The Rushed Mobilization:** Continue water and relief work while Myrr calls for volunteers. Ark Prime’s fall exposes a working design and surviving lift plant for the first time. This gives the band he kept together a route to the Core stronghold they could never reach from the ground.
 7. **Core-AG Graft:** Myrr salvages the lift reactors that survived the Gorgons’ sabotage and the Ark’s impact. Wood braces the damaged plant and channels ordinary coolant for lunar plasma exposure. The recovered Core machinery provides the limited lift.
 8. **Mission 5 - The Void Assault:** One fortress to the Lunar Pyramid. No permanent hold plan; stop the Reset. **TODO (Lem):** The crew votes and mobilizes without securing Lem’s assent. Carry his refusal through this beat. After the warning that Elowen lives and the Capacitor is about to fire, give him a narrow reason to go that does not imply he volunteers as a fighter or wants to hold the Pyramid.
 9. **The Launch:** The scarred island rises. Surface world watches. Wood flight exists only because Core plant was stolen and regrown.
@@ -32,6 +32,10 @@ This is the older mobilization sequence. In the current plan volunteers launch o
 
 ## Draft (YOUNG_ADULT)
 
+TODO (Chapter 58, YA, continuity): Keep food, aid, and settlement work running while the lunar crew gathers. The repaired Ark is the first means the resistance has to reach the Lunar Pyramid.
+
+TODO (Chapter 58, YA, continuity): Carry the ongoing relief work alongside the lunar mobilization. Keep Ku’s knowledge of the warning, reactor graft, and launch grounded in what she sees or hears.
+
 > Archived draft (superseded by the current plan). This is the older mobilization sequence. In the current plan volunteers launch one rebuilt Ark toward the Lunar Pyramid.
 
 Shipyard status: "Operational Village." Voidsmen have shared "Triple Synthesis" water-resources with Hive refugees.
@@ -47,6 +51,10 @@ Subject profile: The fleet represents the "Last Memory" of the human species. As
 ***
 
 ## Draft (13_PLUS)
+
+TODO (Chapter 58, 13+, continuity): Keep food, aid, and settlement work running while the lunar crew gathers. The repaired Ark is the first means the resistance has to reach the Lunar Pyramid.
+
+TODO (Chapter 58, 13+, continuity): Carry the ongoing relief work alongside the lunar mobilization. Keep Ku’s knowledge of the warning, reactor graft, and launch grounded in what she sees or hears.
 
 > Archived draft (superseded by the current plan). This is the older mobilization sequence. In the current plan volunteers launch one rebuilt Ark toward the Lunar Pyramid.
 
@@ -78,4 +86,4 @@ The Ark lifted through its own dust. The graft creaked where it braced the react
 ✅ **Wood–Core AG graft:** Myrr reverse-engineers crashed Ark Synodic anti-gravity reactors; Analog Wood roots into damaged plant. No native Wood-Water flyer fleet.
 ✅ **Wood-Water grounding:** Distillers, shields, and thermal water channels are native ground technologies. On the rebuilt Ark, the Wood-Water channels serve the surviving Core flight plant.
 ✅ **Wuxan Pentad Integration:** The spiritual and technical framework used by the Voidsmen to master the physical world (Fire, Earth, Metal, Water, Wood).
-✅ **Cradle Alpha Schism:** The state of chaos on the Moon as the Core leadership fractures between those fleeing and those initiating the Reset.
+✅ **Cradle Prime schism:** Conflicting Core responses to the looming lunar reset.

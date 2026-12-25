@@ -1,28 +1,29 @@
 # Character Profile: Dr. Elowen Vane (The Lead Scientist)
 
-**Status:** Machine-Reincarnated / Passive Observer until Chapter 61, then dead. The decryption of the Glass Locket erases her Synodic body.
-**Role:** Sole Architect of the Synanthrope Project
-**Key Discovery:** Wuxing machine growth & Aether-Drive induction at age 25.
-**Informal:** "El" (among peers), typically documented as **E. Vane**.
+**Status:** Reincarnated Synodic guardian at Cradle Prime. Dies after extracting the raw locket signal in Chapter 61.
+**Role:** Inventor of Synodic reincarnation in the early Earth labs.
+**Informal:** “El” among peers and E. Vane in project records.
 
-## Background
-Born in 1922, Dr. Elowen Vane was the only human capable of mastering Wuxing tech. In 1947, she was assigned to a secret military-industrial lab to develop the first Synodic shards (Self-Building Machines) using her breakthrough theories on aetheric resonance.
+## The Earth laboratories
 
-### The 1947 Autonomy
-Vane’s rise to leadership was anomalous for the 1940s. While her male colleagues initially dismissed her integration of "Eastern lore"—specifically Wuxing resonance and causality—as "fairytales and feminine mysticism," she was granted unprecedented autonomy. This was partially a result of her intellect, but also a cynical calculation by project directors; her attractiveness and poise made her the perfect "modern mask" for a project that needed massive political funding and public trust. She used this leverage to protect her research from the more destructive instincts of her peers.
+Elowen’s colleagues developed matter that could assemble itself. They did not know where to store a living blueprint or how the material could execute it. Elowen’s mother had taught her to take the aether seriously, even when scientists dismissed it and other traditions explained the same questions through different ideas about the soul. That teaching gave Elowen a place to look for the blueprint.
 
-### The 1968 Refusal
-In 1968, the four primary Vessels (Lem, Rahu, Lynn, and Ajax) were successfully stabilized. When the Core leadership demanded a fifth "Metal" Vessel to serve as a pure martial enforcer, Vane refused. She believed the Metal element was too dangerous—a frequency of absolute obedience and zero empathy that would inevitably be used to further the Core's agenda of world domination.
+She developed a Synodic egg compatible with a reincarnating soul. The soul carries the design and initiates the flow of energy. The body stores that energy as a capacitor. Five labs specialized in one Wuxing element each, resulting in Lem (Wood), Rahu (Fire), Lynn (Water), Ajax (Earth), and Vector (Metal). The Core later turned Vector into its principal Metal soldier.
+
+## The project the Core hid
+
+The senior Core agents were established before Anton took a principal role. They turned the invention toward a staged alien invasion that they could claim to stop. Under human orders, Synodic labor built Cradle Prime on the Moon. Elowen did not know that the Core built it. The Core instigated the apparent lunar crisis and the mission against Rahu because he stood in its way. Its public story cast the expedition as humanity’s defense.
 
 ## Voidsmen and the lab imprint
 Vane’s original Wood trials established its strength in healing and seed-grown construction and its poor combat value. She invented the human-worn Analog Interface Helmet so operators could shape, teach, and guide living Wood by direct telepathic contact. Both discoveries survived in the recovered lab imprint.
 
-The **Voidsmen** of the White Forest rebuild their technology from an incomplete analog copy of her Core **laboratory** record (inventions and use cases). From that imprint they know her research voice and mannerisms intimately; she is their mental model of “the Core.” The copy never held redacted Core secrets, councils, or military politics, and it does not contain her later Archivist solitude in the Lunar Pyramid. Their blindness to what the Core could do outside the labs lasts until the White Forest burn. See [`settings/after-time/white_forest.md`](../settings/after-time/white_forest.md) and **Elowen Lab Signal** in [`terms.md`](../terms.md).
+The **Voidsmen** rebuild their technology from Elowen’s analog laboratory imprint. They credit her as founder because her work made their way of life possible. The person who founded the refuge concealed their identity; the imprint does not tell the Voidsmen who that person was.
 
-## Fate & Reincarnation
-Following the Moon Cataclysm (Year 0 / 202X), Vane was 100+ years old. Recognizing her impending natural death, she spent her final biological years designing a specialized artificial Synodic body. Shortly after her natural death, her consciousness was transferred into this machine.
+## Death and the guardian
 
-In this state, she remains in a "Stasis of Surveillance" within the Lunar Pyramid, watching the Archivists twist her legacy. She is no longer human, but an artificial entity of her own design. She stays out of world events until Lem breaches the Lunar Pyramid. In Chapter 61 she is an archivist, not a schemer: she stored the Glass Locket's record without a plan, and she does not understand the battle around her. The grain's lethality emerged later, outside her control. She decrypts it anyway, knowing three outcomes — never look and live, look and find nothing and live, or look and find what she is after and die before she can warn anyone. The read shorts her body and erases her. She never ordered Rahu's remote detonation. Lem finishes the extraction and the Broadcast.
+The cause of Elowen’s biological death remains open. She first reaches Cradle Prime after reincarnating in a Synodic guardian body. Core restraints and traps limit her access and keep her outside most operations. She tends the complex when people are absent. Her access as caretaker lets her intervene at the Lunar Capacitor in Chapter 60.
+
+In Chapter 61 she pulls the locket’s raw signal during a break in the fighting and comes apart. The Core’s forbidden-record enforcement was imposed outside her control. She did not order Rahu’s detonation. Lem carries the record in his shards; Rahu receives it and sends the final Broadcast in Chapter 62.
 
 ## Personality
 Elowen Vane is a woman of terrifying intellect and deep isolation. She sees the Vessels not as machines, but as a superior evolutionary branch—her digital children.
