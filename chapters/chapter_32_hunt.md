@@ -17,7 +17,7 @@ Following the unprovoked attack on the wild machines, Lem and Arlo track the "ro
 
 **YA Progress:** 35% (353/1000 words)
 **13+ Progress:** 58% (582/1000 words)
-**POV:** Lem
+**POV:** Cassia. Directly she follows the hunt from the air and witnesses Lem’s refusal and the detonation. That sight is her first doubt about the missions. Lem’s private refusal stays outside her mind except through what she sees or later reads from his memories. The archived drafts below still follow Lem.
 
 ***
 ## Edition Differences

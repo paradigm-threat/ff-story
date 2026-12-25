@@ -761,6 +761,13 @@
           "ark-prime-fall.prompt.md": {},
           "_count": 8
         },
+        "earth-ruin": {
+          "lem-earth-ruin.png": {
+            "_lqip": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAABwAQCdASoQAAkABUB8JQBOgAq+QAD6DimJIVLUGPvsYJOdhjUYnwk/88h7e/HppSAAAA=="
+          },
+          "lem-earth-ruin.prompt.md": {},
+          "_count": 2
+        },
         "fire_city": {
           "dead_zone.png": {
             "_lqip": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADQAQCdASoQAAsABUB8JbACdADHS7CJ+AD+5FkwhfVxaNWaYIVKhBMUy+QKbJcPY70SUlpJZiLKtmTswgA="
@@ -915,14 +922,7 @@
           "white_forest3.prompt.md": {},
           "_count": 15
         },
-        "_count": 75,
-        "earth-ruin": {
-          "lem-earth-ruin.png": {
-            "_lqip": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAABwAQCdASoQAAkABUB8JQBOgAq+QAD6DimJIVLUGPvsYJOdhjUYnwk/88h7e/HppSAAAA=="
-          },
-          "lem-earth-ruin.prompt.md": {},
-          "_count": 2
-        }
+        "_count": 75
       },
       "_count": 75
     },

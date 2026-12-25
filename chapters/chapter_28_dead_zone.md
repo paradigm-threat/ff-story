@@ -17,7 +17,7 @@ Lem leaves the Fire City in the Wood body he grew after the Gorgons guided him b
 
 **YA Progress:** 44% (441/1000 words)
 **13+ Progress:** 80% (800/1000 words)
-**POV:** Cassia (recapture report)
+**POV:** Cassia (recapture report). Directly she has Vector’s rescue report and the Core’s reinstall. Lem’s solitary walk in the Dead Zone is not her sight. When she later restores him and sets up missions, she can read his memories directly.
 
 ***
 ## Draft (YOUNG_ADULT)

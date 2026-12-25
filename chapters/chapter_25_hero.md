@@ -26,7 +26,7 @@ Following the successful reclamation of the Dead Zone surrounding the Ember Basi
 
 **YA Progress:** 38% (380/1000 words)
 **13+ Progress:** 64% (640/1000 words)
-**POV:** Lem
+**POV:** Cassia. Directly she has Ark Prime reports, city broadcasts, and mission records of the Hive expansion. Through Lem’s memories, which she can read when she restores him and sets up later missions, she can reach his walk through the rising cities, the unauthorized exit, and Kiran’s assignment. The archived drafts below still follow Lem.
 
 ***
 ## Draft (YOUNG_ADULT)

@@ -19,8 +19,8 @@ As the Reset intensifies, the Sun begins to fail and Earth suffers catastrophic 
 10. **Disintegration:** Everyone watches as he lurches towards the vortex with great trouble, eventually catching on fire and disintegrating just like Lynn did.
 11. **Abortion:** Shortly after Rahu disintegrates, the reset is aborted and rapidly shuts down.
 12. **The moon and earth calm**, and Rahu is seen restoring in the center of the pyramid.
-15. **Rahu Restores:** Rahu restores at the Cradle Prime chamber after interrupting the reset. The watching crew sees him weaken again. Soldiers bring him down into stasis.
-17. **Lem Taken:** The soldiers fire on Lem and trap him in stasis. TODO (beat 17): Confirm whether Iris gives the order for both Rahu and Lem.
+15. **Rahu Restores:** Rahu restores at the Cradle Prime chamber after interrupting the reset. The watching crew sees him weaken again. Iris Novak orders the soldiers to bring him down into stasis.
+17. **Lem Taken:** On Iris Novak’s order, the soldiers fire on Lem and trap him in stasis.
 18. **Darkness:** Lem's vision goes dark.
 22. **The Dark Return:** Lem’s view of the chamber closes. In stasis he becomes aware of Khali, the surviving copy of Lynn’s mind.
 23. **Khali’s Choice:** Khali sees that the Core can keep Lem in custody as long as his body remains in stasis.

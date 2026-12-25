@@ -17,7 +17,7 @@ A moment of potential peace is shattered when wild Synodics—Gorgons and Tripod
 
 **YA Progress:** 42% (420/1000 words)
 **13+ Progress:** 67% (668/1000 words)
-**POV:** Lem
+**POV:** Cassia. Directly she is present for the village confrontation after the Core soldier fires on the passing machines. The tracking party’s departure reaches her from the ground. Lem’s private judgment of the Metal Vessels is not her thought; she can later read it from his memories when she restores him and sets up missions. The archived drafts below still follow Lem.
 
 ***
 ## Draft (YOUNG_ADULT)

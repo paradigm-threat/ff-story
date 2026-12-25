@@ -27,7 +27,7 @@ Vector leads his squad including Lem into the heart of **Ait-Aman**, arriving al
 
 **YA Progress:** 60% (596/1000 words)
 **13+ Progress:** 87% (869/1000 words)
-**POV:** Lem
+**POV:** Cassia. Directly she is in Ait-Aman with Vector’s squad, meets Arlo, hears Azar, and stays in the ritual circle. Lem’s private comparison of village history with the Thousand-Year Fallacy is not her thought. She can read his memories when she restores him and prepares later missions. The archived drafts below still follow Lem.
 
 ***
 ## Draft (YOUNG_ADULT)

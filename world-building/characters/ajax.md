@@ -34,4 +34,4 @@ The Moon Cataclysm was the first event powerful enough to "shake him to the core
 - **Weaknesses:** Vulnerable to "Wood" (Wood exhausts Earth). Lem's growth acts as a direct counter to his rigidity.
 - **Signature Ability:** *Tectonic Command* - He can stabilize or collapse structures within a local radius by harmonizing his Aether-Drive with the earth's frequency.
 
-**Restoration through pressure:** Ajax needs a chamber at Cradle Prime or Ark Prime. Pressure is sufficient for his Earth frame, so it is easier to restore than Rahu’s Fire frame.
+**Restoration through pressure:** Ajax uses the same basic restoration technique as Rahu, but the return is much easier and only works in Core labs. Pressure is sufficient for his Earth frame. Whenever Ajax is destroyed, the Core immediately rebuilds him somewhere in those labs. After the Chapter 55 swarm, the Core rebuilds him before he returns and defects in Chapter 59.

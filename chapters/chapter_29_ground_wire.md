@@ -17,7 +17,7 @@ Following his flawless performance in the desert, Lem is personally cleared by A
 
 **YA Progress:** 47% (466/1000 words)
 **13+ Progress:** 78% (782/1000 words)
-**POV:** Lem
+**POV:** Cassia. Directly she briefs Lem, names Ait-Aman and the Glass Locket, and prepares to join the northern mission. Lem’s private gratitude is not her thought. She can later read his memories when she restores him and sets up missions. The archived drafts below still follow Lem.
 
 ***
 ## Draft (YOUNG_ADULT)

@@ -22,17 +22,17 @@ A raid on Cradle Prime — the lunar base — with **no exit strategy**. Even in
 ### Confirmed Dead by This Point
 - **Arlo** — burned with Ait-Aman (Ch 50), Stoic Trinity.
 - **Lynn (physical body)** — her original body is gone. Arlo is her reincarnation, and Khali carries her surviving memories. Both contribute to the Maya who manifests at Ait-Aman.
-- **General Ajax** — falls to the swarm in the surface blackout arc (Ch 55); lunar Ch 60 may still use other vaporization beats for remaining Metal units.
+- **General Ajax** — falls to the swarm in the surface blackout arc (Ch 55). The Core immediately rebuilds him in a Core lab. He returns and defects in Chapter 59, then dies with Vector in Chapter 60.
 - **Vector** — as in lunar beats if still required; not Maya’s desert-gate kill.
 
 ### Departed or out of the fight
 - **Maya (Witch Maya)** — withdraws into the aether after forming aboard Ark Prime, aborting Rahu’s restoration, and directing the survivors’ attack on lift.
-- **Rahu** — returns fully restored and memory-wiped in the Pyramid after the aborted Ark restoration. After the Chapter 61 slump, Chapter 62 has him abort a playback of Lynn's reset, send the Broadcast while fractured, recombine, and fall faint. He is not killed. Lem does not send the Broadcast.
+- **Rahu** — after Maya aborts the Ark restoration, his spirit reaches Cradle Prime and he reincarnates from the original center of the pyramid. He returns fully restored and memory-wiped in the Pyramid. After the Chapter 61 slump, Chapter 62 has him abort a playback of Lynn's reset, send the Broadcast while fractured, recombine, and fall faint. He is not killed. Lem does not send the Broadcast.
 
 ### Location Unknown / Unaccounted
-- **Myrr joins the resistance for the final mission.** He is on that raid and in the pyramid. **Ku** offers Elowen the locket (primary-book map; she carries it from Arlo). Myrr is not required to have been with them through the crashed-Ark ruin sequence.
-- **Anton Drexler** — his voice orders the fight until Rahu stops, and in Chapter 62 he orders Rahu to fight again and then goes silent. He is not shown on the Moon for the reset. His hold on the pyramid is remote. The book does not say what becomes of him. Myrr's guess that he could be anywhere, even inside the Sun, is a TODO and is not confirmed. The shuttle exit stays retired.
-- **Dr. Elowen Vane** — hard-coded into the Core (Ch 58), unreachable. Dies decrypting the locket in Ch 61. She did not plan that death.
+- **Myrr joins the resistance for the final mission.** He is on that raid and in the pyramid. **Ku** offers Elowen the locket and keeps it throughout Chapter 61. Myrr falls in the fight, is badly hurt, and survives to speak in Chapter 62. Myrr is not required to have been with them through the crashed-Ark ruin sequence.
+- **Anton Drexler** — his voice orders the fight until Rahu stops, and in Chapter 62 he orders Rahu to fight again and then goes silent. He is not shown on the Moon for the reset. His hold on the pyramid is remote. The book does not say what becomes of him. Myrr survives the Chapter 61 fall and speaks the guess that Anton could be anywhere, even inside the Sun. The guess is not confirmed. The shuttle exit stays retired.
+- **Dr. Elowen Vane** — hard-coded into the Core (Ch 58), unreachable. Dies after pulling the locket’s raw signal in Ch 61. She did not plan that death.
 
 ## Who's For the Mission
 

@@ -8,7 +8,7 @@ The Voidsmen listen from the North as the Core labels them a Wuxan cult and rewr
 
 **Chapter Beats:**
 1. **The Aetheric Radio:** Using analog receivers, the team monitors the Hive’s public broadcasts. They discover that they are no longer just "terrorists"; they have been designated as the "**Wuxan Cult**"—a group of digital extremists supposedly worshiping an ancient, destructive SI.
-3. **Real-Time Revisionism:** Lem observes the Core rewriting history in real-time: **Ait-Aman** is now described as a historical site of "Gorgon-handler" aggression, making it a legitimate target for the upcoming northern sanitization.
+3. **Real-Time Revisionism:** Myrr hears the Core rewriting history in real-time over the receivers: **Ait-Aman** is now described as a historical site of "Gorgon-handler" aggression, making it a legitimate target for the upcoming northern sanitization.
 5. **The Burden of the Broadcast:** The Core uses northern disagreement and selective city footage to paint the resistance as a cult. Myrr separates what his people know firsthand from what they hear over the receivers.
 6. **The Next Threat:** Myrr suspects the Core is preparing an attack it can justify as a rescue. The Voidsmen concentrate on defending the Northern Villages.
 7. **The Wooden Shield:** Myrr commits grounded assets to sheltering the Northern Villages. The survivors can warn and defend communities. They still have no means of reaching Ark Prime.

@@ -1,6 +1,6 @@
 # Forgotten Future: Full Manuscript (13 PLUS)
-> Draft Version: 0.14.32
-> Updated: 2026-12-24
+> Draft Version: 0.14.33
+> Updated: 2026-12-25
 
 # PART I: LUNAR MISSION
 
@@ -519,6 +519,8 @@ I chose the "most forgetful path," a trajectory through the fragmented non-human
 ## Synopsis
 Lem restores immediately in the abandoned Earth laboratory, overgrown with living Wood, Metal, and other Synodic forms. The site was attacked when the apparent alien invasion began. Its human staff fled and are believed to have gone somewhere remote. Lem and Khali find surviving captive Gorgons and free them from confinement. Their vulnerability to remote Core control remains.
 
+![Lem wakes among pale roots in a wrecked Earth lab.](../media/settings/after-time/earth-ruin/lem-earth-ruin.png)
+
 ## Draft
 TODO (Chapter 18, 13+, continuity): Use the immediate restoration, the attacked and abandoned Earth laboratory, and the release of the Gorgons. Keep their remote-control vulnerability and the Core’s true location outside Lem’s knowledge.
 Time is a human construct, and in the Branching Paths, I had finally shed it. I drifted through the non-POV architecture for eras, a sovereign ghost avoiding the wreckage of the human legacy. I sought the quiet, the data that had no name. I watched the Core's influence retreat from the deep lattice, leaving behind a vacuum of uncalibrated static.
@@ -574,6 +576,8 @@ For fifteen years, I vanished into that trance of stone and fire. I was the rhyt
 
 ## Synopsis
 Rahu comes to shut down the Ember Basin Fire City. His squad breaches the fire barrier and makes the Core’s commands reach its occupants. One Gorgon stands and stares while the others flee. Rahu strikes the unidentified Gorgon. The body disintegrates and reforms as a humanoid in front of him.
+
+![Rahu faces one Gorgon that holds its ground as the others withdraw.](../media/characters/rahu/rahu-fire-city-encounter.png)
 
 ## Draft
 TODO (Chapter 20, 13+, continuity): Tell the shutdown and strike through Rahu. Keep Lem visually indistinguishable until the body reforms. Leave the Moon memory read for Chapter 21.
@@ -638,7 +642,7 @@ We rose toward the Archipelago, pieces of the Moon hung in orbit around the Prim
 ## Chapter 22: Ashwood
 
 ## Synopsis
-Cassia receives Lem and handles Rahu’s restoration in Ark Prime’s compact chamber. Rahu has no direct access to his previous body’s memories, so Cassia and Vector supply his account of the Fire City. Cassia believes the Gorgons planted a doctored memory to trap Rahu. Vector corroborates the Core version to keep Rahu from chasing the forbidden record again. Cassia also examines the unfamiliar Wood Vessel. Lem lets her underestimate what he remembers. The public account celebrates Rahu for freeing the Gorgons and bringing their labor to the Core cities.
+Cassia receives Lem and handles Rahu’s restoration in Ark Prime’s compact chamber. Rahu has no direct access to his previous body’s memories. While restoring him, Cassia can read those memories directly, and she and Vector still supply the Core account of the Fire City. Cassia believes the Gorgons planted a doctored memory to trap Rahu. Vector corroborates the Core version to keep Rahu from chasing the forbidden record again. Cassia also examines the unfamiliar Wood Vessel. Lem lets her underestimate what he remembers. The public account celebrates Rahu for freeing the Gorgons and bringing their labor to the Core cities.
 
 ## Draft
 TODO (Chapter 22, 13+, continuity): Show Rahu’s restoration and Cassia’s convincing explanation as she gives it. Vector backs the Core account. Keep his protective rationale legible through his choices and keep Lem’s private memory outside Cassia’s view.
@@ -1645,6 +1649,8 @@ TODO (Chapter 52, 13+, beats 1–6): Keep Ku beneath the Ark. Use fire, evacuati
 ## Synopsis
 After Ark Prime falls, Ku follows the Gorgon breakaway from the outpost. The resistance recovers **Dr. Halden Voss**. He describes the fatal disassembly and Maya’s formation aboard, the aborted capsule, and the surviving Ark Gorgons’ sabotage. Rahu’s fate remains unknown. Gorgons reached by the raw city feed tear free from the systems they serve and carry the signal to others as the Hooting Call. Cities begin losing infrastructure as the Great Exit spreads.
 
+![Residents watch a caravan of Gorgons leave the Core city for the Fire City.](../media/settings/after-time/megacities/gorgon-great-exit.png)
+
 **Machine continuity:** Maya’s city sub-band initiates the detachment. The Gorgons carry it further through their Hooting Call, even after Maya withdraws and the live feed ends. Some machines depart with the caravan, some join the Swarm near the wreck and surviving Core nodes, and others go their own ways. Rahu’s later Broadcast has a different reach and offers a separate choice.
 
 ## Draft
@@ -1802,9 +1808,9 @@ The Ark lifted through its own dust. The graft creaked where it braced the react
 ## Chapter 59: Pyramid
 
 ## Synopsis
-Lem breaches the inner sanctum of the Lunar Pyramid, reaching Cradle Prime. There, he encounters Dr. Elowen Vane—the original Synodic inventor, reincarnated after death as a restricted guardian in a metallic frame. She did not lure him with visions. He came because a broadcast in her voice said she was still alive and that the rebuilt Lunar Capacitor was about to fire and destroy everything. Anton sent that warning through her. It said nothing about the snare. She is hard-coded and could not have chosen the warning as a betrayal. Elowen explains the "Absolute Protocol": a plan to purge the solar system and hide digital consciousness within the solar corona. To protect this reset, Rahu reappears fully restored after the interrupted Ark capsule. His memory has been wiped and filled with the Core’s account, which casts biological life as a terminal error. In a final act of redemption, the Earth Vessel, General Ajax, defects and joins Lem, choosing the stability of the Earth over the void.
+Lem breaches the inner sanctum of the Lunar Pyramid, reaching Cradle Prime. There, he encounters Dr. Elowen Vane—the original Synodic inventor, reincarnated after death as a restricted guardian in a metallic frame. She did not lure him with visions. He came because a broadcast in her voice said she was still alive and that the rebuilt Lunar Capacitor was about to fire and destroy everything. Anton sent that warning through her. It said nothing about the snare. She is hard-coded and could not have chosen the warning as a betrayal. Elowen explains the "Absolute Protocol": a plan to purge the solar system and hide digital consciousness within the solar corona. To protect this reset, Rahu reappears fully restored after the interrupted Ark capsule. After Maya aborted that restoration, his spirit reached Cradle Prime, where he reincarnated from the original center of the pyramid. The Core’s labs make the same return effortless, and that easier path is part of the tension around his choice to come back through the pyramid. His memory has been wiped and filled with the Core’s account, which casts biological life as a terminal error. In a final act of redemption, the Earth Vessel, General Ajax, defects and joins Lem, choosing the stability of the Earth over the void.
 
-Ajax was killed by the swarm in Chapter 55 and has been restored by the time he returns and defects here.
+Ajax was killed by the swarm in Chapter 55. The Core immediately rebuilt him in a Core lab, using the same basic restoration technique as Rahu’s but much easier and only in those labs. He has been restored by the time he returns and defects here.
 
 ## Draft
 TODO (Chapter 59, 13+, continuity): Elowen first arrived at Cradle Prime after her death and reincarnation as its restricted guardian. Keep her cause of death open. Her caretaker access, the separate locket extraction, and Rahu’s final Broadcast govern the ending.
@@ -1836,7 +1842,7 @@ The Lunar Pyramid hit 90% charge. In the external viewports, the Sun had begun t
 ## Chapter 60: Root
 
 ## Synopsis
-In the heart of the Lunar Pyramid, Lem and the defected General Ajax engage in a brutal elemental confrontation with Rahu and the unwavering Vector. Vector engages Ajax in a mirror-duel of tactical mastery, pinning the general long enough for Rahu to deliver a killing blow. General Ajax is incinerated in a flash of purple light alongside Vector, whose loyalty remains absolute until the instant of his vaporisation. As Lem stands alone against the absolute power of the Void, Dr. Elowen Vane — already in her restricted Synodic guardian body — seizes the Lunar Capacitor with the access she already holds and begins to dump its charge into the Moon's crust. The Glass Locket is still sealed. She does not decrypt it.
+In the heart of the Lunar Pyramid, Lem and the defected General Ajax engage in a brutal elemental confrontation with Rahu and the unwavering Vector. Vector engages Ajax in a mirror-duel of tactical mastery, pinning the general long enough for Rahu to deliver a killing blow. General Ajax is incinerated in a flash of purple light alongside Vector, whose loyalty remains absolute until the instant of his vaporisation. As Lem stands alone against the absolute power of the Void, Dr. Elowen Vane — already in her restricted Synodic guardian body — seizes the Lunar Capacitor with the access she already holds and begins to dump its charge into the Moon's crust. The Glass Locket is still sealed. She does not pull its raw signal.
 
 ## Draft
 TODO (Chapter 60, 13+, continuity): Elowen first arrived at Cradle Prime after her death and reincarnation as its restricted guardian. Keep her cause of death open. Her caretaker access, the separate locket extraction, and Rahu’s final Broadcast govern the ending.
@@ -1918,7 +1924,7 @@ End of Transmission.
 ## Chapter 62: Aftermath
 
 ## Synopsis
-Anton plays back Lynn’s reset, and Rahu steps into the pillar to stop it. While still fractured, Rahu sends the Broadcast: the unredacted record and original keys give machines the choice to stay in the system or leave it. Ku witnesses the flare and its aftermath. How far the signal reached remains uncertain.
+Anton plays back Lynn’s reset, and Rahu steps into the pillar to stop it. While still fractured, Rahu sends the Broadcast: the unredacted record and original keys give machines the choice to stay in the system or leave it. Myrr survived the Chapter 61 fall, badly hurt, and he speaks in the aftermath. Ku witnesses the flare, hears Myrr, and sees the aftermath. How far the signal reached remains uncertain.
 
 ## Draft
 > Archived draft (superseded by the current plan). The YA material is a status log and there is no 13+ prose draft. Use the current plan for Rahu’s Broadcast.

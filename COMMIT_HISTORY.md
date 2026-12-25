@@ -1,3 +1,52 @@
+91eb2c2 Merge branch 'art/canon-refresh' into 'main'
+7137dff docs(art): illustrate the Earth Ruin and Gorgon story beats
+95a5411 Merge branch 'story/novak-debrief' into 'main'
+9e9eb13 docs: consolidate Forgotten Future canon and viewpoint beats
+5535c28 docs: align Novak, Cassia, and Ark Prime story beats
+cdc5bb0 Merge branch 'docs/character-arc-review' into 'main'
+91e7889 Request GitLab merge for the reviewed character ledger
+0ca5d57 Record character timeline review and unresolved canon choices
+9532dc4 Merge branch 'docs/retire-legacy-story-branches' into 'main'
+e64e553 Archive legacy story branches and recover compatible writing guidance
+72991f7 Merge branch 'fix/forgotten-future-canon' into 'main'
+9dac64e Request GitLab merge for the reviewed canon release
+c235b98 Reconcile the Forgotten Future chapter canon and archives
+da6955e Merge branch 'fix/forgotten-future-broadcast-story' into 'main'
+5a29df9 Align the published finale and FAQ with Rahu’s Broadcast
+62e8306 Merge branch 'docs/forgotten-future-mcp-faq' into 'main'
+dab7e29 Explain MCP discovery in the public Forgotten Future FAQ
+95ce58e Merge branch 'feat/forgotten-future-public-faq' into 'main'
+cb98844 Merge remote-tracking branch 'origin/main' into feat/forgotten-future-public-faq
+6ebc8f8 Merge branch 'feat/lore-art-and-site-refresh' into 'main'
+9a182ef feat(lore): complete Great Fry and lunar continuity
+4b4ab1e Add the public Forgotten Future FAQ
+e330184 feat(lore): align White Forest, Vessel, and Maya continuity
+5f3d9aa feat(art): refresh white_forest3 illustration
+fe5daae feat(art): refresh white_forest2 illustration
+5d117e5 feat(art): refresh white_forest illustration
+821125d feat(art): refresh white-forest-tripod-gait illustration
+72d2969 feat(art): refresh white-forest-solar-bull illustration
+187ad0d feat(art): refresh white-forest-ground-vehicles illustration
+778fd3f feat(art): refresh electronic-serpent illustration
+ec5e204 feat(art): refresh maya-ait-aman illustration
+a24cda6 feat(art): refresh hollow-moon-fracture illustration
+42a582e feat(art): refresh ark-prime-fall illustration
+0adf416 feat(art): refresh vector-wide illustration
+67e5f4f feat(art): refresh vector-white-forest illustration
+86d9b36 feat(art): refresh rahu-duel illustration
+b128479 feat(art): refresh rahu-ambush illustration
+0a62fe9 feat(art): refresh myrr-portrait illustration
+d0f133f feat(art): refresh myrr-landscape illustration
+14b40c4 feat(art): refresh myrr-landscape-blonde illustration
+ef81cf6 feat(art): refresh lem-landscape illustration
+722c598 feat(art): refresh lem-landscape-variant2 illustration
+97829a0 feat(art): refresh lem-landscape-variant illustration
+e5755ff feat(art): refresh ku-portrait illustration
+e132f7d feat(art): refresh ku-pillar illustration
+d42b4ed feat(art): refresh ku-outreach illustration
+35c0030 feat(art): refresh ku-landscape illustration
+09e3347 feat(art): refresh Forgotten Future illustrations (1/13)
+9ea826e docs: add Halden Voss as Anton's post-Cassia blame device
 7ca9841 media: restore Lynn landscape Water Vessel sheet
 3b7e136 docs: lock viewpoint Wuxing map with Ku as Earth
 e2a8d2d docs: Ku and Arlo partnership, dark hair, and updated character art

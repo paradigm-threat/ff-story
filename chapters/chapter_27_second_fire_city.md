@@ -17,7 +17,7 @@ Lem and Rahu are captured in the second Fire City. When the Gorgons force them t
 
 **YA Progress:** 34% (341/1000 words)
 **13+ Progress:** 56% (560/1000 words)
-**POV:** Cassia (field reports and recovered accounts)
+**POV:** Cassia (field reports and recovered accounts). She is not inside the Fire City. Directly she has those reports. After the detonations, when she restores Lem or Rahu and sets up later missions, she can read their memories directly.
 
 ***
 ## Draft (YOUNG_ADULT)

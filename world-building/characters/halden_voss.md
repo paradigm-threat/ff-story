@@ -28,7 +28,7 @@
 ## Narrative Role
 - **Anton blame sink after Cassia:** With Cassia dead, Anton still needs someone to yell at for recent failures. The worst: Core science could not predict Maya’s influence on Synodic systems the Core chose to depend on.
 - **Ark freakout (off Ku’s eyes):** During the island’s failure, Anton berates Halden—listing failures, centering the Maya Effect blind spot. Anton evacuates. Halden does not get clear in time (Maya-effect disruption / lift chaos) and comes down with the wreck into forest/village ground.
-- **Capture and testimony:** The resistance finds him near the wreck. He tells Ku about the fatal disassembly, Maya forming aboard, the capsule abort, and the surviving Gorgons disabling lift. His account also carries Anton’s reaction. He leaves Rahu’s fate unresolved.
+- **Capture and testimony:** The resistance finds him near the wreck. He tells Ku about the fatal disassembly, Maya forming aboard, the capsule abort, and the surviving Gorgons disabling lift. His account also carries Anton’s reaction. He cannot tell Ku what became of Rahu after the abort.
 
 ## Relationships
 - **Anton Drexler:** Superior who treats him as disposable blame after Cassia is gone. Peer-level science (Novak) is not this role.

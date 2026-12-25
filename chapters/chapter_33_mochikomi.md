@@ -2,7 +2,7 @@
 
 **Setting:** Ark Prime; Briefing Chamber
 **Timeline:** Year 1015 (Year 15 AT) (Project Ground Wire - The Ground Wire)
-**POV:** Lem
+**POV:** Cassia. Directly she restores Lem aboard Ark Prime, reads his memories while reincarnating him and setting up Mochikomi, briefs him, and argues with Anton. Lem’s private sense that the mission is nearly certain death is not her thought unless he reveals it. The archived drafts below still follow Lem.
 
 ## Synopsis
 Lem re-awakens in a specialized "Deep-Cold" frame in Ark Prime immediately after his death in the High Enclave. He is greeted by Cassia Vane, but notices she has fundamentally changed—no longer the cheery, hopeful handler he knew, now focused solely on his survival. She reveals she had to fight Anton Drexler to save Lem from permanent decommissioning after his hesitation in **Ait-Aman**. This argument echoes a recent conflict with Anton over allowing Lem to continue missions rather than enter permanent stasis—the same argument Cassia had just made regarding Anton's insistence that Lem destroy the Gorgons.
@@ -40,7 +40,7 @@ Cassia then reveals the true reason Lem was chosen for this mission: his ability
 
 **YA Progress:** 17% (167/1000 words)
 **13+ Progress:** 68% (683/1000 words)
-**POV:** Lem
+**POV:** Cassia. Directly she restores Lem aboard Ark Prime, reads his memories while reincarnating him and setting up Mochikomi, briefs him, and argues with Anton. Lem’s private sense that the mission is nearly certain death is not her thought unless he reveals it. The archived drafts below still follow Lem.
 
 ***
 ## Draft (YOUNG_ADULT)

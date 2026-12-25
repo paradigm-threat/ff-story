@@ -1,102 +1,102 @@
 [
     {
-        "hash": "7ca9841",
-        "date": "2026-12-20",
-        "message": "media: restore Lynn landscape Water Vessel sheet"
+        "hash": "91eb2c2",
+        "date": "2026-12-25",
+        "message": "Merge branch 'art/canon-refresh' into 'main'"
     },
     {
-        "hash": "3b7e136",
-        "date": "2026-12-20",
-        "message": "docs: lock viewpoint Wuxing map with Ku as Earth"
+        "hash": "7137dff",
+        "date": "2026-12-24",
+        "message": "docs(art): illustrate the Earth Ruin and Gorgon story beats"
     },
     {
-        "hash": "e2a8d2d",
-        "date": "2026-12-20",
-        "message": "docs: Ku and Arlo partnership, dark hair, and updated character art"
+        "hash": "95a5411",
+        "date": "2026-12-25",
+        "message": "Merge branch 'story/novak-debrief' into 'main'"
     },
     {
-        "hash": "9e8af0d",
-        "date": "2026-12-15",
-        "message": "docs: canonize Voidsmen tech as incomplete Elowen lab imprint"
+        "hash": "9e9eb13",
+        "date": "2026-12-24",
+        "message": "docs: consolidate Forgotten Future canon and viewpoint beats"
     },
     {
-        "hash": "08c19a0",
-        "date": "2026-12-15",
-        "message": "docs: drop resolved PENDING_IDEAS once planted in chapters"
+        "hash": "5535c28",
+        "date": "2026-12-24",
+        "message": "docs: align Novak, Cassia, and Ark Prime story beats"
     },
     {
-        "hash": "cc09bc2",
-        "date": "2026-12-15",
-        "message": "docs: ground Ait-Aman on Cassia\u2019s return and the crashed Ark moon path"
+        "hash": "cdc5bb0",
+        "date": "2026-12-24",
+        "message": "Merge branch 'docs/character-arc-review' into 'main'"
     },
     {
-        "hash": "e1b97b8",
-        "date": "2026-12-14",
-        "message": "docs: mark #41 arguing over the past and #36 Mike on the Archipelago as done in canon"
+        "hash": "91e7889",
+        "date": "2026-12-24",
+        "message": "Request GitLab merge for the reviewed character ledger"
     },
     {
-        "hash": "75c301b",
-        "date": "2026-12-14",
-        "message": "chapters: add TODO beat to Chapter 27 for Gorgons disease/antibody framing (#32)"
+        "hash": "0ca5d57",
+        "date": "2026-12-24",
+        "message": "Record character timeline review and unresolved canon choices"
     },
     {
-        "hash": "7b6ef72",
-        "date": "2026-12-14",
-        "message": "docs: mark #32 Gorgons disease/antibody framing done and anchor to Chapter 27"
+        "hash": "9532dc4",
+        "date": "2026-12-23",
+        "message": "Merge branch 'docs/retire-legacy-story-branches' into 'main'"
     },
     {
-        "hash": "dd5fbf7",
-        "date": "2026-12-14",
-        "message": "Add Cassia's arc to #41 arguing-over-the-past through-line"
+        "hash": "e64e553",
+        "date": "2026-12-23",
+        "message": "Archive legacy story branches and recover compatible writing guidance"
     },
     {
-        "hash": "6b00ff9",
-        "date": "2026-12-14",
-        "message": "Define Mike (#36) as Before Time veteran challenging Core narrative at Archipelago; fold into #41 through-line"
+        "hash": "72991f7",
+        "date": "2026-12-23",
+        "message": "Merge branch 'fix/forgotten-future-canon' into 'main'"
     },
     {
-        "hash": "cd3b5a3",
-        "date": "2026-12-14",
-        "message": "Mark #46 and #48 done: three-way history distinction (Core falsifies, villages preserve by voice, White Forest verifies on crystal)"
+        "hash": "9dac64e",
+        "date": "2026-12-23",
+        "message": "Request GitLab merge for the reviewed canon release"
     },
     {
-        "hash": "c498f56",
-        "date": "2026-12-12",
-        "message": "docs: Ku leaves Ait-Aman for the resistance, and close planted backlog items"
+        "hash": "c235b98",
+        "date": "2026-12-23",
+        "message": "Reconcile the Forgotten Future chapter canon and archives"
     },
     {
-        "hash": "336d563",
-        "date": "2026-12-12",
-        "message": "Resolve conflicts #28 and #34 in PENDING_IDEAS: reject Cassia reincarnation, revise Great Fry thousand-year lie"
+        "hash": "da6955e",
+        "date": "2026-12-23",
+        "message": "Merge branch 'fix/forgotten-future-broadcast-story' into 'main'"
     },
     {
-        "hash": "09b8ced",
-        "date": "2026-12-12",
-        "message": "docs: record who tells each part, and move the Broadcast to the aftermath"
+        "hash": "5a29df9",
+        "date": "2026-12-23",
+        "message": "Align the published finale and FAQ with Rahu\u2019s Broadcast"
     },
     {
-        "hash": "e033bd4",
-        "date": "2026-12-12",
-        "message": "docs: Rahu endures the forbidden shard instead of walking away"
+        "hash": "62e8306",
+        "date": "2026-12-23",
+        "message": "Merge branch 'docs/forgotten-future-mcp-faq' into 'main'"
     },
     {
-        "hash": "aa8c67e",
-        "date": "2026-12-11",
-        "message": "docs: point the instruction files at the current Chapter 61 beats"
+        "hash": "dab7e29",
+        "date": "2026-12-23",
+        "message": "Explain MCP discovery in the public Forgotten Future FAQ"
     },
     {
-        "hash": "3a29c9b",
-        "date": "2026-12-11",
-        "message": "docs: park the Khali plants where they belong"
+        "hash": "95ce58e",
+        "date": "2026-12-23",
+        "message": "Merge branch 'feat/forgotten-future-public-faq' into 'main'"
     },
     {
-        "hash": "d3ca427",
-        "date": "2026-12-11",
-        "message": "docs: mark Rahu's redacted-memory realization as done"
+        "hash": "cb98844",
+        "date": "2026-12-23",
+        "message": "Merge remote-tracking branch 'origin/main' into feat/forgotten-future-public-faq"
     },
     {
-        "hash": "59966a6",
-        "date": "2026-12-11",
-        "message": "todo: anchor Khali low-energy blackout to ch27 signal block (PENDING_IDEAS #43)"
+        "hash": "6ebc8f8",
+        "date": "2026-12-23",
+        "message": "Merge branch 'feat/lore-art-and-site-refresh' into 'main'"
     }
 ]

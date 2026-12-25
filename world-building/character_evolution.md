@@ -13,18 +13,18 @@
 3.  **Rahu (Fire Vessel)**
     *   **1971/202X:** An astronaut with an intense fire-aura, appearing in his physical prime due to frozen growth coding.
     *   **After Time:** Rebuilt by the Core with a clinical, ultra-efficient physical form, his once-wild fire-nature constrained by Archivist hardware.
-    *   **The End:** At Ait-Aman he recognizes Lynn and hesitates with his sword raised. Maya transmits the Novak Debrief, which triggers the Core enforcement that detonates his ground body. The Core’s Ark capsule starts to restore him, and Maya aborts that attempt. He next appears fully restored and memory-wiped at the Lunar Pyramid. That iteration is not destroyed. In Chapter 61, contact with the administrative record stuns him: it contains the remote detonation Anton Drexler's crew had cut out of every restored memory. Survival after the stun is undecided.
+    *   **The End:** At Ait-Aman he recognizes Lynn and hesitates with his sword raised. Maya transmits the Novak Debrief, which triggers the Core enforcement that detonates his ground body. The Core’s Ark capsule starts to restore him, and Maya aborts that attempt. His spirit then reaches Cradle Prime, where he reincarnates from the original center of the pyramid. He next appears fully restored and memory-wiped at the Lunar Pyramid. That iteration is not destroyed. In Chapter 61 he picks up a shard of the defeated Lem and receives the administrative record, which contains the remote detonation Anton Drexler's crew had cut out of every restored memory. He survives the stun, slumps out of the fight, and in Chapter 62 aborts the replayed reset and sends the Broadcast.
 
 4.  **Ajax (Earth Vessel)**
     *   **202X:** A massive, domineering military commander known as "General Ajax," pushing the limits of human proportions.
     *   **After Time:** Blackened by ash and scarred during the Cataclysm, later rebuilt into a stoic, immovable human-android hybrid serving the Archivist vanguard.
-    *   **The End:** Sacrifices himself in the Lunar Pyramid to save Lem, diverting a catastrophic thermal strike from the enraged Rahu and disintegrating into iron-ash.
+    *   **The End:** After the Chapter 55 swarm kills him, the Core immediately rebuilds him in a Core lab. He defects in the Lunar Pyramid. Vector pins him, and Rahu’s strike disintegrates him into iron-ash alongside Vector.
 
 ## Key Human Personnel
 
 *   **Dr. Elowen Vane:** The lead scientist who applied Wuxing causality to create the Vessels. 
     *   **202X:** Clinical and aging, her appearance reflects the burden of her creation.
-    *   **After Time:** Dies of natural causes in the early AT and enters a specialized **Synodic body** she designed herself. She becomes **The Archivist** (singular), a silent observer residing in the Lunar Pyramid. Trusted as a record-keeper, she spends decades gathering unredacted records of the transition. In Chapter 61 she decrypts the Glass Locket without a plan for the battle, and the read erases that body. She dies. Lem finishes the Broadcast.
+    *   **After Time:** The cause of her biological death stays unstated. She enters a specialized **Synodic body** she designed herself. She becomes **The Archivist** (singular), a silent observer residing in the Lunar Pyramid. Trusted as a record-keeper, she spends decades gathering unredacted records of the transition. In Chapter 61 she pulls the Glass Locket’s raw signal without decoding it and without a plan for the battle, and that pull erases that body. She dies. Rahu sends the Broadcast.
 
 *   **Vector (Metal):** Elowen’s fifth original Vessel becomes the Core’s principal Metal soldier. One soul directs multiple matching frames. His example gives Cassia a reason to ask whether the other elements can do the same.
 

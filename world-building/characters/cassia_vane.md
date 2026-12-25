@@ -34,11 +34,11 @@
 
 - **The Truce Attempt (Year 22 AT, Chapter 48):** Cassia seeks a temporary pause before the Northern Village assault. The delegation’s demand for surrender blocks the deal, and she warns Ait-Aman about remote driving. She returns during the attack in Chapter 49, knowing the Core will target her with the village. Rahu stops fighting when he sees her.
 
-- **Restoration and playback:** While restoring Lem and Rahu and preparing later missions, Cassia can review their stored memories. In her viewpoint the reader follows her access, including what the archive omits and what the Core asks her to restore. See the [overlap map](../../docs/NARRATIVE_STYLE.md#overlap-and-evidence).
+- **Restoration and playback:** Whenever she reincarnates Lem or Rahu and sets up missions, Cassia reads their memories directly. Stored records are not her only source. In her viewpoint the reader follows her access, including what the Core’s archive omits and what she asks to restore. See the [overlap map](../../docs/NARRATIVE_STYLE.md#overlap-and-evidence).
 
 - **Multiple bodies:** Cassia knows Vector directs multiple Metal bodies through one soul. She speculates that the other elemental designs could show a comparable ability. Maya’s later appearances answer the question after Cassia’s death.
 
-- **Restoring Rahu on Ark Prime:** Cassia sincerely accepts the doctored-memory explanation. She persuades Rahu that the first Fire City incident was a Gorgon attack and positions Lem as an unknown subject worth examining. She reads Rahu’s curated records without direct access to the memories of his destroyed body. Vector’s corroboration makes her explanation more convincing.
+- **Restoring Rahu on Ark Prime:** Cassia sincerely accepts the doctored-memory explanation. She persuades Rahu that the first Fire City incident was a Gorgon attack and positions Lem as an unknown subject worth examining. While restoring him she can read Rahu’s memories directly. Rahu himself still cannot recover the destroyed body’s memories. Vector’s corroboration makes her explanation more convincing.
 
 ## Skills & Abilities
 - **Thinking-Link Mastery:** Expert usage of the Thinking-Link device to project complex harmonic codes.

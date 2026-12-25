@@ -6,7 +6,7 @@
 **TODO:** Do not open the Glass Locket in this chapter. The grain stays sealed. Elowen may know what it is. She does not pull the signal here. Her death and the record are Chapter 61, and that chapter follows `docs/LOCKET_RETCON.md`: she pulls the raw signal during a break and does not decode it first. Her capacitor intervention here uses only the access she already holds.
 
 ## Synopsis
-In the heart of the Lunar Pyramid, Lem and the defected General Ajax engage in a brutal elemental confrontation with Rahu and the unwavering Vector. Vector engages Ajax in a mirror-duel of tactical mastery, pinning the general long enough for Rahu to deliver a killing blow. General Ajax is incinerated in a flash of purple light alongside Vector, whose loyalty remains absolute until the instant of his vaporisation. As Lem stands alone against the absolute power of the Void, Dr. Elowen Vane — already in her restricted Synodic guardian body — seizes the Lunar Capacitor with the access she already holds and begins to dump its charge into the Moon's crust. The Glass Locket is still sealed. She does not decrypt it.
+In the heart of the Lunar Pyramid, Lem and the defected General Ajax engage in a brutal elemental confrontation with Rahu and the unwavering Vector. Vector engages Ajax in a mirror-duel of tactical mastery, pinning the general long enough for Rahu to deliver a killing blow. General Ajax is incinerated in a flash of purple light alongside Vector, whose loyalty remains absolute until the instant of his vaporisation. As Lem stands alone against the absolute power of the Void, Dr. Elowen Vane — already in her restricted Synodic guardian body — seizes the Lunar Capacitor with the access she already holds and begins to dump its charge into the Moon's crust. The Glass Locket is still sealed. She does not pull its raw signal.
 
 **TODO (primary viewpoint, both editions):** Show the Hub battle and Elowen’s intervention from Ku’s position in the chamber. She can track the intact Glass Locket and what the fighters actually do.
 
@@ -17,7 +17,7 @@ In the heart of the Lunar Pyramid, Lem and the defected General Ajax engage in a
 4. **The Void Resonance:** Rahu, fueled by total nihilism, delivers a thermal pulse that ignores the laws of grounding. It isn't fire; it's the absence of existence.
 5. **The Double Dissolution:** Vector pins Ajax, refusing to let go even as Rahu’s strike descends. Both Vessels are vaporized in a flash of ultraviolet light. Vector does not flinch; his loyalty is total until the moment he ceases to exist.
 6. **The Sentinel Alone:** Lem is left alone in the hub. The "Absolute Protocol" reaches 99%.
-8. **The Unopened Grain:** The Glass Locket is not decrypted in this fight. Elowen does not upload its keys and does not free herself with them. The grain stays inert.
+8. **The Unopened Grain:** Elowen does not pull the Glass Locket’s raw signal in this fight. She does not upload its keys and does not free herself with them. The grain stays inert.
 9. **The Intervention:** With the access she already holds as the Pyramid's record-keeper, Elowen seizes the primary controls of the Lunar Capacitor, turning her own Synodic body into a bridge to dump the energy back into the Moon's crust rather than the Earth.
 
 **YA Progress:** 8% (80/1000 words)
@@ -64,7 +64,7 @@ Dr. Elowen Vane did not open the Glass Locket. The grain stayed dark in its glas
 - **The Final Protector:** He is the last fighter left in the hub. Elowen can dump the capacitor's charge. She has not opened the grain.
 
 **Dr. Elowen Vane:**
-- **The Held Grain:** She reaches the capacitor without the locket. The decryption that kills her does not happen in this chapter.
+- **The Held Grain:** She reaches the capacitor without the locket. The raw-signal pull that kills her does not happen in this chapter.
 
 ## World-Building Integration (13_PLUS)
 ✅ **Void Resonance:** A sub-type of thermal energy that targets the underlying atomic structure of material vessels, rendering traditional grounding ineffective.

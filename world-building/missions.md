@@ -6,7 +6,7 @@ This document tracks the "Missions"—coordinated operations conducted by the Te
 - **Remote Control:** During active missions, the Vessel's Aether-Drive can be remotely controlled by a mission operator (e.g., **Cassia Vane**) using the **Neural Bridge**.
 - **Aetheric HUD:** Real-time guidance markers, objectives, and teammate locations are projected directly into the Vessel's visual cortex.
 - **Monitoring:** Missions are constantly monitored via Aetheric telemetry, with operators remaining in direct voice and data contact with the Vessels.
-- **Restoration:** Cradle Prime houses the full chambers and Ark Prime carries a compact derivative. Rahu and Ajax need compatible conditions at these chambers. Lem can also restore through living Wood in the field.
+- **Restoration:** Cradle Prime houses the full chambers and Ark Prime carries a compact derivative. Rahu and Ajax need compatible conditions at these chambers. After the aborted Ark capsule, Rahu’s spirit can also reincarnate at will from the original center of the Cradle Prime pyramid. Ajax uses the same basic technique as Rahu, much easier, and only in Core labs; whenever he is destroyed, the Core immediately rebuilds him there. Lem can also restore through living Wood in the field.
 
 ---
 
@@ -22,7 +22,7 @@ This document tracks the "Missions"—coordinated operations conducted by the Te
 - **The Remote Operation:** During this period, the Core is operating from the Lunar Pyramid with limited visibility on Earth. They rely on erratic Aetheric telemetry and the remote link established by Rahu.
 - **Result:** The Extinguish Phase was already well underway when Lem finally awakens from his 15-year stasis. Rahu discovered the Wood Vessel (Lem) and identified him as in league with **Maya**. 
 - **The Discovery & Panic:** When Rahu discovered a raw version of the Moon Cataclysm event stored in Lem's spirit, he experienced an immediate and violent panic—a logical failure triggered by the collision of the reincarnation-based "Thousand-Year Fallacy" with raw, unedited history.
-- **The Redaction:** Rahu remote-detonates after reading Lem at the Ember Basin Fire City. Cassia restores him aboard Ark Prime and explains the attack as a forged Gorgon memory. Vector knowingly supports her account. Rahu returns to Counter Fire without direct access to his previous body’s experience.
+- **The Redaction:** Rahu remote-detonates after reading Lem at the Ember Basin Fire City. Cassia restores him aboard Ark Prime, reads his memories directly, and explains the attack as a forged Gorgon memory. Vector knowingly supports her account. Rahu returns to Counter Fire without direct access to his previous body’s experience.
 
 ## Project Counter Fire (Year 15 AT)
 - **Location:** Reclaimed Fire City sites and parts of the Equatorial Dead Zone.
@@ -89,7 +89,7 @@ This document tracks the "Missions"—coordinated operations conducted by the Te
 - **The Great Exit:** Gorgons tear away from city infrastructure and relay the signal to others. A dragon caravan returns to the shuttered Fire City and restarts it beyond Core reach. Human systems fail where the Gorgons detach, and White Forest relief and outreach draw survivors and volunteers.
 - **The Beacon War:** Synodic army destroys Aetheric Beacons, shattering remote control.
 - **Ajax and the Sledge:** Core gunships (including *Obsidian Sledge*) and sync-metal speeder forms fight the swarm; Ajax falls to the swarm without a Maya apparition (Maya already exited at the Ark crash).
-- **Empty wreck:** Ku and Lem find the damaged capsule and traces of Maya. The wreck leaves Rahu’s fate unresolved until Chapter 59.
+- **Empty wreck:** Ku and Lem find the damaged capsule and traces of Maya. The wreck still gives Ku no evidence of Rahu. After Maya aborted the capsule, his spirit reached Cradle Prime, and he returns fully restored there in Chapter 59.
 
 ## The Great Stalemate & The Diplomats (Years 15 - 22 AT)
 - **Status:** Following the Red Tide failure, the world enters a period of stagnant tension. 

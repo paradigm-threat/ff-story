@@ -6,7 +6,7 @@
 ## Synopsis
 Lem awakens within the clinical confines of Ark Prime Base, greeted by Cassia. Operating under the assumption that his memories have been purged by his recent "death" during the Monolith engagement, Cassia initiates a "memory fill" procedure to restore his records. Lem chooses to conceal his inherent memory persistence, watching as the Hive's official narrative—supplemented by Rahu's data to bridge gaps the Core lacked—is uploaded into his mind. He learns that while he regenerates with uncanny speed, his crew lags behind in their own reincarnation cycles. Lem realizes the Core is selectively editing his history, starting from his "rescue" by Rahu, and decides to maintain a facade of a loyal, amnesiac soldier.
 
-**TODO (primary viewpoint, both editions):** Separate Cassia’s review of Lem’s and Rahu’s memories from what she plays into Lem during restoration and mission preparation. Lem’s private reaction and surviving memories must remain beyond her access unless he reveals them.
+**TODO (primary viewpoint, both editions):** Separate Cassia’s direct reading of Lem’s and Rahu’s memories from what she plays into Lem during restoration and mission preparation. Lem’s private reaction stays outside her mind unless he reveals it. She can still read the memories of a Vessel she reincarnates.
 
 ## Chapter Beats
 1. **The Second Awakening:** Lem wakes up in a medical bay within Ark Prime Base. Cassia is there to greet him, her tone professionally warm but observational.
