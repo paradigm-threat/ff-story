@@ -29,8 +29,11 @@
 - **The Interface Catalyst:** By attempting to read Lem's unencrypted historical data through an analog bridge, he triggers the massive psychic feedback loop that shatters the mission's stability.
 - **The remaining survivors:** The Core destroys the sanctuary because it fears the independent society and its technology. A majority escapes to a hidden refuge. Myrr leads the small group that stays, some to defend northern communities and others for vengeance. He holds them together through warning, grounded defense, and difficult outreach. A way to reach the Core’s stronghold becomes possible only after Ark Prime falls.
 
-- **Handoff to Ku:** In Chapter 46, Myrr tells Ku he is at a loss about how to move forward and commits to defending the Northern Villages with everything he has. Chapter 47 resumes their conversation from Ku’s viewpoint.
+- **Exile and the Northern threat:** Myrr leads the band that stayed, tracks intermittent signs of Lem along connected Wood, and cannot persuade him to return. He urges Arlo and Ku to accept grounded defenses and explains why the Core needs its citizens to see a Gorgon attack and a rescue. He helps Ku compare receiver records with the claims carried by city broadcasts.
+- **Handoff to Ku:** In Chapter 46, Myrr tells Ku he is at a loss about how to move forward and commits to defending the Northern Villages with everything he has. Chapter 47 resumes their conversation from Ku’s viewpoint. Ku uses what they found together to send Lem the Ait-Aman trace.
 - **Passing on the teaching:** When displaced Core city residents need help, Myrr teaches them the ways of living in harmony with the forest that someone taught him after the evacuation. Their relief and resettlement give the belief a practical form.
+
+- **Lunar incursion:** Myrr organizes the volunteers, restores the Ark’s Core lift and original cannon, and keeps working on the direct run to the Pyramid. He grows and shifts shield panels after a Core laser burns through. The Ark’s first shot destroys Ajax on the surface, and the second destroys all Vector frames deployed there. Myrr hands the watch to the ship crew and joins the survivors inside. His later fate remains open.
 
 ## Skills & Abilities
 - **Analog Engineering:** Master of vacuum tube technology, radio-frequency modulation, and analog circuitry.

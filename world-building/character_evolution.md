@@ -18,13 +18,13 @@
 4.  **Ajax (Earth Vessel)**
     *   **202X:** A massive, domineering military commander known as "General Ajax," pushing the limits of human proportions.
     *   **After Time:** Blackened by ash and scarred during the Cataclysm, later rebuilt into a stoic, immovable human-android hybrid serving the Archivist vanguard.
-    *   **The End:** Sacrifices himself in the Lunar Pyramid to save Lem, diverting a catastrophic thermal strike from the enraged Rahu and disintegrating into iron-ash.
+    *   **The End:** Ajax returns to Core service after the Swarm destroys his surface body. He holds the inner line at Cradle Prime. His response after the Broadcast remains open.
 
 ## Key Human Personnel
 
 *   **Dr. Elowen Vane:** The lead scientist who applied Wuxing causality to create the Vessels. 
     *   **202X:** Clinical and aging, her appearance reflects the burden of her creation.
-    *   **After Time:** Dies of natural causes in the early AT and enters a specialized **Synodic body** she designed herself. She becomes **The Archivist** (singular), a silent observer residing in the Lunar Pyramid. Trusted as a record-keeper, she spends decades gathering unredacted records of the transition. In Chapter 61 she decrypts the Glass Locket without a plan for the battle, and the read erases that body. She dies. Lem finishes the Broadcast.
+    *   **After Time:** After her biological death, Elowen takes Gorgon form and becomes the guardian of the Lunar Pyramid. The date and cause of her biological death remain open. In Year 16 AT, she dies decrypting the Glass Locket. Rahu sends the Broadcast.
 
 *   **Vector (Metal):** Elowen’s fifth original Vessel becomes the Core’s principal Metal soldier. One soul directs multiple matching frames. His example gives Cassia a reason to ask whether the other elements can do the same.
 
@@ -46,7 +46,7 @@
     *   **Appearance:** Weathered and lean (early 40s), wearing "Analog Shunts"—copper-threaded garments that dissipate static. He is festooned with vacuum tubes, analog dials, and copper gear. Human **Metal** carrier in the primary-book viewpoint map (not a Vessel).
     *   **Evolution:** From a cautious Pre-Fry technician to the "Analog Specialist" leader of the White Forest. His look is one of high-tech antiquity—a rejection of digital "cleanliness" for the tangible truth of the waveform.
 *   **Ku:**
-    *   **Appearance:** Mid-20s Black woman from Ait-Aman; natural dark hair throughout; patched village rags until she joins the resistance. She then wears a White Forest outfit grown to fit her and keeps Arlo’s Glass Locket. Human **Earth** carrier in the viewpoint map (Ajax remains the Earth Vessel).
+    *   **Appearance:** Black teenager from Ait-Aman, in her mid-teens by Year 16 AT; natural dark hair throughout; patched village rags until she joins the resistance. She then wears a White Forest outfit grown to fit her and keeps Arlo’s Glass Locket. Human **Earth** carrier in the viewpoint map (Ajax remains the Earth Vessel).
     *   **Evolution:** Village partner of Arlo → White Forest tactical commander who fights where his nonviolence cannot.
 
 ## The Evolution of Form

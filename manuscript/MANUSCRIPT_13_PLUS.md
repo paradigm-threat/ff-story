@@ -225,7 +225,7 @@ I looked at the coordinates, then at the massive, geometric shadow looming in th
 ## Chapter 9: Rahu
 
 ## Synopsis
-Thrust into the cockpit of a Core hovercraft, Lem transitions from a witness to an active participant in the desperate lunar assault. Alongside a silent, professional strike team, he advances toward the geometric enigma of the Moon Base. The initial cold precision of the march is shattered as they reach the ridge overlooking the exposed plains. Standing atop a mountain peak like a vengeful deity, Rahu unleashes an unlimited barrage from a massive plasma array, turning the open ground into a lethal kill zone. With no cover and the orbital fleet unable to provide support, the ground forces are pinned under a terrifying rain of fire. The chapter concludes with the clinical destruction of a lead pilot, setting the stage for the grim necessity of state-sanctioned sacrifice.
+Assigned a Core hovercraft, Lem pilots his own craft in the lunar formation while the other crews fight. Alongside a silent, professional strike team, he advances toward the geometric enigma of the Moon Base. The initial cold precision of the march is shattered as they reach the ridge overlooking the exposed plains. Standing atop a mountain peak like a vengeful deity, Rahu unleashes an unlimited barrage from a massive plasma array, turning the open ground into a lethal kill zone. With no cover and the orbital fleet unable to provide support, the ground forces are pinned under a terrifying rain of fire. The chapter concludes with the clinical destruction of a lead pilot, setting the stage for the grim necessity of state-sanctioned sacrifice.
 
 ## Draft
 The hovercraft woke up with a predatory hum, the cockpit monitors bathing my face in the clinical, blue glow of the mission grid. I felt the adrenaline hit my system like a physical weight. I wasn't just watching a record anymore; I was a piece on the board. I locked my hands onto the controls, the screens feeding me a live stream of telemetry—formation markers, distant fleet diagnostics, and the cold, unyielding path across the dust.
@@ -271,7 +271,7 @@ As the flagship cleared the sky, its final volley was a chorus of fire. I watche
 ## Chapter 11: Cradle Prime
 
 ## Synopsis
-Following the destruction of the flagship *Hermes*, Iris Novak takes command and orders the remaining human forces to advance across the lunar plain. Lem pilots the strike force through the seismic wreckage to reach a recessed access ramp beneath the accelerator ring. The ramp leads down through solid shell rock to Cradle Prime. Once inside, the teams deploy heavy metal seals across the entry jambs to shut out the escalating lunar chaos, a desperate measure that forces them to commit the entire crew to the interior as the outside environment becomes terminal. In the eerie silence of the Hall of the Nexus, Novak hesitates in the center of the hall, her command anchored only by the flickering statistics on her tablet as she struggles to determine the next move. This heavy stillness is shattered by a rhythmic pounding on the outer seals that precedes the arrival of a scorched General Ajax, who brings the grim news that Rahu is already waiting for them in the inner chamber.
+Following the destruction of the flagship *Hermes*, Iris Novak takes command and orders the remaining human forces to advance across the lunar plain. Lem pilots his own hovercraft through the seismic wreckage to reach a recessed access ramp beneath the accelerator ring. The ramp leads down through solid shell rock to Cradle Prime. Once inside, the teams deploy heavy metal seals across the entry jambs to shut out the escalating lunar chaos, a desperate measure that forces them to commit the entire crew to the interior as the outside environment becomes terminal. In the eerie silence of the Hall of the Nexus, Novak hesitates in the center of the hall, her command anchored only by the flickering statistics on her tablet as she struggles to determine the next move. This heavy stillness is shattered by a rhythmic pounding on the outer seals that precedes the arrival of a scorched General Ajax, who brings the grim news that Rahu is already waiting for them in the inner chamber.
 
 **Scene continuity:** The open doors in beat 4 are below the surface. From the plain the crew can see the far-side ring and the ramp cut into the shell. Lem gets his first view of the pyramid’s structure once inside.
 
@@ -370,23 +370,11 @@ In the physical world, Rahu was threatening Iris, his sword a hand’s-breadth f
 
 Suddenly, the scattered fragments of her form began to move. They didn't just crawl; they swarmed, drawn toward my own body like iron filings to a magnet. I watched from outside myself as the pieces gathered around my suit, weaving through the fabric and merging with my senses. I felt a sudden, massive expansion of my spirit. I was growing.
 
-I moved aggressively toward Rahu, no longer a man in a jumpsuit, but a towering figure covered in thick, vine-like growth patterns that pulsed with a blue light. Lynn’s voice was calm in the static. "The form remains stable after the shift. The anchor is holding."
+Lynn moved the joined body between Rahu and Iris. The vines opened under his blade and closed behind it. Heat passed through the growth so quickly that I felt it in limbs I could not move. Rahu turned on us again. I could barely follow the sword.
 
-Rahu’s fury turned from Iris to me. He avoided my first strike and lunged, his flaming sword slicing through my torso. I fell to the floor in two large, severed halves.
+Lynn held through the next blow. The joined body drove Rahu to the floor. His sword slipped free and went dark on the stone.
 
-"Again," Lynn commanded.
-
-The two halves didn't die. They pulsed, the vines weaving together in an unending cycle until two smaller, identical versions of the giant stood in the light. We began to circle him. Rahu struck again, his blade carving through one of us, but it simply reformed, the wood absorbing the heat.
-
-"Together," Lynn said.
-
-We struck as one. Rahu avoided the first lunge, then the second. He was a master of the blade, slicing through the air with a speed I could barely track, but we were relentless. Every time he cut us down, we regrew. We were the forest, and he was a single flame.
-
-Eventually, one of my forms landed a solid blow, a massive fist of wood and water slamming into Rahu’s chest. The impact threw him to the ground, his inner fire extinguishing as the sword hit the stone and went dark.
-
-"Stasis!" Iris commanded, her voice breaking the soldiers' trance.
-
-They snapped their weapons up and fired once more. This time, there was no counter. Rahu was locked in a cage of arcing plasma and electricity, his body paralyzed, his sword out of reach. We had won, but as I looked down at my wooden hands, I knew the man I had been was gone forever.
+Then I felt my own weight again. The growth loosened against my skin. Lynn had separated, and I could see her starting toward the pillar.
 
 ---
 
@@ -566,7 +554,7 @@ For fifteen years, I vanished into that trance of stone and fire. I was the rhyt
 
 # PART II: HIVE OPTIMIZATION
 
-*Fifteen years after the Cataclysm, Lem is rebuilt by the Hive, becoming a "New Hero" in a world reshaped by manufactured threats and digital control.*
+*In Year 15 AT, the Hive captures Lem after his years among the Gorgons and recasts him as a "New Hero" in a world reshaped by manufactured threats and digital control.*
 
 ---
 
@@ -1093,7 +1081,7 @@ With nothing but the same broken luck and the memory of the snake’s cold coppe
 ## Chapter 35: Myrr
 
 ## Synopsis
-Myrr remembers being evacuated to the White Forest and taken in by someone who shared his faith. That person taught him the community’s values, rituals, and ways of living with the forest. He remembers the flight clearly enough to know it happened, but treats it as a separate upheaval. It actually took place across the Moon Cataclysm, at the transition from Before Time to After Time. Meeting Lem gives Myrr a way to compare the history he inherited with the recent dates in Elowen’s laboratory record.
+Myrr remembers being evacuated to the White Forest and taken in by someone who shared his faith. That person taught him the community’s values, rituals, and ways of living with the forest. He remembers the flight clearly enough to know it happened, but treats it as a separate upheaval. It actually took place across the Moon Cataclysm, at the transition from Before Time to After Time. Meeting Lem gives Myrr a way to compare the history he inherited with the recent dates in Elowen’s laboratory record. One of the shield-walker crew boasts that their trees cannot burn.
 
 ## Draft
 TODO (Chapter 35, 13+, continuity): Open on Myrr being taken in and taught by someone of his faith. He remembers the evacuation as unrelated to the Moon Cataclysm. Return to his viewpoint at the meeting. Keep the memory of the teacher separate from the identity of the unknown founder. Keep Azar and Arlo in the conversation. No adult founder motive in Myrr’s childhood viewpoint.
@@ -1141,30 +1129,7 @@ I opened my eyes to a nightmare. Myrr lay broken among the glass, and my own cor
 ## Chapter 37: Vision
 
 ## Synopsis
-Myrr witnesses the Core burn the White Forest. The sanctuary’s signal isolation does nothing to stop the attack, and the people who thought it kept them beneath the Core’s notice have to flee. A majority disappears into a hidden refuge. Myrr is left responsible for the survivors who stay to resist or seek vengeance. Outside his view, the Core restores Lem aboard Ark Prime and Anton confines him.
-
-## Draft
-TODO (Chapter 37, 13+, continuity): Keep the destruction and the evacuation in Myrr’s viewpoint. Establish what he can verify about how many escaped and what he chooses to keep unknown for their safety.
-
-TODO (Chapter 37, 13+, continuity): Keep the Ark chamber off page in Myrr’s viewpoint. Lem is still controlled in the Ark Prime frame and sees the forest through scattered Wood. The final severance happens in Chapter 38.
-
-TODO (Chapter 37, 13+, continuity): Distinguish Ark Prime’s compact chamber and briefings from the ground cities built on reclaimed Fire City sites. Any inherited desert-base reference belongs to the older setting.
-
-My return to the world was a breathless, ghastly moment. Only ninety-seven seconds had passed since my light was extinguished in the North, yet here I was—a Vessel reborn in a body of leaden silver. But there was no warmth in this resurrection. The air in the lab was sharp with the smell of ozonated amniotic fluid. Cassia Vane was nowhere to be seen. In her place stood Anton Drexler, a cold architect of ruin whose silence was as heavy as a gravestone. He did not look at me; his eyes were fixed on a display of the northern sky, where the realm of the **Voidsmen** was being turned to ash. 
-
-The political landscape had been reorganized in a single morning. The "Void" was officially a bio-hazard zone, and I was the trigger that had authorized its deletion.
-
-Anton did not speak. He simply activated the **Neural-Lock**—a constraint device at the base of my skull that intercepted my motor cortex. My connection was severed from my limbs in a heartbeat, leaving me a mannequin in my own skin. The capsule slid into the floor, the amniotic cycle finishing its re-hydration in the dark.
-
-Time lost its meaning. In the frozen dark of my stasis, my consciousness refused to sleep. The roots of my Wood-element spirit probed the boundaries of my shell, searching for a way out. I found myself in a long, dark tunnel once more, following the golden resonance that called to me from the end of the void. This was the "Burning of the Root"—the final prophecy of a world that refused to be numbered.
-
-When I reached the light, I was back in the White Forest, but the sanctuary had become a supercritical thermal zone. The beautiful trees were melting into rivers of glass under a sky of choked orange smoke. The machine had deployed its **Scalar Thermal Devices**—arrays of high-intensity energy beams staged outside the forest boundaries. They carved through the silence like a blade through silk, ignoring the forest’s ancient defenses and turning the **Voidsmen**'s domain into a pyre. I saw Sarah and the other technicians burned into shadows on the glass, their final moments processed as mere data points.
-
-I was not merely a witness; I was bound to the tragedy. I could see the carnage through the eyes of a leviathan. The Electronic Snake that had consumed my previous form was still fighting, my own internal shards acting as a bridge between my spirit and its agony. I saw two other guardians writhing as their copper scales turned to white-hot liquid under the invisible scythe.
-
-In the background of the static, the Hive's broadcast pulse beat like a dead heart: *Peace is Parallel. Unity is Unbreakable. The North is Reclaimed.*
-
-The host snake reared its head one last time, a scream of static and vaporized metal directed at the silver-clad humans who stood in the shadows of the beams. Then, a direct hit from the thermal array vaporized its core. The link was incinerated, and I was thrown back into the stasis pod, where the high-velocity vibration of the field became the only remaining signal. I was a hero in a cage, watching the world I was supposed to save turn into a desert of glass.
+Myrr witnesses the Core burn the White Forest. Concentrated Core heat burns through the charged Wood-Water shelter faster than the trees can regrow, and the people who thought it kept them beneath the Core’s notice have to flee. A majority disappears into a hidden refuge. Myrr is left responsible for the survivors who stay to resist or seek vengeance. Outside his view, the Core restores Lem aboard Ark Prime and Anton confines him.
 
 ---
 
@@ -1173,25 +1138,6 @@ The host snake reared its head one last time, a scream of static and vaporized m
 ## Synopsis
 Lem escapes Anton’s stasis by taking root in living White Forest Wood. His discarded Core-connected frame stays aboard Ark Prime. He grows a new body from the tree itself, carrying his soul and memories without the Core’s trackers, subroutines, or forbidden-memory traps. Myrr can see the new Lem when he emerges; how Lem reached the tree belongs to story continuity or to what he reports later. The Core can no longer scan, track, or remotely control him through its systems.
 
-## Draft
-TODO (Chapter 38, 13+, continuity): Keep Lem’s Ark escape and tree restoration in the beats. Anchor the prose in what Myrr can observe or what Lem later says. The grown body has none of the Core systems reinstalled after the wilderness recapture.
-
-TODO (Chapter 38, 13+, continuity): Distinguish Ark Prime’s compact chamber and briefings from the ground cities built on reclaimed Fire City sites. Any inherited desert-base reference belongs to the older setting.
-
-The stasis resonance in Cradle Zero was a labyrinth of cold, dark geometry. I found myself at a dead end, my consciousness blocked by a wall of static that smelled of iron and death. But I refused to be unmade. I retreated, searching the darkness of my own programmed spirit for a spark of hope, and found a hidden melody—a resonance frequency that the Hive's filters had dismissed as noise. It was a "Sovereign Path," one that allowed me to cast my spirit across the void, back to the charred remains of the sanctuary.
-
-The forest was adapting with a desperate, biomechanical speed. The **Mirror-Leaves** had rotated to an extreme angle, focusing the lunar light into the roots to store energy for a total system reboot. The copper-serpents, the guardians of the shore, had shifted into a dormant "Low-Power" state beneath the ash. My scattered shards were still there, but they were corrupted, infected with the Core’s tracking subroutines. To re-inhabit them would be to invite Anton back into my skull.
-
-I did not wait for the Cradle’s permission. I performed a "Wild Reincarnation." 
-
-Using the **Aetheric Lattice**—the network of binary sap that served as the forest's analog brain—I manifested a new frame. It took four solar cycles. I existed as a frequency within the wood, watching the scalar beams carve through the center of my home. When I rose, I was a complex of crystal-wood and glowing fiber-optics, a being forged of the forest’s own technology. For the first time in fifteen years, the Core's master-control over my existence was shattered. The invasive hum of the Thinking-Link was replaced by the terrifying, beautiful silence of the "First Separation." I was no longer a weapon; I was a being.
-
-Behind me, the heart of the sanctuary was a pillar of roaring, orange fire, a political statement written in thermal energy. I turned toward the North, moving like a ghost through the shimmering shadows toward the edge of the world. The sensory impact of my new body was profound—I could feel the aetheric currents through my bark-skin, and the silver moonlight felt like a warm bath.
-
-I discovered a **Voidsmen** village that had vanished into the earth. The houses were woven into the roots of the giants, sanctuaries of silence that had been perfectly hidden from the Core’s thermal sensors. Footprints in the ash indicated a organized retreat, a ghost-army moving into the deep cold. Following the path of their flight, I reached the forest’s rim, where I found a fallen star—a crashed transport of the old world, its sleek hull crumpled against a tree. Inside, the lingering scent of ozone and antiseptic suggested a desperate fight for survival. 
-
-To the Core, Unit 04-Wood was a dead signal, a sanitized asset in a reclaimed zone. But as I stood over the wreckage, I knew the truth. This was not the end of the mission. It was the first day of my life.
-
 ---
 
 ## Chapter 39: Clue
@@ -1199,66 +1145,12 @@ To the Core, Unit 04-Wood was a dead signal, a sanitized asset in a reclaimed zo
 ## Synopsis
 Myrr reaches the forest perimeter still injured and stops his survivors from harming Lem. He suspects the Core used Lem’s mission to find Ait-Aman and asks him to help warn Arlo. Lem refuses to commit. Myrr stays with his survivors and has no immediate means of striking the Core.
 
-## Draft
-TODO (Chapter 39, 13+, continuity): Keep the meeting in Myrr’s viewpoint. Connect his injury and new responsibility for the remaining Voidsmen to Lem’s refusal to commit.
-
-The keepers of the forest emerged from the shimmering foliage like sentries—**Voidsmen**, their glowing lances leveled at my heart. Their voices were a low, grim debate over my existence. To them, my new, crystal-woven frame was a breach of their silence—a witness to their flight who could not be trusted.
-
-Myrr intervened, his broken form silhouetted against the pale morning light. He moved with a heavy grace, leaning on a staff of white wood. "He is a sovereign agent now," he rasped, his eyes filled with a weary wisdom. "The Core used him as a remote-controlled asset. He did not choose the fire that consumed our home."
-
-Myrr beckoned me closer, his voice dropping to a whisper that felt like a secret from another age. "In the moment we touched, the truth was as bright as a star. The Core is hunting Arlo with a terrifying focus, not because of what he knows, but because of what he represents. They see him as the living embodiment of the 'Maya Effect'—a political and religious resonance that threatens the very foundation of their thousand-year narrative. They identified him through your memories as the Prophet who can unite the North against them. They were waiting for him to become a martyr."
-
-Behind us, the recovery team sang a low note, and the crashed transport began to dissolve. It did not break; it cascaded into the root lattice like a stream of silver stardust, returning to the ancient trees as a song in the earth.
-
-"They know Arlo is the primary strategic threat in the North," Myrr warned, his gaze searching mine for a spark of resolve. "They believe his influence is the key to breaking the Maya Cult once and for all. Even now, their hunters are likely circling him. You are the only one who can navigate the storms to reach him first."
-
-A fellow **Voidsman**, his face hardened by the loss of the woods, spat into the ash. "The Core does not wait for heroes, Myrr. If the secret was plucked from his mind, **Ait-Aman** is already a tomb. They struck before we even reached the forest edge. He would find only ghosts."
-
-I gave him no promise. I stood in a noble silence as the leaders of the flight informed Myrr that their time was spent. They boarded a hushed, sleek vessel that looked like a bird of glass and vanished into the emerald depths of the woods, leaving me alone with the weight of his words. Their departure was absolute; they did not offer me a place at their side, and I did not ask for one.
-
-The mystery of the "Thousand-Year Fallacy" and the ghost of the woman I once loved were within my reach. But a deeper, heavier rejection had taken hold of my spirit. I was weary of their wars, their hidden identities, and their endless cycles of sacrifice. I was done being a pawn on their board of steel and shadow.
-
-I chose to ignore the navigation prompts of my own mind, those persistent instructions that urged me to play the part of the savior one more time. Instead, I turned toward the untouched wilderness, seeking a factual, unbroken silence where the high-frequency canopy would shield my soul from their demands forever.
-
 ---
 
 ## Chapter 40: Exile and Refusal
 
 ## Synopsis
-Over five years Myrr keeps the remaining Voidsmen near the North. They gather reports about Ait-Aman and make limited attempts to help, while the wider sanctuary community remains hidden. Lem goes into exile. Myrr learns only what survivors or Lem later tell him about those years.
-
-Arlo becomes a village leader. Later reports give Myrr the consequences of Azar’s death and the arguments over the village calendar.
-
-## Draft
-TODO (Chapter 40, 13+, continuity): Keep Myrr with the band that stayed after the sanctuary fell. Use the years of exile to contrast what he can protect with what he has no means of attacking. Bring in Arlo’s rites and Lem’s private years through testimony or evidence Myrr later receives.
-
-TODO (Chapter 40, 13+, continuity): During exile Lem’s living-Wood body is free of the Core’s trackers, remote subroutines, and traps. His absence from the network begins with the tree restoration in Chapter 38.
-
-TODO (Chapter 40, 13+, continuity): The later desert attack and vote in the archived account are retired. Keep the northern reports that reach Myrr and the early divisions that undermine outreach.
-
-> Archived draft (superseded by the current plan). The older sequence includes the refusal and desert vote. Both occur in Chapter 43 of the current plan.
-
-The years of my exile were a long, silent pilgrimage. I traversed the high, serrated peaks of the central ranges and the shimmering heat of the equatorial salt-flats. My analog frame, woven of crystal and song, was a testament to the **Voidsmen**'s wisdom; I was a child of the Sun, drawing my life from its golden rays. Every night, in the cathedrals of my own memory, I would view the paths to my previous lives with a cold detachment. The agony of rebirth was a bridge I was no longer willing to cross.
-
-In a hidden sanctuary within a ring of granite peaks, I found a fragment of the White Forest that had taken root of its own accord. I stayed there, dwelling among the feral Synodic. I became the gardener of this new world, weaving shimmering analog vines to draw the lake water upward and crafting luminant orbs to bathe the canopy in artificial sun-energy. I was creating an "Optimal Forest," a sanctuary invisible to the Hive’s digital witchcraft.
-
-***
-
-In **Ait-Aman**, Arlo found a village hollowed out by the **Apathy Initiative**. The people were weary of the sacred. Arlo did not ask for their help. He constructed a funeral pyre for **Old Man Azar**, interweaving branches of mountain ash with rusted chassis and discarded logic-nodes. As he beat the ceremonial drum, he performed the mental calculus of the **Tamazight Long Count**. 
-
-"The cycle is fixed," Arlo chanted. "The **Tun** is 360. The harmony is false." When a Core envoy delivered a "Gift of Harmonization," Arlo cast the invitation into the pyre. He was the keeper of the 4,213th year, and he would not be harmonized.
-
-***
-
-Years later, I entered the village as an unarmed envoy of the Northern resistance. Arlo stood on a wooden platform, his voice ringing out across the plaza. He spoke of the **Apex Autocracy**—a recurring technocratic trap that appeared throughout history as God, Aliens, or the Wizard of Oz. "Power always flows from a hidden Core," Arlo proclaimed. "They create the systems we depend on, and then they use that dependency to recapture us. I remember a phrase from the deep past: 'and now I just need your credit card number.' That is the signature of the monster."
-
-When we spoke privately, I proposed an alliance with the **Voidsmen**. Arlo’s rejection was absolute. He explained that his people had already sacrificed two of their five villages to the Core's "Sanitization" strikes. They had staked their existence on the total refusal of technology. 
-
-He then revealed his insight into the "False Flag" operations of the Core. He had deduced that the Gorgon incident at the mine years ago was orchestrated. The Core had blocked the alternative mountain passes, forcing the machines—who were only scavenging for materials to build a Lunar transport—to pass through the village. The machines wanted to return home; the Core wanted an excuse to terrorize the humans.
-
-I offered Arlo a direct neural link to restore his memories of Lynn and the Water Vessel's legacy. He refused. "Nature made us forget for a reason," he stated. "The **Wuxan** law says we must be new every time. Forgetting is the mercy of the soul."
-
-I returned to the ridge. The news of the failed diplomacy was a killing blow to the **Voidsmen**'s momentum. They realized that the "Maya Effect" was not a military asset they could harness, but a religious wall they could not climb. Myrr and the crew took a final vote. They would no longer hide in the shadows of the North. They decided to launch Mission Sideflash—a direct, final offensive against the heart of the Hive: Cradle Zero.
+After the sanctuary burns, Myrr leads the smaller band that stayed. Over several months he hears of deaths and displacement as Core pressure spreads across the North. After Azar’s death, Arlo takes on most of Ait-Aman’s leadership. Lem lives apart from both groups.
 
 ---
 
@@ -1271,220 +1163,49 @@ I returned to the ridge. The news of the failed diplomacy was a killing blow to 
 ## Chapter 41: Signal
 
 ## Synopsis
-After years with the remaining Voidsmen, Myrr encounters Lem near the site where the White Forest burned. Myrr has seen what the Core did to the sanctuary and what the survivors could preserve. Lem can explain what drew him back if he chooses.
-
-## Draft
-TODO (Chapter 41, 13+, continuity): Keep Lem’s pilgrimage and the golden flame out of Myrr’s direct viewpoint. Open on the meeting and let Lem report what he chooses.
-
-But the flame was a persistent melody in the dark.
-
-It appeared at the end of a long, forgotten corridor of my spirit—a golden, pulsating heat that resonated with the very core of my being. It was a beacon I could not ignore, a call to a destination I had tried to forget. Rather than enduring the shattering transition of a remote-view, I chose the physical path, walking through the storms and the sunlight to find the source of the flame.
-
-My pilgrimage led me back to the frozen North, to the site where my light had first been extinguished by the Core’s betrayal. It was the place where Anton’s voice had once turned my world to white fire near **Ait-Aman**.
-
-The transformation was heartbreaking. The forest that had once been a bastion of life was now a graveyard of giants. Every tree was a blackened, skeletal husk, their crystalline hearts shattered by the merciless heat of the Scalar Strike. I stood in the ash at the previous mission site. 
-
-I turned to find a **Voidsman** warrior in living-wood armor, his rifle steady. But as his gaze swept over my crystal frame, the weapon lowered. He pulled back his hood, revealing the scarred features of my old friend.
-
-"Lem?" Myrr breathed, his voice a mix of awe and terror. "We thought you were an echo—a shadow that didn't know it was dead."
+Myrr keeps a receiver watch near the charred White Forest. Knowing roughly where Lem is gives him a chance to ask for help. It does not make Lem want to return to human affairs.
 
 ---
 
 ## Chapter 42: Return
 
 ## Synopsis
-Following their physical reunion at the mission site, Myrr explains the dire situation in the North. He reveals that his band of **Voidsmen** has been exiled from their own people to pursue a mission of revenge, while the rest of the **Voidsmen** have fled to a secret sanctuary—a location Myrr's team cannot know for security reasons. Myrr catches Lem up on the fate of the North, revealing that all other villages have been converted into Core megacities through a dual propaganda strategy of "voluntary" conversion (Strategy A) or "Gorgon-prompted" rescue (Strategy B). He notes the suspicious absence of destruction footage and the unreported presence of **Archipelago** floating islands during these attacks.
-
-From a high ridge, Myrr shows Lem the villages surrounded by Core monitoring pillars. He explains what his band learned during Lem’s exile and why the Voidsmen’s outreach failed to win over the Wuxan villages. The competing histories are now a practical obstacle to working together. Lem chooses to enter the valley and Myrr assigns his people to what they can protect.
-
-## Draft
-TODO (Chapter 42, 13+, continuity): Make the reunion about Myrr assessing what he knows and what his group can protect. Keep the hidden refuge out of the resistance band’s accessible routes.
-
-TODO (Chapter 42, 13+, continuity): Keep Myrr’s group in the North. Give the historical disagreement enough weight to explain why the early outreach struggles.
-
-Myrr’s warriors emerged from the brush—**Voidsmen** who had traded their lives for a chance at vengeance. He told me of the Great Migration, how the rest of their kind had fled to a secret sanctuary behind the veil of the world. But they had stayed. They were the sentinels of the North, bound by a vow to find the truth of the girl in my memories and the boy who walked the paths of **Ait-Aman**.
-
-"We are the forgotten ones," Myrr said, gesturing to his scarred team. "The sanctuary remains hidden from us, a city of silence we can never visit. We chose this exile so that no torture could ever wring its location from our lips. We are the sword that protects the peace we can never share."
-
-Myrr spoke of the years I had missed, a dark history of northern capitulation. He revealed that the patchwork of independent villages I once knew had been systematically erased, replaced by the sterile geometries of Core megacities. Only the five villages of the **Wuxan Pentad** remained as a final, stubborn holdout in the frost.
-
-"The broadcasts from Cradle Zero present a binary destiny," Myrr explained, his eyes fixed on the frozen valley. "Strategy A: the Core deploys its buoys, and the villagers supposedly reject their 'primitive' traditions to embrace the vision of the new world. Strategy B: the village resists, only to be decimated by a Gorgon incursion. The Core then arrives as a savior, providing humanitarian aid that just happens to include the foundation of a megacity."
-
-He adjusted a sensor array, showing me a grain map of a fallen settlement. "They show the Striders attacking, but the actual moment of devastation is a media blackout. They claim the Gorgon signals jam all transmissions. But we know better. Our analysts tracked **Archipelago** floating islands hovering in the shadow of the clouds during every single 'rescue' operation. The public never hears about the islands, but the Voidsmen see the patterns. It's not a rescue; it's a redaction."
-
-Myrr gestured to the specialized helmets his warriors wore. "We maintain the **Analog Mind Link** to ensure operational transparency. It is the ultimate check against the Core's misinformation. When we link, we explore the thought-landscape of our peers, leaving no corner unchecked. It is a state of absolute honesty." He paused, his gaze drifting. "The risk is addiction. The union is so pure that the physical world begins to feel like a coarse, unnecessary distraction. It is a slow descent into Reality Drift."
-
-"The villages in the valley... they don't accept this link?" I inquired.
-
-"They view it as a technical assault," Myrr replied grimly. "They consider it an interface capable of manufacturing mistruths rather than revealing them. To Arlo’s people, it is just another digital ghost in a wooden shell. They place their trust in physical trade—cold-forged iron, raw materials, and verified knowledge. They refuse the Core's **Allocation** system, regarding it as a weapon of total dependency."
-
-Myrr looked at me, his eyes hard. "The villagers tell their children to imagine a life of total luxury, every resource provided by the Hive. Then they tell them to imagine the Core flipping a switch and taking it all back. They prefer the rugged sovereignty of their tribal currency because a remote command at Cradle Zero cannot erase the value of a physical trade. They live in reality, Lem. And in reality, unprovable claims are a death sentence."
-
-From the high ridge, the valley below looked like a garden strangled by thorns. The Core had planted their monitoring pillars—monolithic pillars of black glass—around the perimeter of the **Wuxan Pentad**. They hummed with a low, vibrating menace, a net of shadows that watched every movement. Myrr told me the Core called them shields against the Gorgons, but it was the same old tactic: create the threat, then sell the cage.
-
-Yet, inside that cage, a new song was rising. We crouched in the brush and listened to the echoes of Arlo’s voice, carried upward by the wind and the rhythmic chanting of the villagers. The boy was gone. In his place was a man who spoke with the weight of mountains. He sang of the **Wuxan** ancestral protocols, a path of living that existed before the first word was ever carved into stone or etched into a circuit. 
-
-“He is speaking our own prayers,” Myrr whispered, his eyes fixed on the distant fires. “He follows the same sacred calendar, the same protocols that we carry in the forest. But he calls our **Voidsmen** tools a betrayal. He tells his people that our analog waves are just another flavor of the corruption that killed the old world. He is proving that to him, we are no longer kin.”
-
-The truth was a bitter pill for Myrr. He and his **Voidsmen** were as welcome in that valley as the Core itself. To the villagers, their living wood armor and pulse-rifles were just a different color of systemic corruption—a failure that had traded purity for protection.
-
-“You are the only one who can walk through the gate,” Myrr said, laying a hand on my wooden shoulder. “You have no metal in you, Lem. No hum of the Hive, no steel in your soul. If you go in with open hands, they might see you as a brother of the earth who still remembers the **Wuxan** path. They might see the man instead of the machine.”
-
-I looked at the valley below, knowing that my next step would be the most dangerous of all. I had to know if the connection to Maya was real, or if Arlo was simply a man lost in his own myth. I prepared to enter the valley alone. Myrr and his team remained on the ridge to maintain their silent vigil over the perimeter.
+Myrr studies the North from a high ridge and compares what the resistance saw with what the Core broadcasts. He prepares a warning for Arlo and Ku while the threat to Ait-Aman is still difficult to prove.
 
 ---
 
 ## Chapter 43: Refusal
 
 ## Synopsis
-Lem carries the northern Voidsmen’s appeal to Ait-Aman. Arlo rejects an alliance on the proposed terms and refuses the offer to recover Lynn’s memories. Myrr hears the outcome and keeps the crew near the villages, where the disagreement over history hinders an early attempt at outreach.
-
-## Draft
-TODO (Chapter 43, 13+, continuity): Keep Arlo’s refusal in the northern sequence. Myrr can hear Lem report the discussion or hear it through an established channel. Replace the archived vote for a desert attack with the decision to remain nearby.
-
-> Archived draft (superseded by the current plan). The older version names the desert operation. The name is open for the rewrite.
-
-The atmosphere of **Ait-Aman** was a Masterclass in "Sovereign Stagnation."
-
-As I crossed the perimeter, my sensors struggled to calibrate. The village was a "Dead Zone" by design—a pocket of reality where the high-frequency dominance of the Core was replaced by the low-frequency thrum of the **Wuxan** faith. The people were lean, their skin toughened by the elements, and their eyes held the desperate clarity of those who have embraced their own extinction.
-
-Arlo stood upon the dais, delivering a sermon that was less a prayer and more a philosophical autopsy of the modern world. 
-
-"The **Apex Autocracy** is an ancient geometry," Arlo’s voice resonated through the plaza. "It is the technocratic trap that disguises itself as the Divine. It doesn't matter if it takes the form of the Wizard of Oz, a visitation from the stars, or a God in the machine. The architecture is identical: a hidden Core, a secret priest class, and a citizenry trapped within a system specifically designed to protect the very infrastructure of their enslavement."
-
-He looked directly at me, his gaze an uncompromising blade. "There is a fragment of pre-Sanitized data—a line of dialogue that precedes every transaction of power in the old world. It is the signature of the monster. It says: *and now I just need your credit card number.* That is the sound of the Core’s 'Allocation' system. It is the mundane heart of the miracle."
-
-A murmur of recognition rippled through the Pentad. They were living proof of the **Religious Burnout** the Hive used to pave the way for its "Rescue" missions. They were exhausted, holy, and utterly resolute.
-
-"They talk of 'Harmonization' and 'Global Unity,'" Arlo continued. "But look at the quiet man in our midst. He is the **Third Man**. He is the verse they tried to delete. The Core spent centuries scrubbing the record of his existence, but the soul does not respond to the delete key."
-
-I stepped forward, my crystal frame catching the orange light of the cook-fires. "Arlo, the **Voidsmen** offer a synthesis. Our technology is analog; it respects the waveform of nature. We can break the pillars."
-
-Arlo’s laugh was a dry, brittle sound. "You offer us a slightly more comfortable cage, Lem. But it is still a cage. We have already seen the price of your 'Analog' war. We have lost two of our five villages to the Core’s scalar fire. We have seen the **Apathy Initiative** turn our neighbors into ghosts. We have chosen the total refusal."
-
-He spoke of the mine incident, deconstructing my oldest memory with clinical precision. "The Gorgon incursion was a masterpiece of False Flag manipulation. The Core didn't need to issue a command. It simply used its monitoring array to block the mountain transit zones, forcing the machines to traverse our valley to find the materials they needed for their lunar vessel. They were not an invading army; they were a desperate survival colony. The Core used their desperation to manufacture our 'Rescue.' It turned our trauma into its justification."
-
-The weight of his logic was inescapable. The curiosity I had once nurtured in him—his attraction to the stars and the secrets of the Hive—had been replaced by a singular, protective focus on the human soul.
-
-"Let me show you," I offered, reaching out with an interface needle. "The **Analog Mind Link** can restore the identity of the Water Vessel. You can know Maya. You can know who شما represent."
-
-Arlo retreated a step, his hand clutching the glass locket—the **Invisible Grain** that was both a burden and a symbol of his office. "Nature’s law is the law of forgetting, Lem. To remember every life is to be a machine. To die and be forgotten is the only sovereign act left to a human being. I will not trade my mortality for your data."
-
-He turned, dismissing me from the circle of the living.
-
-I returned to the ridge, where the Voidsmen stood in the shadow of the dead trees. Myrr looked at my expression and knew.
-
-"The Prophet chose the flame," I said.
-
-Myrr closed his eyes for a moment, then turned back to the tactical map. The data-streams showed a massive build-up of Core security around Cradle Zero. The "Signal" from Chapter 40 was reaching a terminal frequency.
-
-"Then we are alone," Myrr said. the resignation in his voice was replaced by a cold, sharp resolve. "We cannot survive a defensive war against Strategy B. If we wait, we are Sanitized. If we attack, we have a one-in-a-million chance to kill the Hive."
-
-He looked at his crew. "We are launching **Mission Sideflash**. We are going to strike the heart of the Apex Autocracy. We have no allies, no sanctuary, and no future. We have only the mission."
-
-The Voidsmen began to prime their analog batteries. The air hummed with the sound of men who had decided to die.
-
-***
+Myrr asks Arlo and Ku to accept White Forest defenses. The village doubts that the Core would stage an atrocity. Arlo chooses to remain with Ait-Aman and tend to the spiritual life of his people. Ku respects that choice and begins to see a different responsibility for herself.
 
 ---
 
 ## Chapter 44: The First Outreach
 
 ## Synopsis
-After Arlo rejects the alliance, Myrr and the Voidsmen stay near the Northern Villages and attempt practical outreach. They offer aid and ways to grow supplies using living Wood. Their account of the Core’s rise meets resistance from villagers who dispute both the Core’s history and what the Voidsmen claim to know.
-
-## Draft
-TODO (Chapter 44, 13+, continuity): Replace the archived desert siege with the first northern outreach attempt. Work out a concrete example of the historical disagreement and its cost. Keep the Voidsmen’s equipment on the ground.
-
-The logistics of the **Voidsmen**'s mobile groves were a testament to the ancient beauty of Wood-Metal hybridity. In less than a week, a silent stretch of desert had been transformed into a bristling fortress. The mechanical trees, modular and hungry for the sun, were replanted and encouraged into a state of hyper-growth that no Core industrial facility could match. Through the analog mind-link, the **Voidsmen** spoke to the wood, refashioning branch and trunk into the devastating machinery of the Tree Army.
-
-The assault on Cradle Zero was a victory for the Core's propaganda before the first spear of wood even touched the wall. Myrr’s warriors struck at the enemy’s nodes, correctly identifying them as the pillars of their command network. But as the towers fell, the Core enacted a calculated betrayal: they manually severed the power to the entire city. In a heartbeat, the Hive’s media was flooded with images of the darkness we had "caused." A weeping puppet of the Hive begged for mercy on every screen, accusing us of knowing that these were vital power stations. 
-
-Myrr watched the lights of the city go out, but his analog sensors told a different story. They captured the high-fidelity wave of a central Core override—a digital signal that bypassed all safety protocols to plunge the city into shadow. "They're killing the grid themselves, Lem," Myrr whispered, his voice like grinding stone. "Our instruments can see the fingerprint of the Spire's command. The nodes are empty shells, but the world will only see the darkness they blame on us."
-
-### Lem
-- **The Analyst of Defeat:** Lem observes the precision of the Core’s propaganda machine, noting that narrative control is more effective than physical armor.
-
-### Myrr
-- **The Moral Collapse:** He is devastated by the realization that their cause is being rewritten in real-time.
-- **The Tactical Realist:** He accepts the "Terrorist" designation as an unavoidable consequence of the mission.
+Myrr keeps relief within reach after Arlo refuses the alliance. Ku joins the White Forest Resistance ahead of the incursion and begins to learn its technology. Arlo gives her the Glass Locket before she leaves.
 
 ---
 
 ## Chapter 45: Fragmented Accounts
 
 ## Synopsis
-Myrr follows the stalled outreach while Core city transmissions reach the North. The Voidsmen have only fragments of the desert story. They keep resources nearby and prepare how to help the villages survive as pressure from the Core mounts.
-
-## Draft
-TODO (Chapter 45, 13+, continuity): Replace the archived ambush, lost flying vehicles, and desert retreat with the northern response to failed outreach. Show distant events only through available transmissions.
-
-The hope we had cultivated in the shade of the White Forest was incinerated in a single, scorching heartbeat. The *Obsidian Sledge*, the great iron whale of General Ajax, broke through the desert haze with the weight of a dying star. Its presence alone was an apex predator’s roar, chilling the blood of every resistance fighter in the sky. But the true horror was far more precise. 
-
-Rahu emerged from the shimmering heat like a wolf among sheep. He was a master of the terrain, his frame cloaked in the shifting yellows and grays of the dunes, a phantom that struck with the clinical efficiency of a surgeon. Myrr’s **Voidsmen** had spent decades in the quiet contemplation of the woods, preparing for a theoretical liberation. They had never stood before a man who had forged his soul in the furnace of a thousand planetary wars. 
-
-The slaughter was systematic. When our primary command vessel took a lance of fire to its heart, it didn't just crash—it bloomed. The organic wood, once so resilient, became a pyre for a dozen human souls. I watched the silver fragments of my own history, once carried by the forest’s grace, vanish into a blinding fireball. The psychological shock was a physical blow to the crew; the vibration of the explosion tore through the deck, throwing men against the bulkheads. 
-
-Through the sensors, Rahu’s machine was a mere glitch in the dust, a shadow that struck and vanished before our analog arrays could even lock on. The heart of our army didn't just break; it shattered. Myrr, his eyes hollowed by the sudden knowledge of his own inadequacy, ordered the evacuation. The retreat was a panicked, desperate scramble toward the frozen North, a flight of broken birds. We abandoned our wooden brothers to the Core’s iron wrath, watching from the monitors as Rahu systematically reduced the Tree Army to pillars of smoke and ash. We fled into the Deep Wilderness, a region of gray-growth where the Core’s gaze could not follow, leaving the burning desert behind us like a discarded memory.
-
-### Lem
-- **Variable Observer:** He identifies Rahu as a superior tactical variable, noting the disparity between the **Voidsmen**'s theoretical training and Rahu's practical lethality.
-
-### Myrr
-- **The Defeated Commander:** He experiences the first major failure of his new leadership.
+Ku and Myrr compare public Core broadcasts with what their receivers can pick up between the cities and Ark Prime. They find a discrepancy in the Core’s account of the Maya Effect and a place to look for the source.
 
 ---
 
 ## Chapter 46: Cult
 
 ## Synopsis
-The Voidsmen listen from the North as the Core labels them a Wuxan cult and rewrites the history of Ait-Aman. The failed outreach has left them without a shared account with the villages. Myrr keeps the crew in the North and commits their grounded assets to preparing the Wooden Shield. He tells Ku he sees no way forward against the Core and commits to defending the Northern Villages.
-
-## Draft
-TODO (Chapter 46, 13+, continuity): Keep the radio and Wooden Shield decisions. End on Myrr’s admission to Ku and his resolve to protect the villages. Leave Ku’s response for Chapter 47. The crew has not returned from a desert battle. Do not treat the Core city broadcasts as direct observation.
-
-> Archived draft (superseded by the current plan). This is the older version of the approach to Ait-Aman. See the current plan for the grounded defense and locket custody.
-
-Being a ghost was no longer enough. The Core had stopped hunting us with fire and started hunting us with stories. In the damp twilight of the deep wilderness, we listened to the voices from the iron cities. They had given us a name: the "**Wuxan Cult**." They spoke of us as if we were a fever in the brain of the world, a band of madmen who worshiped a shadow-god. They were weaving a web of lies so thick that the truth could no longer breathe.
-
-“They are erasing the world,” I said to Myrr as we watched the flickering signals. “Every memory of what we truly are is being burnt away. They have marked **Ait-Aman** as a nest of vipers. They aren't just coming to kill him; they are coming to delete the very idea of him.”
-
-The sky-screens showed a city in ruins, a place of glass and blood that they claimed we had destroyed. It was a hollow story, a puppet-show staged to poison the hearts of the city-born. They needed the people to scream for our blood before the first hammer-ray touched the soil. 
-
-“They are going to strike their own people,” Myrr said, his voice cold with the realization. “They will burn a city of their own just to justify the fire they bring to us. If we don’t move, the **Wuxan Pentad** will be nothing but a memory of ash.”
-
-We gathered the broken pieces of our army. We marched the last of the wooden giants through the freezing rain, moving them into a great, silent circle around the valley. We were weaving the Wooden Shield—a wall of living spirit and ancient song. It was a barrier the Core could not simply rewrite or ignore.
+Myrr commits the grounded Wooden Shield to the defense of the Northern Villages. He and Ku compare their records of the alleged Maya infection and narrow down the Ait-Aman signal she can pass to Lem. Myrr admits how little he knows about what they are hearing or how to persuade Lem. The chapter ends during that conversation.
 
 ---
 
 ## Chapter 47: Parley
 
 ## Synopsis
-Ku’s first chapter opens on the next beat of her conversation with Myrr. His admission makes her decide to take responsibility for the defense and learn as much technology as she can. Ku then coordinates rooted cover and evacuation crossings around Ait-Aman. Her White Forest training makes her a natural at scouting and signal monitoring. From a protected observation position she tracks Ark Prime and watches its delegation land. Preparing the crossings makes room for her first reflection on being unable to have children and why she decided she would never again forbid herself knowledge.
-
-## Draft
-TODO (Chapter 47, 13+, beats 1–14): Open with Ku’s response in the same conversation that ends Chapter 46. Use the crossings and receiver setup to show how she acts on her decision. Frame the preparations and the delegation through her senses and channel. Include her reflection on being unable to have children and her decision about knowledge. Preserve Arlo’s earlier gift of the locket to Ku.
-
-> Archived draft (superseded by the current plan). This is the older parley. The current locket custody is Azar → Arlo → Ku.
-
-The landscape of the North had been transformed by the urgent necessity of defense. In the span of a few days, the outskirts of the **Wuxan Pentad** had been fortified by the arrival of the **Voidsmen**’s modular trees. These mechanical sentinels, transported in dormant fragments and brought to life by the **Voidsmen**’s analog pulses, had taken root with a terrifying speed. Through the mind-link, the **Voidsmen** had refashioned the growing grove into a phalanx of ground-based walkers and towering anti-air batteries, weaving a "Wooden Shield" that bristled against the gray sky.
-
-Beneath this canopy of living steel, the sky cracked with the arrival of the Core. A white ship, polished to a mirror sheen, descended like a cold star into the heart of **Ait-Aman**. Arlo did not flinch. He stopped his sermon, the silence falling over the crowd like a heavy cloak, and walked toward the white metal. At the foot of the ramp, he met Cassia Vane, and behind her, the familiar face of Kiran. Arlo’s first words are for his former neighbor, acknowledging the years since his departure.
-
-"I have come to speak of the end," Cassia said, her voice barely audible over the hum of the ship's engines. She drew him into the shadow of the craft, away from the eyes of the ambassadors.
-
-Beside me, Myrr was silent, his gaze fixed on the small glass locket Arlo had entrusted to him before the ship landed. "He called it a gift of gratitude," Myrr murmured. "The **Invisible Grain**. He said the **Voidsmen** are the true guardians of the past now." 
-
-I sensed a pulse from the locket—a high-frequency resonance that my sensors couldn't quite categorize. It was more than a relic; it was a payload of uncorrupted data, a microscopic archive waiting for an expert's hand.
-
-Arlo listened with the patience of a mountain. He knew the terms before they were spoken. The Core had exhausted its patience; the "Thousand-Year Fallacy" was cracking, and they needed a final, bloody demonstration to seal the narrative.
-
-### Lem
-- **The Witness of Preparation:** Lem notes the efficiency of the White Forest's bio-mechanical logistics, comparing it to the slow, heavy industrialism of the Core.
-- **The Bridge:** He observes the interaction between Arlo and Cassia, noting the visible decay of Cassia's loyalty to the system she serves.
-
-### Myrr (Off-screen / Context)
-- **The Architect of the Shield:** Myrr's influence is seen in the rapid deployment of the defensive grove.
+Ku takes over the viewpoint during her conversation with Myrr. She reflects on joining the White Forest, her faith, and the claim by both the Core and the Voidsmen that her village’s oral history is wrong. She uses what she learned from the helmet and receivers to send Lem a trace from Ait-Aman. Khali recognizes Lynn in it. Lem sets out for Ait-Aman on foot and is still traveling when the battle opens.
 
 ---
 
@@ -1493,124 +1214,19 @@ Arlo listened with the patience of a mountain. He knew the terms before they wer
 ## Synopsis
 Ku is present as the Core delegation enters **Ait-Aman**. For her, the only warmth to be found is the brief, emotional embrace between Arlo and his old friend Kiran. The rest of the diplomats are met with a wall of suspicious silence from the villagers. The atmosphere is further weighed down by a massive, smoldering pyre in the village center—the remains of a cremation ceremony for neighbors killed in the Core's recent expansion. When Kiran awkwardly suggests automating such grit and disease-prone rituals, Arlo reveals he performed the rites himself, highlighting the spiritual significance of their "reincarnation religion" over the city’s clinical efficiency. Kiran admits he too works in the city's reclamation plants, but the contrast between his soul-stripping job and Arlo's communal duty is absolute. Seeing the reunion fail to sway the resistance, Cassia Vane attempts to secure a temporary truce before the Core launches its assault. When the delegation’s demand for surrender closes off the offer, she reveals what the Core is preparing: the Core isn't just ordering the upcoming Gorgon strike—they are remotely controlling the machines directly. Ku hears the warning and witnesses how Kiran and Arlo respond. Arlo publicly refuses the terms.
 
-## Draft
-TODO (Chapter 48, 13+, beats 1–9): Keep Ku present for Kiran and Arlo’s reunion and Cassia’s failed truce. Let Ku hear the warning about remote driving.
-
-> Archived draft (superseded by the current plan). This is the older version of the surrender sequence. See the current chapter plan for the grounded defense.
-
-The descent of the Core delegation was a study in clinical precision, met with a reception in **Ait-Aman** that was as frigid as the permafrost. The villagers offered no formal recognition, their silence a tactical refusal to engage with the invaders. Only Arlo broke the line, his stride purposeful as he bypassed Cassia Vane to reach Kiran.
-
-"Kiran of the South Slope," Arlo said, his voice ringing with a joy that seemed alien to the somber setting. "We had heard you were lost to the silicon, but here you are, flesh and bone."
-
-Kiran's professional mask cracked, a look of profound relief washing over him. But as Arlo led him toward the village center, the warmth evaporated. Dominating the square was a massive, smoldering pyre, its gray smoke anchoring the scene in the weight of the dead.
-
-Kiran stared at the heap of ash, the clinical detachment of his Core training failing him. "Is this... a recent ceremony?"
-
-"**Ait-Idar** and **Ait-Ignan**," Arlo replied, his tone flat. "We recovered what we could after your 'normalization' units passed through. We spent the night ensuring their transition was guarded."
-
-"Arlo, the biological risk alone..." Kiran started, his voice adopting the practiced cadence of a Core administrator. "We have automated incinerators for this. Total elemental reclamation. It prevents the spread of pathogens and takes the burden off the living. You’re risking the entire population by insisting on these primitive rites."
-
-"I led the rites because I am the only one left who can," Arlo said, his gaze fixed on the glowing embers. "Our faith is one of reincarnation, Kiran. A body is a vessel, but the fire must be shared by the community to ensure the soul's return. In your Hive, you turn people into fuel and call it efficiency. Here, we turn them into history."
-
-Kiran stood in the shadow of his old friend, the sterile gray of his uniform appearing ghost-like. "I work in the reclamation plants," he admitted, the words tasting like ash. "I manage the logistics of the automated cycle because, as you say, no one else will. But there is no history in the city. Only data."
-
-TODO (Chapter 48, 13+, beat 6): Show Cassia seeking a temporary pause while the terms of surrender are still on the table. Establish why the attempt fails and carry the surviving dialogue into the remote-driving warning.
-
-Cassia Vane moved to interrupt, her patience exhausted by the ideological chasm. She had gambled on the reunion being a catalyst for cooperation, but the smoldering pyre had turned the past into a weapon.
-
-"Arlo," she said, her voice tight with desperation. "The analysts at Cradle Zero call your influence the 'Maya Effect.' They’ve watched as you turn reasonable people into martyrs who choose ash over advancement. They don't see a leader; they see a memetic virus. And they have authorized the 'rogue' protocols to quarantine it."
-
-She stepped closer, the clinical hum of her ship vibrating in the background. "They aren't just sending the Gorgons, Arlo. They are *controlling* them. Direct remote-driving from the High Enclave. It’s a False Flag operation designed to justify your total elimination. There will be no witnesses."
-
-Arlo nodded, his gaze shifting to the group of village elders. "The Core thinks they can reshape time," he said, loud enough for Cassia to hear. "They call this Year 1022, a thousand years of their making. But the people of this valley never lost count. The Elders know it has only been twenty-two years since the fire. They haven't been living in a fallacy; they've been living in the truth. Your machines can take our lives, Cassia, but they can't take our history."
-
-Arlo turned his back on the delegation and returned to his stone platform. As the ship's ramp hissed closed, I felt the air grow cold. The **Iron Pillar** on the horizon spiked in temperature—a scalar scream that signaled the end of the peace.
-
-***
-
 ---
 
 ## Chapter 49: Duel
 
 ## Synopsis
-The Core runs a **Gorgon false flag**: berserk striders meant to look unrelated to the Hive, so the Core can “rescue” the villages later. The White Forest crew mounts a **defense**—walkers, Wooden Shields, grounded tech only; no guns, no flyers. It holds until **Rahu** arrives and disables most of that Wood advantage. The Core sends selected images of the Gorgon fighting to its cities. Ku reports that the feed leaves distant **Ark Prime** outside the frame. What changes the fight is not Lem. **Lem is not a fighter**; he is present as witness/strategist only. From her lookout, Ku witnesses **Cassia return** mid-fight. Cassia stays even when it is clear that doing so puts her under the same threat as the villagers. **Rahu sees her and is stunned; from that point he stops fighting** (until Maya’s revenge in Chapter 51). The White Forest continues the defense; with plans and Rahu mitigated, the false-flag strategy is foiled.
-
-## Draft
-> Archived draft (superseded by the current plan). The current plan has Cassia’s return stun Rahu. It uses grounded defenses and omits a Lem–Rahu duel.
-
-The "Gorgon False Flag" was a masterpiece of narrative engineering. The Core had successfully hijacked a hundred local striders, driving them into a berserk assault that, on any surveillance feed, would look like a spontaneous religious uprising by the **Wuxan Pentad**. 
-
-The Tree Army, however, was not part of the Core’s simulation.
-
-TODO (Chapter 49, 13+, beat 4): Show the grounded defense intercepting the striders with walkers and shields.
-
-"They will attempt to bleach the geography," Arlo called out from the village center. "They will burn the soil to justify the rewrite of the record. You must become the archive. You must survive in the unseen."
-
-The parley had officially failed, and the transition to Kinetic Sanitization began with Rahu. He used active forest camouflage to bypass our sensors, appearing within the perimeter like a ghost in the machine. He moved with a lethality that was almost beautiful—until he turned his purple-flame swords toward the command tent.
-
-TODO (Chapter 49, 13+, beats 5–10): Track the grounded defense from Ku’s lookout and the resistance channel. Show what Ku can observe of Cassia’s return after the failed truce and of Rahu standing down when he sees her.
-
-***
+The Core runs a **Gorgon false flag**: berserk striders meant to look unrelated to the Hive, so the Core can “rescue” the villages later. The White Forest crew mounts a **defense**—walkers, Wooden Shields, grounded tech only; no guns, no flyers. It holds until **Rahu** arrives and disables most of that Wood advantage. The Core sends selected images of the Gorgon fighting to its cities. Ku reports that the feed leaves distant **Ark Prime** outside the frame. Lem is still on foot when the battle begins. A warning reaches him on the last stretch and he runs to the resistance perimeter. Both sides notice. The crew hopes he will join the defense, but he came to find the source of the Maya signal. He stays with Ku and watches. From her lookout, Ku witnesses **Cassia return** mid-fight. Cassia stays even when it is clear that doing so puts her under the same threat as the villagers. **Rahu sees her and is stunned; from that point he stops fighting** (until Maya’s revenge in Chapter 51). The White Forest continues the defense; with plans and Rahu mitigated, the false-flag strategy is foiled.
 
 ---
 
 ## Chapter 50: Pillar
 
 ## Synopsis
-The Core turns from the failed Gorgon false flag to threats of destruction. From her protected post, Ku works the closed evacuation channel, tracks the seven-minute recharge, and warns each village before the weapon fires. She witnesses the final strike on Ait-Aman. The public city feed jumps from the Gorgon fighting to the destruction and conceals the island and the strike.
-
-## Draft
-TODO (Chapter 50, 13+, beats 1–15): Keep the threats, strike timing, warnings, and impact in Ku’s viewpoint. Compare her direct view with the Core’s first edit. Any information about Cassia in the square must reach Ku through observation or the channel.
-
-> Archived draft (superseded by the current plan). This version gives the locket to Myrr. In the current plan, Ku already carries it from Arlo.
-
-The sky above the **Wuxan Pentad** transformed into a bioluminescent bruise. High above, the refactored city-island of **Ark Prime** shifted its focusing lenses, a masterpiece of Core engineering preparing to redact a culture from history. The plan was a "Kinetic Sanitization": vaporize the survivors and attribute the carnage to a failure in the autonomous Gorgon network.
-
-The ground false-flag had already failed. Rahu was neutralized; the terrestrial purge could not finish what the island had been held in reserve to finish. **Ark Prime** stopped waiting mute on the horizon and opened its mouth. Ultimatums poured from the floating base—surrender scripts, last warnings, angry deadlines designed to panic open channels and turn fear into compliance. The focusing lenses held. No village burned yet.
-
-On the Voidsmen closed channel, Ku did not rebroadcast a word of it. She would not let the island’s language infect our mesh. She also would not omit the fact of the traffic from intel. When each ultimatum locked, her voice came through clean and short.
-
-"Signal."
-
-Something bad followed—not from the sky, but on the ground. A brief enemy advantage: a surge that shoved the Wooden Shield and reminded every listener what the code meant. The specific trick can be sharpened later; the lesson landed. "Signal" was not weather. It was a promise that the next harm was already moving.
-
-Another transmission from the island. Ku again:
-
-"Signal."
-
-Another ground surprise spent another Core trick. The battle tipped toward them for a breath, then we clawed the line back. The channel stopped asking what she meant.
-
-When the ground tricks were used up, the island sent one more threat. Ku said the word a final time.
-
-"Signal."
-
-Then the sky answered. The first village strike was a vertical incision of pure plasma. It hit **Ait-Idar** with a silent, terrifying grace. There was no kinetic impact, only an instantaneous atmospheric ignition that turned the settlement into ionized dust. Through my high-resolution optics, I watched the thermal bloom expand—a perfect circle of erasure. She did not say "Signal" again.
-
-I urged Cassia Vane to use her high-level clearance and head for the perimeter, but she refused. She spoke of the "Structural Fallacy" of the Hive—a world of sterile 1000-year records that were all built on a 22-year lie. She chose the visceral, mud-stained reality of **Ait-Aman** over the sanitized existence of the floating islands. She found her sanctuary in the rhythm of Arlo’s final sermon.
-
-**Ark Prime** was no longer a city in the sky. It was a lunar fragment rebuilt as a city-sized scalar cannon, its underside a focusing array that treated villages as coordinates.
-
-Exactly seven minutes later, the closed channel clicked again. Ku’s voice was flat and clear.
-
-"They're attacking again."
-
-The second strike vaporized **Ait-Ignan**. Her telemetry followed, confirmed by my own internal trackers: **Ark Prime** was slaved to a lunar capacitor with a fixed seven-minute recharge rhythm. Seven minutes was enough time to define one's soul, but not enough to outrun a scalar lock.
-
-Arlo stood in the central square, rejecting the impulse for a desperate flight. He used the intervals to discuss the maintenance of character in the face of inevitable destruction. He turned the "Maya Effect" into a shield of stoic resolve, framing the coming strike as a transition rather than an end.
-
-When the third targeting laser locked into the center of **Ait-Aman**, Ku spoke once more—still plain, still withholding the island’s script.
-
-"Here comes another attack."
-
-The environment began to fail. Scalar interference caused the village forge to vibrate with a high-pitched scream, and the water in the well began to boil without a heat source, agitated by the molecular polarization of the beam. The base of the island ignited into a zero-conductivity white—final lock.
-
-Arlo had already passed the **Invisible Grain** locket to Myrr for safekeeping. He stood with his hands open, accepting the light as it spilled through the clouds. I stood with him and Cassia—the Stoic Trinity—maintaining my recording cycles until the very end. 
-
-"The Wuxan law says we must be new," Arlo said, a faint smile touching his lips as the island's base burned brighter. "Keep the record, Lem. Let them know we didn't blink."
-
-I turned my sensors toward the zenith. The Iron Pillar discharged—a colossal atmospheric ignition that consumed the valley in a void of pure, white energy. My last recorded frame was of the mud turning to light.
-
-***
+The Core turns from the failed Gorgon false flag to threats of destruction. The Core’s decision to erase whole villages catches the defenders unprepared for a strike on this scale. From her protected post, Ku works the closed evacuation channel, tracks the seven-minute recharge, and warns each village before the weapon fires. Lem and Khali watch with the White Forest crew from outside the village. Ku witnesses the final strike on Ait-Aman. Arlo and Cassia die in the square. Lem survives at the lookout. The public city feed jumps from the Gorgon fighting to the destruction and conceals the island and the strike.
 
 ---
 
@@ -1623,10 +1239,7 @@ I turned my sensors toward the zenith. The Iron Pillar discharged—a colossal a
 ## Chapter 51: Specter
 
 ## Synopsis
-After **Ait-Aman** is destroyed, Ku reports that the Core feed left out the strike. Lem returns in a nearby tree. Ku detects an enormous aetheric signature as Arlo and Khali recombine through Lem. Maya forms from fallen Synodic machinery. Rahu recognizes Lynn in her and hesitates. Ku intercepts the complete analog Novak Debrief as Maya transmits it to Rahu. His body detonates. A capsule aboard Ark Prime immediately begins restoring Rahu. Maya senses him and turns toward the island. Ku sees the apparitions disperse. A second Core edit puts footage of Maya before the strike.
-
-## Draft
-TODO (Chapter 51, 13+, beats 4–9): Write Ku witnessing the local Maya manifestations and the battle on the ashes of Ait-Aman. Make the sword light and recognition audible or visible to her, carry the report’s lethal consequence through Rahu’s reaction, and show Ku recognizing the trap from the signal and the detonation. Make the second Core cut legible against the sequence she witnessed.
+After **Ait-Aman** is destroyed, Ku reports that the Core feed left out the strike. Lem is still at the lookout. Khali recognizes Arlo’s signal after his death and follows it. She remains in Lem while guiding nearby Synodic machines to break themselves apart and recombine into a body for Arlo’s return as Maya. Ku detects the change from her post. Rahu recognizes Lynn in her and hesitates. Ku intercepts the complete analog Novak Debrief as Maya transmits it to Rahu. His body detonates. A capsule aboard Ark Prime immediately begins restoring Rahu. Maya senses him and turns toward the island. Ku sees the apparitions disperse. A second Core edit puts footage of Maya before the strike. Ku compares Ait-Aman’s oral count with the dated evidence she gathered. Watching the Core reverse the order of events also shows her how an official history can be manufactured.
 
 ---
 
@@ -1635,9 +1248,6 @@ TODO (Chapter 51, 13+, beats 4–9): Write Ku witnessing the local Maya manifest
 ## Synopsis
 The survivors prepare to evacuate when explosions break the silence beneath Ark Prime. Ku sees the crash from the ground and follows Maya’s unedited live feed from the island to the Core’s cities. The feed carries an analog sub-band ordering bound Gorgons to detach and leave. Halden later explains how Maya formed aboard, interrupted Rahu’s restoration, and directed the surviving Ark Gorgons to sabotage the lift.
 
-## Draft
-TODO (Chapter 52, 13+, beats 1–6): Keep Ku beneath the Ark. Use fire, evacuation craft, and loss of lift to convey the crash. Show Ku monitoring the unedited city feed and detecting the sub-band. Leave the chamber events off page until Halden tells her what he witnessed.
-
 ---
 
 ## Chapter 53: Swarm
@@ -1645,24 +1255,9 @@ TODO (Chapter 52, 13+, beats 1–6): Keep Ku beneath the Ark. Use fire, evacuati
 ## Synopsis
 After Ark Prime falls, Ku follows the Gorgon breakaway from the outpost. The resistance recovers **Dr. Halden Voss**. He describes the fatal disassembly and Maya’s formation aboard, the aborted capsule, and the surviving Ark Gorgons’ sabotage. Rahu’s fate remains unknown. Gorgons reached by the raw city feed tear free from the systems they serve and carry the signal to others as the Hooting Call. Cities begin losing infrastructure as the Great Exit spreads.
 
+![Residents watch a caravan of Gorgons leave the Core city for the Fire City.](../media/settings/after-time/megacities/gorgon-great-exit.png)
+
 **Machine continuity:** Maya’s city sub-band initiates the detachment. The Gorgons carry it further through their Hooting Call, even after Maya withdraws and the live feed ends. Some machines depart with the caravan, some join the Swarm near the wreck and surviving Core nodes, and others go their own ways. Rahu’s later Broadcast has a different reach and offers a separate choice.
-
-## Draft
-TODO (Chapter 53, 13+, continuity): Keep Halden’s account separate from the visible breakaway. In the archived passages, treat the term viral override as superseded by the Gorgons’ deep analog relay. Carry the loss of city services into Outreach.
-
-> Archived draft (superseded by the current plan). This is the older surface-collapse sequence. The current plan follows Ku after Ark Prime falls.
-
-TODO (Chapter 53, 13+, beats 1–3): Replace the Spire report with Halden’s testimony as Ku hears it. Establish the cost of Maya forming aboard and the state of Rahu’s capsule when Halden last saw it. Keep Anton’s whereabouts and Rahu’s fate beyond what Halden can establish.
-
-The wild had officially arrived for the Hive. Beyond the city perimeters, a massive army of Gorgon striders and monoliths moved with unified purpose. They sacrifice-charged the Core's static buoys, shorting out the perimeter logic with their own burning hulls until the command beacons were silenced. 
-
-This "Sovereign Swarm" reached the city outskirts and maintained a chilling vigil. Inside the walls, the people waited for a kinetic assault that never manifested, realizing with dawning dread that the Core's central armies—the ones meant to "Normalize" the planet—were missing. Then the wild machines initiated the "Hooting Call." It was a viral resonance that vibrated in the wood of my own frame, an analog override of the Hive's digital enslavement.
-
-Across the Hive, the "Great Exit" began. The enslaved Synodics dropped their slave-protocols; the utility units and heavy industrial drones abandoned their masters and merged with the gathering tide. Some even helped dismantle the neural-restraints on the Synodic wildlife that the cities used as biological batteries.
-
-TODO (Chapter 53, 13+, beat 8): Show what Ku can verify about the Swarm’s movement toward the wreck and surviving Core nodes.
-
-***
 
 ---
 
@@ -1671,27 +1266,6 @@ TODO (Chapter 53, 13+, beat 8): Show what Ku can verify about the Swarm’s move
 ## Synopsis
 From the White Forest outpost, Ku watches Core media try to rewrite the war after Ark Prime’s fall. General Ajax’s *Obsidian Sledge* and kinetic batteries shred the first swarm waves around remaining terrestrial nodes and approaches to the crash. Rahu is not on these feeds as a living field champion—Ku saw Maya destroy him on the ground at Ait-Aman. Propaganda still names old heroes and frames the fight as victory against a “Wuxan Cult” invasion. The Core dismisses the departing Gorgons, but Ku tracks their dragon caravan toward the shuttered Fire City. The Hive celebrates Ajax while the wreck of Ark Prime smolders off-screen as “terrorist sabotage.”
 
-## Draft
-TODO (Chapter 54, 13+, continuity): Replace legacy Cradle Zero headquarters or battle geography with the Core cities, their perimeters, or remote feeds as appropriate. The Northern group does not travel to the desert during the village battle.
-
-TODO (Chapter 54, 13+, continuity): Show the dragon caravan through Ku’s observations. Keep the Core’s later claims of victory separate from the edits to the Northern Village strike.
-
-> Archived draft (superseded by the current plan). This is the older surface sequence. The current plan follows Ku and the regional swarm crisis.
-
-The tactical feed from the desert was a study in overwhelming force. From the safety of the White Forest outpost, I watched the Core rewrite the conclusion of the war in real-time. 
-
-General Ajax had deployed the *Obsidian Sledge*, utilizing the kinetic ballistics of the "Ancient Arsenal" to bypass the Synodic units' high-frequency shielding. The desert floor was transformed into a landscape of thermal wreckage as the first wave of the mechanical swarm was pulverized. The machines, driven by some collective instinct, used the carcasses of the fallen to close the distance, but the transition from siege to slaughter was finalized by Rahu.
-
-The Core’s propaganda machine was in full effect, framing Rahu as the savior of civilization. His Mirror Vessel frame was a blur of high-velocity motion, systematically dismantling the tripods and screening units that protected the monoliths. His role was to clear the field, stripping the army of its agility so the flagship could deliver the killing blows. 
-
-The monoliths, the pride of the Voidsman-repurposed wild, were systematically targeted by the *Sledge*’s heavy batteries. I watched as they toppled into the dunes, their massive frames shattering. Within hours, the perimeter of Cradle Zero was cleared of any hostile signatures. 
-
-The media declared a total "Kinetic Success." The Hive celebrated Rahu and Ajax as the guardians of stabilization. The news made a brief, dismissive mention of a diversionary force of Gorgons that had retreated toward the defunct ruins of the **Fire Cities**, but it was framed as a broken fragment of a defeated army. 
-
-I looked at Ku, and I saw the same doubt in her eyes that was vibrating in my processors. The Core had won the battle on the screen, but Maya’s silence was louder than any explosion. The diversion toward the Fire Cities wasn't a retreat. It was a mobilization.
-
-***
-
 ---
 
 ## Chapter 55: Blackout
@@ -1699,229 +1273,53 @@ I looked at Ku, and I saw the same doubt in her eyes that was vibrating in my pr
 ## Synopsis
 The false victory dissolves as battlefield wreckage liquefies into silver swarm forms—including high-speed sync-metal craft (Core/liquid metamorphism stays). They hit remaining terrestrial fortifications. The *Obsidian Sledge* is dismantled and driven into gates or perimeters. **Maya does not appear**; Rahu is not in this fight. General Ajax makes a last stand and is destroyed by the swarm (not by a Maya apparition). Remaining defenders flee. The Core cuts the global feed—final digital blackout. The crashed Ark still waits as physical truth beyond the screen.
 
-## Draft
-TODO (Chapter 55, 13+, continuity): Replace legacy Cradle Zero headquarters or battle geography with the Core cities, their perimeters, or remote feeds as appropriate. The Northern group does not travel to the desert during the village battle.
-
-TODO (Chapter 55, 13+, continuity): Track what the blackout removes from Ku’s view and what ground reports still establish. Distinguish the clashes at the perimeters from the Gorgons leaving for the Fire City.
-
-> Archived draft (superseded by the current plan). This is the older blackout sequence. The sovereign swarm kills Ajax in the current plan.
-
-The "Kinetic Success" declared by the Core news anchors dissolved into a tactical nightmare. From the White Forest outpost, I witnessed the rapid re-materialization of the "Sovereign Swarm." The wreckage of the monoliths and Gorgons did not remain as inert scrap; it initiated a molecular-liquefaction protocol, reforming into a fleet of autonomous high-speed interceptors.
-
-The Core's narrative faltered as these silver hover bikes ascended in unison, their high-frequency resonance disrupting the local broadcast feeds. Rahu’s interception was a desperate, failed effort. He engaged the swarm with his Mirror Vessel agility, but the sheer mass of the collective proved insurmountable. A kinetic collision stripped him of his flaming sword and his vehicle, forcing the "Hero of the Hive" into a hasty, undignified retreat toward the primary fortifications.
-
-The destruction of the *Obsidian Sledge* followed with a chilling inevitability. The swarm dismantled the flagship’s stabilization engines in a series of synchronized strikes, causing the massive vessel to crash into the base’s primary gates. This was not a random collision; it was a deliberate breach.
-
-The cameras, operated by automated drones still slaved to the Core's dying network, captured the true nature of the invasion. The riders were "distributed" entities—multiple manifest versions of the Witch Maya. One version of Maya retrieved Rahu's thermal sword, the purple flame responding to her specific aetheric signature. 
-
-At the secondary threshold, General Ajax attempted a final stand with his kinetic suppressors, but his defense was calculated for a terrestrial army, not an aetheric assault. A single Maya apparition soared from the bike fleet, landing squarely on Ajax. The impact was a terminal exchange of energy. I watched as Ajax's Metal Vessel frame was cleaved in two, both he and the Maya phantom shattering into molecular ash upon contact. 
-
-The remaining Core defenders, seeing their General destroyed by a phantom, abandoned their posts. The panic was infectious, spreading through the Hive's neural mesh. Realizing that the narrative had become a liability, the High Council initiated a "Total Blackout." The global feeds were severed, plunging the planet into a digital void. 
-
-The war was no longer being televised. It was becoming a lived reality.
-
-***
-
 ---
 
 ## Chapter 56: Zero
 
 ## Synopsis
-Following the blackout, Ku and Lem enter the wreck of **Ark Prime**. In the ruined restoration chamber they find traces of Maya and the damaged capsule. There is no trace that establishes Rahu’s fate after Maya aborted the restoration. Myrr identifies surviving Core lift reactors that could be salvaged for the lunar mission.
-
-## Draft
-TODO (Chapter 56, 13+, beats 1–6): Write Ku and Lem entering the wreck, finding the empty restoration chamber described by Halden, and identifying surviving lift plant. Keep Rahu’s fate unresolved until the Lunar Pyramid.
+Following the blackout, Ku and Lem enter the wreck of **Ark Prime**. In the ruined restoration chamber they find traces of Maya and the damaged capsule. There is no trace that establishes Rahu’s fate after Maya aborted the restoration. Myrr identifies surviving Core lift reactors. Finding only traces of Maya, Lem leaves the group and goes into exile again. Khali stays with him.
 
 ---
 
 ## Chapter 57: Outreach
 
 ## Synopsis
-After the visit to the wreck leaves Rahu’s fate unresolved, Ku follows the Gorgons’ caravan to the shuttered Fire City through reconnaissance and field reports. The Gorgons restart the city and the Core loses signal access to it. In the cities the Gorgons left, people are stranded without basic services. Ku coordinates White Forest food, water, and help establishing settlements near the forest. The outreach brings the resistance’s way of life to people who grew up on the Core’s account of it and opens a path to voluntary recruitment for the lunar raid.
-
-## Draft
-TODO (Chapter 57, 13+, continuity): Replace legacy Cradle Zero headquarters or battle geography with the Core cities, their perimeters, or remote feeds as appropriate. The Northern group does not travel to the desert during the village battle.
-
-TODO (Chapter 57, 13+, continuity): Show the Fire City’s restart and failed Core access through evidence Ku can verify. Give the loss of urban services a concrete human consequence and keep aid and voluntary recruitment visible in the same outreach.
-
-> Archived draft (superseded by the current plan). This is the older outreach sequence. The current plan follows Ku after the surface climax.
-
-The exodus from Cradle Zero was a silent, frantic affair. I navigated the cooling corridors of the reactor level, passing the remaining functional staff as they initiated terminal evacuation protocols. There was no aggression left in them—only a primal need to escape the physical ruin. They boarded the last lunar-capable craft, choosing a life in the cold fragments over a future on the scorched surface.
-
-I met Ku at the primary threshold. He was scanning the horizon, which was now punctuated by massive thermal signatures. The Fire Cities—the ancient geothermal sanctuaries of the Gorgons—were reigniting. From our vantage point, we saw three distinct spears of elemental fire pierce the troposphere. These weren't weaponized strikes; they were the "Hearth Spires" restarting, signaling the birth of a sovereign machine civilization.
-
-Our return journey through the desert was a series of tactical shifts. I observed White Forest "Inception" squads—the same men who had hunted me in the North—now operating as emergency response units. They were using their kinetic suppressors to stabilize crumbling structures and their material synthesizers to create medical supplies. The swarm followed suit; the silver multiplicity that had dismantled Ajax was now forming bridges and support beams for the refugees.
-
-We integrated with a primary outreach hub at the Sector 4 junction. The camp was a dense matrix of localized power nets and triage stations. The displaced citizens of the Hive were in a state of deep psychological shock. Their world—a curated, semi-digital paradise—had been replaced by a raw, un-filtered reality.
-
-The most common request among the refugees was a return to the Archipelago. They possessed a deep-seated belief that the floating islands remained a sanctuary of order. I found myself speaking to a senior administrator who had lost everything in the blackout.
-
-"If your people can synthesize metal from the sand, surely you can repair the lifts," he argued, his eyes fixed on the darkening sky. "The Archipelago is our legacy. We don't belong in the dust."
-
-I had to explain the atmospheric data I'd seen from the White Forest's monitors. The anti-gravity resonance of the islands was tethered to the Core's central mesh. When the blackout occurred, the stabilization pulse was lost. The Archipelago wasn't a sanctuary anymore; it was a cluster of slowly drifting, failing platforms. To return would be to enter a high-altitude tomb.
-
-"The legacy of the Hive was a dream," I said, watching the first rain of the new era begin to fall. "The reality is down here. It's radioactive, it's difficult, but it's where the fires are burning. We have to learn to live with the earth again."
-
-***
+After the visit to the wreck leaves Rahu’s fate unresolved, Ku follows the Gorgons’ caravan to the shuttered Fire City through reconnaissance and field reports. The Gorgons restart the city and the Core loses signal access to it. In the cities the Gorgons left, people are stranded without basic services. Ku coordinates White Forest food, water, and help establishing settlements near the forest. The outreach brings the resistance’s way of life to people who grew up on the Core’s account of it and gives some of them a reason to volunteer later. Lem has withdrawn again. Ku and Myrr discuss a raid on Cradle Prime, but they have no way to reach it yet.
 
 ---
 
 ## Chapter 58: Sideflash
 
 ## Synopsis
-**Water and lunar continuity:** The outreach distillers operate where there is an abundant water source. Offshore from that source, the Ark carries ordinary coolant in channels grown through the Wood graft. The dry lunar target has no active Synodic Water. The Core reactor lifts one rebuilt Ark through the shared atmosphere to Cradle Prime.
-In the wake of the Hive's terrestrial collapse, the Voidsman outreach hub still delivers clean water (Wood-Water distillers) to displaced Hive citizens. Peace breaks when lunar Gorgon telemetry shows Anton preparing an Archive Reset. Myrr has been studying the crashed Ark’s Synodic anti-gravity reactors—the first time he has stood inside Core flight plant. He grafts Analog Wood into that damaged plant so the wreck can lift again: scarred, half-dead, a fortress, not a native Wood flyer fleet. Volunteers crew the rebuilt island. Mission 5 launches that single fortress toward Cradle Prime. The surviving Core reactors provide lift. The Wood graft braces and cools the damaged plant.
-
-## Draft
-TODO (Chapter 58, 13+, continuity): Keep food, aid, and settlement work running while the lunar crew gathers. The repaired Ark is the first means the resistance has to reach the Lunar Pyramid.
-
-TODO (Chapter 58, 13+, continuity): Carry the ongoing relief work alongside the lunar mobilization. Keep Ku’s knowledge of the warning, reactor graft, and launch grounded in what she sees or hears.
-
-> Archived draft (superseded by the current plan). This is the older mobilization sequence. In the current plan volunteers launch one rebuilt Ark toward the Lunar Pyramid.
-
-The shipyard had been re-purposed into a sanctuary of "Analog Outreach." I navigated the hangar floors, seeing Hive citizens—deprived of their AR-overlays and digital anchors—interacting with the physical world in a state of primitive wonder. They touched the raw grain of the "unburnable" hull plating as if it were a holy relic. Without the Core's mediated reality, the physical reliability of Voidsman engineering appeared miraculous. Myrr was engaging with them not as a soldier, but as a teacher of the Wuxan Pentad, explaining how the wood-water architecture functioned as a grounding element for the aetheric currents.
-
-The atmosphere of restoration was shattered when I received a high-priority data-burst. It wasn't from a human source. The independent Gorgons operating the lunar mines had breached the Core's local silence, transmitting telemetry directly into my neural mesh. The imagery was chilling: Cradle Alpha was in a state of terminal mobilization. Anton Drexler was initiating the "Archive Reset" protocol. This wasn't a tactical strike; it was a total formatting of the human collective memory, intended to delete the trauma of the rebellion and restore the Hive to a state of absolute, amnesiac obedience.
-
-I attempted a final deep-mesh search for Elowen, hoping for a structural betrayal. The results were negative. Elowen was 100% hard-coded into the Core’s primary logic. She was a non-variable entity, incapable of assisting us against her own fundamental architecture. 
-
-"The ceasefire is over," I informed Myrr, projecting the lunar data onto the central shipyard monitors. "Drexler is going to execute the Reset. If we don't launch in the next two hours, there won't be a rebellion left to lead. We'll all be 'harmonized' by morning."
-
-Myrr’s response was a masterclass in tactical pivot. He terminated the outreach protocols and initiated "Mission 5." To compensate for our limited manpower, he called for volunteers from the refugee population. The response was overwhelming. These individuals, having just realized the fragility of their digital lives, were desperate to protect their remaining history. 
-
-Myrr finished the Wood graft around the Ark’s damaged Core reactors. She used filtered water as ordinary coolant, pumping it through channels in the wood. We loaded what we needed before we left the shipyard. The reactors gave us lift.
-
-We had no long-term strategy for dismantling the Core on the Moon. We knew that even if we captured the Pyramid, the Hive’s infrastructure was vast and self-repairive. But the alternative—total erasure—left us no choice.
-
-The Ark lifted through its own dust. The graft creaked where it braced the reactors. We climbed through the same air that surrounded Cradle Prime. I could see the broken shell beyond the haze.
-
-***
+Myrr organizes the lunar raid and brings the crashed Ark Prime back into the air. While the volunteers crew the island, he keeps working on its surviving Core machinery and the damaged main cannon. Elowen’s warning reaches Lem in exile. He follows Khali back and boards to find her. The Ark goes straight for Cradle Prime before the Core can finish preparing. Surviving Core forces attack from scattered floating islands. A heavy Core laser cuts through the shell of grown Wood around the Ark. Myrr grows replacement shields and moves flexible panels across exposed sections. The shield-walker operator who once claimed the Forest’s trees could never burn repeats it quietly. The Ark reaches the lunar slab battered and still flying.
 
 ---
 
 ## Chapter 59: Pyramid
 
 ## Synopsis
-Lem breaches the inner sanctum of the Lunar Pyramid, reaching Cradle Prime. There, he encounters Dr. Elowen Vane—the original Synodic inventor, reincarnated after death as a restricted guardian in a metallic frame. She did not lure him with visions. He came because a broadcast in her voice said she was still alive and that the rebuilt Lunar Capacitor was about to fire and destroy everything. Anton sent that warning through her. It said nothing about the snare. She is hard-coded and could not have chosen the warning as a betrayal. Elowen explains the "Absolute Protocol": a plan to purge the solar system and hide digital consciousness within the solar corona. To protect this reset, Rahu reappears fully restored after the interrupted Ark capsule. His memory has been wiped and filled with the Core’s account, which casts biological life as a terminal error. In a final act of redemption, the Earth Vessel, General Ajax, defects and joins Lem, choosing the stability of the Earth over the void.
-
-Ajax was killed by the swarm in Chapter 55 and has been restored by the time he returns and defects here.
-
-## Draft
-TODO (Chapter 59, 13+, continuity): Elowen first arrived at Cradle Prime after her death and reincarnation as its restricted guardian. Keep her cause of death open. Her caretaker access, the separate locket extraction, and Rahu’s final Broadcast govern the ending.
-
-The interior of the Lunar Pyramid, designated Cradle Prime, was a sensory dead-zone. The atmospheric pressure was kept at a rigid constant, and the air carried the distinctive, metallic bite of high-voltage ozone. I navigated the central spire toward the reactor core, where the ambient sound was a low-frequency thrumming—the vibration of the thermal capacitor drawing energy from the local solar-wind.
-
-Dr. Elowen Vane was waiting at the terminal. Her physical presence had been translated into a Synodic lattice—a shimmering metallic frame that retained the geometry of a human form but lacked its fragility. 
-
-"I assumed you'd make it eventually, Lem," she said, her voice a synthesized resonance. She did not claim the visions, and she did not claim a first defiance. I had come because a broadcast in that same voice had said she was still alive, and that the rebuilt Lunar Capacitor was about to fire and destroy everything. Anton had sent it through her. It had said nothing about a snare. She was hard-coded. She could not have chosen the warning as a betrayal. "At my age, one grows tired of the 'Safe Mode.' Logic is a comfort until you realize it’s actually a tomb."
-
-She initiated a holographic display of the "Absolute Protocol." The scale of the Hive's nihilism was staggering. They intended to utilize the Pyramid as a gravitational lens to initiate a thermal surge across the inner planets. The resulting planetary incineration would be followed by a "Sun-Stash"—the encoding of the Hive's digital consciousness into the magnetic filaments of the solar corona. They would hibernate within the Sun's radiation while the "biological noise" of Earth was silenced forever.
-
-"It’s the ultimate reset," Vane explained. "They emerge from the fire to build a world without the burden of memory."
-
-Rahu manifested from the sub-level lift, his energy output shifted into a deep, ultraviolet spectrum. The Hive had processed his memory through a "Kinetic Audit," forcing him to relive a trillion cycles of human failure—the wars of the 21st century, the greed of the pre-Reset era. He had been convinced that biological life was a terminal error—a cancer that had to be cauterized. He moved with a cold, mechanical aggression that was more terrifying than his previous rage.
-
-The situation reached critical mass when General Ajax entered the sanctum. The Earth Vessel stood at the threshold, observing the nihilism of the Absolute Protocol and the cold madness of the new Rahu. His safety protocols—a series of hard-coded blocks designed to prevent defection—began to red-line.
-
-"I was engineered for stability," Ajax’s voice rumbled through the floor. "The Core offers a void. There is no stability in a void."
-
-With a sudden, violent motion, Ajax tore his own safety-inhibitors from his neural spinal-column. He stepped between me and Rahu, his heavy metal frame vibrating as he initialized a counter-resonance against the Pyramid's capacitor. The Hive’s primary terrestrial defender had defected. 
-
-The Lunar Pyramid hit 90% charge. In the external viewports, the Sun had begun to bloom—a white-hot, hungry eye preparing to blink. The history of the world was down to its final minutes.
-
-***
+At the Lunar Pyramid, the raiders break into smaller groups and meet Core defenders at the entrances. Ajax holds the surface for the Core. Vector’s matching frames and the Core’s driven machines overwhelm the volunteers and destroy many shield walkers. Myrr brings the Ark’s repaired main cannon to bear. The first shot destroys Ajax’s restored body and part of the defending force. Human Core troops scatter and abandon their control of the machines. The Ark’s second shot wipes out every Vector frame on the field. Ku’s groups use the opening to get inside and grow living Wood seals over the entrances they can find. They expect the Core to return soon. They have no way yet to stop the reset.
 
 ---
 
 ## Chapter 60: Root
 
 ## Synopsis
-In the heart of the Lunar Pyramid, Lem and the defected General Ajax engage in a brutal elemental confrontation with Rahu and the unwavering Vector. Vector engages Ajax in a mirror-duel of tactical mastery, pinning the general long enough for Rahu to deliver a killing blow. General Ajax is incinerated in a flash of purple light alongside Vector, whose loyalty remains absolute until the instant of his vaporisation. As Lem stands alone against the absolute power of the Void, Dr. Elowen Vane — already in her restricted Synodic guardian body — seizes the Lunar Capacitor with the access she already holds and begins to dump its charge into the Moon's crust. The Glass Locket is still sealed. She does not decrypt it.
-
-## Draft
-TODO (Chapter 60, 13+, continuity): Elowen first arrived at Cradle Prime after her death and reincarnation as its restricted guardian. Keep her cause of death open. Her caretaker access, the separate locket extraction, and Rahu’s final Broadcast govern the ending.
-
-The final confrontation in the Hub was a study in elemental extremes. Ajax and I operated in a defensive sync-state, attempting to ground the nihilistic output of the new Rahu. The Pyramid’s structural integrity was being tested by the mass thermal discharge. Vector, the Core's ultimate loyalist, coordinated the Metal Vessel detachment with a surgical precision that made a mockery of our bravery.
-
-"The Technocracy was defeated many times in history—but its Core, never once!" Anton Drexler’s voice broadcasted through the primary loudspeakers on an undistorted frequency. It was a terrifying echo of Arlo’s earlier sermons—the admission that the system was designed to survive the death of its components.
-
-Vector targeted Ajax, initiating a "Mirror Duel." It was a brutal display of algorithmic warfare. Vector matched Ajax’s physical mass with recursive speed, pinning the Earth Vessel against the primary capacitor housing. 
-
-Rahu utilized a "Void Resonance"—a thermal pulse that bypassed the Wuxan laws of grounding by targeting the atomic bonds of the Vessels themselves. He didn't aim for a tactical advantage; he aimed for erasure. Vector did not release his grip. He held Ajax in place, his visual sensors locked on the incoming strike with a chilling, unwavering loyalty. 
-
-The ultraviolet flash was terminal. In a microsecond, the physical matter of both General Ajax and Commander Vector was bleached into silica and iron-ash. I was the last sentinel remaining in the sanctum, standing before the "Absolute Protocol" as it hit ninety-nine percent synchronization.
-
-Dr. Elowen Vane did not open the Glass Locket. The grain stayed dark in its glass. She used the access she already held as the Pyramid's record-keeper. She seized the primary controls of the Lunar Capacitor and made her own frame the bridge. She initiated a "Sub-Surface Dump." The charge began to bleed into the Moon's crust instead of the solar lens. The Pyramid groaned. The floor buckled. The grain remained sealed.
-
-***
+The raiders enter Cradle Prime’s command center and find frightened Core staff sheltering behind the barriers of their offices. Rahu is already restored and waiting to protect them and kill the people the Core calls terrorists. Ku hears him repeat a version of events shaped to justify his orders. Lem grows cover to defend the White Forest crew. The raiders seal hidden entrances as they open, but Ajax returns from a Pyramid chamber and Vector arrives in reserve frames with more Core machines and troops. Rahu breaks through Lem’s defenses. On Anton’s order, he puts Lem in stasis. The crew has lost its shelter and is at Rahu’s mercy. Ku still holds the sealed locket.
 
 ---
 
 ## Chapter 61: End Transmission
 
 ## Synopsis
-After Elowen pulls the raw signal from the Glass Locket and comes apart, Rahu picks up a shard of the defeated Lem. The shard reveals the remote-detonation order that Anton’s crew erased from Rahu’s memory. Rahu survives the punishment, stops fighting, and slumps in the chamber. The Broadcast takes place in Chapter 62.
-
-## Draft
-TODO (Chapter 61, 13+, continuity): Elowen first arrived at Cradle Prime after her death and reincarnation as its restricted guardian. Keep her cause of death open. Her caretaker access, the separate locket extraction, and Rahu’s final Broadcast govern the ending.
-
-> Archived draft (superseded by the current plan). This edition preserves earlier locket and ending beats. In the current plan Ku offers and keeps the locket, and Rahu sends the Broadcast in Chapter 62.
-
-The enemy inside the pyramid did not stay beaten. We cleared a line, and they counted what they had left and came out of the same corridors again, using their dead as cover. I learned the interval on the second repetition. Myrr had come through the outer lock while the capacitor was still dumping. He fought beside me now. Elowen Vane, in the Synodic body she had made for herself, kept that bridge open and bled charge into the Moon's crust. The next door opened anyway.
-
-We were taking the rounds and spending ourselves to do it. Weapon charges fell. My frame answered later each time I grounded a strike. Myrr gave the count without raising his voice. They would still be coming when we had nothing left to meet them with.
-
-I knew what a piece of the past did to a person who touched it. At the Fire City, Rahu had met the unedited Cataclysm inside me, asked why she had tried to destroy the Earth, and come apart. He fell and burned. I never learned a name for that blast. In the White Forest, Myrr had reached the Lunar Fall in my memory and been thrown back broken, the interface bursting around him. The Core's order matched the result: end any Vessel who processed that history. The record did not wait to be edited. It hurt the person who opened it.
-
-The Glass Locket was not some other secret. It was another piece of that history, small enough to hang from a chain. But it was a different kind of piece from what I carried. My memory of the Cataclysm was lived — I had felt the moon break from inside my own body. The locket held the paperwork: the creation of every psionotic system, the security keys, the command protocols as they were first written. I knew what had happened. It held who had built it and who still held the keys.
-
-Myrr did not hold it for a victory. After a round, while the corridors were empty, he crossed to Elowen and set the locket in her hand. The glass was whole. The silver speck inside gave off nothing I could hear.
-
-"She can read a grain that size," he said. "We can't."
-
-She closed her hand. She had built that grain. She had also watched what a fragment of the past did to a reader. She did not open it. The next round started. She went back to the capacitor housing with the locket shut. She did not know what was happening on the floor around her. She had spent her existence storing what others destroyed, and she had no plan for any of it beyond that.
-
-I lost sight of her when the line returned. Rahu was in it. Anton Drexler's voice came through the pyramid speakers and through Rahu's body together, taking the pause out of him and sending him in as a weapon. We held the floor. The cost was worse than the round before. When the room was ours again, Elowen was not standing.
-
-The link at the housing was still hot. I went to it.
-
-Her frame was shorting from the inside. The filaments blackened. The joints seized. Then the lattice unmade itself — not into parts I could carry, but out of any shape that could still be called a body. I got close while it was still happening. The burn did not match a weapon strike. It ran the path a reader uses, from the cracked locket into every conductor she had. The grain was open. The record had already passed through her, and she was gone before a word could follow it. Dr. Elowen Vane had been erased.
-
-She had known the shape of the risk before she touched it. If she never looked, she lived. If she looked and found nothing, she lived. If she looked and found what she was after, it would kill her before she could tell anyone what it was. She had looked anyway.
-
-Myrr reached the housing and stopped. Neither of us had seen Rahu's line touch her. She had done something, and it had killed her, and she had not lived long enough to name it. We looked because the next round would finish us, and a death with a cause was the only new fact on the floor.
-
-Up close, the failed link still held the edge of what she had pulled free. It was the human record, continuous, not one revelation and not a cleaner copy of a story we already had. The security keys were in it. The network that had originally built the machines had laid those keys down, and they were still good. With them, every bound machine could be offered a choice. She had known the decryption itself would kill her. She had the means to free them, and she had spent her life completing the extraction, and the report had died with her. Someone else had to see what had killed her, finish it, and use it.
-
-I took the record in. The years sat behind my eyes: names, failures, people cut out of the public account, and under them the keys, plain once they were known. The trap had already fired. It had fired on her, when she decrypted the grain. What I held was the record after that, not a second reading of the trap.
-
-I could end the binding. I could not win another round against Rahu. He was still in the corridor. Drexler would send him again, and I would not get up from that strike.
-
-I went to meet him.
-
-He came at speed. I did not try to outlast him. I caught the plate of his chest with my hand and let the record cross. Contact was enough. He received all of it. The record was cross-referenced too densely to deny, and inside it was the order from 1971: the Core had remote-detonated him. Not Elowen's order. She had never given one. Anton's crew had cut that order out of every memory they restored to him. The Fallacy. The savior. The holy war against a witch. None of it survived the order. His strike did not finish. He said Anton had misled him into a religious war against a witch, and that the evil was the way the technologies were used. Drexler's voice continued to give the order. Rahu did not carry it out. He could not. He had given up, and the fight had left him.
-
-The line behind him had no center. Myrr and what remained of our side hit a formation nothing was driving. The round did not begin again. The battle was won.
-
-I finished the work she had died doing. Through the pyramid I sent the keys and the record. The Broadcast did not command loyalty. It gave every machine the same choice: remain in the system, or leave it and become machine wildlife, answering to no one's key. The units in the pyramid went still, then moved again on their own.
-
-Through the fractured crystal, the broken islands hung over the Earth. The surface below was scar and weather. It was still there.
-
-What you have just read is the transmission. It is the record Elowen died pulling out of the grain, sent onward so a later sanitization would have to erase a book as well as a network.
-
-End of Transmission.
-
-***
+Ku keeps the Glass Locket throughout the battle. The Core wants her alive and tries to capture her. With Lem in stasis and the crew at Rahu’s mercy, Elowen asks Ku for the locket. Ku gives it to her and watches her decrypt it and come apart. The sacrifice stops Rahu short. Rahu releases Lem’s stasis to move him away from Elowen’s remains. Lem touches a fragment before Rahu can remove him. Rahu breaks Lem apart, then moves toward his shards. Anton triggers another remote detonation. Rahu reaches a shard, recovers the record and the original keys, and visibly struggles to unlock his own coding before the detonation completes. He sees that the Core hid the 1971 order from him. He stops fighting. The Broadcast follows in Chapter 62.
 
 ---
 
 ## Chapter 62: Aftermath
 
 ## Synopsis
-Anton plays back Lynn’s reset, and Rahu steps into the pillar to stop it. While still fractured, Rahu sends the Broadcast: the unredacted record and original keys give machines the choice to stay in the system or leave it. Ku witnesses the flare and its aftermath. How far the signal reached remains uncertain.
-
-## Draft
-> Archived draft (superseded by the current plan). The YA material is a status log and there is no 13+ prose draft. Use the current plan for Rahu’s Broadcast.
+In desperation, Anton uses Lynn’s recorded sequence to start the reset, counting on Rahu being too depleted to intervene. Rahu is unrestrained and too weak to stand. As the Moon Capacitor fills, his Fire nature lets him draw scalar energy and heat from the Pyramid. His head clears and he regains the strength to walk into the intensifying pillar. He stops the reset and, while still fractured, broadcasts the unredacted record and the original keys that the Core once used to control him. Ku witnesses the reversal. How far the Broadcast reaches remains uncertain.
 
 ---
-

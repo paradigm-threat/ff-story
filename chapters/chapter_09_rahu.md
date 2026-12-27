@@ -4,14 +4,14 @@
 **Timeline:** Year Before Time (202X, Late); Day 0 AT (Cataclysm Day)
 
 ## Synopsis
-Thrust into the cockpit of a Core hovercraft, Lem transitions from a witness to an active participant in the desperate lunar assault. Alongside a silent, professional strike team, he advances toward the geometric enigma of the Moon Base. The initial cold precision of the march is shattered as they reach the ridge overlooking the exposed plains. Standing atop a mountain peak like a vengeful deity, Rahu unleashes an unlimited barrage from a massive plasma array, turning the open ground into a lethal kill zone. With no cover and the orbital fleet unable to provide support, the ground forces are pinned under a terrifying rain of fire. The chapter concludes with the clinical destruction of a lead pilot, setting the stage for the grim necessity of state-sanctioned sacrifice.
+Assigned a Core hovercraft, Lem pilots his own craft in the lunar formation while the other crews fight. Alongside a silent, professional strike team, he advances toward the geometric enigma of the Moon Base. The initial cold precision of the march is shattered as they reach the ridge overlooking the exposed plains. Standing atop a mountain peak like a vengeful deity, Rahu unleashes an unlimited barrage from a massive plasma array, turning the open ground into a lethal kill zone. With no cover and the orbital fleet unable to provide support, the ground forces are pinned under a terrifying rain of fire. The chapter concludes with the clinical destruction of a lead pilot, setting the stage for the grim necessity of state-sanctioned sacrifice.
 
 **Chapter Beats:**
 1. **Activation:** Lem activates the hovercraft's systems. The cockpit monitors provide a crisp, if overwhelming, sensory feed of the surroundings.
 2. **Joining the Unit:** Lem moves out from the wreckage and rendezvouses with other pilots—military hovercraft in formation. He operates within mission protocol; they treat him as part of the line.
 3. **Logistics:** Lem observes the movements of the human fleet, their coordination precise and cold. The strike team advances as a coordinated unit.
 4. **The Advance:** The ground forces move across the lunar dust toward the objective. Waypoints on the cockpit displays guide the formation; communication is sparse, professional.
-5. TODO: great monoliths to the battle. The fleet destroys several and manages to avoid damage from them. **TODO (Lem):** Assign the fleet’s attacks to the other crews. Decide what keeps Lem in the formation and what useful task he can perform from his hovercraft, such as reading a way through the wreckage. Flight beside armed units does not make him a gunner.
+5. **Under Fire:** Other crews engage the Monoliths. Lem reads a path through the wreckage and pilots his own craft.
 6. TODO: describe gorgons on striders and without - dragging themselves on the ground to get away from the Pyramid which was once their power source and is now an unstable human battle field. 
 7. **Approach to the Ridge:** The formation reaches the ridge that overlooks the plain leading to the moon base. The terrain funnels them; the open ground ahead offers no cover.
 8. **The Base Revealed:** On the horizon, the moon base becomes visible—artificial geometry, power signatures. The scale of the objective is incomprehensible. No enemy response yet.
@@ -29,7 +29,7 @@ I initialized the hovercraft’s primary command systems, syncing my neural inte
 
 The strike team operated under radio silence, maintaining a disciplined formation across the low-gravity terrain. I integrated into the line, following the automated navigation beacons. Above, the orbital fleet was fragmented by a high-density debris field, leaving the ground forces as the primary offensive element.
 
-As we reached the volcanic ridge, the Moon Base flared on our monitors—a massive, unnatural geometry that defied the landscape’s desolation. The approach required crossing an open plain with zero topographic shielding. Contact was initiated by the "Wood Vessel," designated in our database as Rahu. Positioned on a commanding mountain peak, the subject was wreathed in a high-thermal fire signature.
+As we reached the volcanic ridge, the Moon Base flared on our monitors—a massive, unnatural geometry that defied the landscape’s desolation. The approach required crossing an open plain with zero topographic shielding. Contact was initiated by Rahu, the Fire Vessel. Positioned on a commanding mountain peak, the subject was wreathed in a high-thermal fire signature.
 
 Rahu utilized a massive plasma array to deliver an unlimited barrage across the plain. The projectiles, identified as high-density plasma spheres, created a total-coverage kill zone. Tactical monitoring confirmed that any unit entering the plain was immediately targeted by a vertical fire-trajectory. The lead unit reported a confirmed signature match on Rahu before deactivating its communication array. The unit was neutralized 4.2 seconds later. The remaining ground forces are currently pinned behind the ridge, awaiting a tactical redirection.
 

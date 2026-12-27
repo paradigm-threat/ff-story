@@ -26,7 +26,7 @@
 [Chapter 19: Fire City](chapter_19_fire_city.md)
 
 ## PART II: HIVE OPTIMIZATION
-*Fifteen years after the Cataclysm, Lem is rebuilt by the Hive, becoming a "New Hero" in a world reshaped by manufactured threats and digital control.*
+*In Year 15 AT, the Hive captures Lem after his years among the Gorgons and recasts him as a "New Hero" in a world reshaped by manufactured threats and digital control.*
 
 [Chapter 20: Staring Gorgon](chapter_20_staring_gorgon.md)
 [Chapter 21: Recalibrated](chapter_21_recalibrated.md)

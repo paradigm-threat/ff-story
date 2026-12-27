@@ -5,7 +5,7 @@ The Thousand-Year Fallacy is the official historical record maintained by the Co
 ## The Theory of Iterative History (The Duplicate Strike)
 The Core teaches that history is cyclical and iterative. Rather than a linear progression, humanity is subject to recurring cycles of "Alien Arrival" and "Sanitization."
 - **The First Arrival (Year 0):** The Core claims the primary alien occupation began exactly one millennium ago. This represents the start of the **Abyssal Millennium**, a period of total alien dominance.
-- **The Duplicate Strike (Year 1000 / 0 AT):** The events of 15 years ago (the actual 2026 cataclysm) are framed as the "Duplicate Strike"—a recurring cataclysm triggered by the aliens when humanity attempts to resist their control.
+- **The Duplicate Strike (Year 1000 / 0 AT):** The actual Cataclysm of 202X, about fifteen years before the Core takes Lem aboard Ark Prime, is framed as the "Duplicate Strike"—a recurring cataclysm triggered by the aliens when humanity attempts to resist their control.
 
 ## Validating Human Memory: The "Failed Bloom"
 To account for citizens who remember the 21st century (the actual Before Time), the Core utilizes the **Failed Bloom** narrative.

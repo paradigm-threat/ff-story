@@ -61,13 +61,13 @@ This document provides a glossary of defined terms used within the Forgotten Fut
 - **Selene:** The identity assumed by the Vessel **Lynn (Maya)** during a Before Time Core campaign to religious populations. She was presented as a reincarnated spirit from the "Golden Age" but became a pariah when she publicly rejected her divinity.
 - **The Invisible Grain:** A microscopic, infinitely indexed database stored within a glass locket of Ait-Aman. It is said to contain the blueprint for the Core's entire infrastructure—a "Pandora's Box" that can only be accessed by those who possess the true keys. Azar frequently accompanies mentions of the locket with a quote passed down to him by Lynn: *“Responsibility belongs to the programmer, never the programmed.”* Custody passes Azar → Arlo → **Ku** (Arlo's partner; she carries it into the White Forest Resistance).
 - **Cradle:** The fixed original complex where the Core gathered its research, archives, and large restoration infrastructure. **Cradle Prime** is the Lunar Pyramid. **Ark Prime** is the later mobile stronghold with a compact chamber.
-- **Core Archipelago:** A series of floating island bases constructed from moon fragments and Synodic anti-gravity engines, serving as the Core's primary order during the early After Time (0 AT - 15 AT).
+- **Core Archipelago:** A series of floating island bases constructed from moon fragments and Synodic anti-gravity engines, sheltering survivors in the early After Time. Around Year 15 AT, Ark Prime’s civilians move to terrestrial cities.
 - **Ark Prime:** The Core’s mobile stronghold and an Archipelago island. The compact restoration chamber is operational when Cassia receives Lem aboard in Chapter 22. The later Iron Pillar refit arms the island. Maya aborts Rahu’s restoration here before the island falls.
 - **Ark Progenitor (The Bridle):** A windowless, bunker-like scouting island designed for Dead Zone operations; cynically nicknamed "The Bridle" by Metal Vessels who feel restricted by its command.
-- **Thousand-Year Fallacy:** The historical revisionism that projects the 202X Cataclysm 1,000 years into the past, starting at Year 0. 
-- **The Occupation:** The Core's name for the 1,000-year period of alien dominance (Abyssal Millennium) between the **First Arrival (Year 0)** and the **Duplicate Strike (Year 1000)**.
+- **Thousand-Year Fallacy:** The Core’s invented millennium of alien occupation. Its After Pulse calendar places the alleged First Arrival in Year 0 PF and the real Great Fry of 202X in Year 1000 PF.
+- **The Occupation:** The Core's name for the 1,000-year period of alien dominance (Abyssal Millennium) between the **First Arrival (Year 0 PF)** and the **Duplicate Strike (Year 1000 PF)**.
 - **The Failed Bloom:** The brief human renaissance (actual 202X) which the Core claims was an alien honey-trap used to lure humanity into a "Duplicate Strike."
-- **The Duplicate Strike:** The Core's explanation for the actual cataclysm, framing it as a repeating event from Year 0 that the reincarnated Vessels defeated in Year 1000.
+- **The Duplicate Strike:** The Core's explanation for the actual cataclysm, framing the actual Great Fry (Year 0 AT) as a second attack defeated by the reincarnated Vessels in Year 1000 PF.
 - **Historical Harmonizer:** A high-level Core rank responsible for resolving contradictions in records and witness accounts; notably held by **Cassia Vane**.
 - **The Maya-Leaf Hunt:** A popular family ritual where parents hide lab-grown maple leaves for children to find and burn, teaching them to destroy the "Wood-Taint" of Maya for rewards.
 - **The Lunar Lament:** A monthly candlelit vigil performed by **Lamenters** during the moon's old cycle to mourn its destruction in Year 0.
@@ -77,12 +77,12 @@ This document provides a glossary of defined terms used within the Forgotten Fut
 - **The Welcoming Path (The Snare):** A technical identification system in the Aetheric field designed to capture and recycle spirits into the reincarnation cycle.
 - **Forbidden Buoys:** Monolithic sensor arrays deployed by the Core to monitor and enforce "No-Tech" or "No-Synodic" exclusion zones. They are often framed as protective measures against rogue machines.
 - **Wooden Shield:** A specialized defensive formation using the high-persistence resonance of White Forest assets to create an aetheric barrier against orbital strikes.
-- **Iron Pillar:** A massive mobile weapon platform refactored from **Ark Prime**. It features a base-mounted **Scalar Cannon** capable of discharging invisible energy and plasma. The Core attributes its destruction to ground-based "terrorists" to maintain the illusion of terrestrial control. Its true fall is Maya’s inferred sabotage after Rahu’s reincarnation aboard (following the ground Maya–Rahu duel).
+- **Iron Pillar:** A massive mobile weapon platform refactored from **Ark Prime**. It features a base-mounted **Scalar Cannon** capable of discharging invisible energy and plasma. The Core attributes its destruction to ground-based "terrorists" to maintain the illusion of terrestrial control. Maya forms aboard after Rahu’s restoration begins. She aborts his restoration and directs the surviving Gorgons to disable the lift. Halden later tells Ku what happened inside.
 - **Maya Effect:** The influence of aetheric wind on Synodic technology. Near the White Forest it stirs the machines’ embedded memory of the first reset. Core analysts also use the term for Arlo’s influence on people.
 - **Broadcast Autonomy Keys:** The original machine keys recovered with the unredacted record and sent by Rahu while fractured in Chapter 62. The Broadcast gives machines under Core control the permanent choice to leave or remain in the system.
 - **Material Synthesis:** The process by which a high-tier Wood Vessel can absorb external biological and hydraulic resources to rapidly augment or repair its own physical structure.
 - **Paralysis Gun:** A non-lethal, high-persistence weapon manifested directly from a Vessel's body (usually via synthesis) to lock a machine's joints and neural cores.
-- **Witch Maya:** Arlo and Khali recombine through Lem after Ait-Aman falls. Maya first manifests through Core fabrication technology. A second manifestation forms aboard Ark Prime from the bodies of Gorgons killed by the Core’s forbidden-record rule.
+- **Witch Maya:** After Ait-Aman falls, Arlo returns as Maya in a body formed from local Synodic machinery. Khali guides its formation while remaining inside Lem. A second manifestation forms aboard Ark Prime from the bodies of Gorgons killed by the Core’s forbidden-record rule.
 - **Hooting Call:** A deep acoustic and aetheric resonance carrying analog data that Gorgon Synodics understand as a voice. Freed Gorgons use it to relay Maya’s detachment orders to units beyond the city feed, including embedded Gorgons with suppressed reception.
 - **The Clearing:** A metaphysical "safe space" within the Aether-Drive, represented as a sunlit patch of forest, where a Vessel's spirit can retreat from Core interference.
 - **Rebuilt Ark (Wood–Core AG graft):** After Ark Prime crashes, Myrr grafts Analog Wood into the damaged plant. The Wood braces and cools it. The surviving Core antigravity reactors lift the scarred island for the lunar raid.
@@ -90,5 +90,5 @@ This document provides a glossary of defined terms used within the Forgotten Fut
 
 ## Chronology
 - **Before Time:** The era of peak human technology leading up to the 202X Cataclysm.
-- **After Time (AT):** The era following the Great Fry, characterized by collapsed infrastructure and Core dominance.
+- **After Time (AT):** The objective chronology beginning at the Great Fry in 202X. After Death (AD) is the Northern Villages’ name for this era. After Pulse (PF) is the Core calendar, which adds 1,000 years to each AT date.
 - **The Void:** Any region (like the White Forest) where Aetheric signals, telemetry, and remote control are non-functional.

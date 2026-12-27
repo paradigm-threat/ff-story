@@ -35,7 +35,7 @@ She initially works from the official justification for the lunar strike. The as
 
 ### Later influence
 
-The filing ends Iris’s on-page role. The Novak Debrief survives her involvement in the first Moon mission and drives the later events at Ait-Aman and Ark Prime. Cassia leads the Year 22 truce attempt. The [legacy mediation outline](../../docs/PLAN_NOVAK_DEBRIEF_ARK_PRIME.md#earlier-mediation-outline) preserves the original Iris version.
+The filing ends Iris’s on-page role. The Novak Debrief survives her involvement in the first Moon mission and drives the later events at Ait-Aman and Ark Prime. Cassia leads the Year 16 truce attempt. The [legacy mediation outline](../../docs/PLAN_NOVAK_DEBRIEF_ARK_PRIME.md#earlier-mediation-outline) preserves the original Iris version.
 
 ## Character Dynamics
 

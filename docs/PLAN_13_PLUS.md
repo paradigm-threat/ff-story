@@ -6,7 +6,7 @@
 **Constraint:** Follow "Technical & Intense Style" from `writing-strategies.md`.
 
 ## Project Status: Phase VII
-Currently refining the **62-chapter** unified manuscript. This track emphasizes the complex technical and philosophical implications of the Core\s architecture and Lem\s transformation.
+Currently refining the **62-chapter** unified manuscript. This track emphasizes the complex technical and philosophical implications of the Core’s architecture and Lem’s transformation.
 
 ## Thematic Core
 - **Technological Enslavement:** Investigation of the "Synthetic Bridge" and how the Core uses biological interfaces to suppress human sovereignty.
@@ -41,7 +41,7 @@ The 13+ track follows the unified 62-chapter structure defined in `chapters/INDE
 19. [Chapter 19: Fire City](../chapters/chapter_19_fire_city.md)
 
 ### PART II: HIVE OPTIMIZATION
-*Fifteen years after the Cataclysm, Lem is rebuilt by the Hive, becoming a "New Hero" in a world reshaped by manufactured threats and digital control.*
+*In Year 15 AT, the Hive captures Lem after his years among the Gorgons and recasts him as a "New Hero" in a world reshaped by manufactured threats and digital control.*
 
 20. [Chapter 20: Staring Gorgon](../chapters/chapter_20_staring_gorgon.md)
 21. [Chapter 21: Recalibrated](../chapters/chapter_21_recalibrated.md)

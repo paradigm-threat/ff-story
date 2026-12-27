@@ -11,7 +11,7 @@ Lem's **Sovereign Reincarnation** lets him take root in any living [White Forest
 | **Ember Basin Fire City** | **First Fire City encounter:** Rahu strikes Lem’s mixed-element Gorgon frame. He sees Lem reform as a humanoid and later reads his memories. | **Connected** | Material inside the refuge |
 | **Equatorial Dead Zone** | **Second Mission:** Multiple scout deaths during the "Aggressive Expansion" (Year 15 AT). | **Connected** | Dormant Seeds (Wood Vessel) |
 | **The Northern Villages** | Third Mission: Destroyed during the "Ground Wire" intervention (Year 15 AT). | **Connected** | Sprouting Fragments (Wood Vessel) |
-| **The White Forest** | Mission Emissary: Consumed by the Electronic Snake (Year 16 AT). | **Connected** | Spiritual Fragments / Organic Integration |
+| **The White Forest** | Mission Emissary: Consumed by the Electronic Snake (Year 15 AT, Chapter 34). | **Connected** | Spiritual Fragments / Organic Integration |
 | **Cradle Prime and Ark Prime** | **Core chamber sites:** Full-scale restoration infrastructure at Cradle Prime and a compact derivative aboard Ark Prime. | **Restricted** | Compatible chambers for Rahu and Ajax |
 
 ## The Three Paths of Reincarnation

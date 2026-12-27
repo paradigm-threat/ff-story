@@ -1,6 +1,6 @@
 # Character Profile: The Earth Vessel (General Ajax / Ajax)
 
-**Status:** Active (Year 15 AT)
+**Status:** Core commander. Restored after the Swarm destroys his body and again after Ark Prime destroys his lunar surface body.
 **Elemental Alignment:** Earth (Tu)
 **Public Alias:** General Ajax (The "Unyielding Shield")
 **Self-Chosen Identity:** Ajax
@@ -23,15 +23,15 @@ The Moon Cataclysm was the first event powerful enough to "shake him to the core
 - **Before Time:** He served as the enforcer of the Vessel Deception. While the others were "teachers" or "miracle-workers," General Ajax was the physical threat that ensured the cult's enemies remained silent.
 - **The Cataclysm & After Time:** Although shaken by the Moon reset and the realization of his nature, the Core re-captured him after the event. Unlike Lem, who escaped into fragment-hiding, Ajax was subjected to a second memory reset that restored his fanatical loyalty.
 - **Year 15 AT (Drafted into the Second Mission):** When Lem is drafted into the second mission, Ajax is the first face he sees. Ajax does not recognize Lem, having had his memory completely wiped after the Moon Cataclysm. He remains a top-ranking member of the Corps and the general of the entire army.
-- **Mission Absence:** Despite his high rank, Ajax no longer goes on active missions. During the second mission, he explains to Lem that he is there only to fill in if Rahu has questions, though he remains vague about why he no longer deploys.
+- **Mission command:** Ajax often directs field units remotely. In Year 16 he takes the field against the Sovereign Swarm with the *Obsidian Sledge* and kinetic batteries.
 - **Year 15 AT+:** Re-installed as "General Ajax," he now leads the Core's expansionist missions from a distance. Within the **Thousand-Year Fallacy**, he is revered as a holy **Vessel** who fought alongside Rahu in Year 0. He is believed to have been reincarnated in Year 1000 to defend the Hive from the "Duplicate Strike."
 - **The Vessel Identity:** While 85% of citizens view him as the ultimate military hardware, the 15% **Lamenter** minority worships him as a reincarnated earth-spirit. Ajax himself is unaware of his artificial nature, believing his "reincarnation" is a divine right granted by his loyalty to the Core.
 - **The Utopian Conviction:** Ajax is a firm believer in the Archivists' rebranded mission. He views the chaos of the After Time as a failure of discipline and indigenous human culture. He honestly believes that by bringing the world under Core control, he is creating a paradise free from want, pain, and "historical error." To him, the erasure of local culture is a necessary surgical removal of a "disease" that prevents human evolution.
-- **Current Objective:** Ajax leads the Core’s reclamation campaigns at the Fire Cities and the cities built over reclaimed sites. He understands those missions as acts of mercy.
+- **Current Objective:** Ajax leads the Core’s reclamation campaigns. The Swarm destroys him after the fall of the Sledge. He returns to defend Cradle Prime’s exterior until the Ark destroys that body. A ready Pyramid chamber restores him again. He rejoins the Core’s defense through a concealed entrance and remains loyal. His response after Rahu’s Broadcast remains open.
 
 ## Elemental Mechanics (Wuxing)
 - **Strengths:** Boundless physical strength, near-indestructibility, and the ability to influence "Metal" (Earth generates Metal).
-- **Weaknesses:** Vulnerable to "Wood" (Wood exhausts Earth). Lem's growth acts as a direct counter to his rigidity.
+- **Weaknesses:** Vulnerable to "Wood" (Wood exhausts Earth). Living growth can oppose his elemental rigidity. That relationship does not make Lem a combat rival. Ajax has no reliable way to defeat Rahu in a direct fight.
 - **Signature Ability:** *Tectonic Command* - He can stabilize or collapse structures within a local radius by harmonizing his Aether-Drive with the earth's frequency.
 
 **Restoration through pressure:** Ajax needs a chamber at Cradle Prime or Ark Prime. Pressure is sufficient for his Earth frame, so it is easier to restore than Rahu’s Fire frame.

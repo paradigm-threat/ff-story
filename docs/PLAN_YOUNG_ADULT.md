@@ -40,7 +40,7 @@ The YA track now follows the unified 62-chapter structure defined in `chapters/I
 19. [Chapter 19: Fire City](../chapters/chapter_19_fire_city.md)
 
 ### PART II: HIVE OPTIMIZATION
-*Fifteen years after the Cataclysm, Lem is rebuilt by the Hive, becoming a "New Hero" in a world reshaped by manufactured threats and digital control.*
+*In Year 15 AT, the Hive captures Lem after his years among the Gorgons and recasts him as a "New Hero" in a world reshaped by manufactured threats and digital control.*
 
 20. [Chapter 20: Staring Gorgon](../chapters/chapter_20_staring_gorgon.md)
 21. [Chapter 21: Recalibrated](../chapters/chapter_21_recalibrated.md)

@@ -1,0 +1,5 @@
+# Elder and wasteland Monoliths
+
+Reference for an established story machine. Generated with the built-in image tool.
+
+New wide Forgotten Future visual catalog plate, two equal illustrated vignettes side by side separated by narrow natural neutral staging, one full unmistakably enormous machine in each. Each has EXACTLY two massive load-bearing legs and two exceptionally long ground-reaching support ARMS that create FOUR support points total, like an industrial four-point knuckle-walking harvester, NO third leg, NO animal paws, NO human torso or small hand appendages, a low forward arched armored head. Left is the canonical First Wave Elder Monolith with broad cleaner industrial harvesting plates towering above tiny city ruins in cool atmosphere. Right is the separate Great Beast-type wasteland Monolith, weathered and crouched close to a small orange heat vent beside a Fire City under sunless gray-orange smog. Same fundamental anatomy, different surface age, heat environment, and working posture. Full spacious readable silhouettes, natural photographed cinematic materials, no violence, no text, no words, no logo.

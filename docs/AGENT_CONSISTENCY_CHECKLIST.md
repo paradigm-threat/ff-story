@@ -105,7 +105,7 @@ Use it as a **playbook** whenever you modify chapters, lore, or structure.
   3. If adopting the idea would contradict existing lore, log the conflict in `OUTSTANDING_QUESTIONS.md` (or keep it under Needs revision in `PENDING_IDEAS.md`) until resolved.
 
 - **Examples of good use**
-  - Recording a deliberate date discrepancy only when the author has approved it. The destruction of Ait-Aman through the aftermath stays in Year 22 AT.
+  - Recording a deliberate date discrepancy only when the author has approved it. The destruction of Ait-Aman through the aftermath stays in Year 16 AT.
   - Capturing ambiguous off-screen logistics for Ajax, Elowen, and Rahu as *intentional* mysteries once they’re settled in lore.
 
 ---
@@ -257,7 +257,7 @@ If any item fails, either fix it immediately or leave a **clear note** in `OUTST
     - Project Counter Fire: Aggressive Expansion (Year 15 AT).
     - Mission 3: Ground Wire (Year 15 AT).
     - Mission Emissary: The White Forest (Year 15 AT).
-    - The lunar assault takes place in Year 22 AT. Its operation name is open for the rewrite.
+    - The lunar assault takes place in Year 16 AT. Its operation name is open for the rewrite.
 
 ---
 
@@ -344,7 +344,7 @@ If any item fails, either fix it immediately or leave a **clear note** in `OUTST
     - "Second Mission" / "Aggressive Expansion" (Year 15 AT).
     - "Third Mission" / "Ground Wire" (Year 15 AT).
     - "Mission Emissary" / "White Forest" (Year 15 AT).
-    - The lunar assault (Year 22 AT).
+    - The lunar assault (Year 16 AT).
 
 ---
 

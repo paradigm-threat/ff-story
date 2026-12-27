@@ -1,0 +1,5 @@
+# Core hovercraft and lunar shuttle
+
+Reference for an established story machine. Generated with the built-in image tool.
+
+Forgetten Future / Forgotten Future canonical equipment art, a cinematic technical prop reference with exactly TWO vehicles, clearly separate full silhouettes on neutral mist gray floor and three-quarter side view. Left: small low-altitude Core military hovercraft from the first lunar expedition and Dead Zone field operations, a broad squat human-crew vehicle with a simple recessed cockpit and wide armored low hull, ground-scale. Right: larger taller sealed lunar shuttle, with a narrow enclosed capsule-like cabin, heavier dark industrial shield panels and visible landing feet and an access hatch, a transport designed to cross the distance between low Moon and Earth. Heavy believable dark metal, standardized repeating panels but distinct silhouettes, mild amber running lights, muted cool slate backdrop, realistic tactile fictional prop design, no space launch, no human figures, no exposed weapon design, no callouts, no text or watermark.

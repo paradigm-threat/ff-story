@@ -20,7 +20,7 @@ This document tracks the "Missions"—coordinated operations conducted by the Te
 - **Vessel Deployment:** Rahu (Reset/Enforcer), Ajax (Commander), Metal Vessels.
 - **Note:** Lem was not an active participant in this mission; he was the primary discovery made during its execution.
 - **The Remote Operation:** During this period, the Core is operating from the Lunar Pyramid with limited visibility on Earth. They rely on erratic Aetheric telemetry and the remote link established by Rahu.
-- **Result:** The Extinguish Phase was already well underway when Lem finally awakens from his 15-year stasis. Rahu discovered the Wood Vessel (Lem) and identified him as in league with **Maya**. 
+- **Result:** Lem has lived and worked among the Gorgons since shortly after the Great Fry. In Year 15 AT, Rahu strikes his Gorgon body, recognizes the Wood Vessel after he restores, and identifies him as being in league with **Maya**.
 - **The Discovery & Panic:** When Rahu discovered a raw version of the Moon Cataclysm event stored in Lem's spirit, he experienced an immediate and violent panic—a logical failure triggered by the collision of the reincarnation-based "Thousand-Year Fallacy" with raw, unedited history.
 - **The Redaction:** Rahu remote-detonates after reading Lem at the Ember Basin Fire City. Cassia restores him aboard Ark Prime and explains the attack as a forged Gorgon memory. Vector knowingly supports her account. Rahu returns to Counter Fire without direct access to his previous body’s experience.
 
@@ -71,19 +71,22 @@ This document tracks the "Missions"—coordinated operations conducted by the Te
 - **The Interface:** Lem agrees to an analog interface with Myrr to read his data.
 - **The Crash:** When Myrr encounters the "Moon Cataclysm" record within Lem, the dreamscape turns red. A massive noise/interference strikes, snapping Myrr out of the connection in pain. Lem's shell explodes, shattering into millions of fragments.
 
-## Northern defense and outreach (Year 20 AT onward)
+## Northern defense and outreach (Year 16 AT onward)
 
 - **Early outreach:** The Voidsmen stay in the North. They resist Core control while still believing the thousand-year account and the alien invasion. Other northern villagers dispute that history. The gap between the groups slows practical cooperation.
+- **Ku’s signal:** The resistance proposes defenses before the assault. Ku trains with the analog helmet, samples the Ait-Aman trace, and relays it to Lem, who follows Khali’s identification of Lynn back to the village.
 - **Defense:** They prepare grounded shelter and crossings in the Northern Villages. The distant Core cities reach Ku through broadcasts. The crews stay in the North through the village battle.
 - **After the Great Exit:** The destruction of Core city services expands the effort. The Voidsmen offer food, resources, and help growing settlements near the forest. People who choose to join the resistance can volunteer separately.
 
-## Lunar assault on the Pyramid (Year 22 AT)
+## Lunar assault on the Pyramid (Year 16 AT)
 
 - **Before the assault:** At Ait-Aman the Novak Debrief detonates Rahu’s ground body. An Ark capsule begins rebuilding him. Maya gains a body aboard by sending the same report to enslaved Gorgons, whose deaths supply the material. She stops Rahu’s restoration and orders surviving Gorgons to cut lift. The crash leaves damaged reactors that later make the lunar assault possible.
-- **Launch:** Myrr grafts Wood into the wreck’s surviving Core reactors. The reactor lifts one rebuilt Ark, with Wood bracing and cooling the damaged plant. See [the mobilization](../chapters/chapter_58_sideflash.md).
+- **First lift and the Core’s response:** Myrr grafts Wood into the wreck’s surviving Core reactors to brace and cool them. The first lift gives the crew a route to Cradle Prime. When the Core learns who controls the island, Anton has Elowen broadcast a warning to draw Lem and the raiders into a capture attempt. Khali guides Lem back from his second exile to follow the signal. The crew departs on the rebuilt Ark. See [the mobilization](../chapters/chapter_58_sideflash.md).
+- **Approach and entry:** Core holdouts fire from scattered floating islands. Myrr shifts and grows Wood cover under heavy laser fire. At Cradle Prime the split groups lose people and shield walkers to Ajax, Vector, and the surface defenders. The restored Iron Pillar cannon destroys Ajax on the first shot. The humans scatter and stop driving their machines. The second shot destroys every Vector frame on the field. The survivors enter and seal the entrances.
+- **Inside:** Rahu is already waiting to protect the command staff. Restored Ajax and Vector’s stored squad rejoin through concealed passages with the Core garrison. Myrr and the crews seal the new openings as they appear. Lem grows cover until Rahu breaks it and puts him in stasis on Anton’s order. This gives Elowen the moment to ask for the locket.
 - **Result:** Rahu stops Anton’s replay of the reset and sends the Broadcast while fractured. See [Aftermath](../chapters/chapter_62_aftermath.md).
 
-## The Final Uprising: The Analog Dawn (Year 22 AT)
+## The Final Uprising: The Analog Dawn (Year 16 AT)
 - **Location:** Hive Cities; approaches to the crashed Ark; remaining terrestrial Core nodes.
 - **Premise:** Maya’s raw city feed carries detachment orders from Ark Prime. Freed Gorgons pass them on through the Hooting Call, and the Swarm challenges remaining terrestrial Core forces.
 - **The Great Exit:** Gorgons tear away from city infrastructure and relay the signal to others. A dragon caravan returns to the shuttered Fire City and restarts it beyond Core reach. Human systems fail where the Gorgons detach, and White Forest relief and outreach draw survivors and volunteers.
@@ -91,8 +94,8 @@ This document tracks the "Missions"—coordinated operations conducted by the Te
 - **Ajax and the Sledge:** Core gunships (including *Obsidian Sledge*) and sync-metal speeder forms fight the swarm; Ajax falls to the swarm without a Maya apparition (Maya already exited at the Ark crash).
 - **Empty wreck:** Ku and Lem find the damaged capsule and traces of Maya. The wreck leaves Rahu’s fate unresolved until Chapter 59.
 
-## The Great Stalemate & The Diplomats (Years 15 - 22 AT)
+## The Great Stalemate & The Diplomats (Years 15–16 AT)
 - **Status:** Following the Red Tide failure, the world enters a period of stagnant tension. 
 - **The Core's Caution:** Despite their victory, the Core does not hunt Lem or Arlo. They are paralyzed by the "Maya" problem and internal debates over containment.
-- **The diplomatic delegation (Year 22 AT):** In Chapter 48, Cassia attempts a truce at Ait-Aman. The Core demands surrender. When the truce fails, Cassia warns the villagers that the Core is remotely driving the Gorgons.
+- **The diplomatic delegation (Year 16 AT):** In Chapter 48, Cassia attempts a truce at Ait-Aman. The Core demands surrender. When the truce fails, Cassia warns the villagers that the Core is remotely driving the Gorgons.
 - **The Refusal:** Arlo rejects the classification and the removal, triggering the Core's "Plan B" (The Scorched Earth protocol).

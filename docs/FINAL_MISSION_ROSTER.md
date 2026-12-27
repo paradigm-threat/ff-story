@@ -5,38 +5,38 @@
 
 ## The Mission
 
-A raid on Cradle Prime — the lunar base — with **no exit strategy**. Even in the best case (breach, seize the base, capture remaining Broadcast infrastructure), the allies lack the resources to hold it indefinitely against the Core's remaining arsenals. It is a one-way pressure play, not a conquest.
+The raiders aim to enter Cradle Prime, secure the entrances, and buy time to interrupt the reset. Myrr brings the Ark directly to the Pyramid under fire. His restored cannon breaks the surface defense. The groups seal the entrances, but have no answer yet to the Capacitor. See the [war assessment](../world-building/war-assessment.md#the-final-incursion).
 
-**Trigger:** Telemetry from independent Gorgons at Cradle Prime reveals Drexler preparing the Archive Reset — a total memory-wipe of the human collective. The surface war is won, but the war for memory is not.
+**First lift:** The raid becomes practical when Myrr gets Ark Prime airborne. Lunar Gorgon telemetry warns that Drexler is preparing a solar reset. Once the Core realizes the resistance controls the island, Anton uses Elowen’s broadcast to draw Lem and the crew to Cradle Prime to capture them.
 
 ## Living Cast at This Point
 
 ### Confirmed Alive
-- **Lem** — protagonist. Post-Maya disillusionment. Refuses at first.
+- **Lem** — protagonist. Goes into exile again after searching the wreck for Maya. Khali stays with him.
 - **Ku** — ally. Pushes for the assault; Core leadership fled to the lunar tether.
-- **Myrr** — Voidsman. Coordinated Mission 5 (grafts Wood into crashed Ark Core AG; launches the rebuilt island to the Lunar Pyramid in Ch 58). Alive and with Lem through the outreach phase.
+- **Myrr** — organizes the raid, salvages the lift and main cannon, shifts the grown shields under laser fire, and brings the cannon to bear on the surface defenders. He hands the watch to the Ark crew and joins the survivors inside. His later fate remains open.
 - **Freed Gorgons / Sovereign Swarm remnants** — autonomous, but pivoted to rescue and Hearth Spire construction, not assault.
-- **White Forest relief teams** — abandoned weapons for rescue ops. Against another assault.
-- **City-born refugee volunteers** — hundreds stepped forward in Ch 58 to crew the **rebuilt Ark**, not a Wood flyer navy.
+- **White Forest relief teams** — committed to rescue and relief. Against another assault.
+- **City-born refugee volunteers** — a portion of the crew fights for a foothold in the Pyramid. Others keep the rebuilt Ark working or support the entry. Many of the volunteers are killed.
 
 ### Confirmed Dead by This Point
-- **Arlo** — burned with Ait-Aman (Ch 50), Stoic Trinity.
+- **Arlo** — burned with Ait-Aman (Chapter 50).
 - **Lynn (physical body)** — her original body is gone. Arlo is her reincarnation, and Khali carries her surviving memories. Both contribute to the Maya who manifests at Ait-Aman.
-- **General Ajax** — falls to the swarm in the surface blackout arc (Ch 55); lunar Ch 60 may still use other vaporization beats for remaining Metal units.
-- **Vector** — as in lunar beats if still required; not Maya’s desert-gate kill.
+- **Ajax** — loses a body to the Swarm and another to Ark Prime’s cannon. A ready chamber restores him again, and he rejoins the Core through a concealed entrance.
 
 ### Departed or out of the fight
+- **Vector** — the Ark destroys all frames deployed outside. He resumes control in reserve frames and enters the command center through concealed passages.
+- **Elowen** — under Core restraints at Cradle Prime. She can speak. When Rahu has the advantage, she asks Ku for the locket and dies decrypting it.
 - **Maya (Witch Maya)** — withdraws into the aether after forming aboard Ark Prime, aborting Rahu’s restoration, and directing the survivors’ attack on lift.
-- **Rahu** — returns fully restored and memory-wiped in the Pyramid after the aborted Ark restoration. After the Chapter 61 slump, Chapter 62 has him abort a playback of Lynn's reset, send the Broadcast while fractured, recombine, and fall faint. He is not killed. Lem does not send the Broadcast.
+- **Rahu** — already restored and waiting to protect the command staff. He breaks Lem’s Wood cover and obeys Anton’s order to put him in stasis. Elowen’s sacrifice and the recovered record later change his course.
 
 ### Location Unknown / Unaccounted
-- **Myrr joins the resistance for the final mission.** He is on that raid and in the pyramid. **Ku** offers Elowen the locket (primary-book map; she carries it from Arlo). Myrr is not required to have been with them through the crashed-Ark ruin sequence.
-- **Anton Drexler** — his voice orders the fight until Rahu stops, and in Chapter 62 he orders Rahu to fight again and then goes silent. He is not shown on the Moon for the reset. His hold on the pyramid is remote. The book does not say what becomes of him. Myrr's guess that he could be anywhere, even inside the Sun, is a TODO and is not confirmed. The shuttle exit stays retired.
-- **Dr. Elowen Vane** — hard-coded into the Core (Ch 58), unreachable. Dies decrypting the locket in Ch 61. She did not plan that death.
+- **Myrr’s fate after the incursion remains open.** He is on the raid and in the Pyramid, primarily coordinating resistance operations.
+- **Anton Drexler** — his voice orders the fight until Rahu stops, and in Chapter 62 he orders Rahu to fight again and then goes silent. He is not shown on the Moon for the reset. His hold on the pyramid is remote. The book does not say what becomes of him. A witness may speculate that Anton could be anywhere, even inside the Sun. The speaker and Anton’s location remain undecided. The shuttle exit stays retired.
 
 ## Who's For the Mission
 
-- **Ku** — Core leadership is on the lunar tether; no surface path to the Broadcast infrastructure. She already carries Ait-Aman's Glass Locket (from Arlo) and offers it in the pyramid.
+- **Ku** — Core leadership is on the lunar tether. The Core seeks to capture her alive during the fight, as it does Myrr and Lem. She keeps the locket until Elowen asks for it and witnesses the sacrifice.
 - **Myrr** — the Voidsman analog infrastructure and the Grain's lunar-side copies (if any) are only reachable from Cradle Prime.
 - **Refugee volunteers** — desperate to protect what little history remains after the Reset threat.
 
@@ -48,13 +48,13 @@ A raid on Cradle Prime — the lunar base — with **no exit strategy**. Even in
 
 ## Lem's Arc
 
-1. **Total refusal.** Maya is gone — the woman who anchored his identity dissolved into the mesh. He has no stake in humanity's survival and is ready to walk away from everyone.
-2. **The undecided middle.** Allies split around him. He doesn't argue; he just doesn't show up.
-3. **The flip.** Anton broadcasts through Elowen. The message carries two facts and nothing about the snare: she is still alive, and the rebuilt Lunar Capacitor is about to be started, which will destroy everything. Until that broadcast, nobody is supposed to know she survived. The allies find Lem already wandering and tell him. Meeting her, under that warning, is why he goes. Debt to Elowen cannot be the reason, because her death is inside the mission.
+1. **Second exile.** Lem searches the wreck for Maya after the White Forest battle and finds only traces. He walks away. Neither the resistance nor its proposed raid interests him. Khali remains with him.
+2. **The broadcast.** Myrr’s first lift gives the crew a way to reach the Moon. When the Core realizes it has lost control of the island, Anton has Elowen send a warning saying she is alive and the rebuilt Capacitor is about to fire. Anton expects Lem to receive it and follow it to Cradle Prime, where the Core intends to capture him and the raiders.
+3. **Lem boards.** He receives the signal in exile. Khali guides him back to the crew and to the Moon in pursuit of the mystery that began with Ku’s trace. He goes to meet Elowen.
 
 ## Open Questions
 
-- [x] What specifically changes Lem's mind before the launch? Anton's broadcast through Elowen: she is alive, and the Lunar Capacitor is about to fire. The snare is not in the message.
-- [x] Where is Myrr between the Pyramid assault and the desert-base sequence? He is not required there. He joins for the final mission.
-- [ ] Does the mission succeed in taking Cradle Prime? Chapter 62: the base goes quiet and the fight is over for now. They are still trying to leave. The book does not show a later Core attempt.
-- [ ] How do the refugee volunteers factor into the final battle roster?
+- [x] What brings Lem back before the launch? Elowen’s warning reaches him in exile. Khali guides him back to pursue the mystery.
+- [x] Where is Myrr before launch? He brings Ark Prime’s surviving Core lift plant back into service and organizes the raid.
+- [ ] How long do the seals hold, and how do the survivors get out? The groups enter and buy time. After the Broadcast the base goes quiet. The book does not show a later Core attempt.
+- [ ] Which volunteers does Ku know by name, and whose absence can she verify afterward?

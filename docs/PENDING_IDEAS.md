@@ -20,7 +20,7 @@ When an idea is accepted, **move its working note into the chapter or world-buil
 Open items, highest number first.
 
 - [ ] **#34 — in the 1,000 year policy all of the events that happened in the great fry are spread out over a thousand years**
-  - **Validation:** New Chronology (date push to 102X) is in `facts.md`. The adopted cover that the Core invented a sequence of smaller “subsequent Fry events” across the millennium—so each generation inherits a different fake piece—is **not yet written into** `facts.md` / `fallacy_narrative.md`.
+  - **Validation:** New Chronology (the 1,000-year PF offset) is in `facts.md`. The adopted cover that the Core invented a sequence of smaller “subsequent Fry events” across the millennium—so each generation inherits a different fake piece—is **not yet written into** `facts.md` / `fallacy_narrative.md`.
   - **Revised take (adopted direction):** Everything across the 1000-year span is hypothetical. It is a lie. Only one strike hit; the whole planet collapsed ecologically. Protagonist realizes the multi-event cover cannot be true.
   - **Suggested home:** `world-building/facts.md` (Thousand-Year Fallacy); `world-building/fallacy_narrative.md`. Delete this item once that paragraph is in.
 

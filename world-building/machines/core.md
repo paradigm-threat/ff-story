@@ -1,16 +1,17 @@
 # Core machine inventory
 
-The Core is an owner, operator, and manufacturer. Its fleet includes purpose-built hardware and appropriated [Synodic machines](synodic.md). Identify each asset by its origin, who controls it in the scene, and where it gets power.
+The Core is an owner, operator, and manufacturer. Its fleet includes purpose-built hardware and appropriated [Synodic machines](synodic.md). Identify each asset by its origin, who controls it in the scene, and where it gets power. See the [war assessment](../war-assessment.md#fighting-forces) for the complete force roster.
 
 ## Vehicles and platforms
 
 | Machine | Role and operating limits | Story reference |
 |---|---|---|
 | **Core hovercraft** | Low-altitude transport and pursuit craft. Used on lunar terrain and in the Dead Zone. A hovercraft assignment does not imply orbital capability. | [Rahu](../../chapters/chapter_09_rahu.md), [Counter Fire](../../chapters/chapter_23_counter_fire.md) |
-| **Core gunships** | Airborne military platforms. General Ajax commands the *Obsidian Sledge*, a named flagship active during Counter Fire, the desert ambush, and the first surface response to the swarm. The swarm brings it down in Blackout. | [Counter Fire](../../chapters/chapter_23_counter_fire.md), [Ambush](../../chapters/chapter_45_ambush.md), [Blackout](../../chapters/chapter_55_blackout.md) |
+| **Core gunships** | Airborne military platforms. General Ajax commands the *Obsidian Sledge*, a named flagship active during Counter Fire and the surface battles against the swarm. The swarm brings it down in Blackout. | [Counter Fire](../../chapters/chapter_23_counter_fire.md), [Colonization](../../chapters/chapter_54_colonization.md), [Blackout](../../chapters/chapter_55_blackout.md) |
 | **Lunar shuttles** | Core surface-to-lunar transport. Surviving Core staff use lunar-capable craft during the surface collapse. Individual arrivals and departures follow the chapter record. | [Outreach](../../chapters/chapter_57_outreach.md), [End Transmission](../../chapters/chapter_61_end_transmission.md) |
 | **Archipelago platforms** | City-islands held aloft by Core antigravity reactors and linked to the Core mesh. The blackout destabilizes their lift. | [Archipelago technology](../technology.md#archipelago-technology), [Outreach](../../chapters/chapter_57_outreach.md) |
-| **Ark Prime / Iron Pillar** | The largest city-island becomes a mobile weapon platform. Ark Prime, the Iron Pillar refit, and the rebuilt Ark are successive states of the same structure. After the crash, Myrr braces and cools the damaged plant with Wood and coolant channels. Any active Synodic Water work requires an abundant local supply. Its surviving Core reactors still supply all lift. | [Terms](../terms.md), [Sideflash](../../chapters/chapter_58_sideflash.md) |
+| **Ark Prime / Iron Pillar** | The Core refits the city-island with a main cannon. After the crash, Myrr repairs the surviving lift and weapon and grows a moving Wood shell around the hull. The repaired cannon fires twice at the surface defenders of Cradle Prime. | [Sideflash](../../chapters/chapter_58_sideflash.md), [Pyramid](../../chapters/chapter_59_pyramid.md) |
+| **Concentrated heat weapons and heavy lasers** | Concentrated Core heat defeats the sanctuary shield. A separate Core laser penetrates the moving Wood panels of the Ark during the lunar run. | [Vision](../../chapters/chapter_37_vision.md), [Sideflash](../../chapters/chapter_58_sideflash.md) |
 
 ## Infrastructure and controlled labor
 

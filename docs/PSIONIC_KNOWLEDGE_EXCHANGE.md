@@ -20,8 +20,8 @@ On Ark Prime, Cassia restores Rahu and supplies a plausible account of a doctore
 
 ## The Final Battle Symmetry
 
-- The last battle is between Lem and Rahu and their respective allies.
-- **Only Lem and Rahu are capable of reincarnation** in this battle.
+- During the interior battle Lem shields the crew and Rahu breaks his defenses. Rahu holds him in stasis before Elowen asks for the locket.
+- Ajax restores in a ready Core chamber after losing his body outside. Vector takes over stored frames using the same soul. Lem still restores later through living Wood.
 - During the lunar battle, Rahu depends on the apparatus in the Pyramid chamber to reconstruct. If the resistance holds the chamber, he cannot come back during the fight.
 - Lem uses **all of the tree machinery** the allies brought with them. The Core's success is preventing that recombination.
 - The fight's moves are later work. The resistance does not know what to do about the reinforcements gathering outside. The battle ends only when Rahu gives up. They try to hold him in stasis. It fails. He is too nimble for that tactic now.
@@ -30,7 +30,7 @@ On Ark Prime, Cassia restores Rahu and supplies a plausible account of a doctore
 
 Lem is broken into pieces. The record he carries does not cross on the strike. Anton knows a touch can pass knowledge, because of the first Fire City read. He orders Rahu to freeze the pieces in stasis and to stay away from them.
 
-Rahu disobeys that order. He has to know the truth. Previous restorations left Rahu without direct access to his earlier bodies’ memories. The locket’s record gives him proof of the specific 1971 command. He picks up a piece. The shard is still forbidden. He breaks down the way he did at the Fire City, realizes the truth itself is what the programming forbids, and endures it. The remote detonation does not complete. He is emptied, hobbles to a corner, slumps, and is out of the fight. The 1971 order and the religious-war explanation are writer context for that realization. They are not lines he has to speak. See `docs/LOCKET_RETCON.md`.
+Rahu has seen Elowen sacrifice herself and needs to know why. When he approaches the shards despite the order, Anton starts a remote detonation. Rahu reaches a shard and takes up the original keys and the record, including proof of the specific 1971 order. The struggle is visible to Ku. Rahu uses the keys to unlock his own coding and stop the detonation. He then chooses to leave the fight. See `docs/LOCKET_RETCON.md`.
 
 By Chapter 62, Lem has recombined through the tree machinery. That return is still not a scene. He is in the chamber. He does not send the Broadcast. Rahu sends it while fractured, then recombines and falls faint. Anton's fate is untold. His hold on the pyramid is remote.
 

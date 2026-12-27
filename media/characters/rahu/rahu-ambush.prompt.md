@@ -1,1 +1,0 @@
-Voidsmen withdraw through the desert past a damaged pale shelter walker, its grown shell and broad root feet visible in ochre dust. The distant Core Obsidian Sledge remains intact and airborne. Keep the Forest crew small and the scale unequal.

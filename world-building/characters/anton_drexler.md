@@ -46,7 +46,7 @@
 ---
 
 ## Finale (open)
-Chapter 61 no longer shows Drexler escaping in a lunar shuttle. His voice still drives the pyramid fight until Rahu is stunned. What is decided: his crew rebuilt Rahu's memory repeatedly and cut out the remote detonation that ended Rahu's first life, stitching the Fallacy into the hole. That omission is what the locket's record makes impossible, and it is what stops Rahu. Escape, death, and capture after the stun are still unwritten. See `docs/OUTSTANDING_QUESTIONS.md`.
+When Anton learns the resistance has made Ark Prime fly again, he has Elowen send a warning from Cradle Prime. He expects Lem to receive it in exile and pursue the unanswered Maya question. He intends to capture Lem along with the raiders. Anton directs the Pyramid fight remotely. When Rahu moves toward Lem’s shards, Anton tries to detonate him. Rahu recovers the original keys, unlocks his coding, and stops obeying. Anton then starts the reset using Lynn’s recorded sequence, expecting Rahu to be too depleted to intervene. Anton’s location and fate stay open.
 
 ## Known Contradictions / Internal Conflicts
 - **Control vs. Chaos:** Anton is obsessed with order, yet his methods (remote detonation, forced overrides) often create the very chaos and "glitches" that threaten the Thousand-Year Fallacy.

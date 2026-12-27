@@ -4,6 +4,8 @@ Technology in the AT is a battleground between the Core's digital optimization a
 
 ## Machine inventories
 
+The [war assessment](war-assessment.md) groups machines by who uses them and maps combat and noncombat roles to the chapters.
+
 - [Core machine inventory](machines/core.md)
 - [Synodic machine inventory](machines/synodic.md)
 - [White Forest machine inventory](machines/white-forest.md)
@@ -22,6 +24,10 @@ Massive physical conduits that stretch across continents.
 ## Wood-Water (Analog Tech)
 
 Active Synodic Water technology exists only at sites with abundant water, such as a river-fed installation or a coastal works. Wood forms can grow with ordinary moisture and carry or route water without containing Synodic Water. A Vessel’s elemental alignment is distinct from a site’s available technology.
+
+### Living shield
+
+Elowen Vane’s Wood and Water research lets living Wood and active Synodic Water exchange and store energy through connected growth. A charged shield can turn ordinary Strider attacks while water and energy keep circulating. Concentrated Core heat can burn through faster than the shield can regrow. On the lunar run, Myrr shifts and regrows physical Wood panels after a Core laser penetrates them. Dry Cradle Prime has no active Synodic Water, so shield walkers and grown entrance seals rely on Wood.
 ### Elowen Vane’s Wood program
 
 Elowen Vane invented Synodic technology and led extensive tests on its Wood branch. The tests found exceptional potential for healing, regeneration, and construction through controlled growth, with almost no direct military potential. The Core researchers who judged the Wood Vessel by his combat value called him **Lemon**, shortened to **Lem**. His body comes from the same Wood program as the Forest's technology. The Voidsmen recovered its growth patterns and interface research in the incomplete [Elowen Lab Signal](settings/after-time/white_forest.md#elowens-incomplete-lab-signal).
@@ -46,7 +52,7 @@ The Voidsmen judge an intervention by the harm it prevents and the harm it may c
 
 ### Root network and private signals
 
-Connected White Forest growth carries water, power, and communication. A wearer in contact with the network can reach another connected site, often hundreds of miles away. The path follows living infrastructure. A break can cut off that route. Crews beyond the network use runners or wired lines.
+Connected White Forest growth carries water, power, and communication. A wearer in contact with the network can reach another connected site, often hundreds of miles away. The path follows living infrastructure. A break can cut off that route. Myrr can follow intermittent signs of Lem where the route reaches him. Ku can relay a sampled signal and its source and time through the Wood without gaining access to Lem’s thoughts or control of his body. Crews beyond the network use runners or wired lines.
 
 Core digital encryption hides instructions in a form that neither a person nor a machine can read without authorized access. This lets the Core conceal controls from the Synodics subject to them. A single analog transmission remains readable to a compatible listener. The highest grade of protection in this setting comes from the White Forest’s composite analog key. Several readable analog signals have to join to open the protected exchange. Hearing one leaves the listener with a readable signal and no access to what the assembled key opens.
 
@@ -81,7 +87,7 @@ A White Forest tripod moves like a three-legged stool being tipped sideways. It 
 
 ## Archipelago Technology
 - **Synodic Anti-Gravity Engines:** Massive engines utilizing the remote control of Synodic life and fragments of the moon to hover and maneuver the Core Archipelago within the Earth's zero-g layer.
-- **Scalar Cannon (Plasma Cannon):** A devastating weapon refitted onto **Ark Prime** (the Iron Pillar). It uses high-amplitude, low-voltage charges to penetrate any known material, causing rapid internal heating and vaporization.
+- **Scalar Cannon (Plasma Cannon):** Ark Prime’s city-scale weapon. It destroys the northern villages. After the crash, Myrr repairs the surviving cannon. It destroys Ajax’s restored body and then the Vector frames on the slab in two shots, with its established recharge in between.
     - **Invisible Strike:** The beam itself is invisible until it causes atmospheric ignition (plasma).
     - **Charging Glow:** The weapon's primary capacitor—a chamber of absolute zero-conductivity—glows with an extremely bright, blinding light during its seven-minute recharge cycle. This makes the weapon's status clear to anyone with a line of sight.
 

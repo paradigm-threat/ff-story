@@ -67,21 +67,20 @@ Lynn is a Vessel strategist, not an SI herself. Lem's mind is HyperAware, not la
 - `facts.md` says Khali lacks the original spirit's independence and supplies guidance and mission directives in a fail-safe mode. `lem.md` says Lem is influenced by those directives, and that the final confrontation is a moral choice layered over an artificial directive. Chapter 4 installs her as a focus for mission objectives. Chapter 21 has her answer because a compulsion will not accept his silence.
 - The Young Adult drafts of Chapters 13 and 14 have her run Join, Recombine, Separation, and the Reset protocol while Lynn is still present. The beats of those chapters give the same commands to Lynn.
 - Chapter 36 beat 5 still has her introduce herself as a copy of Lynn. The TODO on that page says she is the SI Lynn named and that she is not Lynn.
-- Chapter 51 has her weave her own matrix into a village phantom (the Inception Procedure) and produce Witch Maya, whom Lem follows to the Hive. Lynn's file, section 5, describes Witch Maya as Lynn's own silent spirit-signature, with no acknowledgement of the living. The author's note is the later decision: Khali stays a separate mind when she recombines with Lynn for the destruction of the retired desert-headquarters sequence, and she detaches afterward.
-- `docs/FINAL_MISSION_ROSTER.md` calls her a fail-safe, not a combatant. Destruction of the retired desert-headquarters sequence is an action. The roster does not describe that recombination.
+- Chapter 51 keeps Khali resident in Lem. She recognizes Arlo’s signal after his death and helps local Synodic machinery dismantle and recombine into Maya’s separate body.
+- `docs/FINAL_MISSION_ROSTER.md` calls her a fail-safe, not a combatant. At Ait-Aman she can influence local Synodic machinery through Lem’s physical presence. Lem stays out of the battle.
 
 ## 4. Lem's two walk-aways
 
-Chapters 39 and 40: Lem vanishes into the forest for five years. Villages that fall get blamed on Core sanitization instead of his absence.
+Chapters 39–40: Lem withdraws for several months. Myrr leads the defense while ordinary appeals fail. Ku’s later message gives Lem a personal reason to return.
 
-The lunar raid: the mission stalls without him.
+Lem withdraws again after the Ark wreck search. The lunar raid becomes viable once Myrr makes the island lift. Elowen’s broadcast reaches Lem in exile and Khali guides him back.
 
-**Cross-references.** [`chapters/chapter_39_clue.md`](../chapters/chapter_39_clue.md) beat 14 is the walk into the forest. Myrr has already said Lem is the only one who can reach Arlo. [`chapters/chapter_40_exile.md`](../chapters/chapter_40_exile.md) is the five years (header: Years 1015–1020) and Arlo's account of two of five Pentad villages lost to sanitization strikes. The stall is the lunar-mission TODO in [`chapters/chapter_57_outreach.md`](../chapters/chapter_57_outreach.md) and "Lem's Arc" in [`docs/FINAL_MISSION_ROSTER.md`](FINAL_MISSION_ROSTER.md): the others accept they cannot go without him, so the mission stops. The roster has him fail to show up. The chapter TODO has him state the capture risk. Both keep the stall.
+**Cross-references.** [Chapter 39](../chapters/chapter_39_clue.md) is Lem’s refusal. [Chapter 40](../chapters/chapter_40_exile.md) stays with Myrr through the exile. In [Chapter 47](../chapters/chapter_47_parley.md), Ku relays the trace that Khali identifies as Lynn’s.
 
 **Conflicts with current files.**
 
-- [`world-building/timeline/timeline.md`](../world-building/timeline/timeline.md) uses "The Great Refusal" for Chapter 24 and describes him breaking slave protocols and joining the resistance. Chapter 24 is the memory-fill scene, and he keeps the loyal facade. Chapter 39 uses "The Great Refusal" for the walk into the forest. The same timeline has the North independent under Lem and Arlo across Years 15–24, which overlaps the exile.
-- Chapter 40's header lists a dual Lem/Arlo point of view. The composition rule on `main` is Lem only.
+- **Timeline resolution:** Chapter 24 is the Year 15 AT memory-fill scene. Chapter 39 is the refusal. Chapter 40 follows Myrr during Lem’s exile from late Year 15 into early Year 16 AT.
 
 ### OPEN QUESTION — final narrative style
 

@@ -4,14 +4,14 @@
 **Timeline:** 202X (Late), Day 0 AT (Cataclysm Day; moments after stasis containment)
 
 ## Synopsis
-Khali identifies herself while Lem is trapped in Core stasis. She carries what survives of Lynn’s memories. Seeing that the Core can hold Lem indefinitely in his body, she remotely detonates it. Lem reaches the living Wood in the overgrown Earth laboratory immediately.
+Khali identifies herself while Lem is trapped in Core stasis. She carries what survives of Lynn’s memories and confirms that Lynn planned for the scalar interference. Rahu’s escape remains unexplained. Seeing that the Core can hold Lem indefinitely in his body, she remotely detonates it. Lem reaches the living Wood in the overgrown Earth laboratory immediately.
 
 **Chapter Beats:**
 
 1. **The Branching Paths:** The painful electroshock stasis fades into a void of non-conductive silence. Lem can see nothing but Khali within the darkness of the lattice.
 2. **The Software Copy:** Lem encounters Khali, the SI Lynn named and placed in his architecture, speaking directly to his consciousness. Her store was purged of the detonation record before the mission.
 3. **The Status Report:** Khali reports that the Great Fry was an incomplete "Abortion." While the surface is devastated, the Core remains intact and is preparing to consolidate power.
-4. **Background Request:** Khali offers the history of the mission. Lem accepts, seeking the "Why" behind their existence. She gives her name: Khali, short for Khalida, the name Lynn gave this SI in Africa before the book.
+4. **Background Request:** Khali offers the history of the mission. Lem accepts, seeking the "Why" behind their existence. Khali confirms from Lynn’s surviving memories that Lynn had anticipated the scalar effects and planned for them. Khali can explain why Lynn believed a carefully planned reset was her only way to end the Core’s hold and give life a fresh start with as little suffering as possible. How Rahu broke free is still unexplained. She gives her name: Khali, short for Khalida, the name Lynn gave this SI in Africa before the book.
 5. **The Rahu File:** This is the first time she tells Lem who Rahu is. She answers only from the file she still holds. That file says Rahu was captured, brought under the Core's control, and his memory was wiped. It does not contain a remote detonation, and she does not use those words. She does not pretend the file explains the man Lem just watched remember Lynn.
 6. **The Beginning:** Khali explains the synthetic childhood and Elowen's insistence on a spiritual foundation. She shielded the Vessels from their true nature to ensure they had a "human" upbringing.
 7. **The Relic Revelation:** Khali shares Elowen's quote: "We are eternal relics of Creation." For a moment, Lem feels a sense of ancient, terrifying belonging.
@@ -36,7 +36,7 @@ My consciousness transitioned to a distributed state across the resulting debris
 
 Core technicians initiated a systematic collection of the silverized shards. Khali reported that the local aetheric beacons were non-functional. The Core’s recovery routine was unable to guide my signature back to the primary labs due to aetheric instability. She attributed this disruption to scalar waves produced by the Moon's fragmentation.
 
-TODO: Write this moment as Khali, not as "the AI," and not as Lem shifting a processing priority. She notes the strategic failure and the miscalculation in the pyramid's resonance. He sets the African memories aside and turns to finding a way out. Keep that he treats the history as secondary to leaving the chamber.
+TODO: Write this moment as Khali, not as "the AI," and not as Lem shifting a processing priority. She confirms that Lynn anticipated the interference inside the Pyramid. Rahu’s escape is the unresolved part of the failure. He sets the African memories aside and turns to finding a way out. Keep that he treats the history as secondary to leaving the chamber.
 
 I redirected my focus from the medical chamber logs to the periphery of the data-lattice. I identified a series of non-human data-routes that were outside of standard Core surveillance parameters. I initiated a query regarding the destination of these paths.
 

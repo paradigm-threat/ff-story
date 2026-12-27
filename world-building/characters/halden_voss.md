@@ -5,13 +5,13 @@
 **Role:** Mid-level Core systems / predictive-stability scientist
 **Affiliation:** The Technocratic Core (Archivists) — Synodic behavior models, including “Maya Effect” forecasts
 **Nature:** Human (not Synodic). Not a Harmonizer; not High Command.
-**Status:** Active through Ark Prime crash (Year 22 AT); captured afterward
+**Status:** Active through Ark Prime crash (Year 16 AT); captured afterward
 **Birth:** Before Time / early After Time (career Core researcher)
 
 ---
 
 ## Physical Description
-- **Age:** Middle-aged by Year 22 AT (older than Cassia; junior to Novak/Anton).
+- **Age:** Middle-aged by Year 16 AT (older than Cassia; junior to Novak/Anton).
 - **Appearance:** Clinical Archivist lab kit—sterile coat or systems-suite uniform, headset for model feeds. Looks like someone who lived behind glass, not on a battlefield.
 - **Key Features:** Soft-spoken until the crash. Under questioning he recalls firsthand details alongside Anton’s accusations.
 

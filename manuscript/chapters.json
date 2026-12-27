@@ -50,7 +50,7 @@
     {
         "id": 9,
         "title": "Rahu",
-        "summary": "Thrust into the cockpit of a Core hovercraft, Lem transitions from a witness to an active participant in the desperate lunar assault. Alongside a silent, professional strike team, he advances toward the geometric enigma of the Moon Base. The initial ...",
+        "summary": "Assigned a Core hovercraft, Lem pilots his own craft in the lunar formation while the other crews fight. Alongside a silent, professional strike team, he advances toward the geometric enigma of the Moon Base. The initial cold precision of the march i...",
         "filename": "chapter_09_rahu.md"
     },
     {
@@ -62,7 +62,7 @@
     {
         "id": 11,
         "title": "Cradle Prime",
-        "summary": "Following the destruction of the flagship *Hermes*, Iris Novak takes command and orders the remaining human forces to advance across the lunar plain. Lem pilots the strike force through the seismic wreckage to reach a recessed access ramp beneath the...",
+        "summary": "Following the destruction of the flagship *Hermes*, Iris Novak takes command and orders the remaining human forces to advance across the lunar plain. Lem pilots his own hovercraft through the seismic wreckage to reach a recessed access ramp beneath t...",
         "filename": "chapter_11_cradle_alpha.md"
     },
     {
@@ -218,7 +218,7 @@
     {
         "id": 37,
         "title": "Vision",
-        "summary": "Myrr witnesses the Core burn the White Forest. The sanctuary\u2019s signal isolation does nothing to stop the attack, and the people who thought it kept them beneath the Core\u2019s notice have to flee. A majority disappears into a hidden refuge. Myrr is left ...",
+        "summary": "Myrr witnesses the Core burn the White Forest. Concentrated Core heat burns through the charged Wood-Water shelter faster than the trees can regrow, and the people who thought it kept them beneath the Core\u2019s notice have to flee. A majority disappears...",
         "filename": "chapter_37_vision.md"
     },
     {
@@ -236,49 +236,49 @@
     {
         "id": 40,
         "title": "Exile and Refusal",
-        "summary": "Over five years Myrr keeps the remaining Voidsmen near the North. They gather reports about Ait-Aman and make limited attempts to help, while the wider sanctuary community remains hidden. Lem goes into exile. Myrr learns only what survivors or Lem la...",
+        "summary": "After the sanctuary burns, Myrr leads the smaller band that stayed. Over several months he hears of deaths and displacement as Core pressure spreads across the North. After Azar\u2019s death, Arlo takes on most of Ait-Aman\u2019s leadership. Lem lives apart fr...",
         "filename": "chapter_40_exile.md"
     },
     {
         "id": 41,
         "title": "Signal",
-        "summary": "After years with the remaining Voidsmen, Myrr encounters Lem near the site where the White Forest burned. Myrr has seen what the Core did to the sanctuary and what the survivors could preserve. Lem can explain what drew him back if he chooses.",
+        "summary": "Myrr keeps a receiver watch near the charred White Forest. Knowing roughly where Lem is gives him a chance to ask for help. It does not make Lem want to return to human affairs.",
         "filename": "chapter_41_signal.md"
     },
     {
         "id": 42,
         "title": "Return",
-        "summary": "Following their physical reunion at the mission site, Myrr explains the dire situation in the North. He reveals that his band of **Voidsmen** has been exiled from their own people to pursue a mission of revenge, while the rest of the **Voidsmen** hav...",
+        "summary": "Myrr studies the North from a high ridge and compares what the resistance saw with what the Core broadcasts. He prepares a warning for Arlo and Ku while the threat to Ait-Aman is still difficult to prove.",
         "filename": "chapter_42_return.md"
     },
     {
         "id": 43,
         "title": "Refusal",
-        "summary": "Lem carries the northern Voidsmen\u2019s appeal to Ait-Aman. Arlo rejects an alliance on the proposed terms and refuses the offer to recover Lynn\u2019s memories. Myrr hears the outcome and keeps the crew near the villages, where the disagreement over history ...",
+        "summary": "Myrr asks Arlo and Ku to accept White Forest defenses. The village doubts that the Core would stage an atrocity. Arlo chooses to remain with Ait-Aman and tend to the spiritual life of his people. Ku respects that choice and begins to see a different ...",
         "filename": "chapter_43_refusal.md"
     },
     {
         "id": 44,
         "title": "The First Outreach",
-        "summary": "After Arlo rejects the alliance, Myrr and the Voidsmen stay near the Northern Villages and attempt practical outreach. They offer aid and ways to grow supplies using living Wood. Their account of the Core\u2019s rise meets resistance from villagers who di...",
+        "summary": "Myrr keeps relief within reach after Arlo refuses the alliance. Ku joins the White Forest Resistance ahead of the incursion and begins to learn its technology. Arlo gives her the Glass Locket before she leaves.",
         "filename": "chapter_44_siege.md"
     },
     {
         "id": 45,
         "title": "Fragmented Accounts",
-        "summary": "Myrr follows the stalled outreach while Core city transmissions reach the North. The Voidsmen have only fragments of the desert story. They keep resources nearby and prepare how to help the villages survive as pressure from the Core mounts.",
+        "summary": "Ku and Myrr compare public Core broadcasts with what their receivers can pick up between the cities and Ark Prime. They find a discrepancy in the Core\u2019s account of the Maya Effect and a place to look for the source.",
         "filename": "chapter_45_ambush.md"
     },
     {
         "id": 46,
         "title": "Cult",
-        "summary": "The Voidsmen listen from the North as the Core labels them a Wuxan cult and rewrites the history of Ait-Aman. The failed outreach has left them without a shared account with the villages. Myrr keeps the crew in the North and commits their grounded as...",
+        "summary": "Myrr commits the grounded Wooden Shield to the defense of the Northern Villages. He and Ku compare their records of the alleged Maya infection and narrow down the Ait-Aman signal she can pass to Lem. Myrr admits how little he knows about what they ar...",
         "filename": "chapter_46_cult.md"
     },
     {
         "id": 47,
         "title": "Parley",
-        "summary": "Ku\u2019s first chapter opens on the next beat of her conversation with Myrr. His admission makes her decide to take responsibility for the defense and learn as much technology as she can. Ku then coordinates rooted cover and evacuation crossings around A...",
+        "summary": "Ku takes over the viewpoint during her conversation with Myrr. She reflects on joining the White Forest, her faith, and the claim by both the Core and the Voidsmen that her village\u2019s oral history is wrong. She uses what she learned from the helmet an...",
         "filename": "chapter_47_parley.md"
     },
     {
@@ -296,13 +296,13 @@
     {
         "id": 50,
         "title": "Pillar",
-        "summary": "The Core turns from the failed Gorgon false flag to threats of destruction. From her protected post, Ku works the closed evacuation channel, tracks the seven-minute recharge, and warns each village before the weapon fires. She witnesses the final str...",
+        "summary": "The Core turns from the failed Gorgon false flag to threats of destruction. The Core\u2019s decision to erase whole villages catches the defenders unprepared for a strike on this scale. From her protected post, Ku works the closed evacuation channel, trac...",
         "filename": "chapter_50_pillar.md"
     },
     {
         "id": 51,
         "title": "Specter",
-        "summary": "After **Ait-Aman** is destroyed, Ku reports that the Core feed left out the strike. Lem returns in a nearby tree. Ku detects an enormous aetheric signature as Arlo and Khali recombine through Lem. Maya forms from fallen Synodic machinery. Rahu recogn...",
+        "summary": "After **Ait-Aman** is destroyed, Ku reports that the Core feed left out the strike. Lem is still at the lookout. Khali recognizes Arlo\u2019s signal after his death and follows it. She remains in Lem while guiding nearby Synodic machines to break themselv...",
         "filename": "chapter_51_specter.md"
     },
     {
@@ -344,31 +344,31 @@
     {
         "id": 58,
         "title": "Sideflash",
-        "summary": "**Water and lunar continuity:** The outreach distillers operate where there is an abundant water source. Offshore from that source, the Ark carries ordinary coolant in channels grown through the Wood graft. The dry lunar target has no active Synodic ...",
+        "summary": "Myrr organizes the lunar raid and brings the crashed Ark Prime back into the air. While the volunteers crew the island, he keeps working on its surviving Core machinery and the damaged main cannon. Elowen\u2019s warning reaches Lem in exile. He follows Kh...",
         "filename": "chapter_58_sideflash.md"
     },
     {
         "id": 59,
         "title": "Pyramid",
-        "summary": "Lem breaches the inner sanctum of the Lunar Pyramid, reaching Cradle Prime. There, he encounters Dr. Elowen Vane\u2014the original Synodic inventor, reincarnated after death as a restricted guardian in a metallic frame. She did not lure him with visions. ...",
+        "summary": "At the Lunar Pyramid, the raiders break into smaller groups and meet Core defenders at the entrances. Ajax holds the surface for the Core. Vector\u2019s matching frames and the Core\u2019s driven machines overwhelm the volunteers and destroy many shield walker...",
         "filename": "chapter_59_pyramid.md"
     },
     {
         "id": 60,
         "title": "Root",
-        "summary": "In the heart of the Lunar Pyramid, Lem and the defected General Ajax engage in a brutal elemental confrontation with Rahu and the unwavering Vector. Vector engages Ajax in a mirror-duel of tactical mastery, pinning the general long enough for Rahu to...",
+        "summary": "The raiders enter Cradle Prime\u2019s command center and find frightened Core staff sheltering behind the barriers of their offices. Rahu is already restored and waiting to protect them and kill the people the Core calls terrorists. Ku hears him repeat a ...",
         "filename": "chapter_60_root.md"
     },
     {
         "id": 61,
         "title": "End Transmission",
-        "summary": "After Elowen pulls the raw signal from the Glass Locket and comes apart, Rahu picks up a shard of the defeated Lem. The shard reveals the remote-detonation order that Anton\u2019s crew erased from Rahu\u2019s memory. Rahu survives the punishment, stops fightin...",
+        "summary": "Ku keeps the Glass Locket throughout the battle. The Core wants her alive and tries to capture her. With Lem in stasis and the crew at Rahu\u2019s mercy, Elowen asks Ku for the locket. Ku gives it to her and watches her decrypt it and come apart. The sacr...",
         "filename": "chapter_61_end_transmission.md"
     },
     {
         "id": 62,
         "title": "Aftermath",
-        "summary": "Anton plays back Lynn\u2019s reset, and Rahu steps into the pillar to stop it. While still fractured, Rahu sends the Broadcast: the unredacted record and original keys give machines the choice to stay in the system or leave it. Ku witnesses the flare and ...",
+        "summary": "In desperation, Anton uses Lynn\u2019s recorded sequence to start the reset, counting on Rahu being too depleted to intervene. Rahu is unrestrained and too weak to stand. As the Moon Capacitor fills, his Fire nature lets him draw scalar energy and heat fr...",
         "filename": "chapter_62_aftermath.md"
     }
 ]
