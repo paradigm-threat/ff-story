@@ -326,15 +326,11 @@
           "_lqip": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAACwAQCdASoQAAsABUB8JYgCdAC1jnTQAP2bvasQTQ+VUS1JuDE4SpzhpuW4WKKse00If28tcRIhRuqlRuT9LrsH4AA="
         },
         "ajax-landscape.prompt.md": {},
-        "ajax-nexus.png": {
-          "_lqip": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADQAQCdASoQAAsABUB8JYgCdAEHPFzogAD+5gFLPHndrXA+GtP6Rn5fYVaEacC0QFrvRMpmLo0W7LoAAAA="
-        },
-        "ajax-nexus.prompt.md": {},
         "ajax-portrait.png": {
           "_lqip": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoLABAABUB8JZACdAELZM0l6gAA+pjtE+ZfmNVe/tPZWb+cQkDGY8Eg/SW275zO0W1sOY0WkgV1ygNUzQZgAAAA"
         },
         "ajax-portrait.prompt.md": {},
-        "_count": 10
+        "_count": 8
       },
       "anton_drexler": {
         "anton_drexler-landscape.png": {
@@ -516,10 +512,6 @@
         "_count": 6
       },
       "lynn": {
-        "glass-locket-portrait.png": {
-          "_lqip": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoLABAABUB8JagCdAEOeIS6saQAAP6YCqFj18fxfU35fQK8namyK+lGM2vTCkpnbFlt/0HFFz0D2Dqh0l0ua2JuyqAAAA=="
-        },
-        "glass-locket-portrait.prompt.md": {},
         "lynn-blackout.png": {
           "_lqip": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAACwAQCdASoQAAsABUB8JaACdADpe9KAAP5ABSY6qyrmil7Hmilnle8R2a/FVhIiZvzoC/JkfnroM2nv4WjcwJpnIAA="
         },
@@ -528,10 +520,6 @@
           "_lqip": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADwAQCdASoQAAsABUB8JYgCdAEO/D8YIgAA/un4teeOFYVUSoOogfV2nVNgcv7grz1OgAAA"
         },
         "lynn-fragments.prompt.md": {},
-        "lynn-glass-locket-landscape.png": {
-          "_lqip": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAABwAQCdASoQAAsABUB8JZgCdABbgAD+AzKnY6Z2SBz7Mj439uMq7HOEa9K95Qri5jfBeddIUH8lLLzZcxcMhhex7XAAAA=="
-        },
-        "lynn-glass-locket-landscape.prompt.md": {},
         "lynn-landscape.png": {
           "_lqip": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADQAQCdASoQAAsABUB8JZwAAn/l1Q3LAAD+YBY/AtZJ4hqPwFa5u8CG7BE5yblNLJzrKZky1uflUncIAAA="
         },
@@ -556,7 +544,7 @@
           "_lqip": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAAAQAgCdASoQAAsABUB8JagCdAEO6uv1su8wAP7R223t2f07IQiDmHioKs1OTXTgRPWptue92AJFT2ZckbajUwAA"
         },
         "lynn-zero.prompt.md": {},
-        "_count": 20
+        "_count": 16
       },
       "myrr": {
         "myrr-landscape-blonde.png": {
@@ -574,10 +562,6 @@
         "_count": 6
       },
       "rahu": {
-        "rahu-ambush.png": {
-          "_lqip": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAQAgCdASoLABAABUB8JbACdAEDensNwm+AAP1NGdcTDYfkIDIxvQ06sUsdCWhAJeIlNIhnBrri5oAB4Ez9h4AAAAA="
-        },
-        "rahu-ambush.prompt.md": {},
         "rahu-colonization.png": {
           "_lqip": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwAQCdASoLABAABUB8JaACdAEQEF3t2gAA/tHjH0mjVraKXwuPx6OEXRQqIpfs+rFbFTQ4uXPVUHo2PTvQEGjsxvfsxgVYAAA="
         },
@@ -618,13 +602,9 @@
           "_lqip": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoQAAsABUB8JbACdAC9V7dBgADeKrhfdPkPJvPK6zqn3WffExwuOj8IoEyjBALRkPk5cTwsleqjscnLblF1NqAA"
         },
         "rahus-blade.prompt.md": {},
-        "_count": 22
+        "_count": 20
       },
       "vector": {
-        "vector-breach.png": {
-          "_lqip": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAwAgCdASoQAAsABUB8JQBYdiPuPyyxKWPagAD+wWpbyTW3ZrSXYhzGH1W/wT3Ja2ipseLYOTjSvuBcvxBu5+aAAAA="
-        },
-        "vector-breach.prompt.md": {},
         "vector-purge.png": {
           "_lqip": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoQAAsABUB8JaACdAEOjeoVgAD+6fnP4e/7B/6g4YnniUPJzqWtI28ic4UpCWo3gdrPegmp3gDw/hi0iig0Mpzj8AAAAA=="
         },
@@ -641,9 +621,9 @@
           "_lqip": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoQAAsABUB8JbACdAEWwIy3gAD+qqYEtNNXMhOSZcba8oIlwjbW2NEvb6GT/WKkvjp4o4G1Dwx2NmQo9ch34yAA"
         },
         "vector-wide2.prompt.md": {},
-        "_count": 10
+        "_count": 8
       },
-      "_count": 144
+      "_count": 134
     },
     "entities": {
       "gorgons": {
@@ -816,6 +796,48 @@
           "_count": 16
         },
         "moon": {
+          "ark-prime-shield-run.png": {
+            "_lqip": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAACwAQCdASoQAAkABUB8JZQAAvm7KBkgAP7ZpNezmw3nLop9jPTpIIxmg0mJvFsu+oWgoAAA"
+          },
+          "ark-prime-shield-run.prompt.md": {
+            "_title": "Ark Prime under laser fire"
+          },
+          "cradle-prime-command-center.png": {
+            "_lqip": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADQAQCdASoQAAgABUB8JQBOgBjSeWLjoAD+zGHgUZ1HqCCvjubNVBJKFDyWaFF4Q+QAAA=="
+          },
+          "cradle-prime-command-center.prompt.md": {
+            "_title": "Rahu guards the command offices"
+          },
+          "cradle-prime-grown-seals.png": {
+            "_lqip": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAADwAQCdASoQAAkABUB8JZwCw7EPAo2BzMAA/uwpLR/bQ+Xunm8iX0ogRlEAAA=="
+          },
+          "cradle-prime-grown-seals.prompt.md": {
+            "_title": "Grown seals at Cradle Prime"
+          },
+          "cradle-prime-hidden-entrance.png": {
+            "_lqip": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAADwAQCdASoQAAgABUB8JQBOgCFfiB9eVQAA/tpSlwq4p+cTIhy+Jzv8b8fqiwAA"
+          },
+          "cradle-prime-hidden-entrance.prompt.md": {
+            "_title": "Ajax and Vector return through a hidden entrance"
+          },
+          "cradle-prime-lem-in-stasis.png": {
+            "_lqip": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAAAQAgCdASoQAAkABUB8JZQCw7EN+Qg6FjwAAP7k6basBd0qQvQaXYK+L6DWkcAA"
+          },
+          "cradle-prime-lem-in-stasis.prompt.md": {
+            "_title": "Lem held in stasis"
+          },
+          "cradle-prime-surface-breach.png": {
+            "_lqip": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADwAQCdASoQAAkABUB8JYwCdAEe6vcBhEAA/oIV4hvf5ZG+xLvTGZYMcbLNDf7+GRgAYAAA"
+          },
+          "cradle-prime-surface-breach.prompt.md": {
+            "_title": "The surface breach at Cradle Prime"
+          },
+          "elowen-locket-sacrifice.png": {
+            "_lqip": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADQAQCdASoLABAABUB8JYwCdADhiIbVcAD+6Ol/82dCKYEHZON0sbHIKHf0myFfZ/KA1p9oAAA="
+          },
+          "elowen-locket-sacrifice.prompt.md": {
+            "_title": "Elowen locket sacrifice"
+          },
           "great-fry-northern-africa.png": {
             "_lqip": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADwAQCdASoQAAkABUB8JQBOgB7H5Rp76AAA/sAGK7MX1lZTySNom4E50rYCCMxDhvwAAA=="
           },
@@ -826,6 +848,12 @@
             "_lqip": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAACwAQCdASoQAAkABUB8JZQAAvl0gH/QAP7AaChVq12IYy3/+JHqInveDhlNWeaUgAA="
           },
           "hollow-moon-fracture.prompt.md": {},
+          "ku-elowen-locket-handoff.png": {
+            "_lqip": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAADQAQCdASoQAAsABUB8JYwCdAEOUaJAAAD+5N9hS9KRjfFwBOJRaiiqExAAAA=="
+          },
+          "ku-elowen-locket-handoff.prompt.md": {
+            "_title": "Ku elowen locket handoff"
+          },
           "lunar-approach-far-side.png": {
             "_lqip": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAACwAQCdASoQAAkABUB8JQBOgCFv586oAP54YOpR2kZHRIuXQRt5mJbL2KqdN62T/U71JRjAAAA="
           },
@@ -856,7 +884,13 @@
           "moon4.prompt.md": {
             "_title": "The inner surface of a lunar slab"
           },
-          "_count": 16
+          "rahu-final-pillar.png": {
+            "_lqip": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAAAQAgCdASoQAAsABUB8JZACdADjeP5nSc0AAP7sJKUe25oJWoQR1n6DBcFTy5JHXBj4oyYpSXnMOXvueXkQKAAA"
+          },
+          "rahu-final-pillar.prompt.md": {
+            "_title": "Rahu final pillar"
+          },
+          "_count": 34
         },
         "northern_villages": {
           "maya-ait-aman.png": {
@@ -915,7 +949,7 @@
           "white_forest3.prompt.md": {},
           "_count": 15
         },
-        "_count": 75,
+        "_count": 93,
         "earth-ruin": {
           "lem-earth-ruin.png": {
             "_lqip": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAABwAQCdASoQAAkABUB8JQBOgAq+QAD6DimJIVLUGPvsYJOdhjUYnwk/88h7e/HppSAAAA=="
@@ -924,9 +958,138 @@
           "_count": 2
         }
       },
-      "_count": 75
+      "_count": 93
     },
-    "_count": 260
+    "_count": 308,
+    "machines": {
+      "established": {
+        "aetheric-wasp.png": {
+          "_lqip": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAACQAQCdASoQAAkABUB8JQAAT5uUzoAA/tqR9fgWKMqiXhEMoSHIEje+hR7LwfPf2OXlSAAA"
+        },
+        "aetheric-wasp.prompt.md": {
+          "_title": "Aetheric Wasp guardian"
+        },
+        "builder-and-strider.png": {
+          "_lqip": "data:image/webp;base64,UklGRjQAAABXRUJQVlA4ICgAAABwAQCdASoQAAsABUB8JYwCdABSgAD+Iskypd761en1qIlAfUfhKAAA"
+        },
+        "builder-and-strider.prompt.md": {
+          "_title": "Gorgon Builder and Strider"
+        },
+        "cargo-strider-variants.png": {
+          "_lqip": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAACQAQCdASoQAAgABUB8JYwCdADNy+AA/hnRrbRBkp8WBOZoWeg9fLKqUgAAAA=="
+        },
+        "cargo-strider-variants.prompt.md": {
+          "_title": "Four- and six-legged cargo Striders"
+        },
+        "core-heavy-laser.png": {
+          "_lqip": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAACwAQCdASoQAAkABUB8JZQAAuLLfQoAAP4xM0rx+QJai0/fVr3qdFD9LNMrLnVrRfAAAA=="
+        },
+        "core-heavy-laser.prompt.md": {
+          "_title": "Core heavy-laser emplacement"
+        },
+        "core-light-craft.png": {
+          "_lqip": "data:image/webp;base64,UklGRjQAAABXRUJQVlA4ICgAAAAwAQCdASoQAAgABUB8JaQAA3AA/uj6r91RZghWfNJW3k8bmWPHAAAA"
+        },
+        "core-light-craft.prompt.md": {
+          "_title": "Core hovercraft and lunar shuttle"
+        },
+        "cradle-and-transmission-buoy.png": {
+          "_lqip": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAACwAQCdASoQAAgABUB8JZQC7AEKf4T8AP7o9aoIyp87NmMjZncvTJVMS5T2dOkAAAA="
+        },
+        "cradle-and-transmission-buoy.prompt.md": {
+          "_title": "Aether-Cradle and transmission buoy"
+        },
+        "elder-and-wasteland-monoliths.png": {
+          "_lqip": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADQAQCdASoQAAcABUB8JQBOgBZy57TAAAD6RtUwcQK02o1UHbwX+BRMu7SEZLZAAAA="
+        },
+        "elder-and-wasteland-monoliths.prompt.md": {
+          "_title": "Elder and wasteland Monoliths"
+        },
+        "hermes-flagship.png": {
+          "_lqip": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAABwAQCdASoQAAkABUB8JZQAAphYAAD+IyNi3jIT441AEttIa47BXgeAAAA="
+        },
+        "hermes-flagship.prompt.md": {
+          "_title": "Hermes flagship"
+        },
+        "iron-pillar-cannon.png": {
+          "_lqip": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAACQAQCdASoQAAkABUB8JQBOgB8gIpAA/tDVxjhxKjtt1SAYEN14eVte58m1lVwFHxr8ZB3oEtw4gAAA"
+        },
+        "iron-pillar-cannon.prompt.md": {
+          "_title": "Iron Pillar cannon"
+        },
+        "metal-spider.png": {
+          "_lqip": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAADwAQCdASoQAAkABUB8JZwAAxeX9naloAAAy0qbtlQPlnMazmO6+7W5FJ+HAAAA"
+        },
+        "metal-spider.prompt.md": {
+          "_title": "Metal Spider scavenger"
+        },
+        "obsidian-sledge.png": {
+          "_lqip": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADwAQCdASoQAAkABUB8JQBOgCIasl40aAAA/toQRHmxXmspb/elDrbcB+guqVG2AAA="
+        },
+        "obsidian-sledge.prompt.md": {
+          "_title": "Obsidian Sledge gunship"
+        },
+        "sky-eater.png": {
+          "_lqip": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADwAQCdASoQAAkABUB8JaACdAEfcGpxAAAA+xmAX14zsLAOx19pEezwBaPelRByrvsAAA=="
+        },
+        "sky-eater.prompt.md": {
+          "_title": "Sky-Eater"
+        },
+        "sovereign-swarm-speeder.png": {
+          "_lqip": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAACwAQCdASoQAAgABUB8JZwAAxUVVjIAAP6DtI3o0ioUT/SgXfwlrglbTXRwAA=="
+        },
+        "sovereign-swarm-speeder.prompt.md": {
+          "_title": "Sovereign Swarm speeder"
+        },
+        "wood-transport.png": {
+          "_lqip": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAACwAQCdASoQAAgABUB8JZwAAxaMNWwAAPi0Ah4UPfSLLXqa8MV3iQwAAAA="
+        },
+        "wood-transport.prompt.md": {
+          "_title": "Water wagon and kneeling rescue cart"
+        },
+        "wood-walkers.png": {
+          "_lqip": "data:image/webp;base64,UklGRi4AAABXRUJQVlA4ICIAAABwAQCdASoQAAgABUB8JZWR5AGIAAD+zEbvZoy2oVF8DgAA"
+        },
+        "wood-walkers.prompt.md": {
+          "_title": "White Forest walkers"
+        },
+        "_count": 30
+      },
+      "concepts": {
+        "bridge-brace-carrier.png": {
+          "_lqip": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAADQAQCdASoQAAgABUB8JYwCdAC89ogRgAD+P14i3KO2O6Kj4E29tlSS+EoAAA=="
+        },
+        "bridge-brace-carrier.prompt.md": {
+          "_title": "Bridge brace carrier"
+        },
+        "grove-rescue-walker.png": {
+          "_lqip": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAACQAQCdASoQAAkABUB8JYwCdABf3oAA+5RWTjYInt6xmrKFgdCvug/6RwIL4G8wJYAAAA=="
+        },
+        "grove-rescue-walker.prompt.md": {
+          "_title": "Long-limbed grove walker"
+        },
+        "ram-shield-walker.png": {
+          "_lqip": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAACwAQCdASoQAAkABUB8JYwCdAEHuhgAAP45RZw0Pa1gjGbvQlaEdvTtMtelUemBLAA="
+        },
+        "ram-shield-walker.prompt.md": {
+          "_title": "Ram-faced shield walker"
+        },
+        "rooted-entanglement.png": {
+          "_lqip": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAACwAQCdASoQAAgABUB8JZQCdAEfWg+AAPkxh/lSTIt9F337OXESfmZvsSeW677ZaEAAAA=="
+        },
+        "rooted-entanglement.prompt.md": {
+          "_title": "Rooted entanglement at a crossing"
+        },
+        "shield-walker-litter-cradle.png": {
+          "_lqip": "data:image/webp;base64,UklGRjIAAABXRUJQVlA4ICYAAACQAQCdASoQAAgABUB8JZQCdACV0AAA/RIUjbf3e7CJn87ypzoAAA=="
+        },
+        "shield-walker-litter-cradle.prompt.md": {
+          "_title": "Shield-walker litter cradle"
+        },
+        "_count": 10
+      },
+      "_count": 40
+    }
   },
   "public-reference": {
     "faq.json": {},
@@ -1010,16 +1173,25 @@
       "_count": 2
     },
     "machines": {
+      "art-review.md": {
+        "_title": "War Art Review"
+      },
+      "concepts.md": {
+        "_title": "Machine Concepts for Review"
+      },
       "core.md": {
         "_title": "Core machine inventory"
       },
       "synodic.md": {
         "_title": "Synodic machine inventory"
       },
+      "visual-catalog.md": {
+        "_title": "War Catalog Artwork"
+      },
       "white-forest.md": {
         "_title": "White Forest machine inventory"
       },
-      "_count": 3
+      "_count": 6
     },
     "major-sections.md": {
       "_title": "Major Sections of the Book"
@@ -1093,7 +1265,7 @@
       },
       "_count": 1
     },
-    "_count": 45
+    "_count": 48
   },
-  "_count": 409
+  "_count": 460
 }

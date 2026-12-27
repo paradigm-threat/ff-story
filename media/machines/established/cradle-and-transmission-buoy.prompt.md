@@ -1,0 +1,5 @@
+# Aether-Cradle and transmission buoy
+
+Reference study for established lore. Generated with the built-in image tool.
+
+New Forgotten Future design comparison plate, two clearly separate scenes divided by an understated vertical gap, no words or letters. LEFT: a clean imposing dormant Core Aether-Cradle inside dry underground Cradle Prime: a human-height sealed upright restoration chamber in a much larger grown black stone and metal alcove, muted coiled housing, cool pale vessel-shaped EMPTY recess blurred behind smoked glass, never show a human specimen. RIGHT: a single small man-height portable SILVER SPHERICAL Core transmission buoy of Chapter 23 resting just above cracked ground in the Dead Zone, a self-contained industrial sphere with low orange lamps, skyline kept distant; not a pole, no satellite dishes. Both visibly Core manufactured, black and silver with restrained amber industrial lighting, cinematic realism, no technical drawing or internal circuitry, no tactical background or action, wide.

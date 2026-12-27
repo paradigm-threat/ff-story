@@ -3,10 +3,10 @@
 **Full Name:** Arlo
 **Role:** Supporting Character / Protagonist's Ally / Village prophet of Ait-Aman
 **Ethnicity:** Black (African descent)
-**Birth:** AT 1 (Year 1 After Time; mid-teens when Lem first meets him in Year 15 AT)
+**Birth:** Within the first year after the Great Fry. He is in his mid-teens when Lem first meets him in Year 15 AT.
 **Status:** Human Survivor
 
-**Reincarnation:** Within months of Lynn’s death, she reincarnates as Arlo. He wanders back to Ait-Aman, her connection to Earth, symbolized by the Glass Locket. Khali carries Lynn’s surviving SI and memory. After Arlo dies in Chapter 50, Arlo and Khali recombine through Lem in Chapter 51 and cause the brief regional Maya effect.
+**Reincarnation:** Within months of Lynn’s death, she reincarnates as Arlo. He wanders back to Ait-Aman, her connection to Earth, symbolized by the Glass Locket. Khali carries Lynn’s surviving SI and memory. Arlo dies in Chapter 50, in Year 16 AT. In Chapter 51 he returns as Maya in a separate body formed from local Synodic machinery with Khali’s help. Khali stays within Lem.
 
 ## Background
 Arlo was born in the immediate shadow of the Cataclysm, a member of the "After Time" generation who has never known a world without the smog-choked sky or the distant silhouettes of Monoliths. His family roots trace back to the African continent, which was devastated during the "Great Fry"—a period of intense solar or atmospheric heat that forced a mass evacuation.
@@ -25,7 +25,9 @@ Unlike many elders, Arlo once possessed an intuitive, almost uncanny curiosity a
 - **Independent Thinker:** He possesses a sharp, critical mind that rejects both empty superstition and the Core's "False Hero" propaganda. Despite the history of racial tension during the initial evacuations, Arlo views people through the lens of their actions rather than their ancestry.
 - **Partnered, not solitary:** Early drafts framed him as a pure social pariah. Canon now: he is contested and sometimes isolated for his questions, but he is not alone. Ku is his partner.
 - **Fearless Realist:** While others cower at the sight of a Tripod, Arlo observes them with the same interest he would a strange animal. He is one of the few humans who realizes that the machines are not inherently aggressive unless provoked.
-- **Prophet of Refusal:** After Azar's death and the years of Core pressure, he becomes the keeper of oral history and the voice that will not let the Enclave forget what "help" cost them.
+- **Prophet of Refusal:** After Azar’s death and under mounting Core pressure, he becomes the keeper of oral history and the voice that will not let the Enclave forget what "help" cost them.
+
+Arlo takes on most of Ait-Aman’s leadership after Azar dies. He doubts that armed resistance can alter the outcome and tends to the community’s spiritual well-being. He respects Ku’s decision to learn White Forest technology while refusing it for himself. He does not know he is Lynn’s reincarnation when Ku finds and forwards the trace.
 
 ## Connection to Lem
 Arlo first encounters Lem during his third mission (the Ground Wire). While the other villagers treat Lem with terrified reverence (seeing him as one of the Archivists' "Saviors"), Arlo is the first person to look past the Vessel's armor and see the boy underneath.

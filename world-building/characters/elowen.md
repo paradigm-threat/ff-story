@@ -1,6 +1,6 @@
 # Character Profile: Dr. Elowen Vane (The Lead Scientist)
 
-**Status:** Reincarnated Synodic guardian at Cradle Prime. Dies after extracting the raw locket signal in Chapter 61.
+**Status:** Reincarnated as a Gorgon guardian at Cradle Prime. Dies decrypting the Glass Locket in Chapter 61.
 **Role:** Inventor of Synodic reincarnation in the early Earth labs.
 **Informal:** “El” among peers and E. Vane in project records.
 
@@ -21,9 +21,11 @@ The **Voidsmen** rebuild their technology from Elowen’s analog laboratory impr
 
 ## Death and the guardian
 
-The cause of Elowen’s biological death remains open. She first reaches Cradle Prime after reincarnating in a Synodic guardian body. Core restraints and traps limit her access and keep her outside most operations. She tends the complex when people are absent. Her access as caretaker lets her intervene at the Lunar Capacitor in Chapter 60.
+The cause of Elowen’s biological death remains open. She first reaches Cradle Prime after reincarnating in a Gorgon guardian body. Her chassis is a dark metal sphere with flexible mechanical tendrils. The face on its forward display is an image of her former human face. Core restraints and traps limit her access and keep her outside most operations. She tends the complex when people are absent. During the lunar incursion she can speak only within the Core’s restraints. Her duties give her no authority over the Lunar Capacitor.
 
-In Chapter 61 she pulls the locket’s raw signal during a break in the fighting and comes apart. The Core’s forbidden-record enforcement was imposed outside her control. She did not order Rahu’s detonation. Lem carries the record in his shards; Rahu receives it and sends the final Broadcast in Chapter 62.
+When the Core learns the resistance controls the airborne Ark, Anton makes Elowen send the warning that draws Lem to Cradle Prime. The Core intends to capture him and the raiders. Elowen sends the message under Core restraint.
+
+In Chapter 61 she waits until Rahu gains the upper hand, asks Ku for the locket, and decrypts it. The forbidden-record trap kills her. She chooses that moment to make Rahu question his orders and leaves the decision to stop fighting to him. The Core’s forbidden-record enforcement was imposed outside her control. She did not order Rahu’s detonation. Lem carries the record in his shards; Rahu receives it and sends the final Broadcast in Chapter 62.
 
 ## Personality
 Elowen Vane is a woman of terrifying intellect and deep isolation. She sees the Vessels not as machines, but as a superior evolutionary branch—her digital children.

@@ -17,7 +17,7 @@ For the first fifteen years of the After Time, the Archipelago served as a "sky 
 ## Major Islands
 ### Ark Prime
 The largest sky city and the former capital of the Archipelago. Following the relocation of its citizens to terrestrial mega-cities around 15 AT, it was refactored into the Core's most formidable mobile weapon: the **Iron Pillar**.
-- **Refit:** Its massive population centers were cleared to make room for oversized engines and a base-mounted **Scalar Cannon**.
+- **Refit:** The Core clears Ark Prime’s population centers for larger engines and a base-mounted Scalar Cannon. After the crash Myrr brings the surviving lift and cannon back into service, then grows a movable Wood shell around the hull. The restored cannon fires twice at the lunar entrances.
 
 ### Ark Progenitor ("The Bridle")
 A specialized scouting island designed for operations in Dead Zones and hostile thermal environments.

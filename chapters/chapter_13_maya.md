@@ -20,17 +20,9 @@ Lynn joins with Lem in the Lunar Pyramid. The merged form brings Wood and Water 
 ## Draft (YOUNG_ADULT)
 
 TODO (Chapter 13, YA, continuity): Use the Wood and Water advantage only during the merger. Let Lem witness from the joined form and then from his separate body. Keep the later stasis orders in the reset aftermath.
-Rahu directed a verbal query to Iris Novak regarding the Khali’s presence. My consciousness transitioned into a partitioned observation state. I received visual data from multiple localized perspectives within the Nexus. Khali’s signature was active within the chamber. She reported that my physical hardware was serving as a stable anchor for her awareness.
+Rahu turned his blade toward Novak. Lynn joined with me before he could strike. I could see through the growth that drew around us. I felt it pull tight when she moved.
 
-Rahu moved to threaten Iris Novak with his thermal blade. Khali initiated the "Join" protocol. The metallic shards on the floor responded to a magnetic or aetheric pull, converging on my primary frame. The shards integrated with my suit and sensory arrays. My physical dimensions increased as the materials formed a high-density structure. The exterior displayed vine-patterned growth and blue aetheric illumination.
-
-Rahu redirected his offensive toward my unit. He executed a clean strike with his thermal blade, bisecting my torso. My motor functions were momentarily interrupted as the structure divided into two discrete units. Khali monitored the division and reported successful stabilization of both frames.
-
-The two units initiated a coordinated engagement. Rahu delivered multiple strikes, but the units utilized a rapid-regrowth protocol to maintain structural integrity. The vine-like materials absorbed high thermal output from the blade. We executed a series of synchronized feints to disrupt Rahu’s defensive pattern.
-
-One unit achieved a direct impact on Rahu’s chestplate. The kinetic force compromised his balance and internal power-regulation. The Wood Vessel fell to the stone, and his thermal blade deactivated.
-
-Iris Novak authorized an immediate stasis-strike. The squad deployed their launchers, successfully immobilizing Rahu within a high-persistence field. The threat was neutralized. My consciousness remained integrated with the expanded aetheric form.
+Rahu’s fire cut into the joined form. Water carried the heat through the living wood and the split closed. Lynn held the form together through the next strike and put Rahu on the ground. I felt each movement as it happened. When she separated, the wood fell away from my hands. Rahu’s blade lay dark on the floor.
 
 ## Draft (13_PLUS)
 
@@ -50,23 +42,11 @@ In the physical world, Rahu was threatening Iris, his sword a hand’s-breadth f
 
 Suddenly, the scattered fragments of her form began to move. They didn't just crawl; they swarmed, drawn toward my own body like iron filings to a magnet. I watched from outside myself as the pieces gathered around my suit, weaving through the fabric and merging with my senses. I felt a sudden, massive expansion of my spirit. I was growing.
 
-I moved aggressively toward Rahu, no longer a man in a jumpsuit, but a towering figure covered in thick, vine-like growth patterns that pulsed with a blue light. Lynn’s voice was calm in the static. "The form remains stable after the shift. The anchor is holding."
+Lynn moved the joined body between Rahu and Iris. The vines opened under his blade and closed behind it. Heat passed through the growth so quickly that I felt it in limbs I could not move. Rahu turned on us again. I could barely follow the sword.
 
-Rahu’s fury turned from Iris to me. He avoided my first strike and lunged, his flaming sword slicing through my torso. I fell to the floor in two large, severed halves.
+Lynn held through the next blow. The joined body drove Rahu to the floor. His sword slipped free and went dark on the stone.
 
-"Again," Lynn commanded.
-
-The two halves didn't die. They pulsed, the vines weaving together in an unending cycle until two smaller, identical versions of the giant stood in the light. We began to circle him. Rahu struck again, his blade carving through one of us, but it simply reformed, the wood absorbing the heat.
-
-"Together," Lynn said.
-
-We struck as one. Rahu avoided the first lunge, then the second. He was a master of the blade, slicing through the air with a speed I could barely track, but we were relentless. Every time he cut us down, we regrew. We were the forest, and he was a single flame.
-
-Eventually, one of my forms landed a solid blow, a massive fist of wood and water slamming into Rahu’s chest. The impact threw him to the ground, his inner fire extinguishing as the sword hit the stone and went dark.
-
-"Stasis!" Iris commanded, her voice breaking the soldiers' trance.
-
-They snapped their weapons up and fired once more. This time, there was no counter. Rahu was locked in a cage of arcing plasma and electricity, his body paralyzed, his sword out of reach. We had won, but as I looked down at my wooden hands, I knew the man I had been was gone forever.
+Then I felt my own weight again. The growth loosened against my skin. Lynn had separated, and I could see her starting toward the pillar.
 
 ## Character Arc (13_PLUS)
 **Lem’s Record (13_PLUS):**

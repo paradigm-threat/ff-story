@@ -31,7 +31,7 @@ The useful worldbuilding question is what a society does when a capability it ha
 
 The repository already has the reactions, split across different minds and unevenly staged.
 
-**Dependence.** Gorgons in the fifteen years after the Cataclysm can follow an order and cannot add one. Lem's memory and his freedom from their limits are what finish the Fire Cities (Chapter 19). Years later a Gorgon says the cities could not have been built without him (Chapter 27). Myrr tells Lem he is the only one who can reach Arlo ahead of the Core (Chapter 39). In the lunar-raid note, the allies accept that they cannot go without him, and the mission stops (Chapter 57 TODO; `docs/FINAL_MISSION_ROSTER.md`). Hive citizens, in the unwritten city-SI beats, cannot decide, cannot recall without a machine memory, and fall into panic when the voice that talks them through a bad moment is gone (Chapters 22 and 57).
+**Dependence.** Gorgons in the fifteen years after the Cataclysm can follow an order and cannot add one. Lem's memory and his freedom from their limits are what finish the Fire Cities (Chapter 19). Years later a Gorgon says the cities could not have been built without him (Chapter 27). Myrr tells Lem he is the only one who can reach Arlo ahead of the Core (Chapter 39). Hive citizens, in the unwritten city-SI beats, cannot decide, cannot recall without a machine memory, and fall into panic when the voice that talks them through a bad moment is gone (Chapters 22 and 57).
 
 **Worship.** A military faction worships Lynn as a saint and a deterrent against the apocalypse. She discourages it. The Selene campaign sold her to the High Enclave as a reincarnated goddess; most tribes rejected her when she denied it; Ait-Aman kept her as a mortal teacher (`world-building/society.md`). After the Fry the same name is the witch. The Maya-Leaf Hunt teaches children to burn her symbol. Lamenters worship Rahu and Ajax, not Lem.
 
@@ -41,7 +41,7 @@ The repository already has the reactions, split across different minds and uneve
 
 **Infrastructure built around one mind.** The Fire City geometry. Khali, housed in his Aether-drive so the guidance survives the woman. The Glass Locket, Lynn's external archive, because she expected her own memory to be scanned. Lem's sensory log, which is the book, and which Chapter 61 intends to broadcast. The planned rule that his knowledge moves when someone picks up a shard. The city, in the TODO beats, is built so that ordinary recall and ordinary decisions have somewhere else to live.
 
-**What collapses when it is withdrawn.** Lynn enters the capacitor and Rahu aborts the reset; the Fry is the incomplete act (Chapters 14–15). Khali remains, and her store does not contain the 1971 detonation order, so the last truth has to come from the locket rather than from the SI who has been guiding him for the whole war (Chapter 61 beats; `world-building/characters/rahu.md`). Lem's five-year absence is written as his exhaustion, and the harm during those years is written as Core sanitization and Arlo's refusal of technology, not as a scene of people discovering they cannot function without his mind. The lunar raid is the one place that sentence is explicit, and it is still a TODO. The civic collapse — people who cannot take care of themselves once the voice is gone — is attached to the city SI, and the incidents are marked "do not write the lines yet."
+**What collapses when it is withdrawn.** Lynn enters the capacitor and Rahu aborts the reset; the Fry is the incomplete act (Chapters 14–15). Khali remains, and her store does not contain the 1971 detonation order, so the last truth has to come from the locket rather than from the SI who has been guiding him for the whole war (Chapter 61 beats; `world-building/characters/rahu.md`). Lem’s months of exile is written as his exhaustion, and the harm during those years is written as Core sanitization and Arlo's refusal of technology, not as a scene of people discovering they cannot function without his mind. The lunar raid is the one place that sentence is explicit, and it is still a TODO. The civic collapse — people who cannot take care of themselves once the voice is gone — is attached to the city SI, and the incidents are marked "do not write the lines yet."
 
 So the water-and-electricity version of the idea is sketched for the Hive's city voice. It is not yet staged for Lem or for Khali. Their absences change wars and records. They do not yet show a household, a clinic, or a work crew that cannot proceed through an ordinary hour. That gap is the main revision target in the last section.
 
@@ -134,10 +134,10 @@ Manuscripts repeat the chapter drafts. Citations point at the chapter or lore fi
 
 - **Reference:** `world-building/characters/lynn.md`, "The Strategic Legacy." `world-building/relics.md`, "The Glass Locket." `docs/LOCKET_RETCON.md`. Chapter 61 beats, which point at that note.
 - **Intelligence:** Lynn's, as architect of a hidden database. The grain medium is Elowen's invention (`world-building/relics.md`). Khali's store was purged of the detonation record and does not substitute for this object.
-- **Who relies on it:** She relies on the villagers to keep a relic the Core will dismiss. Myrr carries it without understanding it. Elowen decrypts one fragment and is erased. Lem carries what she extracted into the fight. Rahu receives it by picking up a shard, in the retcon, and stops.
+- **Who relies on it:** She relies on the villagers to keep a relic the Core will dismiss. Ku carries it without understanding it. Elowen decrypts one fragment and is erased. Lem carries what she extracted into the fight. Rahu receives it by picking up a shard, in the retcon, and stops.
 - **What it provides:** Creation documents, the original security architecture, command keys, and the 1971 detonation order that Drexler's crew cut out of Rahu's restored memories. Distinct from Lem's lived memory of the Moon.
 - **When it is absent:** The Core's sanitization can eat electronic copies. This copy is physical, and reading it is fatal. People who hold it for most of the book treat it as sentiment.
-- **Canon status:** Lore plus a planning note that supersedes the drafted Chapter 61 prose. `docs/LOCKET_RETCON.md` and `docs/OUTSTANDING_QUESTIONS.md` say the drafted chapter still has the old handoff. `world-building/relics.md` attributes the locket's creation to "Lynn Vane" during her time as Selene. Lynn's character file does not give her the surname Vane. Elowen and Cassia are the Vanes. Flagged below.
+- **Canon status:** Chapter 61 and the [locket continuity](LOCKET_RETCON.md) govern Ku’s handoff, Elowen’s sacrifice, and the transfer through Lem’s shard.
 
 ### 10. The Gorgons are stuck until he adds an order
 
@@ -168,12 +168,12 @@ Manuscripts repeat the chapter drafts. Citations point at the chapter or lore fi
 
 ### 13. The Core tries to own his memory
 
-- **Reference:** `chapters/chapter_24_persistence.md` (Chapter 24, "Persistence"), synopsis and beats 1–6. Timeline label: `world-building/timeline/timeline.md`, Year 15 AT (Mid).
+- **Reference:** `chapters/chapter_24_persistence.md` (Chapter 24, "Persistence"), synopsis and beats 1–6. Timeline: Year 15 AT.
 - **Intelligence:** Lem's persistence, which the procedure does not catch. The fill itself is the Hive's narrative, patched with Rahu's memories where the Core had no cameras.
 - **Who relies on it:** Cassia, who needs a soldier with a usable past. The Core, which needs the past to start at the "rescue."
 - **What it provides:** To them, a loyal amnesiac. To him, proof they are editing, and a reason to keep the real record hidden. His file calls this the information advantage (`world-building/characters/lem.md`, "Tactical Deception").
 - **When it is absent:** If the wipe had worked, Rahu's later reading of the Moon record could not happen. The chapter is the concealment, not the loss.
-- **Canon status:** Chapter plan plus drafts. The master timeline calls this chapter "The Great Refusal," in which he breaks his slave protocols and joins the resistance. Chapter 24 does not contain that break or that joining. He maintains the facade of a loyal soldier. The same title is used in Chapter 39 for the opposite choice (entry 17). `world-building/timeline/timeline.md` also has the North "independent under Lem and Arlo" across Years 15–24, which overlaps the exile in Chapters 39–40.
+- **Canon status:** Chapter plan plus drafts. In Chapter 24 he maintains the facade of a loyal soldier. His refusal comes in Chapter 39, followed by several months in exile.
 
 ### 14. He remembers a forge the citizen cannot see
 
@@ -202,12 +202,12 @@ Manuscripts repeat the chapter drafts. Citations point at the chapter or lore fi
 - **When it is absent:** Touching that packet trips Anton Drexler's fail-safe. The dreamscape delivers an ultimatum ("Install the Beacons, or the Forest dies" in the 13+ draft). The interface shatters. Myrr is injured. Lem's frame is driven toward failure. The forest is marked to burn. Access to the memory is what brings the punishment. The chapter does not show a world that had been running on Khali and then lost her.
 - **Canon status:** Plan plus drafts, with an explicit rewrite note that contradicts the beat beside it. The TODO says to write the find without calling her AI-Lynn (archaic pre-Cataclysm label) or a template of Lynn: she is the SI Lynn named, and she is not Lynn. Beat 5 and the synopsis ("the digital remains of the woman who would become the Witch Maya") still say copy. `world-building/characters/lynn.md` says both "named for herself" and "speaks of Lynn in the third person." `world-building/facts.md` says "her software remains," which keeps the copy reading. This is unresolved. The Drexler fail-safe in this chapter is not the 1971 detonation order.
 
-### 17. First withdrawal: the Great Refusal and the five-year exile
+### 17. First withdrawal: the Great Refusal and the exile
 
 - **Reference:** `chapters/chapter_39_clue.md` (Chapter 39, "Clue"), synopsis, beat 14, and the 13+ draft from "You are the only one who can navigate the storms" through the turn into the forest. Continued in `chapters/chapter_40_exile.md` (Chapter 40, "Exile and Refusal"), synopsis and beats 1 and 10. Return: `chapters/chapter_41_signal.md`.
 - **Intelligence:** Lem refuses both Myrr's ask and "the stirrings of the Khali." The 13+ draft calls those stirrings navigation prompts urging him to play the savior again.
 - **Who relies on it:** Myrr, before the refusal. He wants Lem to reach Arlo ahead of a sanitization. A fellow Voidsman says Ait-Aman is probably already a tomb.
-- **What it provides:** Nothing, after the choice. He declines to promise, does not take a seat on their craft, and walks into the forest for five years (Years 1015–1020 in the chapter header). He builds a hidden analog sanctuary and does not offer it to anyone. Khali's prompt is ignored. That is the one clear case of him refusing her utility.
+- **What it provides:** The resistance cannot make Lem stay engaged. He withdraws for several months. Myrr tracks him through the living network. Ku finally sends a trace that Khali identifies as Lynn’s, giving Lem a personal reason to return.
 - **When it is absent:** During Lem’s exile, Core pressure and disagreements over technology drive the Northern Villages and the Voidsmen apart. Arlo refuses an alliance when Lem returns. Myrr keeps the Voidsmen in the North, where they prepare defenses and attempt outreach.
 - **Canon status:** Plan plus drafts. The "lost without him" half of this walk-away is not in the text. Discussed in the dedicated section. Chapter 40's header lists a dual Lem/Arlo POV; the composition rule is Lem only, with other events reaching him afterward. The timeline's "Great Refusal" points at Chapter 24, not here (entry 13). No conflict with the locket or roster notes; those govern the end of the book.
 
@@ -220,10 +220,10 @@ Manuscripts repeat the chapter drafts. Citations point at the chapter or lore fi
 - **When it is absent:** Without Cassia’s return, Rahu keeps dismantling Wood advantage; Lem is not written as a fighter who can replace that hinge.
 - **Canon status:** Live beats + map. Lem-as-duelist is archive-only.
 
-### 19. Arlo and Khali recombine through Lem as Maya (ground sighting)
+### 19. Khali helps Arlo return as Maya
 
 - **Reference:** `chapters/chapter_51_specter.md` (Chapter 51, "Specter"), current synopsis/beats; `world-building/characters/lynn.md` §5.
-- **Intelligence:** Lem states Arlo and Khali have recombined through Lem as Maya; Maya forms from Core machine-building tech (first sighting). Not a Clearing Inception-to-desert path.
+- **Intelligence:** Khali recognizes Arlo’s signal after his death and helps local Synodic machinery form his new body as Maya. She acts from inside Lem. Lem stays at Ku’s lookout and facilitates the connection by being there.
 - **Who relies on it:** Ku and crew as witnesses; Maya then kills Rahu in revenge (he had stood down since Cassia).
 - **What it provides:** Ku detects the recombination and intercepts the Novak Debrief when Maya triggers the Core-enforced ground detonation. Maya aborts Rahu’s restoration aboard the Ark and captures its city feed. The sub-band starts the Great Exit. The freed Gorgons extend it through their Hooting Call.
 - **When it is absent:** Rahu remains standing down after Cassia. The ground detonation, Ark pursuit, and lift sabotage do not follow.
@@ -238,14 +238,13 @@ Manuscripts repeat the chapter drafts. Citations point at the chapter or lore fi
 - **When it is absent:** They can barely take care of themselves. They cannot decide. They cannot recall without computer memory. In a bad moment, with nothing to talk them through it, they panic. They still treat the missing voice as a person they trusted, and the wish to mirror it remains. They are easy to move with Core narratives. They still take Synodic labor for programming. Incidents TBD. Do not write the lines yet. The drafted prose instead shows a senior administrator who wants the Archipelago repaired, and Lem explaining that the lifts died with the mesh.
 - **Canon status:** TODO on a chapter plan. The drafted pages do not contain it. This is the passage that actually states civic dependence on an SI, and the SI is not identified as Lem or Khali. If a revision wants Lem's absence to feel like a power failure, this beat is currently doing that job for a different mind.
 
-### 21. Second withdrawal: they cannot go without him
+### 21. Second withdrawal and Elowen’s broadcast
 
-- **Reference:** `chapters/chapter_57_outreach.md`, the "MAJOR ADDITION — Lunar Mission Debate" TODO (after beat 7 in the insertion instruction). `docs/FINAL_MISSION_ROSTER.md`, "Lem's Arc," items 1–3.
-- **Intelligence:** Lem. The notes describe disillusionment, capture-risk, and a refusal to be present. They do not say the allies need Khali's tactics or his HyperAware by name. They need him, and the mission is impossible if the Core takes him again.
-- **Who relies on it:** Ku and Myrr, who pitch the raid. Refugee volunteers who would crew it. The opposing parties (White Forest relief, freed Gorgons building Hearth Spires, some Voidsmen) are against the raid itself; they are not described as lost without him.
-- **What it provides:** While he refuses, nothing. The raid has no exit. Even a captured base cannot be held. His refusal ends the plan.
-- **When it is absent:** Chapter 57: he says that if the Core captures him this time he may not get free again. The others accept that, and they accept they cannot go without him, so the mission stops. The roster's middle step is colder: he doesn't argue; he doesn't show up. Allies find him already wandering. What brings him back is not their need and not a debt for Elowen's death (her death is inside the mission). Anton broadcasts through her. Two facts, and nothing about the snare: she is alive, and the rebuilt Lunar Capacitor is about to fire and destroy everything. Until that broadcast, nobody is supposed to know she survived.
-- **Canon status:** Planning text in a chapter TODO and in `docs/FINAL_MISSION_ROSTER.md`. Not drafted into the synopsis, the beats proper, or either prose draft. The roster says Khali is a fail-safe, not a combatant, on this mission. The TODO never mentions her. `world-building/characters/lem.md` says his part in the final confrontation is a moral choice layered over her artificial directive. Chapter 57's flip is the broadcast. The directive is not shown. `docs/LOCKET_RETCON.md` governs what happens after he goes, not this refusal. `docs/PSIONIC_KNOWLEDGE_EXCHANGE.md` says only Lem and Rahu reincarnate in the last battle; lore still gives restoration to Lynn and Ajax. That constraint is about the fight, not about this debate, and `docs/OUTSTANDING_QUESTIONS.md` says to treat "only these two" as this battle unless the author narrows the rule.
+- **Reference:** Chapters 56–59 and [the final mission roster](FINAL_MISSION_ROSTER.md).
+- **Lem’s choice:** He searches the Ark wreck for Maya, then goes into exile again. He has no interest in the proposed raid. Khali stays with him.
+- **What makes the raid possible:** Myrr gets the island airborne. The resistance can prepare the incursion while Lem is away.
+- **What brings Lem back:** Once the Core learns who controls the island, Anton has Elowen send a warning to draw Lem and the raiders to Cradle Prime for capture. The signal reaches Lem directly. Khali guides him back to pursue the mystery.
+- **Canon status:** In the chapter plans and synopsis. Scene prose is pending.
 
 ### 22. His knowledge moves on a shard; hers cannot supply the order
 
@@ -254,33 +253,27 @@ Manuscripts repeat the chapter drafts. Citations point at the chapter or lore fi
 - **Who relies on it:** Rahu, who picks up a piece because he has to know. Anton, who after Chapter 20 knows a touch can pass knowledge and, in the retcon, orders the pieces frozen and forbids the touch. The broadcast's later hearers, unnamed in these notes.
 - **What it provides:** At Chapter 20, unexpected knowledge. Contents unset. Not the ending's betrayal. At Chapter 61, the 1971 remote-detonation order, cross-referenced too densely to deny, which Drexler's crew had cut out of every memory they restored to Rahu. The shard is still booby-trapped. He breaks down, endures it, and the remote detonation does not complete. He slumps out of the fight. The battle ends only because he gives up. Chapter 62: he aborts a playback of Lynn's reset and sends the Broadcast while fractured, then recombines and falls faint. Lem does not send it. He survives the protocol.
 - **When it is absent:** Destruction alone transfers no knowledge. The first Fire City detonation followed access to Lem’s lived memory. The second followed the Gorgon’s confrontation with the forbidden truth. Khali’s copy cannot supply the 1971 order, which is only exposed by the locket in the Pyramid.
-- **Canon status:** The beats and the two planning docs agree. The Young Adult draft is the short status log. The frozen 13+ draft still uses a contact transfer and a spoken religious-war sentence, and the beats supersede it. `docs/OUTSTANDING_QUESTIONS.md` records the same split. Do not treat that 13+ draft and `docs/LOCKET_RETCON.md` as current together. The Chapter 20 pickup is a TODO, not prose.
+- **Canon status:** Rahu receives the record when he picks up Lem’s shard. The Chapter 20 pickup remains a beat to write.
 
 ---
 
 ## The two walk-aways
 
-The repository has **two** withdrawals in which Lem leaves other people's plans. It has **one** sentence in which the others accept that they are lost without him. It does not have two staged scenes of that realization.
+The repository has **two** withdrawals in which Lem leaves other people's plans.
 
-### First: Chapters 39–40, Years 15–20 AT
+### First: Chapters 39–47, late 15 to early 16 AT
 
 Myrr has just told him the Core used his senses to find Arlo, and that he is the only one who can cross the storms and get there first. A soldier beside Myrr undercuts the urgency: the village was probably hit before Lem ever reached the forest. Lem gives no promise. The Voidsmen leave. Khali's navigation prompts continue. He suppresses them and walks into the trees "seeking isolation from humanity."
 
-Chapter 40 spends five years on Lem’s choice. He builds a hidden forest refuge for himself. When he finally goes to Ait-Aman, Arlo refuses the alliance and the mind link. Lem returns to a group that stays near the Northern Villages even though early outreach is faltering.
+Chapter 40 follows Myrr during several months of exile. Arlo refuses the alliance before Lem’s return. Ku sends a trace from Ait-Aman that Khali identifies as Lynn’s. Lem comes back to investigate and finds the village at risk.
 
 What the pages show is a man refusing to be infrastructure. What they do not show is the other half of the beat: a council, a village, or a squad discovering that the work stops because he is gone. The villages that die during the exile die under Core strikes, and Arlo explains those deaths as the price of refusing technology, not as the price of Lem's absence. Myrr's band, when he comes back, has already accepted a permanent exile of its own so the sanctuary can stay hidden. They are glad, and they are not a community that collapsed.
 
-The name "the Great Refusal" on this choice collides with the timeline, which uses the same name for Chapter 24 and describes a scene Chapter 24 does not contain. A revision that wants this walk-away to be legible should pick one event for the name.
-
 ### Second: Chapter 57 TODO and the final-mission roster, after the Fire City capture
 
-This is the sentence the first walk-away lacks. Ku and Myrr pitch a raid on Cradle Prime with no exit. Lem has no stake after Maya's dissolution. He refuses. He says a capture this time may be permanent. The others accept the risk and accept that they cannot go without him. The mission stops.
+Lem goes into exile again after he and Ku find only traces of Maya aboard Ark Prime. The lunar raid remains a proposal until Myrr gets the island airborne. The resistance’s ability to act does not depend on Lem agreeing to go.
 
-The roster and the chapter TODO agree on that result and differ on the gesture. The roster: he does not argue, and he does not show up; they find him already wandering. The TODO: he states the capture reason, and they accept it in what reads as a conversation. Neither version is drafted. The outreach prose that exists is about refugees and the falling Archipelago.
-
-The flip is not their helplessness. Anton uses Elowen's voice to say she is alive and the capacitor is about to be started. Need does not bring him back. A warning does. That is a deliberate structure in the roster ("Debt to Elowen cannot be the reason"), and it means the "lost without him" moment is currently a stopped meeting, not a disaster they survive until he relents.
-
-`world-building/characters/lem.md` still frames the final confrontation as a moral choice sitting on top of Khali's directive. These notes do not show the directive operating, or show him refusing her a second time. If she urges the raid, the refusal is partly a refusal of her, as in Chapter 39. If she is silent, the roster's "not a combatant" line is doing work the reader cannot see.
+After the Core realizes the resistance controls the island, Anton has Elowen send a warning to draw Lem and the raiders to Cradle Prime for capture. It reaches Lem directly. Khali guides him back because Elowen offers a way to pursue the mystery he began following at Ait-Aman. Ku learns what brought him back from what he tells her.
 
 ### What is not a third walk-away
 
@@ -310,19 +303,19 @@ Checked against `docs/LOCKET_RETCON.md`, `docs/FINAL_MISSION_ROSTER.md`, and `do
 
 5. **Independence.** `world-building/facts.md` says she lacks the original spirit's independence. Chapter 36 has her ask Lem's permission, which fits. Chapter 51 has her detect, decide, weave, and produce a new person, which does not.
 
-6. **Witch Maya’s origin.** At Ait-Aman Arlo and Khali recombine through Lem. The competing desert-spire version is historical source material.
+6. **Witch Maya’s origin.** Arlo returns as Maya in a separate body at Ait-Aman. Khali guides the machinery while remaining inside Lem.
 
-7. **The city SI is a separate utility.** Chapters 22 and 57. Unnamed, unwritten, and already doing the "essential as water or electricity" job. It contradicts a premise that nobody else has an SI. The chapter files do not say whether that voice is Khali distributed through the Hive, a Core product, or the mesh personified. [`SI_PLOT_FACTORS.md`](SI_PLOT_FACTORS.md) section 1 treats it as one Core SI, separate from Khali, and records the refusals and the bias. "The same dependence" in Chapter 57 has no drafted antecedent.
+7. **The city SI is a separate utility.** Chapters 22 and 57. Unnamed, unwritten, and already doing the "essential as water or electricity" job. It contradicts a premise that nobody else has an SI. The city voice belongs to the Core’s separate SI. [`SI_PLOT_FACTORS.md`](SI_PLOT_FACTORS.md) section 1 treats it as one Core SI, separate from Khali, and records the refusals and the bias. "The same dependence" in Chapter 57 has no drafted antecedent.
 
-8. **Two Great Refusals.** Timeline: Chapter 24, he breaks slave protocols and joins the resistance. Chapter 24 text: he hides his memory and plays the loyal soldier. Chapter 39: he refuses the resistance and the Core. The timeline's Years 15–24, with the North independent under Lem and Arlo, overlap the five-year exile in which he is in neither camp.
+8. **The Great Refusal.** Lem hides his retained memory in Chapter 24. His actual refusal comes in Chapter 39, followed by several months living outside Core control.
 
-9. **Final-mission motive.** Lem's file: moral choice over Khali's directive. Chapter 57 and the roster: he goes because of Anton's broadcast through Elowen. The directive is not in the debate note. The roster also says he does not show up; the TODO has him explain the capture risk. Both say the mission stops because the others cannot go without him.
+9. **Final-mission motive.** Elowen’s signal reaches Lem during his second exile. Khali guides him back to pursue the mystery. Myrr’s first lift is what makes the raid possible.
 
-10. **Which text of the ending is current.** Beats of Chapter 61, `docs/LOCKET_RETCON.md`, and `docs/PSIONIC_KNOWLEDGE_EXCHANGE.md`: knowledge moves when a shard is picked up; Khali cannot supply the 1971 order; Rahu endures the shard and slumps out of the fight; the religious-war sentence is writer context. The Young Adult draft is the short status log. The frozen 13+ draft still transfers the record on contact and speaks that sentence. The chapter says that draft is not current. `docs/OUTSTANDING_QUESTIONS.md` repeats the warning.
+10. **The current ending.** The Chapter 61 beats and Young Adult status log use shard pickup. Khali has no record of the 1971 order. Rahu uses the recovered keys to stop Anton’s detonation and sends the Broadcast in Chapter 62.
 
 11. **Chapter 27's remote reclamation** still uses the name Chapter 21 and the locket retcon withhold. Open in the chapter's own TODO. It sits on the same page as the Architect speech and should not be treated as settled lore about how Rahu's bodies end.
 
-12. **`world-building/relics.md` says "Lynn Vane."** The Water Vessel's file does not. The grain medium is Elowen's. The hidden databases are Lynn's. The surname ties the archive to the wrong family unless a revision intends a connection the character file never states.
+12. **The locket’s makers.** Elowen Vane invented the grain medium. Lynn used it to hide the records.
 
 13. **Leftover "AI."** The three strings this catalog used to flag are already updated: `manuscript/synopsis.md` says Khali (the SI), Chapter 51's integration line says pre-existing SI, and Chapter 17's revision note says the SI's debrief. `docs/PENDING_IDEAS.md` items #43 and #44 say Khali. Story text that is current should say Khali or SI. Notes about the writing tools are a different vocabulary and were left alone.
 
@@ -336,9 +329,9 @@ These are gaps and setup problems. They are not decisions.
 
 - **Scarcity.** If only one person is supposed to have this kind of mind, the city SI and the Gorgon hivemind need an explicit fate: rename them as something lesser, identify the city voice as Khali, or redefine the theme as the only sovereign mind. Chapter 19 already supports the third reading. The city-SI TODOs support a world in which SI is municipal.
 
-- **Make the first walk-away land.** Chapters 39–40 need a scene, or a later report Lem is allowed to hear, in which someone names what stopped when he left. The sanitized villages are currently explained without him. Candidates already in the book: the Voidsmen voting for a suicide assault only after five years of his absence; the hidden forest he optimized and never shared; Myrr's "only one who can navigate the storms," paid off by Arlo's fate rather than dropped. As written, Arlo survives to refuse him.
+- **Make the first walk-away land.** Chapters 39–40 need a scene, or a later report Lem is allowed to hear, in which someone names what stopped when he left. The sanitized villages are currently explained without him. Candidates already in the book: the Voidsmen voting for a suicide assault only after his absence; the hidden forest he optimized and never shared; Myrr's "only one who can navigate the storms," paid off by Arlo's fate rather than dropped. As written, Arlo survives to refuse him.
 
-- **Draft the second walk-away once.** Choose the roster's absence or the TODO's spoken reason. Put it in Chapter 57's beats and prose. Show the stopped raid as a practical loss (Ku with volunteers and no one who can survive capture; Myrr with the locket and no way to the lunar copies) so "cannot go without him" is visible. Keep the flip on the broadcast, since both notes already forbid a debt for Elowen's death.
+- **Draft Lem’s second walk-away.** Close the search of the wreck with his departure. Let Ku learn from Lem what Elowen’s warning meant to him when he returns to the revived Ark.
 
 - **Point the exile back at the Fire Cities.** Chapter 19 is the proof that a networked intelligence sat idle until he added one order. Chapter 27 states the debt and then throws him out. Chapter 39 does not remember either scene. A line of refusal that cites the cities — he has already been the utility, and it cost him the years he cannot remember as a man — would set the walk-away up before the forest.
 
@@ -356,6 +349,6 @@ These are gaps and setup problems. They are not decisions.
 
 - **Pending, not canon.** `docs/PENDING_IDEAS.md`: #11, he learns too quickly in battle (HyperAware exists; the problem-beat does not). #43, Khali unavailable at low energy, now a Chapter 28 TODO tied to Lem's own frame failing after dark; the earlier Chapter 27 wording is kept under that item and is not the plant. #44, she listens to music, now unwritten TODOs in Chapters 22 and 40. #27, a visit to the suburbs or to the African site where she was named. The naming is asserted from Chapter 8 onward and never shown.
 
-- **Locket surname and the two ending texts.** "Lynn Vane" in `world-building/relics.md` needs a confirmation or a correction before a prose pass leans on it. Chapter 61's YA draft should not be mined for the shard rule; the beats and `docs/LOCKET_RETCON.md` are the settled note, and they still are not the drafted scene.
+- **The locket in the finale.** Use the current beats for Ku’s custody, Elowen’s sacrifice, and Rahu’s Broadcast.
 
-- **POV on the exile.** If Arlo's five years stay, they have to arrive as something Lem learns at the village or from Myrr. A direct cut to Arlo makes the "others were lost" discovery omniscient, which this book does not allow. That constraint is an argument for staging the discovery at the return, in Lem's hearing, rather than during the years he is gone.
+- **POV on the exile.** Myrr sees reports and traces without access to Lem’s thoughts. Ku sends the message after the viewpoint handoff and hears about Khali’s identification only when Lem tells her.

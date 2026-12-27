@@ -5,8 +5,8 @@ For the full, authoritative chronology (including mission-by-mission breakdowns)
 
 ## Calendars
 
-- **Actual Time (AT):** Objective timeline starting at **Year 0 AT** (the Moon Cataclysm / Great Fry).
-- **After Pulse (PF):** The calendar used inside Core cities, offset by +1000 years to preserve the Thousand-Year Fallacy (for example, **Year 1015 PF = Year 15 AT**).
+- **After Time (AT):** The objective chronology starts at **Year 0 AT**, the Great Fry in 202X. The Northern Villages count from the same event in their After Death calendar.
+- **After Pulse (PF):** The calendar used inside Core cities, offset by +1000 years to preserve the Thousand-Year Fallacy (**Year 1015 PF = Year 15 AT** and **Year 1016 PF = Year 16 AT**).
 
 ## Era 1: Before Time (BT) – Foundations
 
@@ -23,26 +23,30 @@ For the full, authoritative chronology (including mission-by-mission breakdowns)
 
 ## Era 3: 1–15 AT – Recovery & The Thousand-Year Fallacy
 
-- **1–5 AT:** \"The Great Silence\"—survivors endure famine and technological collapse while Fire Cities burn in the distance.
+- **Years 1–5 AT:** Survivors endure famine and technological collapse. The Core harnesses lunar fragments as floating islands and consolidates its account of the Great Fry.
 - **5–14 AT:** Life rebounds; the Core quietly rebuilds from shielded archives and the Lunar Pyramid.
-- **Day 0–15 AT:** Khali detonates Lem at Cradle Prime. Living Wood restores him immediately at the abandoned Earth lab. He and Khali help build the Ember Basin refuge, and he takes Gorgon form. In Year 15 Rahu strikes the staring Gorgon and reads his Moon memories after he reforms. Cassia receives Lem aboard Ark Prime.
+- **Year 0 through Year 15 AT:** Khali detonates Lem at Cradle Prime. Living Wood restores him immediately at the abandoned Earth lab. He and Khali help build the Ember Basin refuge, and he takes Gorgon form. In Year 15 Rahu strikes the staring Gorgon and reads his Moon memories after he reforms. Cassia receives Lem aboard Ark Prime.
 
 - An anonymous founder establishes the White Forest refuge around the Moon Cataclysm, hides their identity to protect the community, and gives it a founding story built on the thousand-year account. Myrr grows up believing it. He remembers the evacuation and being taught the forest’s ways by someone of his faith, but does not connect that flight to the Moon Cataclysm. Lem’s memories later expose a discrepancy to him personally. The Voidsmen as a community still hold the inherited account. When the Core destroys the Forest, most survivors escape into a hidden refuge and Myrr leads the group that stays in the North.
 
-## Era 4: 15–22 AT – The Great Stalemate
+## Era 4: Late 15 to early 16 AT – The Northern Stalemate
 
 - Independent northern villages and the White Forest analog sanctuaries resist Core control.
 - A cultural cold war stretches across the planet: Hive cities under the Fallacy vs. northern enclaves that remember **Year 0 AT** as recent history.
-- Resistance movements coalesce around Arlo and the Voidsmen, while Lem slowly breaks from Core control.
+- After the Forest burns, Lem withdraws for several months. Myrr monitors intermittent signs of him through connected Wood. Arlo leads Ait-Aman after Azar’s death. Ku joins the resistance to learn its technology and compares its records with her village’s oral account.
 
-## Era 5: 22 AT – Final Assault & Broadcast
+## Era 5: 16 AT – Final Assault & Broadcast
+
+- Ku isolates a trace from Ait-Aman, sends it along the Wood network, and sets Lem walking back from roughly two hundred miles away. He reaches the White Forest position after the battle starts. Khali recognizes Lynn’s signature in the trace. Ku sent it about eight days before the attack. Lem comes back to investigate the signal.
 
 - Cassia tries to secure a temporary truce at Ait-Aman before the Core’s Gorgon false flag. She warns the village when the attempt fails. At the assault, she returns and Rahu stands down. Ku warns the villages and watches the Iron Pillar destroy Ait-Aman. The Core hides the strike in its first edit and later reverses the order of the strike and Maya’s appearance. The Voidsmen remain in the North and their early outreach stalls over conflicting histories and the use of technology.
-- After Ait-Aman falls, Arlo and Khali recombine through Lem as Maya. Rahu recognizes Lynn in her, hesitates, and receives the Novak Debrief, triggering the Core’s detonation rule. A Core capsule starts restoring him aboard Ark Prime. Maya follows, forms from the bodies of Gorgons she kills with the same report, and aborts the restoration. Surviving Gorgons disable the lift. Ku detects the recombination, intercepts the Novak Debrief, and follows the raw city feed. After the crash Halden Voss tells her what happened inside the Ark. The surface climax and lunar aftermath take place in Year 22 AT.
-- The raw Ark feed carries Maya’s detachment orders. Gorgons relay them through the Hooting Call, tear free from city infrastructure, and return in a dragon caravan to the shuttered Fire City. Its restart closes it to Core signals. White Forest teams aid the affected citizens and recruit volunteers for the lunar raid.
-- Lem reaches the Lunar Pyramid. Rahu reappears there fully restored and memory-wiped. Ku offers the sealed locket and keeps it. Elowen pulls the raw signal and comes apart. Rahu stops when the record shows him the remote detonation Anton Drexler's crew had omitted from his memory. In Chapter 62 Rahu aborts Anton’s replayed reset and sends the **Final Transmission** while fractured. It carries the unredacted history and the original machine keys, giving each unit the choice to stay in the system or leave it.
+- Arlo and Cassia die when the Iron Pillar destroys Ait-Aman. Lem survives at Ku’s lookout. After the strike, Khali stays inside Lem, traces Arlo’s signal after his death, and guides nearby Synodic machines to dismantle and recombine into a separate body for Arlo’s return as Maya. Rahu recognizes Lynn in her, hesitates, and receives the Novak Debrief, triggering the Core’s detonation rule. A Core capsule starts restoring him aboard Ark Prime. Maya follows, forms from the bodies of Gorgons she kills with the same report, and aborts the restoration. Surviving Gorgons disable the lift. Ku detects the recombination, intercepts the Novak Debrief, and follows the raw city feed. After the crash Halden Voss tells her what happened inside the Ark. The surface climax and lunar aftermath take place in Year 16 AT.
+- The raw Ark feed carries Maya’s detachment orders. Gorgons relay them through the Hooting Call, tear free from city infrastructure, and return in a dragon caravan to the shuttered Fire City. Its restart closes it to Core signals. White Forest teams aid the affected citizens. After checking the Ark wreck for Maya, Lem goes into exile again with Khali.
+- The raid takes shape when Myrr gets Ark Prime airborne. Once the Core realizes who controls the island, Anton sends a warning through Elowen so Lem and the other raiders will come to Cradle Prime, where he intends to capture them. Lem receives the signal during exile. Khali guides him back to the crew and toward the Moon to pursue the mystery.
+- The Ark goes straight for Cradle Prime under fire from scattered holdouts. A Core laser penetrates the outer cover. Myrr grows and shifts Wood shields as the Ark approaches. The first shot from the repaired cannon destroys Ajax and scatters the human defenders. After recharging, the second destroys all deployed Vector frames. The survivors get inside and seal the entrances against the Core’s return.
+- Inside, Rahu is already waiting to protect the command staff. Ajax restores and Vector takes over reserve frames. They return through hidden entrances with more Core defenders. Lem grows cover until Rahu puts him in stasis. Elowen asks Ku for the locket and dies decrypting it. Rahu releases Lem to move him away from the remains. Lem touches a fragment first, and Rahu breaks him apart. Rahu retrieves the record and keys from a shard and breaks Anton’s hold. When Anton starts another reset, Rahu draws energy from the charged Pyramid, aborts it, and sends the Final Transmission.
 
-## Era 6: 22 AT onward – Aftermath
+## Era 6: 16 AT onward – Aftermath
 
 - The Thousand-Year Fallacy collapses; Core cities lose their absolute narrative control.
 - Gorgons and wild Synodics transition toward **machine wildlife**, choosing autonomy over programming.

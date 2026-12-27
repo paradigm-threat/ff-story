@@ -56,7 +56,7 @@ The first search found 69 Markdown and JSON files with Cradle Zero or nearby leg
 ## Lem’s Moon mission and escape
 
 - Lem grows up secluded in a city, believes he is an ordinary human child, and learns otherwise when Lynn recruits him. Lynn directs him remotely for her version of the lunar mission. Before the merger, Lem follows her orders to stay with the crew and does not fight.
-- During the merger, Lynn and Lem fight Rahu together. Wood and Water have the advantage against Fire. They defeat him and separate. Lem witnesses the remaining events as the reset is aborted, Rahu is restored, and Lynn disappears. Keep the short joint fight distinct from an independent combat role for Lem.
+- During the merger, Lynn directs the joined form. Wood and Water withstand Rahu’s fire long enough for Lynn to defeat him. Lem witnesses from inside the joined body and then from his own. The reset, its interruption, and the restorations follow separately.
 - Iris may give the order to shoot both Rahu and Lem. The author described her role tentatively. After Lem is trapped, Khali detonates him to free him from further Core capture. Review the end of Chapters 12–17 at the beat level to align commands, the reset, the separation, and the detonation with what Lem can witness.
 - Khali remote-detonates Lem and he immediately restores in the abandoned Earth base, now overgrown with Wood, Metal, and other Synodic forms. The living Wood supports his return. The damage and flight of the Core staff date to the onset of the apparent alien invasion. People believe the Core fled to a remote region and have yet to discover it was operating on the Moon.
 
