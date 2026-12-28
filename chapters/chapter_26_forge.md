@@ -20,7 +20,7 @@ Lem and Kiran journey to the remains of a Fire City, a massive structure Lem hel
 
 **YA Progress:** 28% (276/1000 words)
 **13+ Progress:** 50% (497/1000 words)
-**POV:** Lem
+**POV:** Cassia. She summons Lem to Ark Prime. The Silent Forge visit reaches her through his report or available playback. The archived drafts below follow Lem.
 
 ***
 ## Draft (YOUNG_ADULT)

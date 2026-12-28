@@ -131,7 +131,7 @@ The chapter plans specify Cassia for Chapter 34 and Chapters 49–50, Myrr for C
 - **Myrr’s childhood anchor.** Choose a ritual or daily task he learned from the person who took him in. Echo it when he helps displaced city residents. Myrr remembers the evacuation as unrelated to the Moon Cataclysm. His memory does not establish the founder’s identity.
 
 
-- **Iris at Cradle Prime.** Confirm whether Iris gives the order to shoot both Rahu and Lem after the aborted reset. The stasis, Khali’s detonation, and Lem’s immediate Earth restoration belong in the current beats.
+- **Iris at Cradle Prime.** Iris Novak orders both Rahu and Lem held in stasis after the first reset is aborted. Khali’s detonation and Lem’s immediate restoration on Earth follow in Chapter 16.
 - **Elowen’s biological death.** The story leaves its cause unresolved. She first reaches Cradle Prime as a reincarnated guardian.
 
 ### Author decisions

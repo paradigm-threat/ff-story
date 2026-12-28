@@ -17,7 +17,7 @@ A moment of potential peace is shattered when wild Synodics—Gorgons and Tripod
 
 **YA Progress:** 42% (420/1000 words)
 **13+ Progress:** 67% (668/1000 words)
-**POV:** Lem
+**POV:** Cassia. She can witness the village confrontation. Follow the tracking party through field reports or evidence she can review later. The archived drafts below follow Lem.
 
 ***
 ## Draft (YOUNG_ADULT)

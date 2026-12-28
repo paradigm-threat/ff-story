@@ -4,7 +4,7 @@
 **Timeline:** Year 1015 (Year 15 AT)
 
 ## Synopsis
-Vector leads his squad including Lem into the heart of **Ait-Aman**, arriving alongside **Cassia Vane**, who is personally managing the outreach mission for the High Enclave. Here, they are met by **Arlo**, a young village leader who Cassia has long mentored as a potential Core intern. While Arlo is friendly with Cassia, he remains torn by the disappearance of **Kiran**, an older village boy who left for the Hive and never returned. As Cassia attempts to navigate the tension between the villagers' stone-and-timber stoicism and the Core's presence, Lem investigates the "Maya Cult" and the legendary **Song of the Root**. During a ritualistic drumming ceremony, Lem witnesses the **Accelerating Tally**—a rhythmic record of the planet's shifting orbital mechanics. He discovers that the village's oral history, including the "Egg of the Sky" legend, accurately describes the Moon Cataclysm from twenty-two years ago, while Cassia remains firmly convinced of the **Thousand-Year Fallacy**. 
+Vector leads his squad including Lem into the heart of **Ait-Aman**, arriving alongside **Cassia Vane**, who is personally managing the outreach mission for the High Enclave. Here, they are met by **Arlo**, a young village leader who Cassia has long mentored as a potential Core intern. While Arlo is friendly with Cassia, he remains torn by the disappearance of **Kiran**, an older village boy who left for the Hive and never returned. As Cassia attempts to navigate the tension between the villagers' stone-and-timber stoicism and the Core's presence, Lem investigates the "Maya Cult" and the legendary **Song of the Root**. During a ritualistic drumming ceremony, Lem witnesses the **Accelerating Tally**—a rhythmic record of the planet's shifting orbital mechanics. He discovers that the village's oral history, including the "Egg of the Sky" legend, accurately describes the Moon Cataclysm from about fifteen years ago, while Cassia remains firmly convinced of the **Thousand-Year Fallacy**.
 
 **Chapter Beats:**
 1. **The Entry:** Vector and Cassia lead the reconnaissance group into **Ait-Aman**. **Vector** remains silent and mission-oriented, coordinating the Metal Vessels into defensive perimeters and ignoring the villagers entirely to focus on defense.
@@ -27,7 +27,7 @@ Vector leads his squad including Lem into the heart of **Ait-Aman**, arriving al
 
 **YA Progress:** 60% (596/1000 words)
 **13+ Progress:** 87% (869/1000 words)
-**POV:** Lem
+**POV:** Cassia. She accompanies the squad to Ait-Aman, meets Arlo, and hears Azar’s account of the Great Fry. She can hear the questions Lem asks her about it. The archived drafts below follow Lem.
 
 ***
 ## Draft (YOUNG_ADULT)
@@ -54,7 +54,7 @@ But I felt it. A localized vibration—a frequency that didn't show up on a stan
 
 I didn't listen when Cassia told me to stay back. I walked into the circle and sat in the dirt among the villagers. Cassia stared at me, her face pale, before she resignedly sat down beside me to "monitor" my integration.
 
-The villagers weren't happy. The elders glared at our uniforms, their eyes full of a "Defiant Visibility." But Azar didn't stop. He sang the "Egg of the Sky"—the story of how the goddess Maya cracked the moon and sent "plasma-tears" arcing across the sky. To Cassia, it was a fairy tale. To me, it was a perfect description of the Cataclysm from twenty-two years ago. I realized then that Cassia was the one living in a lie. She believed a thousand years had passed because the Core told her so, while these "primitive" people were the ones holding onto the truth.
+The villagers weren't happy. The elders glared at our uniforms, their eyes full of a "Defiant Visibility." But Azar didn't stop. He sang the "Egg of the Sky"—the story of how the goddess Maya cracked the moon and sent "plasma-tears" arcing across the sky. To Cassia, it was a fairy tale. To me, it was a perfect description of the Cataclysm from about fifteen years ago. I realized then that Cassia was the one living in a lie. She believed a thousand years had passed because the Core told her so, while these "primitive" people were the ones holding onto the truth.
 
 ## Draft (13_PLUS)
 The village of **Ait-Aman** was a sanctuary of "analog silence," a place where the hum of the world had been intentionally extinguished. Entering it felt like crossing a threshold into a different geological era. Beside **Cassia Vane**, I stepped onto the hard-packed earth of the central square. The environment was a sensory assault—the air was so thin it tasted like ozone, and the total absence of background electronic noise made my processors overcompensate, amplifying the crackle of woodfire and the distant, haunting call of a mountain bird until they were deafening.
@@ -67,7 +67,7 @@ The villagers watched us from their doorways with a **Defiant Visibility**, thei
 
 Arlo looked at her with a hunger that was painful to witness. "The elders talk of **Kiran**, Cassia. He went to the Archipelago to be an engineer. They say he’s forgotten his mother’s face because the Core forbids his return. They say your 'protection' is a cage made of light."
 
-Cassia’s expression was one of genuine tragedy. She turned to me, whispering, "This is what happens when you reject the record, Lem. They live in a thousand-year telephone game. Their history has fractured until every story becomes a dark legend. They've forgotten that only twenty-two—I mean, a thousand—years have passed."
+Cassia’s expression was one of genuine tragedy. She turned to me, whispering, "This is what happens when you reject the record, Lem. They live in a thousand-year telephone game. Their history has fractured until every story becomes a dark legend. They've forgotten that only fifteen—I mean, a thousand—years have passed."
 
 She caught herself, but I heard the slip. 
 
