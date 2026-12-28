@@ -17,7 +17,7 @@ Following the unprovoked attack on the wild machines, Lem and Arlo track the "ro
 
 **YA Progress:** 35% (353/1000 words)
 **13+ Progress:** 58% (582/1000 words)
-**POV:** Lem
+**POV:** Cassia. She sees Lem refuse the order at the mine and sees the Core detonate him. The refusal and its cost give her reason to doubt the mission. The archived drafts below follow Lem.
 
 ***
 ## Edition Differences

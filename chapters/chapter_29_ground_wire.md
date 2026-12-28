@@ -17,7 +17,7 @@ Following his flawless performance in the desert, Lem is personally cleared by A
 
 **YA Progress:** 47% (466/1000 words)
 **13+ Progress:** 78% (782/1000 words)
-**POV:** Lem
+**POV:** Cassia. She briefs Lem and prepares for northern outreach. He can tell her how he feels about the assignment. The archived drafts below follow Lem.
 
 ***
 ## Draft (YOUNG_ADULT)

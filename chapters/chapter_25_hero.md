@@ -26,7 +26,7 @@ Following the successful reclamation of the Dead Zone surrounding the Ember Basi
 
 **YA Progress:** 38% (380/1000 words)
 **13+ Progress:** 64% (640/1000 words)
-**POV:** Lem
+**POV:** Cassia. She works from Ark Prime reports, city broadcasts, and mission records. Lem’s walk through the cities reaches her through available playback or testimony. The archived drafts below follow Lem.
 
 ***
 ## Draft (YOUNG_ADULT)

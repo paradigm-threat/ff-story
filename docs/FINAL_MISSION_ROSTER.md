@@ -19,16 +19,16 @@ The raiders aim to enter Cradle Prime, secure the entrances, and buy time to int
 - **White Forest relief teams** — committed to rescue and relief. Against another assault.
 - **City-born refugee volunteers** — a portion of the crew fights for a foothold in the Pyramid. Others keep the rebuilt Ark working or support the entry. Many of the volunteers are killed.
 
-### Confirmed Dead by This Point
+### Confirmed Losses
 - **Arlo** — burned with Ait-Aman (Chapter 50).
 - **Lynn (physical body)** — her original body is gone. Arlo is her reincarnation, and Khali carries her surviving memories. Both contribute to the Maya who manifests at Ait-Aman.
-- **Ajax** — loses a body to the Swarm and another to Ark Prime’s cannon. A ready chamber restores him again, and he rejoins the Core through a concealed entrance.
 
-### Departed or out of the fight
+### Forces at Cradle Prime and their fates
+- **Ajax** — the Core restores him after the Swarm destroys his body. He defends the surface, loses another body to Ark Prime’s cannon, and returns through a concealed entrance after a ready chamber restores him again.
 - **Vector** — the Ark destroys all frames deployed outside. He resumes control in reserve frames and enters the command center through concealed passages.
 - **Elowen** — under Core restraints at Cradle Prime. She can speak. When Rahu has the advantage, she asks Ku for the locket and dies decrypting it.
 - **Maya (Witch Maya)** — withdraws into the aether after forming aboard Ark Prime, aborting Rahu’s restoration, and directing the survivors’ attack on lift.
-- **Rahu** — already restored and waiting to protect the command staff. He breaks Lem’s Wood cover and obeys Anton’s order to put him in stasis. Elowen’s sacrifice and the recovered record later change his course.
+- **Rahu** — restored in a compatible Fire chamber at Cradle Prime after the aborted Ark restoration. He waits inside to protect the command staff. He breaks Lem’s Wood cover and obeys Anton’s order to put him in stasis. Elowen’s sacrifice and the recovered record later change his course.
 
 ### Location Unknown / Unaccounted
 - **Myrr’s fate after the incursion remains open.** He is on the raid and in the Pyramid, primarily coordinating resistance operations.
@@ -49,7 +49,7 @@ The raiders aim to enter Cradle Prime, secure the entrances, and buy time to int
 ## Lem's Arc
 
 1. **Second exile.** Lem searches the wreck for Maya after the White Forest battle and finds only traces. He walks away. Neither the resistance nor its proposed raid interests him. Khali remains with him.
-2. **The broadcast.** Myrr’s first lift gives the crew a way to reach the Moon. When the Core realizes it has lost control of the island, Anton has Elowen send a warning saying she is alive and the rebuilt Capacitor is about to fire. Anton expects Lem to receive it and follow it to Cradle Prime, where the Core intends to capture him and the raiders.
+2. **The broadcast.** Myrr’s first lift gives the crew a way to reach the Moon. When the Core realizes it has lost control of the island, Anton has Elowen send a warning saying she is alive and the rebuilt Capacitor is about to fire. Anton expects Lem to receive it and follow it to Cradle Prime. He uses the warning to draw the crew within reach and counts on Rahu to capture Lem and the other resistance leaders.
 3. **Lem boards.** He receives the signal in exile. Khali guides him back to the crew and to the Moon in pursuit of the mystery that began with Ku’s trace. He goes to meet Elowen.
 
 ## Open Questions

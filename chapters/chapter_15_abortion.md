@@ -6,7 +6,7 @@
 [Scene artwork · Cradle Prime breaks free above Earth](../media/settings/after-time/moon/moon1.png)
 
 ## Synopsis
-As the Reset intensifies, the Sun begins to fail and Earth suffers catastrophic tectonic shifts across northern Africa and into adjacent Eurasia. The far-side crust breaks open, exposing Earth below the pyramid. The slab carrying Cradle Prime pulls away from the main shell. The pyramid remains rooted into the rock. As Lynn anticipated, the rising lunar charge interferes with the soldiers’ weapons. Rahu breaks free of stasis for a separate, unexplained reason and lurches into the central vortex, catching fire and disintegrating. Following his disappearance, the Reset is aborted and the celestial bodies calm. Rahu begins to restore in the center of the pyramid, but Novak immediately orders both him and Lem paralyzed with stasis weapons, plunging Lem into darkness.
+As the Reset intensifies, the Sun begins to fail and Earth suffers catastrophic tectonic shifts across northern Africa and into adjacent Eurasia. The far-side crust breaks open, exposing Earth below the pyramid. The slab carrying Cradle Prime pulls away from the main shell. The pyramid remains rooted into the rock. As Lynn anticipated, the rising lunar charge interferes with the soldiers’ weapons. Rahu breaks free of stasis for a separate, unexplained reason and lurches into the central vortex, catching fire and disintegrating. Following his disappearance, the Reset is aborted and the celestial bodies calm. Rahu begins to restore in the center of the pyramid, but Iris Novak immediately orders both him and Lem held in stasis, plunging Lem into darkness.
 
 **Scene continuity:** Until the shell ruptures, Cradle Prime has rock over it and Earth is visible only through external feeds. The shell’s opening exposes Earth beneath the lunar slab that carries the pyramid. Wood roots remain visibly embedded in the slab. Carry the same North African damage and shared atmospheric haze into later exterior shots.
 
@@ -19,8 +19,8 @@ As the Reset intensifies, the Sun begins to fail and Earth suffers catastrophic 
 10. **Disintegration:** Everyone watches as he lurches towards the vortex with great trouble, eventually catching on fire and disintegrating just like Lynn did.
 11. **Abortion:** Shortly after Rahu disintegrates, the reset is aborted and rapidly shuts down.
 12. **The moon and earth calm**, and Rahu is seen restoring in the center of the pyramid.
-15. **Rahu Restores:** Rahu restores at the Cradle Prime chamber after interrupting the reset. The watching crew sees him weaken again. Soldiers bring him down into stasis.
-17. **Lem Taken:** The soldiers fire on Lem and trap him in stasis. TODO (beat 17): Confirm whether Iris gives the order for both Rahu and Lem.
+15. **Rahu Restores:** Rahu restores at the Cradle Prime chamber after interrupting the reset. The watching crew sees him weaken again. Iris Novak orders the soldiers to put him in stasis.
+17. **Lem Taken:** On Iris Novak’s order, the soldiers fire on Lem and trap him in stasis.
 18. **Darkness:** Lem's vision goes dark.
 22. **The Dark Return:** Lem’s view of the chamber closes. In stasis he becomes aware of Khali, the surviving copy of Lynn’s mind.
 23. **Khali’s Choice:** Khali sees that the Core can keep Lem in custody as long as his body remains in stasis.
@@ -38,9 +38,9 @@ The draft calls Rahu the Wood Vessel. In the current plan Rahu is the Fire Vesse
 
 ## Draft (YOUNG_ADULT)
 
-TODO (Chapter 15, YA, continuity): Keep the reset interruption and the two stasis strikes within Lem’s perception. Use the weapons and Novak’s readings to establish the expected equipment interference. The failure attributed to the equipment in the archived draft is superseded. Leave the precise cause of Rahu’s escape for Ku to investigate. Mark the attribution to Iris as tentative. Stage Khali’s escape act in Chapter 16.
+TODO (Chapter 15, YA, continuity): Keep the reset interruption and the two stasis strikes within Lem’s perception. Use the weapons and Novak’s readings to establish the expected equipment interference. The failure attributed to the equipment in the archived draft is superseded. Leave the precise cause of Rahu’s escape for Ku to investigate. Iris Novak gives both orders. Stage Khali’s escape act in Chapter 16.
 
-> Archived draft (superseded by the current plan). The draft calls Rahu the Wood Vessel. In the current plan Rahu is the Fire Vessel and Lem is the Wood Vessel.
+> Archived draft (superseded by the current plan). Rahu is the Fire Vessel and Lem is the Wood Vessel. Lynn anticipated the weapon failures. Rahu’s escape from stasis has a separate cause that the recording leaves unexplained.
 
 Reset intensity peaked, resulting in luminescence that overwhelmed external visual sensors. Iris Novak monitored localized data streams. Sensor readouts indicated a significant drop in solar output. The energy transfer was siphoning power from the solar-grid into the lunar-pyramid infrastructure.
 
@@ -64,9 +64,9 @@ Iris Novak authorized an immediate re-containment strike. The secondary stasis l
 
 ## Draft (13_PLUS)
 
-TODO (Chapter 15, 13+, continuity): Keep the reset interruption and the two stasis strikes within Lem’s perception. Use the weapons and Novak’s readings to establish the expected equipment interference. The failure attributed to the equipment in the archived draft is superseded. Leave the precise cause of Rahu’s escape for Ku to investigate. Mark the attribution to Iris as tentative. Stage Khali’s escape act in Chapter 16.
+TODO (Chapter 15, 13+, continuity): Keep the reset interruption and the two stasis strikes within Lem’s perception. Use the weapons and Novak’s readings to establish the expected equipment interference. The failure attributed to the equipment in the archived draft is superseded. Leave the precise cause of Rahu’s escape for Ku to investigate. Iris Novak gives both orders. Stage Khali’s escape act in Chapter 16.
 
-> Archived draft (superseded by the current plan). The draft calls Rahu the Wood Vessel. In the current plan Rahu is the Fire Vessel and Lem is the Wood Vessel.
+> Archived draft (superseded by the current plan). Rahu is the Fire Vessel and Lem is the Wood Vessel. Lynn anticipated the weapon failures. Rahu’s escape from stasis has a separate cause that the recording leaves unexplained.
 
 The light of the Restoration was a physical weight, a blinding whiteness that bleached the world of detail. Novak’s presence was a lone shadow against the brilliance, her sensors singing a warning—the Sun itself was fading, its ancient fire being siphoned into the foundations of the Moon like a candle in a gale. On Novak’s feed the ground opened. Beyond the edge of the broken shell I saw Earth directly below the pyramid. A band of dust stretched across northern Africa and into the lands beyond the Mediterranean. Cradle Prime lurched with the slab beneath it. I saw the roots flex where they disappeared into the rock. The ground kept moving on the screen after the chamber went quiet.
 
