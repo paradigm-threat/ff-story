@@ -46,7 +46,7 @@
   "story": [
     {
       "question": "What is 'Synodic' technology?",
-      "answer": "Synodic entities are not built; they are grown using Wuxing Causality (the Chinese 5-element theory). This aetheric nanotechnology allows machines to evolve independently and replicate biological growth patterns."
+      "answer": "Synodic technology draws on Wuxing, the five elements. Living Wood can grow structures and machines from seeds. Core Metal machines are built in discrete versions."
     },
     {
       "question": "How many people survived the Great Fry?",
@@ -64,7 +64,7 @@
     },
     {
       "question": "What makes Lem's return unique?",
-      "answer": "While other Vessels require Core-managed 'Cradles' to be restored, Lem possesses 'Sovereign Restoration.' He can take root in any compatible material and reconstitute his presence almost instantly without an embryo cycle."
+      "answer": "Lem can return through living White Forest trees or grown Wood technology without a local shard. Other Vessels need compatible restoration chambers."
     },
     {
       "question": "What is a 'White Forest'?",
@@ -76,11 +76,11 @@
     },
     {
       "question": "Where is Anton Drexler based?",
-      "answer": "The secret Lunar Pyramid at Cradle Prime houses the original archive and restoration chambers. After the Great Fry, Anton and other Core leaders direct surface operations from the mobile Ark Prime. The Core cities on Earth are operated remotely."
+      "answer": "Cradle Prime houses the original archive and restoration chambers. After the Great Fry, the Core directs surface operations from Ark Prime. Anton commands the final fight remotely. His location and fate remain unknown."
     },
     {
       "question": "Did Rahu's memory survive?",
-      "answer": "Rahu underwent a 'slow-burn' reset by the Core to sanitize his memories of the 202X Truth before he was redeployed for the Ground Wire campaign."
+      "answer": "After Rahu loses a body, he cannot directly recall that body’s experiences. Cassia helps him piece together a past from the Core’s account. In the finale, a shard of Lem carries the record the Core withheld."
     },
     {
       "question": "Is Arlo the Water Vessel?",
@@ -92,7 +92,7 @@
     },
     {
       "question": "Who is the 'True Archivist'?",
-      "answer": "While the technocracy uses 'Archivists' as a collective title, the character Elowen Vane is the only True Archivist. Having stayed on the moon to preserve the 202X Truth, she remained neutral and eventually met with Lem to pass on the historical key."
+      "answer": "Elowen Vane invented Synodic technology and returns after her biological death as a Gorgon guardian at Cradle Prime. During the final battle, Ku hands her the Glass Locket. Elowen dies decrypting it. The record reaches Rahu through Lem."
     },
     {
       "question": "Are the Monoliths really Tripods?",
@@ -100,15 +100,15 @@
     },
     {
       "question": "What actually happened to Lynn?",
-      "answer": "Lynn dissolved into the Lunar Capacitor to initiate a system reset. While her physical form is gone, her software legacy exists as an AI presence within Lem's Aether-Drive."
+      "answer": "Lynn’s original body dies during the first reset. She reincarnates as Arlo. Khali, her surviving SI and memory, stays with Lem."
     },
     {
       "question": "Will the lunar debris field fall to Earth?",
-      "answer": "No. The fractured moon and its debris field remain stable in zero gravity. Chunks of rock and metal hang in the sky like a permanent crown of satellites—a reminder of the day the world chose truth over control."
+      "answer": "The fragments remain stable after the story ends. Cradle Prime stays rooted to a slab of the Moon’s shell."
     },
     {
-      "question": "Is the final Broadcast permanent?",
-      "answer": "In the current Chapter 61–62 plan, Rahu sends the Broadcast after stopping the reset. He releases the unredacted record and original machine keys, giving machines the choice to stay in the system or leave it. The plan leaves the signal’s reach uncertain.",
+      "question": "What does Rahu’s final Broadcast change?",
+      "answer": "Rahu aborts Anton’s reset and sends the unredacted record and the original machine keys. Synodics that receive them can choose whether to stay in the Core’s system or leave it. Ku cannot establish how far the signal reached.",
       "sources": [
         {
           "label": "Chapter 61 beats",
