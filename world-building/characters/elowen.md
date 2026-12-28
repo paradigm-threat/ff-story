@@ -21,11 +21,13 @@ The **Voidsmen** rebuild their technology from Elowen’s analog laboratory impr
 
 ## Death and the guardian
 
-The cause of Elowen’s biological death remains open. She first reaches Cradle Prime after reincarnating in a Gorgon guardian body. Her chassis is a dark metal sphere with flexible mechanical tendrils. The face on its forward display is an image of her former human face. Core restraints and traps limit her access and keep her outside most operations. She tends the complex when people are absent. During the lunar incursion she can speak only within the Core’s restraints. Her duties give her no authority over the Lunar Capacitor.
+The cause of Elowen’s biological death remains open. She first reaches Cradle Prime after reincarnating in a Gorgon guardian body. Her chassis is a dark metal sphere with flexible mechanical tendrils. The face on its forward display is an image of her former human face. Core restraints and traps limit her access and keep her outside most operations. She tends a quiet corner of the Pyramid, largely forgotten by the people working there. During the lunar incursion she can speak only within the Core’s restraints. Her duties give her no authority over the Lunar Capacitor.
 
 When the Core learns the resistance controls the airborne Ark, Anton makes Elowen send the warning that draws Lem to Cradle Prime. The Core intends to capture him and the raiders. Elowen sends the message under Core restraint.
 
-In Chapter 61 she waits until Rahu gains the upper hand, asks Ku for the locket, and decrypts it. The forbidden-record trap kills her. She chooses that moment to make Rahu question his orders and leaves the decision to stop fighting to him. The Core’s forbidden-record enforcement was imposed outside her control. She did not order Rahu’s detonation. Lem carries the record in his shards; Rahu receives it and sends the final Broadcast in Chapter 62.
+Rahu remembers Elowen in Gorgon form as the woman who made and raised him. Cassia passed on the Core’s explanation that Elowen chose to withdraw to Cradle Prime. During the incursion in Chapter 60, Elowen appeals for a truce. It fails, and she refuses to leave when Rahu tells her to go. He lets a chance to strike the raiders pass before resuming the fight.
+
+In Chapter 61 she waits until Rahu gains the upper hand, asks Ku for the locket, and decrypts it. The forbidden-record trap kills her. Her death stuns Rahu and makes him need to know what his first mother died to reveal. She chooses that moment to make him question his orders and leaves the decision to stop fighting to him. The Core’s forbidden-record enforcement was imposed outside her control. She did not order Rahu’s detonation. Lem carries the record in his shards; Rahu receives it and sends the final Broadcast in Chapter 62.
 
 ## Personality
 Elowen Vane is a woman of terrifying intellect and deep isolation. She sees the Vessels not as machines, but as a superior evolutionary branch—her digital children.

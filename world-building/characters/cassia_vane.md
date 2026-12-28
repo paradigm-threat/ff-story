@@ -18,7 +18,7 @@
 
 ## Background & Origin
 - **The Vane Dynasty:** Cassia is a member of the Vane family, a distant relative (great-grandniece) of **Dr. Elowen Vane**. She was born shortly before the Moon Cataclysm (The Great Fry). She is not Elowen's daughter.
-- **Academic Indoctrination:** Cassia grew up entirely within the framework of the Core's rise to power. She was taught that Elowen Vane was a legendary figure who died long ago, never realizing that the "machine voice" guiding her research was her own ancestor.
+- **Academic Indoctrination:** Cassia was raised during the Core’s rise and taught that Elowen Vane had died long ago. She did not recognize her ancestor in the machine voice that guided her early research. By the Ark Prime restoration, she has the Core’s account of Elowen’s life as a Gorgon guardian.
 - **The Harmonizer Role:** She was selected for the specialized role of Harmonizer due to her natural affinity for Aetheric frequencies—an ability she uses to "sing" command codes into the Synodic field to pacify wild units or stabilize Vessel spirits.
 
 ## Personality & Psychology
@@ -38,7 +38,7 @@
 
 - **Multiple bodies:** Cassia knows Vector directs multiple Metal bodies through one soul. She speculates that the other elemental designs could show a comparable ability. Maya’s later appearances answer the question after Cassia’s death.
 
-- **Restoring Rahu on Ark Prime:** Cassia sincerely accepts the doctored-memory explanation. She persuades Rahu that the first Fire City incident was a Gorgon attack and positions Lem as an unknown subject worth examining. She reads Rahu’s curated records without direct access to the memories of his destroyed body. Vector’s corroboration makes her explanation more convincing.
+- **Restoring Rahu on Ark Prime:** Cassia greets Rahu as she does after each completed restoration under her care. She helps him get his bearings and tells him he is still the hero he remembers. He remembers Elowen in Gorgon form, and Cassia passes on the Core’s account that Elowen chose to withdraw and tend Cradle Prime in seclusion. Cassia sincerely accepts the doctored-memory explanation. She persuades Rahu that the first Fire City incident was a Gorgon attack and positions Lem as an unknown subject worth examining. She reads Rahu’s curated records without direct access to the memories of his destroyed body. Vector’s corroboration makes her explanation more convincing.
 
 ## Skills & Abilities
 - **Thinking-Link Mastery:** Expert usage of the Thinking-Link device to project complex harmonic codes.
@@ -48,6 +48,7 @@
 ## Relationships
 - **Dr. Elowen Vane (Ancestor / great-grandniece line):** Respected as a legendary matriarch of the Vane line, but viewed as overly sentimental regarding the "human" nature of the Vessels. Cassia does not know her as a living mother.
 - **Commander Novak (Superior):** A relationship of professional necessity; Cassia manages the assets that Novak deploys.
+- **Rahu (Fire Vessel):** Her care for him is genuine. He is much older than she is, but the memory wipes leave him feeling younger, and he looks to her as a mother. She gives his restored past its meaning. When she returns to Ait-Aman and stays beside the villagers, seeing her there is enough to make him stop fighting.
 - **Lem (Subject 01):** Cassia takes an extra interest in Lem because his survival was a mathematical impossibility. She views him as her most important "project."
 
 ---

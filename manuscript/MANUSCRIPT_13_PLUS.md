@@ -626,7 +626,7 @@ We rose toward the Archipelago, pieces of the Moon hung in orbit around the Prim
 ## Chapter 22: Ashwood
 
 ## Synopsis
-Cassia receives Lem and handles Rahu’s restoration in Ark Prime’s compact chamber. Rahu has no direct access to his previous body’s memories, so Cassia and Vector supply his account of the Fire City. Cassia believes the Gorgons planted a doctored memory to trap Rahu. Vector corroborates the Core version to keep Rahu from chasing the forbidden record again. Cassia also examines the unfamiliar Wood Vessel. Lem lets her underestimate what he remembers. The public account celebrates Rahu for freeing the Gorgons and bringing their labor to the Core cities.
+Cassia receives Lem and handles Rahu’s restoration in Ark Prime’s compact chamber. Rahu has no direct access to what happened in his previous body, so Cassia and Vector supply his account of the Fire City. Cassia welcomes him back and reassures him that he is still the hero he remembers. He remembers Elowen in Gorgon form, and Cassia gives him the Core’s account of why she withdrew to Cradle Prime. Cassia believes the Gorgons planted a doctored memory to trap Rahu. Vector corroborates the Core version to keep Rahu from chasing the forbidden record again. Cassia also examines the unfamiliar Wood Vessel. Lem lets her underestimate what he remembers. The public account celebrates Rahu for freeing the Gorgons and bringing their labor to the Core cities.
 
 ## Draft
 TODO (Chapter 22, 13+, continuity): Show Rahu’s restoration and Cassia’s convincing explanation as she gives it. Vector backs the Core account. Keep his protective rationale legible through his choices and keep Lem’s private memory outside Cassia’s view.
@@ -1306,14 +1306,14 @@ At the Lunar Pyramid, the raiders break into smaller groups and meet Core defend
 ## Chapter 60: Root
 
 ## Synopsis
-The raiders enter Cradle Prime’s command center and find frightened Core staff sheltering behind the barriers of their offices. Rahu is already restored and waiting to protect them and kill the people the Core calls terrorists. Ku hears him repeat a version of events shaped to justify his orders. Lem grows cover to defend the White Forest crew. The raiders seal hidden entrances as they open, but Ajax returns from a Pyramid chamber and Vector arrives in reserve frames with more Core machines and troops. Rahu breaks through Lem’s defenses. On Anton’s order, he puts Lem in stasis. The crew has lost its shelter and is at Rahu’s mercy. Ku still holds the sealed locket.
+The raiders enter Cradle Prime’s command center and find frightened Core staff sheltering behind the barriers of their offices. Rahu is already restored and waiting to protect them and kill the people the Core calls terrorists. Ku hears him repeat a version of events shaped to justify his orders. He remembers Elowen as the woman who made and raised him and recognizes her Gorgon form. Cassia told him Elowen chose seclusion. When Elowen’s appeal for a truce fails and she refuses to leave, Rahu lets a clear chance to strike pass. He returns to the fight as the garrison presses the raiders. Lem grows cover to defend the White Forest crew. The raiders seal hidden entrances as they open, but Ajax returns from a Pyramid chamber and Vector arrives in reserve frames with more Core machines and troops. Rahu breaks through Lem’s defenses. On Anton’s order, he puts Lem in stasis. The crew has lost its shelter and is at Rahu’s mercy. Ku still holds the sealed locket.
 
 ---
 
 ## Chapter 61: End Transmission
 
 ## Synopsis
-Ku keeps the Glass Locket throughout the battle. The Core wants her alive and tries to capture her. With Lem in stasis and the crew at Rahu’s mercy, Elowen asks Ku for the locket. Ku gives it to her and watches her decrypt it and come apart. The sacrifice stops Rahu short. Rahu releases Lem’s stasis to move him away from Elowen’s remains. Lem touches a fragment before Rahu can remove him. Rahu breaks Lem apart, then moves toward his shards. Anton triggers another remote detonation. Rahu reaches a shard, recovers the record and the original keys, and visibly struggles to unlock his own coding before the detonation completes. He sees that the Core hid the 1971 order from him. He stops fighting. The Broadcast follows in Chapter 62.
+Ku keeps the Glass Locket throughout the battle. The Core wants her alive and tries to capture her. With Lem in stasis and the crew at Rahu’s mercy, Elowen asks Ku for the locket. Ku gives it to her and watches her decrypt it and come apart. The sacrifice stops Rahu short again. The woman he remembers as his first mother has just given her life to open the locket, and he needs to know what she died to reveal. Rahu releases Lem’s stasis to move him away from Elowen’s remains. Lem touches a fragment before Rahu can remove him. Rahu breaks Lem apart, then moves toward his shards. Anton triggers another remote detonation. Rahu reaches a shard, recovers the record and the original keys, and visibly struggles to unlock his own coding before the detonation completes. He sees that the Core hid the 1971 order from him. He stops fighting. The Broadcast follows in Chapter 62.
 
 ---
 
