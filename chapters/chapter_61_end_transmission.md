@@ -6,14 +6,14 @@
 
 ## Current Plan Summary
 
-Ku keeps the Glass Locket throughout the battle. The Core wants her alive and tries to capture her. With Lem in stasis and the crew at Rahu’s mercy, Elowen asks Ku for the locket. Ku gives it to her and watches her decrypt it and come apart. The sacrifice stops Rahu short. Rahu releases Lem’s stasis to move him away from Elowen’s remains. Lem touches a fragment before Rahu can remove him. Rahu breaks Lem apart, then moves toward his shards. Anton triggers another remote detonation. Rahu reaches a shard, recovers the record and the original keys, and visibly struggles to unlock his own coding before the detonation completes. He sees that the Core hid the 1971 order from him. He stops fighting. The Broadcast follows in Chapter 62.
+Ku keeps the Glass Locket throughout the battle. The Core wants her alive and tries to capture her. With Lem in stasis and the crew at Rahu’s mercy, Elowen asks Ku for the locket. Ku gives it to her and watches her decrypt it and come apart. The sacrifice stops Rahu short again. The woman he remembers as his first mother has just given her life to open the locket, and he needs to know what she died to reveal. Rahu releases Lem’s stasis to move him away from Elowen’s remains. Lem touches a fragment before Rahu can remove him. Rahu breaks Lem apart, then moves toward his shards. Anton triggers another remote detonation. Rahu reaches a shard, recovers the record and the original keys, and visibly struggles to unlock his own coding before the detonation completes. He sees that the Core hid the 1971 order from him. He stops fighting. The Broadcast follows in Chapter 62.
 
 ## Edition Differences
 
 The Young Adult status log follows the current beats. The 13+ scene draft is pending.
 
 ## Synopsis
-Ku keeps the Glass Locket throughout the battle. The Core wants her alive and tries to capture her. With Lem in stasis and the crew at Rahu’s mercy, Elowen asks Ku for the locket. Ku gives it to her and watches her decrypt it and come apart. The sacrifice stops Rahu short. Rahu releases Lem’s stasis to move him away from Elowen’s remains. Lem touches a fragment before Rahu can remove him. Rahu breaks Lem apart, then moves toward his shards. Anton triggers another remote detonation. Rahu reaches a shard, recovers the record and the original keys, and visibly struggles to unlock his own coding before the detonation completes. He sees that the Core hid the 1971 order from him. He stops fighting. The Broadcast follows in Chapter 62. Myrr coordinates the resistance incursion and his fate remains open. The Core appears to have won before its most dependable fighter refuses to enforce the victory.
+Ku keeps the Glass Locket throughout the battle. The Core wants her alive and tries to capture her. With Lem in stasis and the crew at Rahu’s mercy, Elowen asks Ku for the locket. Ku gives it to her and watches her decrypt it and come apart. The sacrifice stops Rahu short again. The woman he remembers as his first mother has just given her life to open the locket, and he needs to know what she died to reveal. Rahu releases Lem’s stasis to move him away from Elowen’s remains. Lem touches a fragment before Rahu can remove him. Rahu breaks Lem apart, then moves toward his shards. Anton triggers another remote detonation. Rahu reaches a shard, recovers the record and the original keys, and visibly struggles to unlock his own coding before the detonation completes. He sees that the Core hid the 1971 order from him. He stops fighting. The Broadcast follows in Chapter 62. Myrr coordinates the resistance incursion and his fate remains open. The Core appears to have won before its most dependable fighter refuses to enforce the victory.
 
 **TODO (primary viewpoint, both editions):** Keep the locket transfer, the strike on Lem, and Rahu’s reaction within Ku’s perception. Use evidence available in the room if explaining the record. Preserve Rahu’s choice and the unresolved aftermath.
 
@@ -25,7 +25,7 @@ Ku keeps the Glass Locket throughout the battle. The Core wants her alive and tr
 3. **Two Kinds of Memory:** Lem's knowledge of the real past is his own lived memory — he felt the moon break from inside his body. The locket contains the design documents: the creation of all psionotic technology, the security keys, the command protocols as originally established. Lem knows *what happened*. The locket contains *who built it and who holds the keys*.
 4. **The Refusal:** Elowen initially refuses Ku’s offer and warns her that the locket is forbidden. Ku keeps it. The Core wants Ku captured alive and does not strike her. She remains conscious and can see what happens.
 5. **Elowen’s Moment:** Elowen waits until Lem is in stasis and the crew has lost its shelter. She walks up to Ku and asks for the locket. Ku hands it to her. Elowen knows that only Rahu can choose to end the fight.
-6. **The Sacrifice:** Ku sees Elowen decrypt the locket. The forbidden-record trap kills her. Seeing Elowen destroy herself stuns Rahu. What she did makes no sense as part of his mission, and he needs to know what she found worth dying for. Ku sees his hesitation. Myrr’s fate remains open.
+6. **The Sacrifice:** Ku sees Elowen decrypt the locket. The forbidden-record trap kills her. Ku sees Rahu freeze for the second time since Elowen asked for a truce. He remembers her as his first mother. Her willingness to die makes no sense within the account Cassia gave him. Show his need to know what she died to reveal in what he does next: he moves toward the shards even when Anton orders him away. Myrr’s fate remains open.
 7. **The Inference:** Ku and the others can connect Elowen’s death to the locket. They have yet to learn what she uncovered.
 8. **The First Shard:** Rahu releases Lem’s stasis to move him away from Elowen’s remains. In that instant Lem touches a fragment and takes up the decrypted record. Ku sees the contact. What Lem understands stays outside her viewpoint.
 9. **The Strike on Lem:** Rahu strikes Lem and breaks him into shards after he picks up Elowen’s fragment. Lem gives no challenge and makes no attack. The exact gesture remains open.
@@ -48,7 +48,7 @@ Ku keeps the Glass Locket throughout the battle. The Core wants her alive and tr
 
 ## Draft (YOUNG_ADULT)
 
-Status log: Ku retains the locket. Elowen first refuses it. When Rahu gains the upper hand, Elowen asks Ku for it, decrypts the record, and dies. Ku witnesses the handoff and sacrifice.
+Status log: Ku retains the locket. Elowen first refuses it. When Rahu gains the upper hand, Elowen asks Ku for it, decrypts the record, and dies. Ku witnesses the handoff and sees Rahu freeze after Elowen’s sacrifice. He needs to know what his first mother died to reveal.
 
 Rahu releases Lem’s stasis to move him away from Elowen’s remains. Lem touches a fragment first. Rahu strikes Lem and breaks him apart. Anton orders Rahu away from the shards and initiates a remote detonation as Rahu approaches. Rahu reaches a shard, recovers the record and keys, and visibly struggles to unlock his coding. The detonation stops. Rahu withdraws and slumps. The Core’s capture stalls.
 
@@ -62,7 +62,7 @@ Rahu releases Lem’s stasis to move him away from Elowen’s remains. Lem touch
 - **The Fatal Decryption:** She chooses to decrypt the locket despite the Core’s restraints. The trap kills her before she can explain the record.
 
 **Rahu:**
-- **The Stun and Refusal:** Elowen’s sacrifice stops Rahu short. He reaches for Lem’s shard despite Anton’s order, uses the keys to stop the detonation, and walks away from the fight.
+- **The Second Hesitation:** Elowen’s refusal to leave made Rahu briefly hold back in Chapter 60. Her sacrifice leaves him unable to accept Cassia’s account of why Elowen withdrew. He reaches for Lem’s shard to find out what she died to reveal. When Anton tries to detonate him, Rahu uses the keys to stop it and walks away from the fight.
 - **The Distinction:** His first breakdown came from Lem's lived memory and from Khali's account of Lynn's plan. Khali could not supply this order. Her store was purged of it. This stun is the 1971 record.
 
 **Anton Drexler:**

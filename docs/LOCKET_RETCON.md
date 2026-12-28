@@ -19,7 +19,7 @@ The locket's significance is **never revealed to the reader before the reader ca
 
 ### 2. The Offer (Ch 61, Lunar Pyramid)
 - **Ku** offers the locket to **Dr. Elowen Vane**.
-- Elowen is isolated, denied outside information, and subject to Core restraints even when discussing the past. She can speak within those limits. Her only act of defiance is decrypting the locket, and the Capacitor remains under Core control.
+- Elowen is isolated, denied outside information, and subject to Core restraints even when discussing the past. Rahu remembers her in Gorgon form and knows Cassia’s account that Elowen chose seclusion. In Chapter 60 Elowen asks for a truce within the limits of what she can say. When it fails, she refuses to leave, and Rahu lets a chance to strike pass. The Capacitor stays under Core control.
 - **Elowen does not leave the room** — she stays present for the entire encounter, which removes any need for a return appearance later.
 - The meeting is deliberately disappointing. Elowen is unwilling to reminisce, provides no helpful information. Ku senses only that she was indirectly connected to someone she once heard about.
 - She shows at least some appreciation — for a moment she seems like a real person who genuinely wants to say thanks. Internally, she is **not** revealing that she understands the significance yet. She wants to see where things go with the battle.
@@ -34,7 +34,7 @@ The locket's significance is **never revealed to the reader before the reader ca
 - When Rahu puts Lem in stasis, the crew is at his mercy. Elowen walks up to Ku and asks for the locket. Ku hands it to her. Elowen is counting on Rahu to question his orders.
 - Ku sees Elowen decrypt the record. Elowen has no time to explain it.
 - Decrypting the record triggers the trap. Elowen’s body comes apart. Little of her is left.
-- The sacrifice stuns Rahu. He cannot explain it as part of his orders and needs to know what Elowen was willing to die for. The room sees his hesitation and has yet to learn what the locket held.
+- The sacrifice stuns Rahu again. His first mother’s death makes him need to know what she thought was worth dying for. The room sees his hesitation and has yet to learn what the locket held.
 
 ### 4. The Surrender (later battle round, Ch 61)
 - Rahu releases Lem’s stasis to move him away from the remains. Lem touches an Elowen fragment before Rahu can pull him away.
