@@ -1305,7 +1305,10 @@
       },
       "_count": 1
     },
-    "_count": 48
+    "war-assessment.md": {
+      "_title": "Forgotten Future War Assessment"
+    },
+    "_count": 49
   },
-  "_count": 465
+  "_count": 466
 }
