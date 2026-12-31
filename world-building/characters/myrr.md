@@ -1,5 +1,7 @@
 # Character Profile: Myrr
 
+![Myrr leans over living roots with a White Forest interface at his temples](../../media/characters/myrr/canon-portrait.jpg)
+
 **Role:** White Forest analog specialist and leader of the survivors who remain behind after the sanctuary falls.
 **Affiliation:** White Forest Inhabitants (Analog Sanctuary)
 **Nature:** Human. Symbolic **Metal** element—networking, building, refashioning, and culling (analog engineering, grove fabrication, reactor graft).

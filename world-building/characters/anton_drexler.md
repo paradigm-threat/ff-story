@@ -1,5 +1,7 @@
 # Character Profile: Anton Drexler
 
+![Anton Drexler in a dark Core uniform with red insignia](../../media/characters/anton_drexler/canon-portrait.jpg)
+
 **Role:** The Arbiter / Director of Strategic Sanction
 **Affiliation:** The Technocratic Core (Archivists)
 **Status:** Active (Year 15 AT)

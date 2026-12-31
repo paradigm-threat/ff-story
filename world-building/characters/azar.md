@@ -1,5 +1,7 @@
 # Character: Old Man Azar
 
+![Azar in a woven headwrap and layered village cloak](../../media/characters/azar/canon-portrait.jpg)
+
 **Full Name:** Azar
 **Role:** Supporting Character / Moral Anchor
 **Ethnicity:** Black (African descent)

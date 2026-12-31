@@ -1,5 +1,7 @@
 # Character Profile: Dr. Elowen Vane (The Lead Scientist)
 
+![Elowen Vane with silver hair and a dark laboratory coat before she takes Gorgon form](../../media/characters/elowen/canon-portrait.jpg)
+
 **Status:** Reincarnated as a Gorgon guardian at Cradle Prime. Dies decrypting the Glass Locket in Chapter 61.
 **Role:** Inventor of Synodic reincarnation in the early Earth labs.
 **Informal:** “El” among peers and E. Vane in project records.

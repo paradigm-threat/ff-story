@@ -1,5 +1,7 @@
 # Vector
 
+![Vector in a metal body with cyan eyes inside a Core fabrication room](../../media/characters/vector/canon-portrait.jpg)
+
 **Archetype:** Lead Metal Vessel Mission Soldier
 **Affiliation:** The Core
 **Status:** Ark Prime destroys his deployed lunar frames. His single soul resumes control in a stored squad inside Cradle Prime.

@@ -30,3 +30,5 @@ The images in the established catalog illustrate machines already in the story. 
 | [Shield-walker litter cradle](../../media/machines/concepts/shield-walker-litter-cradle.png) | Should the existing shield walker carry a removable litter during evacuations? This is an attachment proposal, not a new fighting class. |
 
 [Established war catalog](visual-catalog.md) · [Concepts and generation prompts](concepts.md)
+
+See the [visual canon audit](../../docs/VISUAL_CANON_AUDIT.md) for portrait decisions, retired artwork, and the next teaser release.

@@ -1,5 +1,7 @@
 # Character: Kiran
 
+![Kiran in Core engineering gear with a cyan visor](../../media/characters/kiran/canon-portrait.png)
+
 **Full Name:** Kiran
 **Role:** Supporting Character / Core Devotee
 **Ethnicity:** Black (African descent)

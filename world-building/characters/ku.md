@@ -1,5 +1,7 @@
 # Character Profile: Ku
 
+![Ku with short black twists and a grown Resistance outfit woven from living Wood](../../media/characters/ku/canon-portrait.jpg)
+
 **Rationale:** Ku is from Ait-Aman, same village as Arlo. They grow up together and become partners. Village memory holds an unspeakable Core crime from a past "protection" campaign—denied by the Hive and its citizens—which is one reason she never trusts them. She joins the White Forest Resistance to fight for Arlo. He gives her the Glass Locket because they are in a relationship. Her hair stays natural dark black for the whole story; she does not take the Voidsmen forest-blonde mark.
 
 **Role:** Resistance tactical commander / Operational specialist

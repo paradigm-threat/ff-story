@@ -1,5 +1,7 @@
 # Character: Lem (The Wood Vessel)
 
+![Lem in a frayed traveler’s scarf crouches by a living root](../../media/characters/lem/canon-portrait.jpg)
+
 **Full Designation:** Synanthrope Unit W-01 (Wood)
 **Alias:** Lem (Short for "Lemon"); **Ashwood** (Year 15 AT call-sign, missions 2–4)
 **Role:** Protagonist

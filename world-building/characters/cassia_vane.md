@@ -1,5 +1,7 @@
 # Character Profile: Cassia Vane
 
+![Cassia Vane wearing her cyan Thinking-Link headset and silver Core uniform](../../media/characters/cassia_vane/canon-portrait.png)
+
 <!-- Rationale: Cassia is Elowen's distant relative (great-grandniece), not her daughter. Timeline and elowen.md already say that. Clear the Mother labels. -->
 
 **Role:** The Harmonizer / Aetheric Resonance Specialist
