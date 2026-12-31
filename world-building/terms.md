@@ -3,10 +3,10 @@
 This document provides a glossary of defined terms used within the Forgotten Future universe. All narrative and technical documentation must adhere to these definitions.
 
 ## Celestial & Astronomical
-- **The Shattered Moon:** The fragmented remains of Earth’s Moon after the 202X Cataclysm. The near- and far-side Synodic rings grew before the fracture, and sections survive on the debris. Cradle Prime survives rooted to the slab that broke away from the inner shell.
+- **The Shattered Moon:** The fragmented remains of Earth’s Moon after the 2030X Cataclysm. The near- and far-side Synodic rings grew before the fracture, and sections survive on the debris. Cradle Prime survives rooted to the slab that broke away from the inner shell.
 - **The Lunar Capacitor:** The Hollow Moon and its two linked Synodic rings. The mostly buried circuits surface on both hemispheres and converge at the Central Nexus on the far side. The Core built the capacitor to control Earth. Lynn meant to charge Earth through it and confine the charge at the poles. See [Maya’s reset plan](facts.md#maya-effect-and-the-original-reset).
 - **The Glazing:** Large expanses of Earth's oceans transformed into glass by the Lunar Capacitor's high-energy discharge.
-- **The Great Fry:** The global electromagnetic pulse (EMP) and ionization event in 202X that collapsed modern civilization.
+- **The Great Fry:** The global electromagnetic pulse (EMP) and ionization event in 2030X that collapsed modern civilization.
 - **Atmospheric Bridge:** The shared breathable atmosphere between Earth and the Moon, made possible by their extreme proximity. This physical reality was classified as a top-secret military intelligence for decades before the Cataclysm.
 
 ## Technology & Entities
@@ -64,9 +64,9 @@ This document provides a glossary of defined terms used within the Forgotten Fut
 - **Core Archipelago:** A series of floating island bases constructed from moon fragments and Synodic anti-gravity engines, sheltering survivors in the early After Time. Around Year 15 AT, Ark Prime’s civilians move to terrestrial cities.
 - **Ark Prime:** The Core’s mobile stronghold and an Archipelago island. The compact restoration chamber is operational when Cassia receives Lem aboard in Chapter 22. The later Iron Pillar refit arms the island. Maya aborts Rahu’s restoration here before the island falls.
 - **Ark Progenitor (The Bridle):** A windowless, bunker-like scouting island designed for Dead Zone operations; cynically nicknamed "The Bridle" by Metal Vessels who feel restricted by its command.
-- **Thousand-Year Fallacy:** The Core’s invented millennium of alien occupation. Its After Pulse calendar places the alleged First Arrival in Year 0 PF and the real Great Fry of 202X in Year 1000 PF.
+- **Thousand-Year Fallacy:** The Core’s invented millennium of alien occupation. Its After Pulse calendar places the alleged First Arrival in Year 0 PF and the real Great Fry of 2030X in Year 1000 PF.
 - **The Occupation:** The Core's name for the 1,000-year period of alien dominance (Abyssal Millennium) between the **First Arrival (Year 0 PF)** and the **Duplicate Strike (Year 1000 PF)**.
-- **The Failed Bloom:** The brief human renaissance (actual 202X) which the Core claims was an alien honey-trap used to lure humanity into a "Duplicate Strike."
+- **The Failed Bloom:** The brief human renaissance (actual 2030X) which the Core claims was an alien honey-trap used to lure humanity into a "Duplicate Strike."
 - **The Duplicate Strike:** The Core's explanation for the actual cataclysm, framing the actual Great Fry (Year 0 AT) as a second attack defeated by the reincarnated Vessels in Year 1000 PF.
 - **Historical Harmonizer:** A high-level Core rank responsible for resolving contradictions in records and witness accounts; notably held by **Cassia Vane**.
 - **The Maya-Leaf Hunt:** A popular family ritual where parents hide lab-grown maple leaves for children to find and burn, teaching them to destroy the "Wood-Taint" of Maya for rewards.
@@ -86,9 +86,9 @@ This document provides a glossary of defined terms used within the Forgotten Fut
 - **Hooting Call:** A deep acoustic and aetheric resonance carrying analog data that Gorgon Synodics understand as a voice. Freed Gorgons use it to relay Maya’s detachment orders to units beyond the city feed, including embedded Gorgons with suppressed reception.
 - **The Clearing:** A metaphysical "safe space" within the Aether-Drive, represented as a sunlit patch of forest, where a Vessel's spirit can retreat from Core interference.
 - **Rebuilt Ark (Wood–Core AG graft):** After Ark Prime crashes, Myrr grafts Analog Wood into the damaged plant. The Wood braces and cools it. The surviving Core antigravity reactors lift the scarred island for the lunar raid.
-- **Cradle Prime (Lunar Pyramid):** The Core's primary data-archive and high-yield thermal capacitor built under the far-side accelerator ring. Wood, Earth, Metal, and Fire form its bowed structure. It stayed on its slab when the shell broke during the Great Fry.
+- **Cradle Prime (Lunar Pyramid):** The Core's primary data-archive and high-yield thermal capacitor built under the far-side accelerator ring. Wood, Earth, Metal, and Fire form its bowed structure. It stayed on its slab when the shell broke during the Great Fry. The Core later reseated the slab inside the rebuilt shell and reconnected the capacitor feeds.
 
 ## Chronology
-- **Before Time:** The era of peak human technology leading up to the 202X Cataclysm.
-- **After Time (AT):** The objective chronology beginning at the Great Fry in 202X. After Death (AD) is the Northern Villages’ name for this era. After Pulse (PF) is the Core calendar, which adds 1,000 years to each AT date.
+- **Before Time:** The era of peak human technology leading up to the 2030X Cataclysm.
+- **After Time (AT):** The objective chronology beginning at the Great Fry in 2030X. After Death (AD) is the Northern Villages’ name for this era. After Pulse (PF) is the Core calendar, which adds 1,000 years to each AT date.
 - **The Void:** Any region (like the White Forest) where Aetheric signals, telemetry, and remote control are non-functional.

@@ -10,7 +10,7 @@ This document tracks the "Missions"—coordinated operations conducted by the Te
 
 ---
 
-## Mission Deep Well (202X - Day 0)
+## Mission Deep Well (2030X - Day 0)
 - **Objective:** Enter Cradle Prime beneath the far-side ring of the small, low Moon and terminate the "rogue" Vessel Rahu.
 - **Vessel Deployment:** Lem (Wood), Lynn (Water), Rahu (Fire - Target), Ajax (Earth - Commander).
 - **Result:** Catastrophic failure. Success in reaching the Pyramid, but Lynn’s attempted reset set off the Great Fry, the shell broke around Cradle Prime, and Rahu’s intervention interrupted the sequence before Earth could rupture. All Vessels except Lem were either "reset" or entered stasis. Lem was compelled to participate in Mission Deep Well as part of his forceful recruitment.

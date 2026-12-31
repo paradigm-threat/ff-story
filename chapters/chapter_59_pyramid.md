@@ -30,6 +30,7 @@ At the Lunar Pyramid, the raiders break into smaller groups and meet Core defend
 Status log: The Ark’s first shot destroys Ajax. The defending humans scatter and stop driving their machines. The second shot destroys the Vector frames on the surface. The surviving groups get inside and close the entrances with grown Wood.
 
 ## World-Building Integration (13_PLUS)
+- Use the access cuts in the rebuilt shell along Cradle Prime’s original slab. The Pyramid is beneath the repaired rim. Ku sees the seams of the reconstruction that Lem first saw on the flight to Ark Prime.
 - The Ark fires the Core weapon once used against Ait-Aman. Retain its established recharge and allow that time to pass between shots.
 - Both hull panels and shield-walker cover develop through continuous growth. At dry Cradle Prime, the walkers and seals work as physical Wood.
 - Losing active Core control does not give the resistance command of the abandoned machines. Their behavior can pause, disperse, or revert to prior instincts.

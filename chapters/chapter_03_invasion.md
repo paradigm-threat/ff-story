@@ -1,7 +1,7 @@
 # Chapter 3: Invasion
 
 **Setting:** Lem's suburban home; Kansas
-**Timeline:** 202X (Late), Day of Cataclysm (Day 0)
+**Timeline:** 2030X (Late), Day of Cataclysm (Day 0)
 
 ## Synopsis
 The long-feared arrival of the Monoliths finally reaches Lem's doorstep. Waking to the literal earth-shaking impact of a lunar pod, Lem watches as the city's defenses are bypassed by the sheer proximity of the alien landing. As he watches from his street, a desperate military strike results in a catastrophic collateral Event. A damaged Monolith topples into his residential neighborhood, destroying his home and sending him into a dark unconsciousness.
@@ -16,13 +16,15 @@ The long-feared arrival of the Monoliths finally reaches Lem's doorstep. Waking 
 7. **The Collapse:** A second Monolith is heavily damaged and topples toward Lem's street. It crashes behind the houses, obscuring his view.
 8. **The Shrapnel Cloud:** An explosion of fire and metal shards tears through Lem's street, destroying the houses around him. Lem's vision goes dark.
 
+**Scene continuity:** Lem gets the invasion bulletin on a modern local news screen or connected feed. His area can still receive the bulletin at this point on Day 0. The widespread failure of broadcast service follows the onset of the Great Fry.
+
 **YA Progress:** 26% (263/1000 words)
 **13+ Progress:** 56% (555/1000 words)
 **POV:** Lem
 
 ***
 ## Draft (YOUNG_ADULT)
-The residential structure suffered a high-intensity seismic impact. My physical frame was displaced from the sleeping-surface. Onboard sensors record fragmentation of glass artifacts within the domicile. I initialized the primary news-feed for situational awareness.
+The residential structure suffered a high-intensity seismic impact. My physical frame was displaced from the sleeping-surface. Onboard sensors record fragmentation of glass artifacts within the domicile. I opened the live news feed on the wall display.
 
 The broadcast anchor reported confirmed impacts at the western perimeter. The pod trajectory achieved localized penetration of the primary defense line. The enemy units were positioned within residential sectors, neutralizing the effectiveness of the established military perimeter.
 
@@ -42,7 +44,7 @@ The world didn't end with a whimper. It ended with a sound so deep it didn't fee
 
 I was thrown from my bed before I was even awake. The floorboards groaned, and the framed photos of my parents—the only things I had of them—shattered against the carpet. I scrambled for the remote, my hands shaking so hard I nearly dropped it.
 
-The news anchor was nameless, a face of professional composure cracking under the weight of the ticker-tape scrolling across the bottom of the screen.
+The flat screen on the wall lit up. The anchor tried to keep a straight face as emergency alerts stacked across the bottom of the live feed.
 
 "...confirmed impacts at the western perimeter," the anchor was saying. "Initial reports suggest the pod trajectory bypassed the primary defense line. They landed too close to the residential sectors. The Army had the perimeter set, but there is no perimeter when the enemy drops directly into the yard."
 

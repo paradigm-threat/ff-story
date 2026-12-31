@@ -8,7 +8,7 @@ This index provides an overview of the key locations across Earth and the Moon, 
 
 Earth is the primary stage for the Human-Tripod conflict and the environmental collapse.
 
-### The Before Time (Pre-202X)
+### The Before Time (Pre-2030X)
 - **Atmosphere:** Standard nitrogen-oxygen mix.
 - **Geography:** Recognizable continents and megacities.
 - **Tone:** A world on the brink of technological transcendence or collapse, largely unaware of the Lunar threat.
@@ -35,7 +35,7 @@ Earth is the primary stage for the Human-Tripod conflict and the environmental c
 
 Once a symbol of human achievement, the Moon is now the source of Earth's suffering.
 
-### The Before Time (The Apollo Era to 202X)
+### The Before Time (The Apollo Era to 2030X)
 - **[The Moon (Intact)](before-time/moon.md)**
 - **Lunar Colonies:** Small-scale research bases and early industrial mining sites.
 - **The Project Alpha Site:** Unbeknownst to the public, the Apollo missions were used to seed Dr. Vane's SBM shards on the Moon.

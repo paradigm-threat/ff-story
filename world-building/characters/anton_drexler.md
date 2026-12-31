@@ -15,7 +15,7 @@
 - **Key Features:** A master-level **Authorization Key** integrated into his left gauntlet, pulsing with a deep red frequency.
 
 ## Background & Origin
-- **Old World Architect:** Born well before the Moon Cataclysm, Anton was a high-ranking intelligence officer within the original Technocratic Core. He was one of the primary architects of the "Vessel Deception" and helped oversee the initial deployment of the Synodics in the late 202X era.
+- **Old World Architect:** Born well before the Moon Cataclysm, Anton was a high-ranking intelligence officer within the original Technocratic Core. He was one of the primary architects of the "Vessel Deception" and helped oversee the initial deployment of the Synodics in the late 2030X era.
 - **The Novak Debrief (Year 0 AT):** He oversees the Core takeover of the lunar base and receives Iris Novak’s operational debrief. He and other senior leaders keep their long-running plan to establish the Core’s order outside her clearance. They later designate her written report as a forbidden record and make the Core’s receiving systems punish exposure to it.
 - **The Long Watch:** During the fifteen years after the Great Fry, Anton retreated into the most secure "Observation Suites" of the Lunar Pyramid (Cradle Prime). 
 - **Headquarters transition:** Anton consolidates the surviving Lunar Pyramid after the first Moon mission. The Core later operates its surface campaigns from Ark Prime. He directs the cities and their slave labor remotely. The desert Fire Cities and Core settlements do not house the command staff.

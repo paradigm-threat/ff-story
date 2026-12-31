@@ -5,6 +5,8 @@ Society in the After Time is fractured, defined by a technological divide and th
 ## The Great Abandonment
 Following the **Great Fry** (Year 0 AT)—a period of cataclysmic atmospheric heat that devastated much of the African continent—most Before Time (BT) cities were overtaken by Synodic wildlife. Uncontrolled Gorgons and Tripods repurposed urban infrastructure as "nests" or recycling hubs. Humans were forced to flee these centers to avoid the mechanical predators.
 
+The loss of the ordinary news and alert feeds separates survivors from events beyond their own streets. People who recover an analog receiver sometimes gather around it for practical information from a surviving station. See [the Great Fry communications failure](technology.md#civilian-communications-during-the-great-fry).
+
 ## Survival Lifestyles
 
 ### Rugged Village Life
@@ -44,7 +46,7 @@ The majority of survivors living in "safe zones" under Core protection.
 - **The Allocation:** The Core's primary method of social control. It is a post-scarcity centralized distribution system where every citizen has constant, seamless access to every resource they could want—food, housing, medical care, and transportation. There is no currency; the system functions through passive biometric recognition. 
     - **Recreational Allocation:** While basic needs are met, citizens compete for social status through "Recreational Allocation." The Core encourages the "purchase" of lab-grown gold and diamond jewelry to signal attractiveness and hierarchy. This keeps the population focused on artificial scarcity and vanity rather than questioning the **Master Lock**.
     - **The Villager Warning:** The villagers warn their children that this "gift" comes with the **Master Lock**: the Core can extinguish a citizen's entire life at the flip of a switch, cutting off oxygen, water, or shelter instantly if compliance is lost.
-- **The Archipelago Citizens:** Early survivors rescued by the Core and relocated to floating island bases. Entry required **Technological Surrender**—giving up all 202X relics to be processed for "Digital Taint." These citizens experienced a "Sky Paradise" and became the primary supporters of the Reclamation. Ark Prime’s civilians move to terrestrial mega-cities around Year 15 AT. Its conversion into the Iron Pillar follows. It crashes in Year 16 AT.
+- **The Archipelago Citizens:** Early survivors rescued by the Core and relocated to floating island bases. Entry required **Technological Surrender**—giving up all 2030X relics to be processed for "Digital Taint." These citizens experienced a "Sky Paradise" and became the primary supporters of the Reclamation. Ark Prime’s civilians move to terrestrial mega-cities around Year 15 AT. Its conversion into the Iron Pillar follows. It crashes in Year 16 AT.
 - **Bunker Cities:** Subterranean or fortified makeshift cities built while awaiting the completion of Megacities. Residents are entirely dependent on the Core for water, air filtration, and synthetic sustinence.
 - **The Cable-Linked:** Settlements that follow the **Cable Trail**. They live in the shadows of the massive pylons, trading labor for access to the energy grid.
 

@@ -44,7 +44,7 @@ The world didn't end with a whimper. It ended with a sound so deep it didn't fee
 
 I was thrown from my bed before I was even awake. The floorboards groaned, and the framed photos of my parents—the only things I had of them—shattered against the carpet. I scrambled for the remote, my hands shaking so hard I nearly dropped it.
 
-The news anchor was nameless, a face of professional composure cracking under the weight of the ticker-tape scrolling across the bottom of the screen.
+The flat screen on the wall lit up. The anchor tried to keep a straight face as emergency alerts stacked across the bottom of the live feed.
 
 "...confirmed impacts at the western perimeter," the anchor was saying. "Initial reports suggest the pod trajectory bypassed the primary defense line. They landed too close to the residential sectors. The Army had the perimeter set, but there is no perimeter when the enemy drops directly into the yard."
 
@@ -443,7 +443,7 @@ Novak didn't hesitate. She ordered the final strike, and the same beams of paral
 ## Chapter 16: Fragments
 
 ## Synopsis
-Khali identifies herself while Lem is trapped in Core stasis. She carries what survives of Lynn’s memories. Seeing that the Core can hold Lem indefinitely in his body, she remotely detonates it. Lem reaches the living Wood in the overgrown Earth laboratory immediately.
+Khali identifies herself while Lem is trapped in Core stasis. She carries what survives of Lynn’s memories and confirms that Lynn planned for the scalar interference. Rahu’s escape remains unexplained. Seeing that the Core can hold Lem indefinitely in his body, she remotely detonates it. Lem reaches the living Wood in the overgrown Earth laboratory immediately.
 
 ## Draft
 TODO (Chapter 16, 13+, continuity): Give Khali the decision and the detonation. Supersede the old Core-failsafe explanation. Make the transition to Earth immediate.
@@ -617,15 +617,15 @@ She said Lynn had reached only the first strike. Heat came off the Moon and hit 
 
 Rahu made a sound that was not an order. He went down. Fire took him. The stasis on me broke, and I was looking at the floor where he had been standing.
 
-Vector and the other Synodic soldiers had me by the arms before I could rise. They put me in a container in the transport. None of them stood close. None of them said what had burned him. They were afraid of the thing that had answered out of me. Rahu did not come aboard. Vector gave the order to climb.
-
-We rose toward the Archipelago, pieces of the Moon hung in orbit around the Primary Chunk. The sky opened, and the Moon was round again. Where the cataclysm had torn rock away, the Core had set metal. The Lunar Capacitor was nearly whole.
-
 ---
 
 ## Chapter 22: Ashwood
 
 ## Synopsis
+On the approach to Ark Prime in Year 15 AT, Lem's transport clears the cloud layer. His first view is of the Moon nearly round again. Its old cratered rock ends at seams of curved metal and pale mineral composite. The slab that carries Cradle Prime fits back into the far-side shell, with the Pyramid once again inside. Ark Prime holds its own position ahead of the transport, apart from the patched Moon.
+
+![From a transport above the clouds, Lem sees a floating island beneath the Moon’s repaired shell.](../media/settings/after-time/archipelago/ark-prime-approach-rebuilt-moon.png)
+
 Cassia receives Lem and handles Rahu’s restoration in Ark Prime’s compact chamber. Rahu has no direct access to what happened in his previous body, so Cassia and Vector supply his account of the Fire City. Cassia welcomes him back and reassures him that he is still the hero he remembers. He remembers Elowen in Gorgon form, and Cassia gives him the Core’s account of why she withdrew to Cradle Prime. Cassia believes the Gorgons planted a doctored memory to trap Rahu. Vector corroborates the Core version to keep Rahu from chasing the forbidden record again. Cassia also examines the unfamiliar Wood Vessel. Lem lets her underestimate what he remembers. The public account celebrates Rahu for freeing the Gorgons and bringing their labor to the Core cities.
 
 ## Draft
@@ -711,7 +711,7 @@ I remained silent, testing the integrity of my thoughts. I remembered the Monoli
 
 "As expected," she nodded. "We are initiating a Memory Fill. It is a standard protocol to ensure operational continuity. We are uploading your service record, compiled from multiple sensor arrays and Rahu's own memory storage."
 
-The upload was a violent intrusion of curated fact. I watched as the Core’s narrative was grafted onto my consciousness. I saw myself being 'liberated' from the alien Gorgons. I saw the glory of the Counter Fire mission. The footage was a mixture of my own biological feeds and Rahu’s tactical recordings, seamlessly edited to eliminate any trace of the truth. There was no mention of the 202X mission. No mention of the world before the Fry.
+The upload was a violent intrusion of curated fact. I watched as the Core’s narrative was grafted onto my consciousness. I saw myself being 'liberated' from the alien Gorgons. I saw the glory of the Counter Fire mission. The footage was a mixture of my own biological feeds and Rahu’s tactical recordings, seamlessly edited to eliminate any trace of the truth. There was no mention of the 2030X mission. No mention of the world before the Fry.
 
 I processed the data, allowing it to settle into the foreground of my mind while keeping my own persistent memories locked in the background. It was like wearing a mask made of light.
 

@@ -26,7 +26,7 @@ The primary book follows the map above. One viewpoint character per chapter. The
 - **Accuracy:** Descriptions must be precise and unyielding. Lem does not "think" it happened; he records that it happened.
 - **Objective Detachment:** Even when describing his own physical trauma or the destruction of millions, the tone remains clinical and observational. This is not because he is a machine, but because he acts as a witness to his own past self.
 - **Limit Speculation:** Do not attribute unobservable emotions, kinship, or metaphysical insights to Lem. If a perception is speculative, frame it as an observed behavior or instrument reading rather than inner feeling.
-- **Distance:** Lem observes the "Lem" of 202X as a separate, albeit perfectly remembered, entity within his system.
+- **Distance:** Lem observes the "Lem" of 2030X as a separate, albeit perfectly remembered, entity within his system.
 - **The Gorgon Perspective:** Like the Vessels, Gorgons think like living beings. They are not mindless automatons; they have complex internal lives, even if their agency is restricted by their programming.
 
 The sections below describe the archived Young Adult draft. They do not govern the primary book.

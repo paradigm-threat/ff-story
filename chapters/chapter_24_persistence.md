@@ -64,7 +64,7 @@ I remained silent, testing the integrity of my thoughts. I remembered the Monoli
 
 "As expected," she nodded. "We are initiating a Memory Fill. It is a standard protocol to ensure operational continuity. We are uploading your service record, compiled from multiple sensor arrays and Rahu's own memory storage."
 
-The upload was a violent intrusion of curated fact. I watched as the Core’s narrative was grafted onto my consciousness. I saw myself being 'liberated' from the alien Gorgons. I saw the glory of the Counter Fire mission. The footage was a mixture of my own biological feeds and Rahu’s tactical recordings, seamlessly edited to eliminate any trace of the truth. There was no mention of the 202X mission. No mention of the world before the Fry.
+The upload was a violent intrusion of curated fact. I watched as the Core’s narrative was grafted onto my consciousness. I saw myself being 'liberated' from the alien Gorgons. I saw the glory of the Counter Fire mission. The footage was a mixture of my own biological feeds and Rahu’s tactical recordings, seamlessly edited to eliminate any trace of the truth. There was no mention of the 2030X mission. No mention of the world before the Fry.
 
 I processed the data, allowing it to settle into the foreground of my mind while keeping my own persistent memories locked in the background. It was like wearing a mask made of light.
 

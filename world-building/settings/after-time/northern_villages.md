@@ -7,6 +7,10 @@ A cluster of five traditional human settlements situated in the **High Enclave**
 - **Metal / Earth / Fire / Wood / Water:** 0%
 
 ## Environment & Architecture
+
+Smog from the neighboring Fire City keeps a dark ceiling over the High Enclave. Little direct sunlight reaches the ridges, and frost lingers on roofs and stone paths. From Ait-Aman, the city's distant pillar is an orange mark across the basin. Hearths and the communal well still draw villagers outside.
+
+![Frost covers Ait-Aman beneath black smog, with a Fire City glowing across the basin.](../../../media/settings/after-time/northern_villages/location-ait-aman-under-smog.png)
 The High Enclave is a colder, alpine region where the air is thin and crisp. The landscape is dominated by jagged ridges and stone dwellings that cling to the slopes. The architecture reflects a Berber-inspired style, using rough-hewn stone and heavy timber.
 
 The villages are highly organized and constructed entirely without modern technology. The inhabitants practice **Technical Absolutism**, treating all machinery with spiritual dread. They follow the **Wuxan**, an ancient spiritual tradition that reveres the five elements as natural resonances of the Earth, viewing the Core's digital technology as "Industrial Witchcraft" that corrupts these forces.

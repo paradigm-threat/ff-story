@@ -1,7 +1,7 @@
 # Chapter 11: Cradle Prime
 
 **Setting:** Lunar plain; Pyramid interior (Central hall)
-**Timeline:** Year Before Time (202X, Late); Day 0 AT (Cataclysm Day)
+**Timeline:** Year Before Time (2030X, Late); Day 0 AT (Cataclysm Day)
 
 ## Synopsis
 Following the destruction of the flagship *Hermes*, Iris Novak takes command and orders the remaining human forces to advance across the lunar plain. Lem pilots his own hovercraft through the seismic wreckage to reach a recessed access ramp beneath the accelerator ring. The ramp leads down through solid shell rock to Cradle Prime. Once inside, the teams deploy heavy metal seals across the entry jambs to shut out the escalating lunar chaos, a desperate measure that forces them to commit the entire crew to the interior as the outside environment becomes terminal. In the eerie silence of the Hall of the Nexus, Novak hesitates in the center of the hall, her command anchored only by the flickering statistics on her tablet as she struggles to determine the next move. This heavy stillness is shattered by a rhythmic pounding on the outer seals that precedes the arrival of a scorched General Ajax, who brings the grim news that Rahu is already waiting for them in the inner chamber.

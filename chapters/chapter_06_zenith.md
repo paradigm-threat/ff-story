@@ -1,7 +1,7 @@
 # Chapter 6: Zenith
 
 **Setting:** Spacecraft bridge and near-lunar space
-**Timeline:** 202X (Late), Day 0 (arrival approach)
+**Timeline:** 2030X (Late), Day 0 (arrival approach)
 
 [Near-side approach](../media/settings/after-time/moon/lunar-approach-near-side.png) · [Far-side approach](../media/settings/after-time/moon/lunar-approach-far-side.png)
 

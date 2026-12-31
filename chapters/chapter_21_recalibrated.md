@@ -41,10 +41,6 @@ Khali reported the extent of the attempt. A hot force from the Moon struck part 
 
 Rahu lost his stance. He went to the floor. His frame burned. The stasis field on me failed.
 
-Vector and the other Synodic soldiers took hold of me and placed me in a container aboard a transport. They kept distance. They did not discuss the cause of Rahu's destruction. Rahu was not aboard. Vector commanded the ascent.
-
-The transport climbed toward the Archipelago, a set of lunar fragments in orbit around the Primary Chunk. From that altitude the Moon was a closed circle. Sections lost in the cataclysm had been replaced with industrial metal and aetheric panels. The Lunar Capacitor had been rebuilt to a functional state.
-
 ## Draft (13_PLUS)
 
 TODO (Chapter 21, 13+, continuity): Replace the unnamed-collapse cue with an actual remote detonation triggered by the forbidden Moon record. Keep Rahu skeptical throughout the read. Leave Cassia’s restoration and the explanation of the incident to Chapter 22.
@@ -67,10 +63,6 @@ She said Lynn had reached only the first strike. Heat came off the Moon and hit 
 
 Rahu made a sound that was not an order. He went down. Fire took him. The stasis on me broke, and I was looking at the floor where he had been standing.
 
-Vector and the other Synodic soldiers had me by the arms before I could rise. They put me in a container in the transport. None of them stood close. None of them said what had burned him. They were afraid of the thing that had answered out of me. Rahu did not come aboard. Vector gave the order to climb.
-
-We rose toward the Archipelago, pieces of the Moon hung in orbit around the Primary Chunk. The sky opened, and the Moon was round again. Where the cataclysm had torn rock away, the Core had set metal. The Lunar Capacitor was nearly whole.
-
 ## Character Arc (13_PLUS)
 **Lem's Record (13_PLUS):**
 - **The Compelled Witness:** Lem cannot refuse the channel. He answers Rahu's investigation in the form the channel demands, and he hears Khali because she is already in him.
@@ -80,11 +72,10 @@ We rose toward the Archipelago, pieces of the Moon hung in orbit around the Prim
 ## World-Building Integration (13_PLUS)
 - **Khali:** The SI Lynn named in Africa before the book. She speaks of Lynn in the third person. Her store does not contain the purged detonation record, and she does not invent it.
 - **The Two Clocks:** Lem's record dates the cataclysm to fifteen years ago. Rahu's dates the year as 1015.
-- **The Lunar Capacitor:** Seen from the ascent, rebuilt in metal where the rock was lost.
 - **Off screen, after this chapter:** The Core cannot delete what Rahu saw. They reframe it. That session is not shown here.
 
 ## Revision Notes (13_PLUS)
 - **Rationale:** Restores the Fire City interrogation in place of Rahu overriding Vector and pleading for a trip to Cassia.
 - **Current beat:** Rahu collapses and remote-detonates after opening the forbidden memory. His later explanation of the event comes from Cassia and Vector.
 - Vector commands the haul. Rahu is absent from the flight.
-- The rebuilt Moon remains the last image, so chapter 22 still opens on the Archipelago.
+- The approach and Lem’s first view of the rebuilt Moon belong at the transition into [Chapter 22](chapter_22_ashwood.md).

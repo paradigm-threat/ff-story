@@ -1,7 +1,7 @@
 # Chapter 17: Paths
 
 **Setting:** Cradle Prime through Lem’s fragments / the abandoned Earth laboratory
-**Timeline:** 202X (Late), Day 0 AT (Cataclysm Day; moments after stasis containment)
+**Timeline:** 2030X (Late), Day 0 AT (Cataclysm Day; moments after stasis containment)
 
 ## Synopsis
 As his body breaks apart and he reaches living Wood on Earth, Lem briefly sees Cradle Prime through the fragments he leaves behind. He observes Anton take charge of the surviving lunar complex and Iris Novak report what happened. Iris files the official Novak Debrief. From the Earth ruin, Lem and Khali have no reason yet to know the Core was behind the supposed alien invasion.
@@ -17,6 +17,8 @@ As his body breaks apart and he reaches living Wood on Earth, Lem briefly sees C
 **POV:** Lem
 
 ***
+**Aftermath continuity:** Before large-scale service returns, civilian reception is patchy. In a survivor account or teaser glimpse, an old analog radio comes out of storage and works where the set has local power and a compatible local transmission. Preserve Novak’s operational viewpoint and the lunar debrief sequence in the chapter itself.
+
 ## Draft (YOUNG_ADULT)
 
 TODO (Chapter 17, YA, continuity): Compress the Branching Paths to the immediate transition. Keep the Novak filing and what Lem can know apart. Retire the years-long search for a desert lab.

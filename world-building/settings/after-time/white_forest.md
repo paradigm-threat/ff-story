@@ -45,6 +45,12 @@ They can rebuild from the signal. Its copy preserves what was recorded with fide
 The imprint preserves Elowen’s original helmet and trials showing Wood’s aptitude for healing and construction. The crystal remains a local archive even where the living network carries long-distance conversations. See [Wood-Water technology](../../technology.md#wood-water-analog-tech) for seed growth, behavioral routines, and keys formed by combining analog signals.
 
 ## Characteristics
+
+Pale biomechanical growth fills the canopy for as far as the clear air allows anyone to see. Ordinary plants and animals are scarce in the interior. The stillness can last long enough for a dormant Wood walker to be mistaken for a cluster of roots.
+
+![Layers of pale Synodic trees and Cloud-Piercers recede into the mist.](../../../media/settings/after-time/white_forest/location-white-forest-canopy.png)
+
+![A dormant grown walker stands among the pale roots in a quiet passage.](../../../media/settings/after-time/white_forest/location-white-forest-understory.png)
 The forest serves as a safe haven for those who wish to avoid Core surveillance, as its internal composition naturally blocks electronic signals. Exposed mineral tissue and salvaged metal around the grove can oxidize. White Forest machines are continuous grown forms, with visible grain, growth seams, and mineralized joints. **Null-Walkers**—specialized Voidsmen scouts—navigate the perimeter of the forest, monitoring the "Signal-Shore" where the Core's reach ends.
 
 ## Planning note (SI_PLOT_FACTORS)

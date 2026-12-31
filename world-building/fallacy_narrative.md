@@ -5,7 +5,7 @@ The Thousand-Year Fallacy is the official historical record maintained by the Co
 ## The Theory of Iterative History (The Duplicate Strike)
 The Core teaches that history is cyclical and iterative. Rather than a linear progression, humanity is subject to recurring cycles of "Alien Arrival" and "Sanitization."
 - **The First Arrival (Year 0):** The Core claims the primary alien occupation began exactly one millennium ago. This represents the start of the **Abyssal Millennium**, a period of total alien dominance.
-- **The Duplicate Strike (Year 1000 / 0 AT):** The actual Cataclysm of 202X, about fifteen years before the Core takes Lem aboard Ark Prime, is framed as the "Duplicate Strike"—a recurring cataclysm triggered by the aliens when humanity attempts to resist their control.
+- **The Duplicate Strike (Year 1000 / 0 AT):** The actual Cataclysm of 2030X, about fifteen years before the Core takes Lem aboard Ark Prime, is framed as the "Duplicate Strike"—a recurring cataclysm triggered by the aliens when humanity attempts to resist their control.
 
 ## Validating Human Memory: The "Failed Bloom"
 To account for citizens who remember the 21st century (the actual Before Time), the Core utilizes the **Failed Bloom** narrative.
@@ -35,7 +35,7 @@ A monthly ritual celebrated by the **Lamenters** (approx. 15% of the population)
 
 ## The Digital Taint
 The Core enforces a strict policy against all pre-AT technology.
-- **Backdoors and Exploits:** All 202X digital technology is claimed to be "poisoned" with alien backdoors established during the millennium occupation.
+- **Backdoors and Exploits:** All 2030X digital technology is claimed to be "poisoned" with alien backdoors established during the millennium occupation.
 - **Technological Surrender:** Entering the Archipelago or a mega-city requires a total surrender of all relic technology. 
 - **Pure Synodic Infrastructure:** Replacing the tainted past is a new array of "Pure Synodic" technology (operated by **Aether-OS**), which the Core claims is inherently immune to alien hijacking.
 

@@ -2,11 +2,15 @@
 
 This is the historical teaser integration plan. Its chapter ranges, dates, and plot summaries reflect the earlier outline. For current canon, see the [chapter index](../chapters/INDEX.md) and [master timeline](../world-building/timeline/timeline.md).
 
+## Current Great Fry visual direction
+
+The 2030X civilian blackout uses flat-panel TVs and computers. Some still light up with a loss-of-signal warning or an indecipherable service fault. Survivors try a stored analog radio once digital broadcasts fail. The interlude can juxtapose these scenes with archival audio, which does not establish a broadcast from the Moon or the identity of a local speaker. See the [technology notes](../world-building/technology.md#civilian-communications-during-the-great-fry).
+
 ## Chapter Timeline vs. Teaser Timeline
 
 | Phase                                | Story Chapters | Teaser Section    | World Date       | Event                                                                                                                  |
 | ------------------------------------ | -------------- | ----------------- | ---------------- | ---------------------------------------------------------------------------------------------------------------------- |
-| **Before Time - Awakening**          | 1–14           | Intro, Verse 1, 2 | 202X - Year 0 AT | Lem's activation; First Wave arrival; Lunar mission; Moon disruption; The Great Fry                                   |
+| **Before Time - Awakening**          | 1–14           | Intro, Verse 1, 2 | 2030X - Year 0 AT | Lem's activation; First Wave arrival; Lunar mission; Moon disruption; The Great Fry                                   |
 | **Path of Fragments** | 15–22 | Chorus 2, Verse 3 | Day 0–15 AT | Lem restores in the overgrown Earth laboratory, helps build the Fire City, and is taken to Ark Prime after Rahu strikes him. |
 | **Resistance & The Great Stalemate** | 23–46 | Verse 3, Outro | Years 15–16 AT | Northern schism, failed early outreach, and preparation for the defense of the villages. |
 | **Final Transmission** | 47–62 | Final Chorus | Year 16 AT | Northern defense, Ark Prime’s fall, the Great Exit, relief at the forest edge, the lunar raid, and Rahu’s Broadcast. |
@@ -25,15 +29,9 @@ This is the historical teaser integration plan. Its chapter ranges, dates, and p
 
 ## Teaser Alignment
 
-### Verse 1: "The moon shook and curled up like gentle fire"
-- **Narrative Equivalent:** Chapters 1-11 (Lem witnesses Tripods; joins strike team; Moon fragments)
-- **Teaser Imagery:** Moon destruction, heat/fire, emergence of the Tripods
-- **Timing:** 202X (Late Year), Days before/during Cataclysm
-
-### Chorus 1: "Stars die"
-- **Narrative Equivalent:** Chapters 10–14 (Lynn initiates the solar system reset; the "Great Fry" begins)
-- **Teaser Imagery:** Celestial unmaking; total energy discharge
-- **Timing:** Cataclysm Day 1-8 AT
+- **Opening and first refrain, about 1:09:** The Moon remains round and intact. Its plasma tendrils and white-gold heat light the damaged coast. A flat-panel TV loses its signal during the early Great Fry sequence.
+- **Second refrain, 2:16:** The lunar shell fractures. Cradle Prime remains rooted in a drifting slab of lunar rock.
+- **Interlude, 2:40–3:24:** A laptop shows the failed broadcast. A survivor powers up a radio retrieved from storage, and coastal listeners gather around a working analog set. A modern monitor still shows a reception fault. The archival speech belongs to the soundtrack.
 
 ---
 

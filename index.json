@@ -767,7 +767,10 @@
           "ark-prime-empty-chamber.prompt.md": {
             "_title": "The empty restoration chamber"
           },
-          "_count": 10
+          "ark-prime-approach-rebuilt-moon.png": {
+            "_lqip": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAACQAQCdASoQAAkABUB8JZQCdABUjAAA/sG2Zqb13FjvkW9F4sy8427qeIim7s9QzrSNKjNTPwAAAA=="
+          },
+          "_count": 11
         },
         "fire_city": {
           "dead_zone.png": {
@@ -941,7 +944,10 @@
             "_lqip": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADwAQCdASoQAAkABUB8JZwAAvmqTGTgY8gA/lYAqf3jdHq6ds1K/6BwC7IYOseGK+skN6v3ZQAAAA=="
           },
           "northern_villages_storyboard.prompt.md": {},
-          "_count": 10
+          "location-ait-aman-under-smog.png": {
+            "_lqip": "data:image/webp;base64,UklGRjAAAABXRUJQVlA4ICQAAACwAQCdASoQAAkABUB8JZwAApz9DCygAP7r/jVbo1uqCzsHAAA="
+          },
+          "_count": 11
         },
         "white_forest": {
           "README.md": {
@@ -975,7 +981,13 @@
             "_lqip": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAACwAQCdASoQAAkABUB8JZQAAvZGDVloAP4dica0BRphYGjlgu1TzINAO+BAAA=="
           },
           "white_forest3.prompt.md": {},
-          "_count": 15
+          "location-white-forest-canopy.png": {
+            "_lqip": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAADwAQCdASoQAAkABUB8JZQCdAEPB+feWAAA8nIDaNuwNNtw2bmZikZkGAA="
+          },
+          "location-white-forest-understory.png": {
+            "_lqip": "data:image/webp;base64,UklGRjAAAABXRUJQVlA4ICQAAACQAQCdASoQAAkABUB8JaQAAeNcCAAA69KnwNtAHSdtRmvFQAA="
+          },
+          "_count": 17
         },
         "earth-ruin": {
           "lem-earth-ruin.png": {
@@ -984,9 +996,9 @@
           "lem-earth-ruin.prompt.md": {},
           "_count": 2
         },
-        "_count": 95
+        "_count": 99
       },
-      "_count": 95
+      "_count": 99
     },
     "machines": {
       "established": {
@@ -1117,7 +1129,7 @@
       },
       "_count": 40
     },
-    "_count": 308
+    "_count": 312
   },
   "public-reference": {
     "faq.json": {},
@@ -1295,5 +1307,5 @@
     },
     "_count": 48
   },
-  "_count": 461
+  "_count": 465
 }

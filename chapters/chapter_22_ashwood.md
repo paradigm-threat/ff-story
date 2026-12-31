@@ -3,7 +3,13 @@
 **Setting:** Ark Prime / Core command island
 **Timeline:** Year 1015 (Year 15 AT)
 
+**Arrival continuity:** The transport approach comes between Rahu’s detonation and Cassia’s intake. If shown in Chapter 22, frame Lem’s glimpse in the transport’s intake footage that Cassia sees. In the view above the clouds, the lunar joins mark the years since the breakup. The route is to Ark Prime. The repaired far-side ring feeds lead back into Cradle Prime, and the capacitor is still quiet.
+
 ## Synopsis
+On the approach to Ark Prime in Year 15 AT, Lem's transport clears the cloud layer. His first view is of the Moon nearly round again. Its old cratered rock ends at seams of curved metal and pale mineral composite. The slab that carries Cradle Prime fits back into the far-side shell, with the Pyramid once again inside. Ark Prime holds its own position ahead of the transport, apart from the patched Moon.
+
+![From a transport above the clouds, Lem sees a floating island beneath the Moon’s repaired shell.](../media/settings/after-time/archipelago/ark-prime-approach-rebuilt-moon.png)
+
 Cassia receives Lem and handles Rahu’s restoration in Ark Prime’s compact chamber. Rahu has no direct access to what happened in his previous body, so Cassia and Vector supply his account of the Fire City. Cassia welcomes him back and reassures him that he is still the hero he remembers. He remembers Elowen in Gorgon form, and Cassia gives him the Core’s account of why she withdrew to Cradle Prime. Cassia believes the Gorgons planted a doctored memory to trap Rahu. Vector corroborates the Core version to keep Rahu from chasing the forbidden record again. Cassia also examines the unfamiliar Wood Vessel. Lem lets her underestimate what he remembers. The public account celebrates Rahu for freeing the Gorgons and bringing their labor to the Core cities.
 
 **TODO (primary viewpoint, both editions):** Introduce Cassia in her work as a Core Harmonizer when news of the capture reaches her. Keep the museum visit within what she sees, says, and believes. Show earlier facts through the reports and stored memories available to her. Frame any memory playback through Cassia and keep the source visible.
