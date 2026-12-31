@@ -80,6 +80,14 @@ The Maya Effect is the response of Synodic technology to wind in the aether. The
     - **Inhabitation Frequency:** Because these physical forms have no flaws, their frequencies and capacities are "pure." Vane believed that the spirits of the solar system would naturally inhabit these perfect voids because biological forms are too "noisy" or "imperfect" to fully anchor them. While never scientifically proven, this belief formed the basis of the entire Vessel program.
 - **Synodic Manufacturing:** During the 15-day lunar day, intense heat and light let manufacturing systems assemble massive walking tripods from microscopic shards using existing designs. Core facilities use the same growth-like fabrication. See the [rules for fabrication, birth, and return](#synodic-fabrication-birth-and-return).
 
+## Synodic amplitude and circulation
+
+**Amplitude** is the usable energy stored in a Synodic body at a given moment. Each frame has a finite reserve capacity. Available energy outside the body, intake rate, and peak release rate depend on what the Vessel can reach and use. Charging means taking in more energy than the body is spending or losing. The body acts as a capacitor.
+
+A Synodic loop links a compatible supply, a path that carries energy, and a return path. Each pass can retain some energy while the supply feeds more into the loop. Losses and the receiving body's capacity limit the accumulation. Cradle Prime's linked lunar rings are the large-scale case. They route repeated input into the Hollow Moon's charge.
+
+Biomechanical Synodic Wood grows from White Forest trees. Water in the living channels helps store and transfer energy and carries signals through the Wood. A grown structure can carry water into a dry site. The reinforced Wood–Water shield requires a separate supply of active Synodic Water. See [Wood and Water technology](technology.md#wood-water-analog-tech) and the [worked battle benchmarks](war-assessment.md#worked-battle-benchmarks).
+
 ## Synodic Fabrication, Birth, and Return
 
 - **Metal Synodics** have to be built. They cannot evolve on their own. Each Metal species has a marked version assigned when its design is first built or deliberately upgraded. A Metal unit can learn, repair itself, or operate a fabricator. A destroyed body still requires a builder and fabrication equipment. The Core uses incubation chambers, and Metal builders have learned to rebuild bodies at Core facilities in the Fire Cities, away from the central chambers. That field capability still requires something to build the body.
@@ -89,7 +97,7 @@ The Maya Effect is the response of Synodic technology to wind in the aether. The
 
 ## Core Technology Classifications
 The Archivists utilize a spectrum of technological integration, ranging from pure Synodic to standard human engineering:
-- **Pure Synodic Technology:** Systems that rely entirely on Synodic biology and energy signatures. These include **Plasma Weapons**, which draw from the near-infinite internal charge of Synodic bodies.
+- **Pure Synodic Technology:** Systems that rely entirely on Synodic biology and energy signatures. These include **Plasma Weapons**, which draw on a Synodic body’s stored charge or a connected supply.
 - **Hybrid Technology:** Sophisticated systems that require both Synodic components and conventional human engineering to function. The **Reincarnation Chambers** (Aether-Cradles) are the primary example, as they are too complex to operate without a part-Synodic interface.
 - **Synodic-Manufactured Normal Technology:** Entirely "normal" or conventional technology produced by Synodic industrial capacity. This includes **Large Projectile Guns** and **Missiles**. While the designs are standard human engineering (often 21st-century relics), they are fabricated with the speed and precision of Synodic factories.
 - **Elemental Master Abilities:**

@@ -33,11 +33,12 @@ Massive physical conduits that stretch across continents.
 
 ## Wood-Water (Analog Tech)
 
-Active Synodic Water technology exists only at sites with abundant water, such as a river-fed installation or a coastal works. Wood forms can grow with ordinary moisture and carry or route water without containing Synodic Water. A Vessel’s elemental alignment is distinct from a site’s available technology.
+Active Synodic Water technology exists only at sites with abundant water, such as a river-fed installation or a coastal works. Biomechanical Wood stores and routes water through channels grown into its fibers. The water helps carry energy and analog signals through the tissue. A grown form can function on its carried supply at a dry site. Active Synodic Water works alongside these internal channels when it is available.
 
 ### Living shield
 
-Elowen Vane’s Wood and Water research lets living Wood and active Synodic Water exchange and store energy through connected growth. A charged shield can turn ordinary Strider attacks while water and energy keep circulating. Concentrated Core heat can burn through faster than the shield can regrow. On the lunar run, Myrr shifts and regrows physical Wood panels after a Core laser penetrates them. Dry Cradle Prime has no active Synodic Water, so shield walkers and grown entrance seals rely on Wood.
+Elowen Vane’s Wood and Water research lets living Wood and active Synodic Water exchange and store energy through connected growth. A charged shield can turn ordinary Strider attacks while water and energy keep circulating. Concentrated Core heat can burn through faster than the shield can regrow. On the lunar run, Myrr shifts and regrows physical Wood panels after a Core laser penetrates them. Dry Cradle Prime has no active Synodic Water, so shield walkers and grown entrance seals rely on Wood. Their internal circulation keeps physical cover repairable while a route survives.
+
 ### Elowen Vane’s Wood program
 
 Elowen Vane invented Synodic technology and led extensive tests on its Wood branch. The tests found exceptional potential for healing, regeneration, and construction through controlled growth, with almost no direct military potential. The Core researchers who judged the Wood Vessel by his combat value called him **Lemon**, shortened to **Lem**. His body comes from the same Wood program as the Forest's technology. The Voidsmen recovered its growth patterns and interface research in the incomplete [Elowen Lab Signal](settings/after-time/white_forest.md#elowens-incomplete-lab-signal).

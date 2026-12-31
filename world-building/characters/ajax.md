@@ -32,7 +32,7 @@ The Moon Cataclysm was the first event powerful enough to "shake him to the core
 - **Current Objective:** Ajax leads the Core’s reclamation campaigns. The Swarm destroys him after the fall of the Sledge. He returns to defend Cradle Prime’s exterior until the Ark destroys that body. A ready Pyramid chamber restores him again. He rejoins the Core’s defense through a concealed entrance and remains loyal. His response after Rahu’s Broadcast remains open.
 
 ## Elemental Mechanics (Wuxing)
-- **Strengths:** Boundless physical strength, near-indestructibility, and the ability to influence "Metal" (Earth generates Metal).
+- **Strengths:** Exceptional physical strength and durability, and the ability to influence Metal through his Earth alignment. A sufficiently powerful strike can destroy his frame.
 - **Weaknesses:** Vulnerable to "Wood" (Wood exhausts Earth). Living growth can oppose his elemental rigidity. That relationship does not make Lem a combat rival. Ajax has no reliable way to defeat Rahu in a direct fight.
 - **Signature Ability:** *Tectonic Command* - He can stabilize or collapse structures within a local radius by harmonizing his Aether-Drive with the earth's frequency.
 
