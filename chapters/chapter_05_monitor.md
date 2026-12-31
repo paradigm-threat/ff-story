@@ -1,7 +1,7 @@
 # Chapter 5: Monitor
 
 **Setting:** Spacecraft interior and boarding facility; Earth/Ascent
-**Timeline:** 202X (Late), Day -1 → Day 0
+**Timeline:** 2030X (Late), Day -1 → Day 0
 
 ## Synopsis
 As Lem is transferred from a hover-transport to a massive orbital vessel, he is officially embedded as a "Citizen Monitor." This civilian designation, facilitated by Lynn’s high-level command override, allows him to bypass a tense confrontation with a military marshal suspicious of his lack of briefing and clearance. Moving through the vessel's colossal interior—a space filled with the sharp scent of ozone and the low hum of classified anti-gravity manifolds—Lem observes the crew's fragile morale. He eavesdrops on soldiers grumbling about the "business-influenced" strike order that sacrificed residential suburbs to save the insured corporate skyscrapers of the city center. However, as the final launch rituals commence and the surreal physics of mass-neutralization take hold, their cynicism is shelved in favor of rigid professional discipline. From a reinforced viewport, Lem watches the Earth recede, witnessing the Monoliths as tiny, loping specks converging on the smoking city below. The transition to high orbit is marked by an ominous discussion regarding the enemy's expected defensive strategy: "Propaganda Distribution." Lem learns of the two primary psy-op categories—Deceptive Fabrications and Demoralizing Revelations.

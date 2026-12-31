@@ -252,7 +252,7 @@ If any item fails, either fix it immediately or leave a **clear note** in `OUTST
 
 - **Mission terminology**
   - Verify mission names and numbers against `world-building/missions.md`:
-    - Mission 0 / First Mission: The Moon Mission (202X).
+    - Mission 0 / First Mission: The Moon Mission (2030X).
     - Mission 1 / Extinguish Phase (Year 15 AT).
     - Project Counter Fire: Aggressive Expansion (Year 15 AT).
     - Mission 3: Ground Wire (Year 15 AT).
@@ -340,7 +340,7 @@ If any item fails, either fix it immediately or leave a **clear note** in `OUTST
 
 - **Mission labels in chapters**
   - Ensure chapter timeline headers use consistent mission labels:
-    - "First Mission" / "Moon Mission" (202X).
+    - "First Mission" / "Moon Mission" (2030X).
     - "Second Mission" / "Aggressive Expansion" (Year 15 AT).
     - "Third Mission" / "Ground Wire" (Year 15 AT).
     - "Mission Emissary" / "White Forest" (Year 15 AT).

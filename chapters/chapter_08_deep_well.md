@@ -1,7 +1,7 @@
 # Chapter 8: Deep Well
 
 **Setting:** Lunar surface; wreckage of The Caucasian Eagle; Dreamscape transition
-**Timeline:** Year Before Time (202X, Late); Day 0 AT (Cataclysm Day)
+**Timeline:** Year Before Time (2030X, Late); Day 0 AT (Cataclysm Day)
 
 ## Synopsis
 Following the catastrophic crash of *The Caucasian Eagle*, Lem’s consciousness is suspended in a flickering dreamscape where Khali guides him. She speaks as herself and gives telemetry updates and survival statistics—revealing that only 35% of the crew successfully evacuated. Lem is physically extracted from the wreckage by a massive industrial claw and sealed within an automated medical incubation capsule. While inside, a resonance synchronization occurs. Khali reports it, and then Lynn herself speaks and tells him that a spiraling debris field has separated the orbital fleet from the ground forces. Lem accepts Lynn’s plea to join the front lines. After a mysterious suit reconfiguration during a momentary blackout, he emerges to find Iris Novak taking command of the survivors. Activated as a Core army soldier, Lem joins the desperate ground assault on the Lunar Pyramid, the primary enemy stronghold on the moon.

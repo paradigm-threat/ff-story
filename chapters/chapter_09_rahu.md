@@ -1,7 +1,7 @@
 # Chapter 9: Rahu
 
 **Setting:** Lunar surface; advance toward the moon base; debris field; strike team formation
-**Timeline:** Year Before Time (202X, Late); Day 0 AT (Cataclysm Day)
+**Timeline:** Year Before Time (2030X, Late); Day 0 AT (Cataclysm Day)
 
 ## Synopsis
 Assigned a Core hovercraft, Lem pilots his own craft in the lunar formation while the other crews fight. Alongside a silent, professional strike team, he advances toward the geometric enigma of the Moon Base. The initial cold precision of the march is shattered as they reach the ridge overlooking the exposed plains. Standing atop a mountain peak like a vengeful deity, Rahu unleashes an unlimited barrage from a massive plasma array, turning the open ground into a lethal kill zone. With no cover and the orbital fleet unable to provide support, the ground forces are pinned under a terrifying rain of fire. The chapter concludes with the clinical destruction of a lead pilot, setting the stage for the grim necessity of state-sanctioned sacrifice.

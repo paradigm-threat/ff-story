@@ -1,7 +1,7 @@
 # Chapter 14: Reset
 
 **Setting:** Cradle Prime, the pyramid anchored inside the lunar shell (Central Nexus)
-**Timeline:** Year Before Time (202X, Late); Day 0 AT (Cataclysm Day)
+**Timeline:** Year Before Time (2030X, Late); Day 0 AT (Cataclysm Day)
 
 [Scene artwork · The Hollow Moon breaks open while Earth remains intact](../media/settings/after-time/moon/hollow-moon-fracture.png)
 
@@ -27,6 +27,8 @@ Rahu lies neutralized in a stasis field as the Lem-Lynn hybrid separates. Despit
 **POV: Lem**
 
 ***
+**Scene continuity:** The intact Moon burns like a second sun before the shell fractures. Plasma tendrils loop from the rim as heat reaches the ground. A civilian cutaway or teaser insert can show a modern display still lit after it loses its feed. In Lem’s chapter, keep any knowledge of this failure within what he can see or what the lunar team reports.
+
 ## Edition Differences
 
 The draft calls Rahu the Wood Vessel. In the current plan Rahu is the Fire Vessel and Lem is the Wood Vessel.

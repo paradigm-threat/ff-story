@@ -30,7 +30,7 @@ Unlike the other Vessels who remained under Core maintenance, Rahu learned to by
 - **The Hidden Rebellion:** From exile he repeatedly transmitted warnings about the falsified prophecy and the Core's intentions. Each broadcast that reached Earth during the Decade of Revelation was immediately twisted by Core-aligned media into a treason narrative, cementing his "Prometheus" infamy.
 
 ## Public Narrative (21st Century)
-As the "Moon Ghost" rumors grew impossible to ignore in 202X, the **Technocratic Core** pivoted the narrative.
+As the "Moon Ghost" rumors grew impossible to ignore in 2030X, the **Technocratic Core** pivoted the narrative.
 - **The Human Traitor:** He is publicly framed not as a machine, but as a "normal human" astronaut/traitor who sold out humanity to side with the alien "invaders." Any special powers he demonstrated were dismissed by the media as "alien gifts" granted to a collaborator. 
 - **The Prometheus Myth:** He is nicknamed "Prometheus" by the global media. The term is used with biting cynicism: in this version of the myth, Prometheus did not steal fire for humanity, but "stole the fire of human ingenuity" to give it to the alien invaders.
 - **The Information Blockade:** A 100% media blackout on his real story exists. Even high-ranking military intelligence officers believe the propaganda that Rahu is the mastermind behind the Synodic invasions.

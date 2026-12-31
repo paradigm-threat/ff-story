@@ -2,7 +2,7 @@
 
 
 **Setting:** suburban neighborhoods; Earth
-**Timeline:** 202X (Late), Years before Cataclysm
+**Timeline:** 2030X (Late), Years before Cataclysm
 
 ## Synopsis
 The invasion begins in earnest as the first city falls to the massive monolith machines—an unprecedented global collapse of the democratic grid. Facing an unstoppable existential threat, the world’s governments reluctantly begin a slow process of unification, merging into a single global military force; a do-or-die' response that the Core facilitates to consolidate global command.

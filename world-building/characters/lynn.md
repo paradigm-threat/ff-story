@@ -32,7 +32,7 @@ While Lynn is fundamentally kind-hearted, her commitment to ending the permanent
 
 ## The Roles Through Time
 
-### 1. The Divine Ambassador (Pre-202X) / The Activation Agent
+### 1. The Divine Ambassador (Pre-2030X) / The Activation Agent
 Before the Cataclysm, the Core used her as a psychological tool. She and Rahu acted as "ambassadors" to the global elite. To those few who met her, she appeared as a magical goddess—serene, compassionate, and seemingly dedicated to humanity's salvation.
 
 When the Cataclysm became imminent, the Core dispatched Lynn to extract the **Wood Vessel (Lem)** from his suburban "reset" life. At this time, Lynn appeared as a woman in her 40s or 50s—significantly older than Lem, who had been reset to early childhood and appeared as an adolescent. She was the one who revealed the truth to him: that his human memories were a fiction and that he was the only Wood Vessel in existence. She used her authority to override the military and eventually utilized her Aetheric contact to forcibly activate Lem, installing the remote compulsion protocol that drafted him into the lunar mission. 

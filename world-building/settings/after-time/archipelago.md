@@ -7,9 +7,15 @@ After the slab carrying Cradle Prime broke free, the Core directed Synodic crews
 - **High-altitude dwell:** The engines hold the slabs in the upper atmosphere.
 - **Mobility:** The anti-gravity engines allow the Core to move the islands to-fro, up and down, across any global coordinate.
 
+## Lem sees the reconstruction
+
+In Year 15 AT, Lem's transport emerges above the cloud deck on its way to Ark Prime. He first sees a round outline where he remembers a break. Metal and mineral composite close much of the missing shell around old lunar rock. Separate islands hover in the foreground, each held on its own lift engines.
+
+The landing island is Ark Prime. Farther out, the original Cradle Prime slab is seated back in the Moon under the rebuilt shell. The Pyramid stays rooted to that slab, and the restored ring feeds make it possible to charge the capacitor again. See [the reconstruction](moon.md#the-rebuilt-shell-by-year-15-at). [View Lem’s approach to Ark Prime](../../../media/settings/after-time/archipelago/ark-prime-approach-rebuilt-moon.png).
+
 ## The Sky Paradise (0 AT - 15 AT)
 For the first fifteen years of the After Time, the Archipelago served as a "sky paradise" for rescued human populations.
-- **Technological Surrender:** Upon entry, all citizens were required to surrender their "tainted" 202X digital technology. The Core claims these relics were riddled with alien backdoors designed to control or kill human populations.
+- **Technological Surrender:** Upon entry, all citizens were required to surrender their "tainted" 2030X digital technology. The Core claims these relics were riddled with alien backdoors designed to control or kill human populations.
 - **Social Structure:** Small cities formed on the larger islands. The Core allowed citizens to keep their religions and traditions alive in exchange for their gratitude and obedience.
 - **Flight Restrictions:** Movement was extremely limited; citizens were forbidden from visiting the ground without explicit permission, both to protect them from the "wild" ground and to prevent the discovery of relic technology.
 - **The Reclamation Deference:** Between 0 AT and 15 AT, the Core convinced its citizens to defer to its control in the **Reclamation Project**, promising a utopia free from the mistakes of the old world.

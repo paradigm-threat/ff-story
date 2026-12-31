@@ -1,7 +1,7 @@
 # Chapter 16: Fragments
 
 **Setting:** Cradle Prime stasis chamber / Lem’s fragment awareness
-**Timeline:** 202X (Late), Day 0 AT (Cataclysm Day; moments after stasis containment)
+**Timeline:** 2030X (Late), Day 0 AT (Cataclysm Day; moments after stasis containment)
 
 ## Synopsis
 Khali identifies herself while Lem is trapped in Core stasis. She carries what survives of Lynn’s memories and confirms that Lynn planned for the scalar interference. Rahu’s escape remains unexplained. Seeing that the Core can hold Lem indefinitely in his body, she remotely detonates it. Lem reaches the living Wood in the overgrown Earth laboratory immediately.

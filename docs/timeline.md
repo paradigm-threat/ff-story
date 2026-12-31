@@ -5,7 +5,7 @@ For the full, authoritative chronology (including mission-by-mission breakdowns)
 
 ## Calendars
 
-- **After Time (AT):** The objective chronology starts at **Year 0 AT**, the Great Fry in 202X. The Northern Villages count from the same event in their After Death calendar.
+- **After Time (AT):** The objective chronology starts at **Year 0 AT**, the Great Fry in 2030X. The Northern Villages count from the same event in their After Death calendar.
 - **After Pulse (PF):** The calendar used inside Core cities, offset by +1000 years to preserve the Thousand-Year Fallacy (**Year 1015 PF = Year 15 AT** and **Year 1016 PF = Year 16 AT**).
 
 ## Era 1: Before Time (BT) – Foundations
@@ -16,8 +16,10 @@ For the full, authoritative chronology (including mission-by-mission breakdowns)
 
 ## Era 2: Year 0 AT – The Cataclysm
 
+The Great Fry breaks ordinary digital communications. Some powered TVs and computers still display failure messages. In the immediate aftermath, surviving analog stations reach people who recover and power up old receivers.
+
 - A staged \"lunar outpost\" narrative hides the activation of the **Lunar Capacitor**.
-- Monoliths land, Tripods march, and the **Great Fry** erases digital infrastructure as the low, atmosphere-sharing Moon fractures. Northern Africa and neighboring parts of Eurasia suffer extensive tectonic damage, with exposed shelves and drying basins.
+- Monoliths land, Tripods march, and the **Great Fry** brings down most civilian broadcast and relay services as the low, atmosphere-sharing Moon fractures. Northern Africa and neighboring parts of Eurasia suffer extensive tectonic damage, with exposed shelves and drying basins.
 - Lem is recruited to the lunar strike, the confrontation unfolds inside the buried pyramid, the slab carrying Cradle Prime breaks free of the shell, and his body is shattered into fragments as the Reset aborts.
 - After the first Moon mission, Iris Novak files a report questioning the justification for the strike. A group of Gorgons preserves a complete analog copy.
 
@@ -25,7 +27,7 @@ For the full, authoritative chronology (including mission-by-mission breakdowns)
 
 - **Years 1–5 AT:** Survivors endure famine and technological collapse. The Core harnesses lunar fragments as floating islands and consolidates its account of the Great Fry.
 - **5–14 AT:** Life rebounds; the Core quietly rebuilds from shielded archives and the Lunar Pyramid.
-- **Year 0 through Year 15 AT:** Khali detonates Lem at Cradle Prime. Living Wood restores him immediately at the abandoned Earth lab. He and Khali help build the Ember Basin refuge, and he takes Gorgon form. In Year 15 Rahu strikes the staring Gorgon and reads his Moon memories after he reforms. Cassia receives Lem aboard Ark Prime.
+- **Year 0 through Year 15 AT:** Khali detonates Lem at Cradle Prime. Living Wood restores him immediately at the abandoned Earth lab. He and Khali help build the Ember Basin refuge, and he takes Gorgon form. In Year 15 Rahu strikes the staring Gorgon and reads his Moon memories after he reforms. On his way to Ark Prime, Lem rises above the clouds and sees that fifteen years of Core work have rounded out the broken Moon with metal and composite. Cradle Prime’s slab is back in the shell. Cassia receives him aboard Ark Prime.
 
 - An anonymous founder establishes the White Forest refuge around the Moon Cataclysm, hides their identity to protect the community, and gives it a founding story built on the thousand-year account. Myrr grows up believing it. He remembers the evacuation and being taught the forest’s ways by someone of his faith, but does not connect that flight to the Moon Cataclysm. Lem’s memories later expose a discrepancy to him personally. The Voidsmen as a community still hold the inherited account. When the Core destroys the Forest, most survivors escape into a hidden refuge and Myrr leads the group that stays in the North.
 

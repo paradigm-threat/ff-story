@@ -1,7 +1,7 @@
 # Chapter 15: Abortion
 
 **Setting:** Pyramid interior (Central Nexus)
-**Timeline:** 202X (Late), Day 0 AT (Cataclysm Day)
+**Timeline:** 2030X (Late), Day 0 AT (Cataclysm Day)
 
 [Scene artwork · Cradle Prime breaks free above Earth](../media/settings/after-time/moon/moon1.png)
 

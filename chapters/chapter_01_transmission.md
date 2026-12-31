@@ -2,7 +2,7 @@
 
 
 **Setting:** Lem's suburban home; Earth
-**Timeline:** 202X (Early), Years before Cataclysm
+**Timeline:** 2030X (Early), Years before Cataclysm
 
 ## Synopsis
 Lem begins his record by detailing the nature of his memories—an analog stream beginning before his birth. He recalls a childhood of institutional routine and unexplained relocations, while still believing he is an ordinary human child. Lynn’s later recruitment exposes what the Core kept from him. He then describes the discovery of the Lunar Base through amateur signal leaks, an unprecedented global event that split the world and set the stage for the Core's takeover.

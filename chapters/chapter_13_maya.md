@@ -1,7 +1,7 @@
 # Chapter 13: Maya
 
 **Setting:** Pyramid interior (Central Nexus)
-**Timeline:** Year Before Time (202X, Late); Day 0 AT (Cataclysm Day)
+**Timeline:** Year Before Time (2030X, Late); Day 0 AT (Cataclysm Day)
 
 ## Synopsis
 Lynn joins with Lem in the Lunar Pyramid. The merged form brings Wood and Water together against Rahu’s Fire and defeats him. Lem experiences the fight from inside the merger. Lynn separates from him before she moves to initiate the reset.

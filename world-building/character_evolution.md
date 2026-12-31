@@ -3,27 +3,27 @@
 ## The Five Original Vessels
 
 1.  **Lem (Wood Vessel)**
-    *   **202X:** Appears as a hyper-observant suburban adolescent.
+    *   **2030X:** Appears as a hyper-observant suburban adolescent.
     *   **After Time:** Evolves through multiple reincarnations, eventually inhabiting a **Gorgon** body—a massive metallic head with numerous whipping arms and a green-glowing central sensor.
 
 2.  **Lynn / Maya / Maya (Water Vessel)**
-    *   **202X:** Presented as "Maya," a serene goddess in her late 40s or 50s with a shimmering water-like aura.
+    *   **2030X:** Presented as "Maya," a serene goddess in her late 40s or 50s with a shimmering water-like aura.
     *   **After Time:** Maya appears as a silent Witch of flickering metal and aetheric pulses. She triggers Rahu’s detonation with the Novak Debrief at Ait-Aman and senses the capsule restoring him aboard Ark Prime. She forms aboard from Gorgon remains, interrupts his restoration, and directs the surviving Gorgons to disable lift.
 
 3.  **Rahu (Fire Vessel)**
-    *   **1971/202X:** An astronaut with an intense fire-aura, appearing in his physical prime due to frozen growth coding.
+    *   **1971/2030X:** An astronaut with an intense fire-aura, appearing in his physical prime due to frozen growth coding.
     *   **After Time:** Rebuilt by the Core with a clinical, ultra-efficient physical form, his once-wild fire-nature constrained by Archivist hardware.
     *   **The End:** At Ait-Aman he recognizes Lynn and hesitates with his sword raised. Maya transmits the Novak Debrief, which triggers the Core enforcement that detonates his ground body. The Core’s Ark capsule starts to restore him, and Maya aborts that attempt. He next appears fully restored and memory-wiped at the Lunar Pyramid. That iteration is not destroyed. In Chapter 61, contact with the administrative record stuns him: it contains the remote detonation Anton Drexler's crew had cut out of every restored memory. Survival after the stun is undecided.
 
 4.  **Ajax (Earth Vessel)**
-    *   **202X:** A massive, domineering military commander known as "General Ajax," pushing the limits of human proportions.
+    *   **2030X:** A massive, domineering military commander known as "General Ajax," pushing the limits of human proportions.
     *   **After Time:** Blackened by ash and scarred during the Cataclysm, later rebuilt into a stoic, immovable human-android hybrid serving the Archivist vanguard.
     *   **The End:** Ajax returns to Core service after the Swarm destroys his surface body. He holds the inner line at Cradle Prime. His response after the Broadcast remains open.
 
 ## Key Human Personnel
 
 *   **Dr. Elowen Vane:** The lead scientist who applied Wuxing causality to create the Vessels. 
-    *   **202X:** Clinical and aging, her appearance reflects the burden of her creation.
+    *   **2030X:** Clinical and aging, her appearance reflects the burden of her creation.
     *   **After Time:** After her biological death, Elowen takes Gorgon form and becomes the guardian of the Lunar Pyramid. The date and cause of her biological death remain open. In Year 16 AT, she dies decrypting the Glass Locket. Rahu sends the Broadcast.
 
 *   **Vector (Metal):** Elowen’s fifth original Vessel becomes the Core’s principal Metal soldier. One soul directs multiple matching frames. His example gives Cassia a reason to ask whether the other elements can do the same.

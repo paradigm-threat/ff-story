@@ -12,6 +12,16 @@ The [war assessment](war-assessment.md) groups machines by who uses them and map
 
 [Synodic fabrication, birth, and return](facts.md#synodic-fabrication-birth-and-return) defines the difference between building a Metal body, growing new Wood life, and Lem returning in a new body.
 
+## Civilian communications during the Great Fry
+
+Before the Great Fry in 2030X, households use thin flat-panel televisions, laptops, desktop computers and mobile devices. Connected broadcasts and alerts are routine.
+
+During the Fry, broadcasts fail in different ways. Some flat panels still have power and display `NO SIGNAL`. Computer feeds show a warning such as `BROADCAST UNAVAILABLE` or an opaque diagnostic that tells the people watching little about what happened. Where power fails, the screen goes black. Local conditions determine which devices survive and which services disappear first.
+
+Old analog receivers return as salvage. Survivors pull dusty sets from garages, storage boxes or workshops, find a working battery or other local power, and raise an aerial. An intact radio can tune a compatible analog transmission without the digital network. Local warnings, survivor calls and scattered reports are intermittent. A working set can sit in silence when no transmitter is on its band or in range. These are early After Time communications. [Rahu’s Broadcast](../chapters/chapter_61_end_transmission.md) comes in Year 16 AT.
+
+For art, show 2030X devices failing through frozen interfaces, warning icons or black panels. Use physical dials and static for the recovered analog sets. A room lit by a salvaged radio can still contain a dead modern TV or phone.
+
 ## The Cable Trail
 Massive physical conduits that stretch across continents.
 - **Wireless Failure:** The shattering of the Moon and the subsequent magnetic shifts made reliable long-range wireless communication impossible. 
@@ -82,7 +92,7 @@ A White Forest tripod moves like a three-legged stool being tipped sideways. It 
 ## Pure Synodic Systems
 - **Aether-OS:** The Core's proprietary operating system designed to run on pure Synodic hardware. It is marketed as "Decontaminated" and immune to the backdoors supposedly left by aliens in all pre-AT digital technology.
 - **Mineral Synthesis:** The Core utilizes high-energy Synodic reactors to mass-produce high-purity gold, silver, and diamonds. These are not mined but "grown" or transmutated at a molecular level. This technology allows the Core to flood the recreational market in Megacities, ensuring that jewelry remains a tool for social vanity rather than a viable alternative currency.
-- **Digital Taint:** The Core's term for the backdoors and exploits they claim were embedded in all 202X technology by the "aliens" (Maya) during the millennium-long occupation that began in Year 0. This narrative justifies the Core's total monopoly on information and the prohibition of relic technology.
+- **Digital Taint:** The Core's term for the backdoors and exploits they claim were embedded in all 2030X technology by the "aliens" (Maya) during the millennium-long occupation that began in Year 0. This narrative justifies the Core's total monopoly on information and the prohibition of relic technology.
 - **Synodic Service (Gorgon Labor):** The programmed use of **Gorgons** for large-scale construction, food synthesis, and infrastructure maintenance. In the mega-cities, this labor is presented as a gift the Core provides to humanity by taming the once-wild machines of the Occupation.
 
 ## Archipelago Technology
