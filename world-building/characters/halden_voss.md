@@ -1,5 +1,7 @@
 # Character Profile: Dr. Halden Voss
 
+![Halden Voss in a pale lab coat and communications headset behind a glass workstation](../../media/characters/halden_voss/canon-portrait.png)
+
 <!-- Halden witnesses the crisis aboard Ark Prime and recounts it to Ku after his capture. The crash stays in her ground viewpoint. -->
 
 **Role:** Mid-level Core systems / predictive-stability scientist

@@ -1,5 +1,7 @@
 # Character Profile: Commander Novak (Iris Novak)
 
+![Iris Novak in a dark command uniform with her hair pulled back](../../media/characters/iris_novak/canon-portrait.jpg)
+
 **Status:** On the page during the first Moon mission and its immediate aftermath (Year 0 AT)
 **Role:** Senior Technocratic Core scientist; chief science officer and military liaison
 **Reporting Structure:** Directly to Lynn and General Ajax (Pre-Cataclysm)

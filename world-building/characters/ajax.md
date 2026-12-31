@@ -1,5 +1,7 @@
 # Character Profile: The Earth Vessel (General Ajax / Ajax)
 
+![Ajax in heavy stone-colored armor with an Earth insignia](../../media/characters/ajax/canon-portrait.jpg)
+
 **Status:** Core commander. Restored after the Swarm destroys his body and again after Ark Prime destroys his lunar surface body.
 **Elemental Alignment:** Earth (Tu)
 **Public Alias:** General Ajax (The "Unyielding Shield")

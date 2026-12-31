@@ -3,6 +3,8 @@
 **Setting:** Crashed Ark Prime (forest tech-mountain)
 **Timeline:** Year 1016 (Year 16 AT - The Surface Climax)
 
+![Ku and Lem examine a cracked, empty restoration capsule in the wreck of Ark Prime.](../media/settings/after-time/archipelago/ark-prime-empty-chamber.png)
+
 ## Synopsis
 <!-- Ku and Lem examine the wreck after hearing Halden’s account. The chamber contains no evidence that resolves Rahu’s fate. -->
 Following the blackout, Ku and Lem enter the wreck of **Ark Prime**. In the ruined restoration chamber they find traces of Maya and the damaged capsule. There is no trace that establishes Rahu’s fate after Maya aborted the restoration. Myrr identifies surviving Core lift reactors. Finding only traces of Maya, Lem leaves the group and goes into exile again. Khali stays with him.

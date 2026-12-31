@@ -1,5 +1,7 @@
 # Character: Rahu (The Fire Vessel)
 
+![Rahu in charcoal armor with a glowing Fire core inside Cradle Prime](../../media/characters/rahu/canon-portrait.png)
+
 **Full Designation:** Synanthrope Unit F-01 (Fire)
 **Alias:** Rahu (meaning "Eclipse"), **Prometheus** (Cynical Media Alias)
 **Role:** The Fallen Herald / Framed Antagonist

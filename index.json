@@ -284,7 +284,10 @@
     "writing-strategies.md": {
       "_title": "Writing Strategies & Recommendations"
     },
-    "_count": 29
+    "VISUAL_CANON_AUDIT.md": {
+      "_title": "Visual canon audit"
+    },
+    "_count": 30
   },
   "hooks": {
     "server": {
@@ -330,7 +333,10 @@
           "_lqip": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoLABAABUB8JZACdAELZM0l6gAA+pjtE+ZfmNVe/tPZWb+cQkDGY8Eg/SW275zO0W1sOY0WkgV1ygNUzQZgAAAA"
         },
         "ajax-portrait.prompt.md": {},
-        "_count": 8
+        "canon-portrait.jpg": {
+          "_lqip": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoQAAwABUB8JZACdAC6mIjIAAD8dN/CtB0XmxtLV5gqkZg5JB3GgBxaXg1MzVNCVC1C3NujffJxP92Zarw72kQXy2IAAA=="
+        },
+        "_count": 9
       },
       "anton_drexler": {
         "anton_drexler-landscape.png": {
@@ -345,7 +351,10 @@
           "_lqip": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAAAQAgCdASoQAAkABUB8JYwCdAEf6RVr2DoQAP6mf0/UElqYBSMDIWPa0YpRKHB8Ujq2J51qVko/7gAA"
         },
         "anton_drexler_storyboard.prompt.md": {},
-        "_count": 6
+        "canon-portrait.jpg": {
+          "_lqip": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAACwAQCdASoQAAwABUB8JQBOgCBsUtEgAP7uoWBRBgOzSzYtGbzX6K4QfS+YnmL6UYMAAA=="
+        },
+        "_count": 7
       },
       "arlo": {
         "arlo-high-enclave.png": {
@@ -360,7 +369,10 @@
           "_lqip": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADwAQCdASoQAAgABUB8JQBOgCIckRm1yIAA+3KRi+z3yb3JQJoNA3mvTBshPogKDpFGL0lie1wAAA=="
         },
         "arlo-pillar.prompt.md": {},
-        "_count": 6
+        "canon-portrait.jpg": {
+          "_lqip": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAQAgCdASoQAAwABUB8JYgCdAECpbnxF/yAAPWQiCn9WrJYbTk6zaP+X9m9zbE3wgDRukPY9lo3njZHYMMmGheLQevnAAAA"
+        },
+        "_count": 7
       },
       "azar": {
         "azar-ground-wire.png": {
@@ -371,7 +383,10 @@
           "_lqip": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAACwAQCdASoQAAsABUB8JaACdAB5JiSAAPElDsqUJFzUygVlv84Pmh5nWRAGPdWlhMAykEaxD7yKcKN9VgAAAA=="
         },
         "azar-landscape.prompt.md": {},
-        "_count": 4
+        "canon-portrait.jpg": {
+          "_lqip": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAQAgCdASoQAAwABUB8JbACdAEX5xyocTAAAP6QlXm/VcDlAjx5T1gJWGyftR1LgIoNPEK40lzJNDrwccBcZGSEAuH+8rYAAAA="
+        },
+        "_count": 5
       },
       "cassia_vane": {
         "cassia-awakened.png": {
@@ -382,15 +397,13 @@
           "_lqip": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAACQAQCdASoLABAABUB8JZwAApeQwIAA+ONBQirk8KNlSPTwtMWatcJ8U9ewfQTsArJZVqYC0YtSl2u0nOiOHWZ4A+h6AAAA"
         },
         "cassia-emmisary.prompt.md": {},
-        "cassia_vane-landscape.png": {
-          "_lqip": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAACQAQCdASoQAAsABUB8JZwAAvtaLEAA/MwnhD3OGUSQrQGHCdmbbvsOSPXVw+XVrK4hatFN04USnjKh9o5PhAAA"
+        "canon-portrait.png": {
+          "_lqip": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoQAAsABUB8JZQAArAr607TgAD+ckAIGTfGAM6SEtpXH59ZIK9DnI7WCRBEmqvSBDR9rzabKnSpoGgDhiKUgAAA"
         },
-        "cassia_vane-landscape.prompt.md": {},
-        "cassia_vane_landscape2.png": {
-          "_lqip": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoQAAsABUB8JZwAAxZLpPCvsAAA/NEixOCMeBwEcqXwWREFV89KJ1pvbmDesAASGhtMIp9Tjwcy8SrV3oQAAA=="
+        "canon-portrait.prompt.md": {
+          "_title": "Cassia Vane portrait"
         },
-        "cassia_vane_landscape2.prompt.md": {},
-        "_count": 8
+        "_count": 6
       },
       "elowen": {
         "elowen-diurnal-cycle.png": {
@@ -405,10 +418,6 @@
           "_lqip": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAQCdASoQAAsABUB8JZACdAC7gJik0AD8eMeMmvXh695dflhw5gAJirabivoPjK1j1+AA"
         },
         "elowen-five-animals.prompt.md": {},
-        "elowen-landscape.png": {
-          "_lqip": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACQAQCdASoQAAsABUB8JQBWAB1sV0AA/nK7LMYme3Ro78SM/uMS+g92gRrQOCiYL3+kItlp62gQhad0JGW9ZyloowAAAA=="
-        },
-        "elowen-landscape.prompt.md": {},
         "elowen-ming-nayin.png": {
           "_lqip": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADwAQCdASoQAAsABUB8JZACdAC4Zz2mEsAA/pE2DR7P8x9QDlae42mIbMgkp3ZNHtnE2kQ64EqwAA=="
         },
@@ -425,15 +434,14 @@
           "_lqip": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADQAQCdASoQAAsABUB8JYgCdADpzEcwAAD+l8vys3MBh3vYOP5litnJ+sesneIAAAA="
         },
         "elowen-wuxing-music.prompt.md": {},
-        "elowen_storyboard.png": {
-          "_lqip": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAACwAQCdASoQAAsABUB8JYgC7ADv2HkAAP66b6820l4hONtkhfT1zzDS2EDhOBTHfHocLmHlfLR+VR8AAAA="
-        },
-        "elowen_storyboard.prompt.md": {},
         "elowen_storyboard_gorgon.png": {
           "_lqip": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAQCdASoQAAkABUB8JQBOgBuKhTDngAD+6/j81ZPQySLtUO/xOb1pYDoHzTqyU4nlzAAA"
         },
         "elowen_storyboard_gorgon.prompt.md": {},
-        "_count": 20
+        "canon-portrait.jpg": {
+          "_lqip": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoQAAwABUB8JZQAAbmD4lokAAD+5MQowXlHyl4pjppo1M0qNmiV6mR/7DLYJ+gikNBBQUCovgKQ0pLpsN1gAA=="
+        },
+        "_count": 17
       },
       "iris_novak": {
         "iris_novak-abortion.png": {
@@ -452,7 +460,10 @@
           "_lqip": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAAAQAgCdASoQAAsABUB8JYwC7AELjbMSwmUAAP7Q6RfpZ6qJyJVGc1T5bVaDkMR/HVVV7H6kd0DU0iXKxgAAAA=="
         },
         "iris_novak-reset.prompt.md": {},
-        "_count": 8
+        "canon-portrait.jpg": {
+          "_lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAQAgCdASoQAAwABUB8JZQC7ADJgKOj+/7AAP5IaCvPjW97Ts3teEBAhVIB6So6t5tpQXHo3nZGw9avXxc5iU7e4u/sSuRQ5Pt9dPlRmAA="
+        },
+        "_count": 9
       },
       "kiran": {
         "kiran-ashwood.png": {
@@ -475,7 +486,13 @@
           "_lqip": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAABwAQCdASoQAAsABUB8JZQAAK7eAAD+RzmLr5rDzROPu1j3rB9ucoRFwaO6DCTkLi9gYoeWLnHh0y07VtgAAA=="
         },
         "kiran-parley.prompt.md": {},
-        "_count": 10
+        "canon-portrait.png": {
+          "_lqip": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADQAQCdASoQAAsABUB8JZwAAiG7npnw0AD+0NmwdUxpHuTYvegXvzJbZJL90asNbSlPI8nFtQvDAAAA"
+        },
+        "canon-portrait.prompt.md": {
+          "_title": "Kiran portrait"
+        },
+        "_count": 12
       },
       "ku": {
         "ku-landscape.png": {
@@ -494,7 +511,10 @@
           "_lqip": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADwAQCdASoLABAABUB8JYwCdADdR5RIgAAA/tarBSUFDw4agnKBu5X27pkhe5vUxTHVJB+tgAA="
         },
         "ku-portrait.prompt.md": {},
-        "_count": 8
+        "canon-portrait.jpg": {
+          "_lqip": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoQAAwABUB8JYwCdAECuJVMXoAA/tcVvZ8cy1vevsu57+h8TwEOySg8JnCNbfCJkr68+FxxBlMtm6VQAAA="
+        },
+        "_count": 9
       },
       "lem": {
         "lem-landscape-variant.png": {
@@ -509,7 +529,10 @@
           "_lqip": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAQAgCdASoQAAsABUB8JZACdAEVS5j372RAAP6PhLhcSlhqvTCErO9fI5UVwCQTYmQKbXWCdSrvNKsMu0WkawHUUT8AAA=="
         },
         "lem-landscape.prompt.md": {},
-        "_count": 6
+        "canon-portrait.jpg": {
+          "_lqip": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACQAQCdASoQAAwABUB8JZACdABMYAAA/rCoUdTUBh0bLYVG+SZ6bOfunODvOrNk4ocrS0MlEIbOTtTV5RB9Ga5N2BgAAA=="
+        },
+        "_count": 7
       },
       "lynn": {
         "lynn-blackout.png": {
@@ -524,10 +547,6 @@
           "_lqip": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADQAQCdASoQAAsABUB8JZwAAn/l1Q3LAAD+YBY/AtZJ4hqPwFa5u8CG7BE5yblNLJzrKZky1uflUncIAAA="
         },
         "lynn-landscape.prompt.md": {},
-        "lynn-landscape2.png": {
-          "_lqip": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAACwAQCdASoQAAsABUB8JZwAAm2DF5kAAPx3JFndlOfscYU5MffcnQ0BCD0RejBtcfTXlpd4gtFoe49TnK8HCoAA"
-        },
-        "lynn-landscape2.prompt.md": {},
         "lynn-nexus.png": {
           "_lqip": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAACwAQCdASoQAAsABUB8JYgCw7CpXwYAAP7p8+/90sEc6ESab503g12+E0fkHYIXS8/uIC0xNSLTAAAA"
         },
@@ -540,11 +559,13 @@
           "_lqip": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAACwAQCdASoQAAsABUB8JYgCdADy8HEAAP7sRCH1InuOAq183XxQXGvGortM/GDSMKe4mPYiukT5lChDQToAAA=="
         },
         "lynn-zenith.prompt.md": {},
-        "lynn-zero.png": {
-          "_lqip": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAAAQAgCdASoQAAsABUB8JagCdAEO6uv1su8wAP7R223t2f07IQiDmHioKs1OTXTgRPWptue92AJFT2ZckbajUwAA"
+        "canon-portrait.png": {
+          "_lqip": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADwAQCdASoQAAsABUB8JZQC7ADG409ltqAA/tp27E4WfDwpdyy+KdoJuTbqFqBYqQ7d1a6QAAA="
         },
-        "lynn-zero.prompt.md": {},
-        "_count": 16
+        "canon-portrait.prompt.md": {
+          "_title": "Lynn portrait"
+        },
+        "_count": 14
       },
       "myrr": {
         "myrr-landscape-blonde.png": {
@@ -559,7 +580,10 @@
           "_lqip": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADwAQCdASoLABAABUB8JYgCdADdic1kjEAA/KWaZGyXWdp78P/4IMrDrz2gsbXrpZfvXY02EYZAwPQA"
         },
         "myrr-portrait.prompt.md": {},
-        "_count": 6
+        "canon-portrait.jpg": {
+          "_lqip": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADQAQCdASoQAAwABUB8JaACdAC3qfR3gAD9doOeZoyDGJFQK3YIAYt0KXmVs618fK0U+DPgmNZhD8AA"
+        },
+        "_count": 7
       },
       "rahu": {
         "rahu-colonization.png": {
@@ -574,35 +598,21 @@
           "_lqip": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAACwAQCdASoQAAkABUB8JZgCdADBTjSAAP7sjRuRjUehYxayyWS34KWZ41rrMyh/GYAAAA=="
         },
         "rahu-fire-city-encounter.prompt.md": {},
-        "rahu-landscape.png": {
-          "_lqip": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAACwAQCdASoQAAsABUB8JbACdAEVT8gAAP7Q73fI8GqEj3s7iAV449OIvgJEAw5Jo4Agz9ci1ngTFIwuyOZ3FAAA"
-        },
-        "rahu-landscape.prompt.md": {},
-        "rahu-landscape2.png": {
-          "_lqip": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoQAAsABUB8JagCdAEfnS9o2tegAP7kXY8DdvhOTaUdwvznQYwUedw4D0tRb/Lsmg7WROnprOQXSld5xtis+GtEha7wlpvuDAAAAA=="
-        },
-        "rahu-landscape2.prompt.md": {},
-        "rahu-landscape3.png": {
-          "_lqip": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAACwAQCdASoQAAsABUB8JQBOgCP5NXgAAP7kXY8DODldSWkpF7iNuHOCR5fbGj+IvyYLUonWz3m8SRyABgAAAA=="
-        },
-        "rahu-landscape3.prompt.md": {},
-        "rahu-landscape4.png": {
-          "_lqip": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAQAgCdASoQAAsABUB8JYgCdAEfU8nzvERgAP7sTawiG41CpAo2EC+6pqL76yGEOntnqAAr2rcQCT5DftpKQ9IAAAA="
-        },
-        "rahu-landscape4.prompt.md": {},
         "rahu-nexus.png": {
           "_lqip": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoLABAABUB8JYwCdAEU996xGAAA/t2CojQRDZ5Br+Huvz+p0NRJQ5lBQ3ZQK5E3Al7DtVFb23yD5TrxbwAAAA=="
         },
         "rahu-nexus.prompt.md": {},
-        "rahu-sacrifice.png": {
-          "_lqip": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACwAQCdASoLABAABUB8JZQAAsZ5bRwAAP7Qpbui4c5NHIbc/aZMdI9MlEgIyAwanQkORAejWAYkgD5ey+L6azBkrYAAAA=="
-        },
-        "rahu-sacrifice.prompt.md": {},
         "rahus-blade.png": {
           "_lqip": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoQAAsABUB8JbACdAC9V7dBgADeKrhfdPkPJvPK6zqn3WffExwuOj8IoEyjBALRkPk5cTwsleqjscnLblF1NqAA"
         },
         "rahus-blade.prompt.md": {},
-        "_count": 20
+        "canon-portrait.png": {
+          "_lqip": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAAAQAgCdASoQAAsABUB8JZQCdAELW9H6VCgAAP7r44VvDAEsY3PE9D1WJPl1xbX70HmAAA=="
+        },
+        "canon-portrait.prompt.md": {
+          "_title": "Rahu portrait"
+        },
+        "_count": 12
       },
       "vector": {
         "vector-purge.png": {
@@ -621,9 +631,21 @@
           "_lqip": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoQAAsABUB8JbACdAEWwIy3gAD+qqYEtNNXMhOSZcba8oIlwjbW2NEvb6GT/WKkvjp4o4G1Dwx2NmQo9ch34yAA"
         },
         "vector-wide2.prompt.md": {},
-        "_count": 8
+        "canon-portrait.jpg": {
+          "_lqip": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAAAQAgCdASoQAAwABUB8JQBOgCPg9J9cxyZAAP7qImuZD53ercz1weJJDCyZRsbRNVt0wdBs8tVpfZ6axv/wAA=="
+        },
+        "_count": 9
       },
-      "_count": 134
+      "halden_voss": {
+        "canon-portrait.png": {
+          "_lqip": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAADwAQCdASoQAAsABUB8JYwAAn/7tdvICTgA/uv/TK+GZ39l5Aozc6RyJ6UMvAAA"
+        },
+        "canon-portrait.prompt.md": {
+          "_title": "Halden Voss portrait"
+        },
+        "_count": 2
+      },
+      "_count": 132
     },
     "entities": {
       "gorgons": {
@@ -739,7 +761,13 @@
             "_lqip": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADQAQCdASoQAAkABUB8JZQCsAEDqBbKpAD7knjrF4aE7jv/z20CutyuPQlMTI92OyAwAA=="
           },
           "ark-prime-fall.prompt.md": {},
-          "_count": 8
+          "ark-prime-empty-chamber.png": {
+            "_lqip": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAACwAQCdASoQAAkABUB8JZQCw7CZAE/QAP6Byy/bT0TLotxvEpOxlB7GuzTezCUnB8dSlt8Yx+qvWAAA"
+          },
+          "ark-prime-empty-chamber.prompt.md": {
+            "_title": "The empty restoration chamber"
+          },
+          "_count": 10
         },
         "fire_city": {
           "dead_zone.png": {
@@ -949,18 +977,17 @@
           "white_forest3.prompt.md": {},
           "_count": 15
         },
-        "_count": 93,
         "earth-ruin": {
           "lem-earth-ruin.png": {
             "_lqip": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAABwAQCdASoQAAkABUB8JQBOgAq+QAD6DimJIVLUGPvsYJOdhjUYnwk/88h7e/HppSAAAA=="
           },
           "lem-earth-ruin.prompt.md": {},
           "_count": 2
-        }
+        },
+        "_count": 95
       },
-      "_count": 93
+      "_count": 95
     },
-    "_count": 308,
     "machines": {
       "established": {
         "aetheric-wasp.png": {
@@ -1089,7 +1116,8 @@
         "_count": 10
       },
       "_count": 40
-    }
+    },
+    "_count": 308
   },
   "public-reference": {
     "faq.json": {},
@@ -1267,5 +1295,5 @@
     },
     "_count": 48
   },
-  "_count": 460
+  "_count": 461
 }

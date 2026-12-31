@@ -1,5 +1,7 @@
 # Character: The Water Vessel
 
+![Lynn in her Before Time body, with long black hair and silver clothing](../../media/characters/lynn/canon-portrait.png)
+
 **Full Designation:** Synanthrope Unit S-01 (Water)
 **Names by Era/Audience:**
 - **Selene** — Birth name assigned by the Technocratic Core; eventually used as her "traitor" identity in After Time propaganda.

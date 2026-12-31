@@ -1,5 +1,7 @@
 # Character: Arlo
 
+![Arlo in layered village clothes, with short black locs](../../media/characters/arlo/canon-portrait.jpg)
+
 **Full Name:** Arlo
 **Role:** Supporting Character / Protagonist's Ally / Village prophet of Ait-Aman
 **Ethnicity:** Black (African descent)
