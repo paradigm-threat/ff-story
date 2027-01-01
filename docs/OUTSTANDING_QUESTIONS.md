@@ -119,6 +119,7 @@ These resolutions come from the canonical project notes and are treated as offic
 | 27, 32, 36 | Choose consistent terminology for remote detonation. Clarify whose record is shown where the point of view changes. |
 | 34–39 | Confirm whether Northern Sector describes a local part of the Silver Bight, and retain the geographic distinction from Ait-Aman. |
 | 40–45 | Leave the operation names open. Decide Lem’s limited objective and the moment his choice diverges from Myrr’s escalation. |
+| [47](../chapters/chapter_47_parley.md) | Describe the delegation’s arrival at Ait-Aman. Decide what Ku can make out of their craft and the people who land from her position. |
 | 55, 59 | Ajax dies and is restored. The agent and mechanism of his restoration are open. |
 | 57–58 | Develop the lunar mission discussion, Lem’s immediate reason to go, and the operation’s name. |
 | 61–62 | Choose how Lem visibly yields after taking Elowen’s fragment. Finish the battle choreography and dialogue. The status logs cover the sequence, and 13+ scene prose is pending. |

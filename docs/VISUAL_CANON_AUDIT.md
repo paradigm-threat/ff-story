@@ -4,6 +4,12 @@ The review starts from story `4acfa6d`, website `a052432` and teaser `ff80650`. 
 
 The first pass inspected contact sheets for 153 story images, 14 additional site images and 44 stills in the published teaser cut. Selected portraits, title-bearing sheets and finale scenes were reviewed at larger sizes. Fine print in retained legacy maps and boards needs its own close reading before any is promoted to a definitive lore reference. The [war art review](../world-building/machines/art-review.md) records the outstanding design decisions for concepts.
 
+## Artwork replacement checks
+
+1. For each image, record its source path, where it appears, the chapter or profile that establishes the design, and the decision to keep, recrop, replace, or retire it. Include story Markdown, public cards and galleries, the home slideshow, the artwork build inputs, and any teaser shot lists that use it.
+2. Use one accepted source per image with the site's existing WebP build for its renditions. Check the subject, era, outfit, caption, and alt text. Inspect public card crops on desktop and mobile.
+3. Before retiring an active source, resolve every current reference and check whether the pinned teaser still uses it. Review still replacements and moving inserts in both completed cuts. Update the site pin after both cuts, captions, and transcript are verified.
+
 ## Character portraits
 
 Each named story profile embeds the same portrait used on the public card. Crops isolate one figure from existing work. The original boards remain available where their settings and captions still fit.
@@ -41,11 +47,11 @@ Khali has a website card and speaks through Lem’s Aether-Drive. The story cont
 | Site `public/media/teaser/hero_disintegrating_moon.png`, home and media | Consolidate the site's copy at the story path [Hollow Moon fracture](../media/settings/after-time/moon/hollow-moon-fracture.png). Confirmed identical decoded pixels. |
 | Current Great Fry, northern villages and Cradle Prime sequences | Keep the intact, glowing Moon before the fracture. The [separate fracture](../world-building/settings/after-time/moon.md) leaves a rock slab attached to the pyramid. The [finale set](../world-building/machines/art-review.md#battle-images-to-review-in-order) preserves the moving Wood shields, gap through the concealed entrance, Lem held in stasis and Elowen's handoff. |
 
-## Teaser follow-up release
+## Teaser 5.1.0 review
 
-Schedule a distinct teaser release after the portrait and site changes merge. The [5.1.0 shot list](https://gitlab.com/clevertree/ff-teaser/-/blob/ff8065099c8037f44b9a7c3e08b56c65dec554ff/teaser-cut-v5-harbor.json) remains the published edit. Keep its source paths and the site’s 5.1.0 manifest until both replacement renders and associated files are ready.
+The table records the audit of the [5.1.0 shot list](https://gitlab.com/clevertree/ff-teaser/-/blob/ff8065099c8037f44b9a7c3e08b56c65dec554ff/teaser-cut-v5-harbor.json). The website now pins the [5.5.0 release package](https://gitlab.com/clevertree/ff-teaser/-/tree/3ad6b68a487fa50cbc7e09e354ebec8bc0530412). For future edits, start with the [5.5.0 shot list](https://gitlab.com/clevertree/ff-teaser/-/blob/d85193c480bb70255576a8ecd1c19811c822b8d1/teaser-cut-v5-harbor.json) and its [editorial locks](https://gitlab.com/clevertree/ff-teaser/-/blob/d85193c480bb70255576a8ecd1c19811c822b8d1/EDITORIAL_LOCKS.md).
 
-| Time | Current source | Decision for the next cut |
+| Time | Source in 5.1.0 | Original review decision |
 | --- | --- | --- |
 | 0:03.80 | `00_intro/01_the_moon/hero_1_the_moon.webp` | Keep the Earth-facing ring view. Check the portrait crop retains the ring and the atmospheric cues. |
 | 0:19.02, 0:33.88, 0:55.90, 1:08.80 | `01_verse_1/01_moon_eruption/hero_1_moon_eruption_{3,2,4}.png`, `01_verse_1/05_moon_detail_variation/hero_5_moon_explosion.png` | Keep the white-hot, intact Moon and the second-sun effect in the first refrain. Check the coupling axis in the views with an exposed beam and preserve the round rim in the portrait crop. The older filenames do not describe the published action. |
@@ -56,4 +62,4 @@ Schedule a distinct teaser release after the portrait and site changes merge. Th
 | 3:46.90 | `06_verse_3/06_metal_vessel_incubation/hero_6_incubating_cube_2.png` | Describe the figure as a Vessel in a Core chamber, without identifying it as a specific restoration event. |
 | 4:45.78 | `08_outro/02_metal_vessels_vanguard/hero_2_witch_humanoids_2.png` | Swap the three indistinct silhouettes for [Vector’s factory scene](../media/characters/vector/vector-wide.png), or a tight field shot with a small group of matching bodies. Change the description to one Metal Vessel directing a squad of its own bodies. |
 
-The other stills showed no clear conflict at contact-sheet scale. The three moving inserts at **3:13.57**, **4:10.42** and **4:19.08** were checked against their shot descriptions only. Independently inspect those inserts in the next cut. Review captions, descriptive transcript and scene timing, and check widescreen and full-bleed portrait playback before changing the website’s release pin.
+The other stills showed no clear conflict at contact-sheet scale. The three moving inserts at **3:13.57**, **4:10.42** and **4:19.08** were checked against their shot descriptions only. When reusing or replacing a motion insert, inspect the clip in playback and check its transition into the next shot.
